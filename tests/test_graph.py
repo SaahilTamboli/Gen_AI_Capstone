@@ -57,7 +57,7 @@ def test_end_to_end_with_replan_and_approval_gate(tmp_path: Path):
         assert len(gate["document_report"]["mismatches"]) == 1
 
         # 3. Approve -> calls mock-portal.submit_application
-        res3 = graph.invoke(Command(resume={"decision": "approve"}), config=cfg)
+        res3 = graph.invoke(Command(resume={"decision": "approve", "challenge": gate["challenge"]}), config=cfg)
         assert res3["submission_result"]["ok"] is True
         tid = res3["submission_result"]["tracking_id"]
         assert get_application_status(tid)["status"] == "submitted"
@@ -96,7 +96,8 @@ def test_sqlite_mid_run_crash_and_resume(tmp_path: Path):
         res_gate = g2.invoke(None, config=cfg)
         assert res_gate["__interrupt__"][0].value["type"] == "approval_gate"
 
-        res_done = g2.invoke(Command(resume={"decision": "approve"}), config=cfg)
+        challenge = res_gate["__interrupt__"][0].value["challenge"]
+        res_done = g2.invoke(Command(resume={"decision": "approve", "challenge": challenge}), config=cfg)
         assert res_done["submission_result"]["ok"] is True
 
 
@@ -122,17 +123,28 @@ def test_approval_gate_edit_triggers_replan(tmp_path: Path):
     with sqlite_checkpointer(tmp_path / "edit.sqlite") as saver:
         graph = build_graph(checkpointer=saver)
         res1 = graph.invoke(state, config=cfg)
-        assert res1["__interrupt__"][0].value["draft"]["policy_id"] == "MH-PSI-2019-CAP"
+        gate1 = res1["__interrupt__"][0].value
+        assert gate1["draft"]["policy_id"] == "MH-PSI-2019-CAP"
 
         # Human edits investment to 120L (> 100L PSI cap) -> replans & switches to MH-GREEN-SOLAR-2024
         res2 = graph.invoke(
-            Command(resume={"decision": "edit", "edits": {"plant_machinery_investment_lakhs": 120.0}}),
+            Command(resume={
+                "decision": "edit",
+                "challenge": gate1["challenge"],
+                "edits": {"plant_machinery_investment_lakhs": 120.0},
+            }),
             config=cfg,
         )
         gate2 = res2["__interrupt__"][0].value
         assert gate2["type"] == "approval_gate"
         assert gate2["draft"]["policy_id"] == "MH-GREEN-SOLAR-2024"
         assert any(r.trigger == "approval_gate_edit" for r in graph.get_state(cfg).values["plan"].replans)
+        assert gate2["challenge"] != gate1["challenge"]
+        rejected = graph.invoke(
+            Command(resume={"decision": "approve", "challenge": gate1["challenge"]}), config=cfg
+        )
+        assert rejected["approval_decision"]["decision"] == "reject"
+        assert rejected.get("submission_result") is None
 
 
 def test_approval_gate_reject_skips_submission(tmp_path: Path):

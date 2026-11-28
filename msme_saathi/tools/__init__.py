@@ -1,5 +1,6 @@
 """MCP tool stubs (to be replaced by Team Member 2's FastMCP servers via langchain-mcp-adapters)."""
 
+from msme_saathi.tool_boundary import protect
 from msme_saathi.tools.mcp_stubs import (
     compare_document_fields,
     create_application_draft,
@@ -25,3 +26,7 @@ __all__ = [
     "search_policies",
     "submit_application",
 ]
+
+for _name in __all__:
+    if _name != "reset_portal_state":
+        globals()[_name] = protect(globals()[_name])

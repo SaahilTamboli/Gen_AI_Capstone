@@ -1,0 +1,17 @@
+groups:
+  - name: saathi
+    rules:
+      - alert: SaathiUnavailable
+        expr: up{job="saathi"} == 0
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: Saathi API metrics endpoint is unavailable
+      - alert: SaathiServerErrors
+        expr: sum(rate(saathi_operations_total{component="http",outcome=~"5.."}[5m])) > 0.1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: Saathi API is returning repeated server errors

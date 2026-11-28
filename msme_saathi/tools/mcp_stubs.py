@@ -10,15 +10,26 @@ Replace these stub functions with `langchain-mcp-adapters` tool calls to:
 
 from __future__ import annotations
 
+from threading import Lock
+from contextlib import closing
 from typing import Any
+import json
+import sqlite3
+
+from msme_saathi.approval import audit, current, matches, signature
+from msme_saathi.tool_boundary import scope
 
 # In-memory stub store for mock-portal tests
 _PORTAL_SUBMISSIONS: dict[str, dict[str, Any]] = {}
+_USED_APPROVALS: dict[str, str] = {}
+_PORTAL_LOCK = Lock()
 
 
 def reset_portal_state() -> None:
     """Clear mock portal submissions between test runs."""
-    _PORTAL_SUBMISSIONS.clear()
+    with _PORTAL_LOCK:
+        _PORTAL_SUBMISSIONS.clear()
+        _USED_APPROVALS.clear()
 
 
 # ---------------------------------------------------------------------------
@@ -273,14 +284,23 @@ def submit_application(
     draft_id: str,
     payload: dict[str, Any],
     approval_token: str | None = None,
+    *,
+    review: str | None = None,
+    thread_id: str | None = None,
 ) -> dict[str, Any]:
-    """Stub for `mock-portal.submit_application` [WRITE — behind approval gate only].
-
-    Team Member 4 will plug in exact payload-hash & signed token verification here.
-    """
-    if not approval_token:
-        return {"ok": False, "draft_id": draft_id, "status": "rejected_missing_approval"}
-
+    """Verify the signed approval at the local mock write boundary."""
+    active = scope.get()
+    valid = False
+    if current(review) and isinstance(thread_id, str) and thread_id and (
+        active is None or active.thread_id == thread_id
+    ):
+        try:
+            valid = matches(approval_token, signature("grant", review, thread_id, draft_id, payload))
+        except (TypeError, ValueError):
+            pass
+    if not valid:
+        audit("denied")
+        return {"ok": False, "draft_id": draft_id, "status": "rejected_invalid_approval"}
     tracking_id = f"TRK-{draft_id}"
     record = {
         "ok": True,
@@ -289,10 +309,48 @@ def submit_application(
         "policy_id": payload.get("policy_id"),
         "status": "submitted",
     }
-    _PORTAL_SUBMISSIONS[tracking_id] = record
-    return record
+    if active is not None:
+        with closing(sqlite3.connect(active.database)) as conn, conn:
+            conn.execute("BEGIN IMMEDIATE")
+            stored = conn.execute(
+                "SELECT grant, record FROM demo_submissions WHERE thread_id = ? AND draft_id = ?",
+                (thread_id, draft_id),
+            ).fetchone()
+            if stored and matches(approval_token, stored[0]):
+                audit("duplicate")
+                return json.loads(stored[1])
+            if stored:
+                audit("conflict")
+                return {"ok": False, "draft_id": draft_id, "status": "draft_already_submitted"}
+            conn.execute(
+                "INSERT INTO demo_submissions VALUES (?, ?, ?, ?)",
+                (thread_id, draft_id, approval_token, json.dumps(record)),
+            )
+        audit("submitted")
+        return record
+    with _PORTAL_LOCK:
+        if tracking_id in _PORTAL_SUBMISSIONS:
+            if _USED_APPROVALS.get(tracking_id) == approval_token:
+                audit("duplicate")
+                return _PORTAL_SUBMISSIONS[tracking_id].copy()
+            audit("conflict")
+            return {"ok": False, "draft_id": draft_id, "status": "draft_already_submitted"}
+        _PORTAL_SUBMISSIONS[tracking_id] = record
+        _USED_APPROVALS[tracking_id] = approval_token
+    audit("submitted")
+    return record.copy()
 
 
 def get_application_status(tracking_id: str) -> dict[str, Any]:
     """Stub for `mock-portal.get_application_status`."""
-    return _PORTAL_SUBMISSIONS.get(tracking_id, {"ok": False, "tracking_id": tracking_id, "status": "not_found"})
+    active = scope.get()
+    if active is not None:
+        with closing(sqlite3.connect(active.database)) as conn:
+            row = conn.execute(
+                "SELECT record FROM demo_submissions WHERE thread_id = ? AND draft_id = ?",
+                (active.thread_id, tracking_id.removeprefix("TRK-")),
+            ).fetchone() if tracking_id.startswith("TRK-") else None
+        return json.loads(row[0]) if row else {"ok": False, "tracking_id": tracking_id, "status": "not_found"}
+    with _PORTAL_LOCK:
+        record = _PORTAL_SUBMISSIONS.get(tracking_id)
+        return record.copy() if record else {"ok": False, "tracking_id": tracking_id, "status": "not_found"}

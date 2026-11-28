@@ -1,0 +1,6 @@
+**
+!pyproject.toml
+!README.md
+!msme_saathi/
+!msme_saathi/**
+**/__pycache__

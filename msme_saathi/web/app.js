@@ -1,0 +1,165 @@
+const start = document.querySelector('#start');
+const result = document.querySelector('#result');
+const status = document.querySelector('#status');
+const forget = document.querySelector('#forget');
+let run = null;
+let busy = false;
+
+function add(parent, tag, content) {
+  const element = document.createElement(tag);
+  element.textContent = content;
+  parent.append(element);
+  return element;
+}
+
+function button(parent, label, callback, secondary = false) {
+  const control = add(parent, 'button', label);
+  control.type = 'button';
+  if (secondary) control.className = 'secondary';
+  control.addEventListener('click', callback);
+}
+
+async function request(path, method, body) {
+  const headers = {};
+  if (run) headers.Authorization = `Bearer ${run.token}`;
+  if (body) headers['Content-Type'] = 'application/json';
+  const response = await fetch(path, { method, headers, body: body && JSON.stringify(body) });
+  const data = await response.json();
+  if (!response.ok) throw new Error(data.code || 'request_failed');
+  return data;
+}
+
+async function perform(action) {
+  if (busy) return;
+  busy = true;
+  status.textContent = 'Working…';
+  document.querySelectorAll('button').forEach(control => control.disabled = true);
+  try {
+    await action();
+    status.textContent = '';
+  } catch (error) {
+    const messages = {
+      stale_interrupt: 'This step has already changed. Refresh the current step or start a new run.',
+      review_expired: 'This review expired. Delete the run and start again.',
+      review_key_changed: 'This review was signed by an earlier server instance. Start a new run.',
+      invalid_profile_fields: 'Check that the requested fields are filled in correctly.',
+    };
+    status.textContent = messages[error.message] || 'The request failed. Please try again.';
+  } finally {
+    busy = false;
+    document.querySelectorAll('button').forEach(control => control.disabled = false);
+  }
+}
+
+function field(form, name, settings = {}) {
+  const label = add(form, 'label', name.replaceAll('_', ' '));
+  const control = document.createElement(settings.options ? 'select' : 'input');
+  control.name = name;
+  control.required = true;
+  if (settings.options) {
+    for (const value of settings.options) {
+      const item = add(control, 'option', value || 'Select…');
+      item.value = value;
+    }
+  } else {
+    control.type = settings.type || 'text';
+    if (control.type === 'number') {
+      control.min = '0';
+      control.step = 'any';
+    }
+  }
+  if (settings.value !== undefined) control.value = settings.value;
+  label.append(control);
+  return control;
+}
+
+function resume(view, decision, fields = {}) {
+  return perform(async () => {
+    const data = await request(`/api/runs/${run.run_id}/resume`, 'POST',
+      { interrupt_id: view.interrupt_id, decision, fields });
+    render(data);
+  });
+}
+
+function render(view) {
+  result.replaceChildren();
+  if (view.status === 'needs_input') {
+    add(result, 'h2', 'Eligibility questions');
+    const form = add(result, 'form', '');
+    const controls = view.fields.map(name => field(form, name, {
+      udyam_registered: {options: ['', 'Yes', 'No']},
+      enterprise_scale: {options: ['', 'micro', 'small', 'medium']},
+      commercial_production_date: {type: 'date'},
+    }[name]));
+    add(form, 'button', 'Continue');
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      const values = Object.fromEntries(controls.map(input => [input.name,
+        input.name === 'udyam_registered' ? input.value === 'Yes' : input.value]));
+      resume(view, null, values);
+    });
+  } else if (view.status === 'needs_approval') {
+    add(result, 'h2', 'Review mock application');
+    add(result, 'p', `Revision ${view.draft.revision} · ${view.draft.policy_id}`);
+    add(result, 'pre', JSON.stringify(view.draft.payload, null, 2));
+    if (view.missing_documents.length) {
+      add(result, 'p', `Demo checklist still missing: ${view.missing_documents.join(', ')}`);
+    }
+    button(result, 'Approve mock submission', () => resume(view, 'approve'));
+    button(result, 'Reject', () => resume(view, 'reject'), true);
+    const form = add(result, 'form', '');
+    const investment = field(form, 'plant_machinery_investment_lakhs', {
+      type: 'number', value: view.draft.payload.plant_machinery_investment_lakhs ?? '',
+    });
+    add(form, 'button', 'Edit investment and recheck').className = 'secondary';
+    form.addEventListener('submit', event => {
+      event.preventDefault();
+      resume(view, 'edit', {plant_machinery_investment_lakhs: investment.valueAsNumber});
+    });
+  } else if (view.status === 'completed') {
+    add(result, 'h2', 'Demo results');
+    const list = add(result, 'ul', '');
+    for (const verdict of view.verdicts) {
+      add(list, 'li', `${verdict.policy_id} · ${verdict.verdict} · demo clause ${verdict.demo_clause}`);
+    }
+    add(result, 'p', view.mock_tracking_id
+      ? `Mock portal tracking ID: ${view.mock_tracking_id}`
+      : 'No mock submission was recorded.');
+  } else {
+    add(result, 'p', 'The run stopped before reaching the next review step. Delete it and start again.');
+  }
+}
+
+start.addEventListener('submit', event => {
+  event.preventDefault();
+  perform(async () => {
+    const data = await request('/api/runs', 'POST', {message: start.message.value});
+    run = {run_id: data.run_id, token: data.token};
+    sessionStorage.setItem('saathi-run', JSON.stringify(run));
+    start.hidden = true;
+    forget.hidden = false;
+    render(data);
+  });
+});
+
+forget.addEventListener('click', () => {
+  if (!window.confirm('Delete this run and its saved mock application?')) return;
+  perform(async () => {
+    await request(`/api/runs/${run.run_id}`, 'DELETE');
+    run = null;
+    sessionStorage.removeItem('saathi-run');
+    result.replaceChildren();
+    forget.hidden = true;
+    start.hidden = false;
+  });
+});
+
+const saved = sessionStorage.getItem('saathi-run');
+if (saved) {
+  run = JSON.parse(saved);
+  start.hidden = true;
+  forget.hidden = false;
+  perform(async () => {
+    render(await request(`/api/runs/${run.run_id}`, 'GET'));
+  });
+}

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MSME Incentive Saathi</title>
+  <link rel="stylesheet" href="/assets/style.css">
+  <script defer src="/assets/app.js"></script>
+</head>
+<body>
+  <header><strong>MSME Incentive Saathi</strong><span>Local demo · synthetic policy data</span></header>
+  <main>
+    <aside>
+      <p class="eyebrow">Application workspace</p>
+      <h1>Explore MSME incentives</h1>
+      <p>Describe your enterprise, answer eligibility questions, and review a draft for the mock portal.</p>
+      <button type="button" id="forget" hidden>Delete this run</button>
+    </aside>
+    <section aria-label="Application workflow">
+      <form id="start">
+        <label for="message">Tell us about your enterprise</label>
+        <textarea id="message" name="message" maxlength="4000" required>Akola precision engineering enterprise with 35 lakhs invested in machinery.</textarea>
+        <button>Check eligibility</button>
+      </form>
+      <p id="status" role="status"></p>
+      <div id="result"></div>
+    </section>
+  </main>
+</body>
+</html>

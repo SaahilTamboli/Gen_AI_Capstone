@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import logging
 import tempfile
 from pathlib import Path
 
@@ -11,6 +12,8 @@ from msme_saathi import EnterpriseProfile, build_graph, export_mermaid, sqlite_c
 
 
 def main() -> None:
+    logging.basicConfig(format="%(message)s")
+    logging.getLogger("msme_saathi.approval").setLevel(logging.INFO)
     db_path = Path(tempfile.mkdtemp(prefix="msme_saathi_")) / "checkpoints.sqlite"
     cfg = {"configurable": {"thread_id": "demo-akola-01"}}
 
@@ -49,7 +52,8 @@ def main() -> None:
     # Session 3 (fresh SQLite connection): approve draft -> mock-portal submit
     with sqlite_checkpointer(db_path) as saver:
         g = build_graph(checkpointer=saver)
-        r3 = g.invoke(Command(resume={"decision": "approve"}), config=cfg)
+        challenge = r2["__interrupt__"][0].value["challenge"]
+        r3 = g.invoke(Command(resume={"decision": "approve", "challenge": challenge}), config=cfg)
         print("\n=== Step 3: Approved & Submitted ===")
         print(r3["final_response"])
 

@@ -1,0 +1,55 @@
+[
+  {
+    "id": "demo-approve",
+    "message": "Akola precision engineering unit with 35 lakhs invested in machinery",
+    "steps": [
+      {
+        "status": "needs_input",
+        "fields": {
+          "udyam_registered": true,
+          "enterprise_scale": "micro"
+        }
+      },
+      {
+        "status": "needs_input",
+        "fields": {
+          "commercial_production_date": "2024-06-01"
+        }
+      },
+      {
+        "status": "needs_approval",
+        "decision": "approve",
+        "deny": "run_not_found"
+      },
+      {
+        "status": "needs_approval",
+        "decision": "approve"
+      }
+    ],
+    "expected_submission": true
+  },
+  {
+    "id": "demo-reject",
+    "message": "Akola unit with 35 lakhs invested in machinery",
+    "steps": [
+      {
+        "status": "needs_input",
+        "fields": {
+          "udyam_registered": true,
+          "enterprise_scale": "micro"
+        }
+      },
+      {
+        "status": "needs_input",
+        "fields": {
+          "commercial_production_date": "2024-06-01"
+        }
+      },
+      {
+        "status": "needs_approval",
+        "decision": "reject"
+      }
+    ],
+    "expected_submission": false
+  }
+]
