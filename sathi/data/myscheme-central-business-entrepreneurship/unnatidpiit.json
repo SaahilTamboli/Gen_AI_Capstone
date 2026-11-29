@@ -1,0 +1,285 @@
+{
+  "slug": "unnatidpiit",
+  "source_url": "https://www.myscheme.gov.in/schemes/unnatidpiit",
+  "listing_card": "Uttar Poorva Transformative Industrialization Scheme\nMinistry Of Commerce And Industry\nThe UNNATI (Uttar Poorva Transformative Industrialization Scheme), 2024, is a Government of India initiative for Northeastern region of India offering various incentives to the industries in both sectors Manufacturing and Service.\nDPIIT\nNER\nNortheast\nUNNATI",
+  "detail": {
+    "data": {
+      "_id": "693ffb75239d06b3c2ee8c6c",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "text": "To apply for the UNNATI Scheme , one can visit the official portal ("
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "https://unnati.dpiit.gov.in"
+                      }
+                    ],
+                    "link": "https://unnati.dpiit.gov.in",
+                    "type": "link"
+                  },
+                  {
+                    "text": "), sign up with his/her email/mobile, and submit the online form with required documents like Detailed Project Report, land/incorporation papers, and bank appraisal, as applications are online, requiring valid credentials and adherence to the detailed guidelines for units in the North Eastern Region. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "To apply for the UNNATI Scheme , one can visit the official portal ([https://unnati.dpiit.gov.in](https://unnati.dpiit.gov.in)), sign up with his/her email/mobile, and submit the online form with required documents like Detailed Project Report, land/incorporation papers, and bank appraisal, as applications are online, requiring valid credentials and adherence to the detailed guidelines for units in the North Eastern Region. \n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Commerce And Industry",
+            "value": 1565
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Uttar Poorva Transformative Industrialization Scheme",
+          "schemeOpenDate": "2024-03-09",
+          "schemeShortTitle": "UNNATIDPIIT",
+          "schemeSubCategory": null,
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "UNNATI",
+            "DPIIT",
+            "NER",
+            "Northeast"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "As per detailed scheme guidelines including minimum investment, legal entity status, fulfilling requirements viz. registered lease dead, GST details, various reports such as DPR, BAR etc. "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "As per detailed scheme guidelines including minimum investment, legal entity status, fulfilling requirements viz. registered lease dead, GST details, various reports such as DPR, BAR etc. \n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Capital Investment Incentive (CII) -  30% of the eligible P&M in Zone A and 50% in Zone B."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Capital Interest Subvention (CIS) - 3% interest subvention in Zone A and 5% in Zone B for a period of 7 years. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Manufacturing & Services Linked Incentive (MSLI) - All eligible units of Zone A & Zone B will be granted MSLI equal to 100% of the Net payment of GST, i.e. GST Paid less Input Tax Credit, for a maximum period of 10 years from the date of commencement of commercial production/operation or till the validity of the scheme whichever is earlier."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n- Capital Investment Incentive (CII) -  30% of the eligible P&amp;M in Zone A and 50% in Zone B.\n- Capital Interest Subvention (CIS) - 3% interest subvention in Zone A and 5% in Zone B for a period of 7 years. \n- Manufacturing &amp; Services Linked Incentive (MSLI) - All eligible units of Zone A &amp; Zone B will be granted MSLI equal to 100% of the Net payment of GST, i.e. GST Paid less Input Tax Credit, for a maximum period of 10 years from the date of commencement of commercial production/operation or till the validity of the scheme whichever is earlier.\n\n<br>\n\n",
+          "briefDescription": "The UNNATI (Uttar Poorva Transformative Industrialization Scheme), 2024, is a Government of India initiative for Northeastern region of India offering various incentives to the industries in both sectors Manufacturing and Service.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The UNNATI (Uttar Poorva Transformative Industrialization Scheme), 2024, is a Government of India initiative to boost industrial growth, investment, and employment in the North-Eastern Region (NER) states by offering substantial financial incentives, capital subsidies, and interest subventions for new and expanding manufacturing and service sector businesses, aiming to create a robust industrial ecosystem with simplified processes and support for innovation and skill development."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The UNNATI (Uttar Poorva Transformative Industrialization Scheme), 2024, is a Government of India initiative to boost industrial growth, investment, and employment in the North-Eastern Region (NER) states by offering substantial financial incentives, capital subsidies, and interest subventions for new and expanding manufacturing and service sector businesses, aiming to create a robust industrial ecosystem with simplified processes and support for innovation and skill development.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Official Website",
+              "url": "https://unnati.dpiit.gov.in/"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "unnatidpiit"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "693ffbbd66b4401d84ae6384",
+      "en": {
+        "documentsRequired_md": "\n- PAN CARD\n- GST\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "PAN CARD"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "GST"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "693ffb75239d06b3c2ee8c6c"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "693ffc03239d06b3c2ee8e82",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "UNNATI stands for Uttar Poorva Transformative Industrialization Scheme 2024 by DPIIT."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "UNNATI stands for Uttar Poorva Transformative Industrialization Scheme 2024 by DPIIT.\n<br>\n\n",
+            "question": "What is UNNATI?"
+          }
+        ]
+      },
+      "schemeId": "693ffb75239d06b3c2ee8c6c"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

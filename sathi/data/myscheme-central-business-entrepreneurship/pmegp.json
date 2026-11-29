@@ -1,0 +1,1416 @@
+{
+  "slug": "pmegp",
+  "source_url": "https://www.myscheme.gov.in/schemes/pmegp",
+  "listing_card": "Prime Minister's Employment Generation Programme\nMinistry Of Micro, Small and Medium Enterprises\nLaunched in August 2008, Prime Minister's Employment Generation Programme (PMEGP) is a credit-linked subsidy scheme, administered by the Ministry of Micro, Small and Medium Enterprises (MSME). PMEGP aims to generate employment opportunities through the establishment of micro-enterprises in\nEntrepreneur\nFinancial Assistance\nLoan\nMicro Enterprises\nProjects",
+  "detail": {
+    "data": {
+      "_id": "63f30d1683582eabb56ff262",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "text": "1. "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Application For New Unit:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Visit the official website "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp"
+                          }
+                        ],
+                        "link": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+                        "type": "link"
+                      },
+                      {
+                        "text": "."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Click on the “Apply” button under the “Application For New Unit” tab ."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Furnish all the required details on "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://www.kviconline.gov.in/pmegpeportal/jsp/pmegponline.jsp"
+                          }
+                        ],
+                        "link": "https://www.kviconline.gov.in/pmegpeportal/jsp/pmegponline.jsp",
+                        "type": "link"
+                      },
+                      {
+                        "text": " and click on Save Applicant Data."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "On the next page, upload the required documents and proceed for final submission."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "text": "2. "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Application For Existing Units (2"
+                  },
+                  {
+                    "bold": true,
+                    "superscript": true,
+                    "text": "nd"
+                  },
+                  {
+                    "bold": true,
+                    "text": " Loan):"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Visit the official website "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp"
+                          }
+                        ],
+                        "link": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp",
+                        "type": "link"
+                      },
+                      {
+                        "text": "."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Click on the “Apply” button under “Application For Existing Units (2nd Loan)” tab."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Click on the Online Application tab and fill the complete form on : "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://www.kviconline.gov.in/pmegpeportal/pmegpIILOAN/index.jsp"
+                          }
+                        ],
+                        "link": "https://www.kviconline.gov.in/pmegpeportal/pmegpIILOAN/index.jsp",
+                        "type": "link"
+                      },
+                      {
+                        "text": "."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Complete the form and click on Next page, upload the required documents and proceed for final submission."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "text": "3. "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Login Form For Registered Applicant of Second Loan Subsidy for Upgrading of Existing Unit:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Visit the official website of PMEGP Portal: "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://www.kviconline.gov.in/pmegpeportal/pmegpIILOAN/applicantLogin.jsp"
+                          }
+                        ],
+                        "link": "https://www.kviconline.gov.in/pmegpeportal/pmegpIILOAN/applicantLogin.jsp",
+                        "type": "link"
+                      },
+                      {
+                        "text": "."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Enter your User ID and Password and click Log in."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              }
+            ],
+            "process_md": "1. **Application For New Unit:**\n\n- Visit the official website [https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp](https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp).- Click on the “Apply” button under the “Application For New Unit” tab .\n- Furnish all the required details on [https://www.kviconline.gov.in/pmegpeportal/jsp/pmegponline.jsp](https://www.kviconline.gov.in/pmegpeportal/jsp/pmegponline.jsp) and click on Save Applicant Data.- On the next page, upload the required documents and proceed for final submission.\n\n2. **Application For Existing Units (2****nd** **Loan):**\n\n- Visit the official website [https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp](https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp).- Click on the “Apply” button under “Application For Existing Units (2nd Loan)” tab.\n- Click on the Online Application tab and fill the complete form on : [https://www.kviconline.gov.in/pmegpeportal/pmegpIILOAN/index.jsp](https://www.kviconline.gov.in/pmegpeportal/pmegpIILOAN/index.jsp).- Complete the form and click on Next page, upload the required documents and proceed for final submission.\n\n3. **Login Form For Registered Applicant of Second Loan Subsidy for Upgrading of Existing Unit:**\n\n- Visit the official website of PMEGP Portal: [https://www.kviconline.gov.in/pmegpeportal/pmegpIILOAN/applicantLogin.jsp](https://www.kviconline.gov.in/pmegpeportal/pmegpIILOAN/applicantLogin.jsp).\n\n- Enter your User ID and Password and click Log in.\n\n",
+            "url": "https://www.kviconline.gov.in/pmegpeportal/pmegphome/index.jsp"
+          },
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Offline Application Form for Individual Applicant:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Fill the complete form : "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Drfat%20signed.pdf"
+                          }
+                        ],
+                        "link": "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Drfat%20signed.pdf",
+                        "type": "link"
+                      },
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Filled original form shall be submitted to the concerned KVIC/KVIB/DIC/Coir Board Officers of State."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "On submission, the applicant shall receive the Acknowledgement Slip from the department of concerned KVIC/KVIB/DIC/Coir Board Office."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "process_md": "**Offline Application Form for Individual Applicant:**\n\n1. Fill the complete form : [https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Drfat%20signed.pdf](https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Drfat%20signed.pdf)1. Filled original form shall be submitted to the concerned KVIC/KVIB/DIC/Coir Board Officers of State.\n1. On submission, the applicant shall receive the Acknowledgement Slip from the department of concerned KVIC/KVIB/DIC/Coir Board Office.\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": null,
+          "implementingAgency": "Khadi And Village Industries Commission (KVIC)",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Social welfare & Empowerment",
+              "value": "628ce87cd6d1a3bde4685312"
+            },
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Prime Minister's Employment Generation Programme",
+          "schemeOpenDate": "2008-08-15",
+          "schemeShortTitle": "PMEGP",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Loan",
+              "value": "Loan"
+            },
+            {
+              "label": "Credit Linked Subsidy",
+              "value": "Credit Linked Subsidy"
+            },
+            {
+              "label": "Financial assistance",
+              "value": "Financial assistance"
+            },
+            {
+              "label": "Entrepreneurship development",
+              "value": "Entrepreneurship development"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Financial Assistance",
+            "Loan",
+            "Entrepreneur",
+            "Projects",
+            "Micro Enterprises"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For PMEGP new enterprises (Units) "
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Any individual, above 18 years of age. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "There will be no income ceiling for assistance in setting up projects under PMEGP. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "For setting up of project costing above Rs.10 lakh in the Manufacturing sector and above ₹ 5,00,000 in the Business /Service sector, the beneficiaries should possess at least VIII standard pass educational qualification. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Assistance under the scheme is available only for new projects sanctioned specifically under the PMEGP. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Existing Units (under PMRY, REGP, or any other scheme of the Government of India or State Government) and the units that have already availed of Government Subsidy under any other scheme of the Government of India or State Government are not eligible. "
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For up-gradation of existing PMEGP / REGP / MUDRA units"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Margin Money(subsidy)claimed under PMEGP has to be successfully adjusted on the completion of the lock-in period of 3 years. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The first loan under PMEGP/REGP/MUDRA has to be successfully repaid in the stipulated time. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The unit is profit-making with good turnover and has the potential for further growth in turnover and profit with modernization/upgrading of the technology. "
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Reservation / Preference / Priority"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Priority will be given to the persons affected by natural calamities/disasters in the areas which are declared as affected by \"disaster\" as defined under Section 2(d) of the Disaster Management Act, 2005 by the Ministry of Home Affairs. "
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "> **For PMEGP new enterprises (Units)** \n\n\n1. Any individual, above 18 years of age. \n1. There will be no income ceiling for assistance in setting up projects under PMEGP. \n1. For setting up of project costing above Rs.10 lakh in the Manufacturing sector and above ₹ 5,00,000 in the Business /Service sector, the beneficiaries should possess at least VIII standard pass educational qualification. \n1. Assistance under the scheme is available only for new projects sanctioned specifically under the PMEGP. \n1. Existing Units (under PMRY, REGP, or any other scheme of the Government of India or State Government) and the units that have already availed of Government Subsidy under any other scheme of the Government of India or State Government are not eligible. \n\n> **For up-gradation of existing PMEGP / REGP / MUDRA units**\n\n\n1. Margin Money(subsidy)claimed under PMEGP has to be successfully adjusted on the completion of the lock-in period of 3 years. \n1. The first loan under PMEGP/REGP/MUDRA has to be successfully repaid in the stipulated time. \n1. The unit is profit-making with good turnover and has the potential for further growth in turnover and profit with modernization/upgrading of the technology. \n\n**Reservation / Preference / Priority**\nPriority will be given to the persons affected by natural calamities/disasters in the areas which are declared as affected by &quot;disaster&quot; as defined under Section 2(d) of the Disaster Management Act, 2005 by the Ministry of Home Affairs. \n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Funds under PMEGP Scheme will be available under two major heads:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "1.  Margin Money Subsidy "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "a) Funds will be allocated under annual Budget Estimates toward disbursement of Margin Money (subsidy) for setting up new micro-enterprises/units; and "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "b) From the funds allocated under BE for the Margin Money subsidy, ₹ 100 Crores or as approved by the competent authority will be earmarked for each FY towards disbursement of Margin Money (subsidy) for the upgradation of existing PMEGP/REGP/MUDRA units. "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "2.  Backward and Forward Linkages "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "5% of the total allocation under BE for a Financial Year against PMEGP, or as approved by the competent authority, shall be earmarked as funds under Backward and Forward Linkages and will be utilized for arranging awareness camps, State/District level monitoring meetings, Workshops, Exhibitions, Bankers meetings, TNDA, Publicity, Entrepreneurship Development Programme (EDP) training, Physical verification & Geo-tagging, Evaluation & impacts Assessment study, Setting of Entrepreneurship Facilitation Centre (EFC), Center of Excellence (CoE), Engagement of Field Experts and Data Entry Operators (DEOs), Creation and Upgradation of IT infrastructure, Awards, Call Centre facility, PMU, and other related activities and settlement of other residual liabilities by the KVIC. "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Levels of support under PMEGP"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "1.  For setting up new micro-enterprise (units) "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "a) Categories of beneficiaries under PMEGP (for setting up of new enterprises): General Category "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Beneficiary's contribution (of project cost): 10% Rate of Subsidy (of project cost): 15% for Urban Areas, 25% for Rural Areas."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "b) Categories of beneficiaries under PMEGP (for setting up of new enterprises): Special Category (including SC, ST, OBC, Minorities, Women, Ex-Servicemen, Transgenders, Differently abled, NER, Aspirational Districts, Hill and Border areas(as notified by the Government), etc. "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(i) Beneficiary's contribution (of project cost): 05% "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(ii) Rate of Subsidy (of project cost): 25% for Urban Areas, 35% for Rural Areas."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Note:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The maximum cost of the project/unit admissible for Margin Money subsidy under the Manufacturing sector is ₹50,00,000."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The maximum cost of the project/unit admissible for the Margin Money subsidy under the Business/Service sector is ₹20,00,000."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The balance amount (excluding the own contribution)of the total project cost will be provided by Banks. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "If the total project cost exceeds ₹50,00,000 or ₹20,00,000 for Manufacturing and Service/Business sector respectively, the balance amount may be provided by Banks without any Government subsidy."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "2.  2"
+                },
+                {
+                  "bold": true,
+                  "superscript": true,
+                  "text": "nd"
+                },
+                {
+                  "bold": true,
+                  "text": " Loan for Upgradation of Existing PMEGP / REGP / MUDRA Units "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "a) Categories of beneficiaries under PMEGP (for upgradation of existing units): All Categories"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "b) Beneficiary's contribution (of project cost): 10%"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "c) Rate of Subsidy (of project cost): 15% (20% in NER and Hill States). "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Note:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "1) The maximum cost of the project/unit admissible for Margin Money subsidy under the Manufacturing sector for upgradation is ₹10,00,00,000. The maximum subsidy would be ₹15,00,000 (₹20,00,000 for NER and Hill States)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2) The maximum cost of the project/unit admissible for Margin Money subsidy under the Business/Service sector for upgradation is ₹25,00,000. The maximum subsidy would be ₹3,75,000 (₹5,00,000 for NER and Hill States)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "3) The balance amount (excluding the own contribution)of the total project cost will be provided by Banks."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "4) If the total project cost exceeds ₹10,00,00,000 or ₹25,00,000 for Manufacturing and Service/Business sector respectively, the balance amount may be provided by banks without any Government subsidy."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "> **Funds under PMEGP Scheme will be available under two major heads:**\n\n**1.  Margin Money Subsidy** \na) Funds will be allocated under annual Budget Estimates toward disbursement of Margin Money (subsidy) for setting up new micro-enterprises/units; and \nb) From the funds allocated under BE for the Margin Money subsidy, ₹ 100 Crores or as approved by the competent authority will be earmarked for each FY towards disbursement of Margin Money (subsidy) for the upgradation of existing PMEGP/REGP/MUDRA units. \n**2.  Backward and Forward Linkages** \n5% of the total allocation under BE for a Financial Year against PMEGP, or as approved by the competent authority, shall be earmarked as funds under Backward and Forward Linkages and will be utilized for arranging awareness camps, State/District level monitoring meetings, Workshops, Exhibitions, Bankers meetings, TNDA, Publicity, Entrepreneurship Development Programme (EDP) training, Physical verification &amp; Geo-tagging, Evaluation &amp; impacts Assessment study, Setting of Entrepreneurship Facilitation Centre (EFC), Center of Excellence (CoE), Engagement of Field Experts and Data Entry Operators (DEOs), Creation and Upgradation of IT infrastructure, Awards, Call Centre facility, PMU, and other related activities and settlement of other residual liabilities by the KVIC. \n> **Levels of support under PMEGP**\n\n**1.  For setting up new micro-enterprise (units)** \na) Categories of beneficiaries under PMEGP (for setting up of new enterprises): General Category \nBeneficiary&#39;s contribution (of project cost): 10% Rate of Subsidy (of project cost): 15% for Urban Areas, 25% for Rural Areas.\nb) Categories of beneficiaries under PMEGP (for setting up of new enterprises): Special Category (including SC, ST, OBC, Minorities, Women, Ex-Servicemen, Transgenders, Differently abled, NER, Aspirational Districts, Hill and Border areas(as notified by the Government), etc. \n(i) Beneficiary&#39;s contribution (of project cost): 05% \n(ii) Rate of Subsidy (of project cost): 25% for Urban Areas, 35% for Rural Areas.\n**Note:**\n\n1. The maximum cost of the project/unit admissible for Margin Money subsidy under the Manufacturing sector is ₹50,00,000.\n1. The maximum cost of the project/unit admissible for the Margin Money subsidy under the Business/Service sector is ₹20,00,000.\n1. The balance amount (excluding the own contribution)of the total project cost will be provided by Banks. \n1. If the total project cost exceeds ₹50,00,000 or ₹20,00,000 for Manufacturing and Service/Business sector respectively, the balance amount may be provided by Banks without any Government subsidy.\n\n**2.  2****nd** **Loan for Upgradation of Existing PMEGP / REGP / MUDRA Units** \na) Categories of beneficiaries under PMEGP (for upgradation of existing units): All Categories\nb) Beneficiary&#39;s contribution (of project cost): 10%\nc) Rate of Subsidy (of project cost): 15% (20% in NER and Hill States). \n**Note:**\n1) The maximum cost of the project/unit admissible for Margin Money subsidy under the Manufacturing sector for upgradation is ₹10,00,00,000. The maximum subsidy would be ₹15,00,000 (₹20,00,000 for NER and Hill States).\n2) The maximum cost of the project/unit admissible for Margin Money subsidy under the Business/Service sector for upgradation is ₹25,00,000. The maximum subsidy would be ₹3,75,000 (₹5,00,000 for NER and Hill States).\n3) The balance amount (excluding the own contribution)of the total project cost will be provided by Banks.\n4) If the total project cost exceeds ₹10,00,00,000 or ₹25,00,000 for Manufacturing and Service/Business sector respectively, the balance amount may be provided by banks without any Government subsidy.\n",
+          "briefDescription": "Launched in August 2008, Prime Minister's Employment Generation Programme (PMEGP) is a credit-linked subsidy scheme, administered by the Ministry of Micro, Small and Medium Enterprises (MSME). PMEGP aims to generate employment opportunities through the establishment of micro-enterprises in ",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "Launched in August 2008, Prime Minister's Employment Generation Programme (PMEGP) is a credit-linked subsidy scheme, administered by the Ministry of Micro, Small and Medium Enterprises (MSME). PMEGP aims to generate employment opportunities through the establishment of micro-enterprises in the non-farm sector for rural as well as urban areas. The scheme has been approved for continuation over the 15th Finance Commission cycle i.e., for the period of five years from 2021-22 to 2025-26. PMEGP was formed by merging the two schemes that were in operation till 31st March 2008, namely Prime Minister's Rojgar Yojana (PMRY) and Rural Employment Generation Programme (REGP). An outlay of ₹13,554.42 Crore has been approved for PMEGP for five Financial Years (2021-22 to 2025-26) to set up about 4,00,000 projects with the creation of 30,00,000 employment @8 persons per unit). In addition, 1,000 Units will be upgraded in each FY. "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Objectives"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "To generate employment opportunities in rural as well as urban areas of the country through the setting up of new self-employment ventures/projects/micro enterprises. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To bring together widely dispersed traditional artisans! rural and urban unemployed youth and give them self-employment opportunities to the extent possible, at their place. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To provide continuous and sustainable employment to a large segment of traditional and prospective artisans and rural and urban unemployed youth in the country, so as to help arrest migration of rural youth to urban areas. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To increase the wage-earning capacity of workers and artisans and contribute to an increase in the growth rate of rural and urban employment."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Implementing Agencies"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "At the National level, the scheme is being implemented by the Khadi and Village Industries Commission (KVIC), a statutory organization under the administrative control of the Ministry of MSME as the single nodal agency. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "At the State level, the scheme is implemented through State offices of KVIC, State Khadi and Village Industries Boards (KVIBs), District Industries Centre's (DICs), Coir Board (for coir-related activities), and Banks. The government may also involve other suitable agencies for the implementation of the scheme."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "detailedDescription_md": "Launched in August 2008, Prime Minister&#39;s Employment Generation Programme (PMEGP) is a credit-linked subsidy scheme, administered by the Ministry of Micro, Small and Medium Enterprises (MSME). PMEGP aims to generate employment opportunities through the establishment of micro-enterprises in the non-farm sector for rural as well as urban areas. The scheme has been approved for continuation over the 15th Finance Commission cycle i.e., for the period of five years from 2021-22 to 2025-26. PMEGP was formed by merging the two schemes that were in operation till 31st March 2008, namely Prime Minister&#39;s Rojgar Yojana (PMRY) and Rural Employment Generation Programme (REGP). An outlay of ₹13,554.42 Crore has been approved for PMEGP for five Financial Years (2021-22 to 2025-26) to set up about 4,00,000 projects with the creation of 30,00,000 employment @8 persons per unit). In addition, 1,000 Units will be upgraded in each FY. \n**Objectives**\n\n1. To generate employment opportunities in rural as well as urban areas of the country through the setting up of new self-employment ventures/projects/micro enterprises. \n1. To bring together widely dispersed traditional artisans! rural and urban unemployed youth and give them self-employment opportunities to the extent possible, at their place. \n1. To provide continuous and sustainable employment to a large segment of traditional and prospective artisans and rural and urban unemployed youth in the country, so as to help arrest migration of rural youth to urban areas. \n1. To increase the wage-earning capacity of workers and artisans and contribute to an increase in the growth rate of rural and urban employment.\n\n**Implementing Agencies**\n\n1. At the National level, the scheme is being implemented by the Khadi and Village Industries Commission (KVIC), a statutory organization under the administrative control of the Ministry of MSME as the single nodal agency. \n1. At the State level, the scheme is implemented through State offices of KVIC, State Khadi and Village Industries Boards (KVIBs), District Industries Centre&#39;s (DICs), Coir Board (for coir-related activities), and Banks. The government may also involve other suitable agencies for the implementation of the scheme.\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For PMEGP new enterprises (Units):"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Existing Units (under PMRY, REGP, or any other scheme of the Government of India or State Government) and the units that have already availed of Government Subsidy under any other scheme of the Government of India or State Government are not eligible."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Only one person from one family is eligible for obtaining financial assistance for setting up of projects under PMEGP. The 'family’ includes self and spouse."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Negative List of Activities:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The following list of activities will not be permitted under PMEGP for setting up of micro"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "enterprises/ projects/units:-"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Any Industry/ Business connected with Meat(slaughtered), i.e., processing, canning and/or serving items made of it as food, production/Manufacturing or sale of intoxicant items like Beedi/Pan/ Cigar/Cigarette etc., any Hotel or Dhaba or sales outlet serving liquor, preparation/producing tobacco as raw materials, tapping of toddy for sale will not be allowed."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Any Industry/Business connected with cultivation of crops/plantation like Tea, Coffee, Rubber etc. Sericulture (Cocoon rearing), Horticulture, Floriculture, Animal Husbandry will not be allowed.However, value addition under these will be allowed under PMEGP. Off Farm/Farm Linked activities in connection with sericulture, horticulture, floriculture etc. will also be allowed."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Activities prohibited by Local Government/Authorities keeping in view environment or socio-economic factors will not be allowed ."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "exclusions_md": "**For PMEGP new enterprises (Units):**\n\n1. Existing Units (under PMRY, REGP, or any other scheme of the Government of India or State Government) and the units that have already availed of Government Subsidy under any other scheme of the Government of India or State Government are not eligible.\n1. Only one person from one family is eligible for obtaining financial assistance for setting up of projects under PMEGP. The &#39;family’ includes self and spouse.\n\n**Negative List of Activities:**\nThe following list of activities will not be permitted under PMEGP for setting up of micro\nenterprises/ projects/units:-\n\n1. Any Industry/ Business connected with Meat(slaughtered), i.e., processing, canning and/or serving items made of it as food, production/Manufacturing or sale of intoxicant items like Beedi/Pan/ Cigar/Cigarette etc., any Hotel or Dhaba or sales outlet serving liquor, preparation/producing tobacco as raw materials, tapping of toddy for sale will not be allowed.\n1. Any Industry/Business connected with cultivation of crops/plantation like Tea, Coffee, Rubber etc. Sericulture (Cocoon rearing), Horticulture, Floriculture, Animal Husbandry will not be allowed.However, value addition under these will be allowed under PMEGP. Off Farm/Farm Linked activities in connection with sericulture, horticulture, floriculture etc. will also be allowed.\n1. Activities prohibited by Local Government/Authorities keeping in view environment or socio-economic factors will not be allowed .\n\n",
+          "references": [
+            {
+              "title": "Guidelines-2023",
+              "url": "https://msme.gov.in/sites/default/files/Revisedguidelines07.12.2023.pdf"
+            },
+            {
+              "title": "Guidelines-2022",
+              "url": "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/PMEGP_Guidelines_Certified_2022_3.pdf"
+            },
+            {
+              "title": "Final Guidelines For Second Loan",
+              "url": "https://msme.gov.in/sites/default/files/final-guidlines-for-2nd-loan.pdf"
+            },
+            {
+              "title": "Exemption Of COVID Vears Viz. FY 2020-21 & FY 2021-22 While Considering Profitability Of Existing PMEGP/REGP/ MUDRA Units Applying For 2hd Loan Under PMEGP",
+              "url": "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Circular%20-%20issued.pdf"
+            },
+            {
+              "title": "Receipt Of Applications In Physical Form Under PMEGP",
+              "url": "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Drfat%20signed.pdf"
+            },
+            {
+              "title": "Return Or Refund Of PMEGP Margin Money Subsidy",
+              "url": "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/SoP_Compendium_14_12_2023.pdf"
+            },
+            {
+              "title": "Agency Wise Contact Details",
+              "url": "https://www.kviconline.gov.in/pmegpeportal/dynamicdistrict/officeSearchForm.jsp"
+            },
+            {
+              "title": "FAQs",
+              "url": "https://www.kviconline.gov.in/pmegpeportal/jsp/FAQ.jsp"
+            },
+            {
+              "title": "Scheme URL",
+              "url": "https://msme.gov.in/1-prime-ministers-employment-generation-programme-pmegp"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "pmegp"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "63f3371f83582eabb56ff422",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Caste Certificate "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Special Category Certificate, wherever required "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Rural Area Certificate "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Project Report "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Education / EDP / Skill Development Training Certificate "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Any other applicable document "
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "63f30d1683582eabb56ff262"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "63f43e8c99d5422950374dbe",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Rs.25.00 lakhs for the manufacturing unit and Rs.10.00 lakhs for Service Unit "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Rs.25.00 lakhs for the manufacturing unit and Rs.10.00 lakhs for Service Unit \n",
+            "question": "What Is Maximum Project Cost Allowed Under PMEGP?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Capital Expenditure Loan, one cycle of working capital and 10% of project cost as own contribution in case of General category and 5% of project cost in case of weaker section.  "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Capital Expenditure Loan, one cycle of working capital and 10% of project cost as own contribution in case of General category and 5% of project cost in case of weaker section.  \n",
+            "question": "What Is The Component Of Project Cost?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "27 Public Sector Banks, Regional Rural Banks(RRB), Co-operative Banks, and Private Scheduled Commercial Banks approved by respective State Task Force Committee.  "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "27 Public Sector Banks, Regional Rural Banks(RRB), Co-operative Banks, and Private Scheduled Commercial Banks approved by respective State Task Force Committee.  \n",
+            "question": "Which Are The Financial Agencies?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Working Capital at least once should touch the 100% limit of Cash Credit within three years of the Lock-in period of M.M. and not less than 75% of the utilization of the sanctioned limit on average."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Working Capital at least once should touch the 100% limit of Cash Credit within three years of the Lock-in period of M.M. and not less than 75% of the utilization of the sanctioned limit on average.\n",
+            "question": "How The Capital Expenditure Loan / Cash Credit Limit Be Utilized ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The beneficiary can submit his/her application/Project online on kvic website www.kvic.org.in / kviconline.gov.in/pmegpeportal. A list of office addresses of KVIC/KVIB/DIC is available at our website."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The beneficiary can submit his/her application/Project online on kvic website www.kvic.org.in / kviconline.gov.in/pmegpeportal. A list of office addresses of KVIC/KVIB/DIC is available at our website.\n",
+            "question": "Where The Beneficiary Has To Submit His/Her Application/ Project?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Any Village Industry (except those mentioned in the negative list) located in the Rural Area which produces any goods or renders any service with or without the use of power and in which the fixed capital investment for head of a full time artisans or worker does not exceed Rs.1.00 lakh in plain area and Rs.1.50 lakhs in hilly areas and for A & N Island and Laxdeep Rs.4.5 Lakhs."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Any Village Industry (except those mentioned in the negative list) located in the Rural Area which produces any goods or renders any service with or without the use of power and in which the fixed capital investment for head of a full time artisans or worker does not exceed Rs.1.00 lakh in plain area and Rs.1.50 lakhs in hilly areas and for A & N Island and Laxdeep Rs.4.5 Lakhs.\n",
+            "question": "What Is Village Industry ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Any area classified as Village as per the revenue record of the State, irrespective of the population. It also includes an area even if classified as town provided its population does not exceed 20000."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Any area classified as Village as per the revenue record of the State, irrespective of the population. It also includes an area even if classified as town provided its population does not exceed 20000.\n",
+            "question": "What Is Rural Area ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Any adult beneficiary above 18 years is eligible for financing under PMEGP."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Any adult beneficiary above 18 years is eligible for financing under PMEGP.\n",
+            "question": "What Is Age Limit ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It should fulfill the criteria of rural area (for Rural Area project), per capita investment, own contribution, negative list, and the unit should be a new one"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It should fulfill the criteria of rural area (for Rural Area project), per capita investment, own contribution, negative list, and the unit should be a new one\n",
+            "question": "What Are The Main Criteria Of Project?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Before MM Claim through the PMEGP portal, EDP training of 10 working days for a Project cost of More than 5.00 lakhs and 6 Working days of training for up to Project Cost of 5.00 lakhs to the beneficiary is compulsory"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Before MM Claim through the PMEGP portal, EDP training of 10 working days for a Project cost of More than 5.00 lakhs and 6 Working days of training for up to Project Cost of 5.00 lakhs to the beneficiary is compulsory\n",
+            "question": "Whether EDP Training Is Compulsory?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "As per RBI guidelines, the project costing up to Rs.10.00 lakhs under PMEGP loans are free from collateral security. The CGTSME provided a collateral guarantee for the project beyond Rs.5.00 lakhs and up to Rs.25.00 lakhs under the PMEGP scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "As per RBI guidelines, the project costing up to Rs.10.00 lakhs under PMEGP loans are free from collateral security. The CGTSME provided a collateral guarantee for the project beyond Rs.5.00 lakhs and up to Rs.25.00 lakhs under the PMEGP scheme.\n",
+            "question": "Whether Collateral Security Is Mandatory?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: PMEGP stands for Prime Minister's Employment Generation Programme, which is a credit-linked subsidy scheme launched by the Ministry of MSME, Government of India, to generate employment opportunities in the country. The main objective of the scheme is to create self-employment opportunities for unemployed youth and women entrepreneurs in rural and urban areas."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: PMEGP stands for Prime Minister's Employment Generation Programme, which is a credit-linked subsidy scheme launched by the Ministry of MSME, Government of India, to generate employment opportunities in the country. The main objective of the scheme is to create self-employment opportunities for unemployed youth and women entrepreneurs in rural and urban areas.\n",
+            "question": "What Is PMEGP Scheme, And What Are Its Objectives?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: Any individual above 18 years of age can apply for the PMEGP scheme. However, the maximum age limit for applying is 35 years for general category applicants and 40 years for SC/ST/OBC/PH/Women candidates."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: Any individual above 18 years of age can apply for the PMEGP scheme. However, the maximum age limit for applying is 35 years for general category applicants and 40 years for SC/ST/OBC/PH/Women candidates.\n",
+            "question": "Who Is Eligible To Apply For PMEGP Scheme, And What Is The Age Limit For The Applicants?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: You can apply for the PMEGP scheme through the online portal of KVIC, or offline by submitting the application form to the nearest KVIC office or bank. The application procedure involves filling up the application form, attaching the necessary documents, and submitting it along with the project report."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: You can apply for the PMEGP scheme through the online portal of KVIC, or offline by submitting the application form to the nearest KVIC office or bank. The application procedure involves filling up the application form, attaching the necessary documents, and submitting it along with the project report.\n",
+            "question": "How Can I Apply For The PMEGP Scheme, And What Is The Application Procedure?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: The PMEGP scheme supports various types of projects, including manufacturing, service, and business projects. The projects should be viable and have the potential to generate employment opportunities."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: The PMEGP scheme supports various types of projects, including manufacturing, service, and business projects. The projects should be viable and have the potential to generate employment opportunities.\n",
+            "question": "What Are The Different Types Of Projects That Can Be Set Up Under The PMEGP Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: Under the PMEGP scheme, financial assistance is provided in the form of a subsidy, which ranges from 15% to 35% of the project cost, depending on the category of the applicant. The remaining amount can be obtained as a bank loan. The repayment period for the loan is generally 3 to 7 years."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: Under the PMEGP scheme, financial assistance is provided in the form of a subsidy, which ranges from 15% to 35% of the project cost, depending on the category of the applicant. The remaining amount can be obtained as a bank loan. The repayment period for the loan is generally 3 to 7 years.\n",
+            "question": "How Much Financial Assistance Can I Expect To Receive Under The PMEGP Scheme, And What Is The Repayment Period?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: No, an individual can apply for only one project under the PMEGP scheme. However, a group of individuals can apply for a group project, subject to a maximum of 10 members."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: No, an individual can apply for only one project under the PMEGP scheme. However, a group of individuals can apply for a group project, subject to a maximum of 10 members.\n",
+            "question": "Can I Apply For Multiple Projects Under The PMEGP Scheme, And What Is The Maximum Limit?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: The documents required for PMEGP scheme application include a project report, proof of identity and address, caste certificate (if applicable), educational qualification certificate, and bank account details."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: The documents required for PMEGP scheme application include a project report, proof of identity and address, caste certificate (if applicable), educational qualification certificate, and bank account details.\n",
+            "question": "What Are The Documents Required To Apply For The PMEGP Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: The processing time for the PMEGP scheme application varies from state to state and depends on various factors such as the completeness of the application, the availability of funds, and the number of applications received."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: The processing time for the PMEGP scheme application varies from state to state and depends on various factors such as the completeness of the application, the availability of funds, and the number of applications received.\n",
+            "question": "How Long Does It Take For The PMEGP Scheme Application To Be Processed?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: No, the PMEGP scheme is meant for setting up a new business or for expanding an existing business. An existing business is not eligible for financial assistance under the PMEGP scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: No, the PMEGP scheme is meant for setting up a new business or for expanding an existing business. An existing business is not eligible for financial assistance under the PMEGP scheme.\n",
+            "question": "Can I Apply For The PMEGP Scheme For An Existing Business?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: KVIC is the nodal agency for implementing the PMEGP scheme. It is responsible for receiving and processing the applications, conducting training programs, and disbursing the subsidy to the beneficiaries through the banks."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: KVIC is the nodal agency for implementing the PMEGP scheme. It is responsible for receiving and processing the applications, conducting training programs, and disbursing the subsidy to the beneficiaries through the banks.\n",
+            "question": "What Is The Role Of The Khadi And Village Industries Commission (KVIC) In The PMEGP Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: The project report is a detailed document that provides information about the proposed project, its feasibility, and financial viability. It includes details like project cost, sources of funding, marketing plan, and expected income and expenses. KVIC provides a format for preparing the project report, which can be downloaded from their website."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: The project report is a detailed document that provides information about the proposed project, its feasibility, and financial viability. It includes details like project cost, sources of funding, marketing plan, and expected income and expenses. KVIC provides a format for preparing the project report, which can be downloaded from their website.\n",
+            "question": "What Is The Project Report, And How Do I Prepare It?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: Yes, you can apply for the PMEGP scheme offline by submitting the application form along with the project report and necessary documents to the nearest KVIC office or bank."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: Yes, you can apply for the PMEGP scheme offline by submitting the application form along with the project report and necessary documents to the nearest KVIC office or bank.\n",
+            "question": "Can I Apply For The PMEGP Scheme Offline?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: Yes, you can apply for the PMEGP scheme online through the KVIC portal. The process involves registering on the portal, filling up the application form, and uploading the necessary documents."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: Yes, you can apply for the PMEGP scheme online through the KVIC portal. The process involves registering on the portal, filling up the application form, and uploading the necessary documents.\n",
+            "question": "Can I Apply For The PMEGP Scheme Online?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: The documents required for the PMEGP scheme application include proof of identity and address, educational qualification certificate, caste certificate (if applicable), project report, and bank account details."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: The documents required for the PMEGP scheme application include proof of identity and address, educational qualification certificate, caste certificate (if applicable), project report, and bank account details.\n",
+            "question": "What Are The Documents Required For The PMEGP Scheme Application?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: No, you cannot make changes to your PMEGP scheme application after submission. Therefore, it is important to ensure that all the information provided in the application is accurate and complete before submitting it."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: No, you cannot make changes to your PMEGP scheme application after submission. Therefore, it is important to ensure that all the information provided in the application is accurate and complete before submitting it.\n",
+            "question": "Can I Make Changes To My PMEGP Scheme Application After Submission?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: The processing time for the PMEGP scheme application varies from state to state and depends on various factors such as the completeness of the application, the availability of funds, and the number of applications received."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: The processing time for the PMEGP scheme application varies from state to state and depends on various factors such as the completeness of the application, the availability of funds, and the number of applications received.\n",
+            "question": "How Long Does It Take For The PMEGP Scheme Application To Be Processed?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Answer: Once your PMEGP scheme application is approved, you will receive an approval letter from KVIC or the bank, along with the sanction letter stating the amount of subsidy and loan that you are eligible for."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Answer: Once your PMEGP scheme application is approved, you will receive an approval letter from KVIC or the bank, along with the sanction letter stating the amount of subsidy and loan that you are eligible for.\n",
+            "question": "How Will I Know If My PMEGP Scheme Application Has Been Approved?"
+          }
+        ]
+      },
+      "schemeId": "63f30d1683582eabb56ff262"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

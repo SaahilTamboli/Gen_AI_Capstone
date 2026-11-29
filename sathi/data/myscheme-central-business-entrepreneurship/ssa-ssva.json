@@ -1,0 +1,688 @@
+{
+  "slug": "ssa-ssva",
+  "source_url": "https://www.myscheme.gov.in/schemes/ssa-ssva",
+  "listing_card": "Sagar Samman Award- Sagar Samman Varuna Award\nMinistry of Ports,Shipping and Waterways\nThis scheme aims to recognize outstanding maritime contributions by providing top national recognition to distinguished maritime professionals.\nAssociation\nAward\nCompany\nFirms\nOrganization",
+  "detail": {
+    "data": {
+      "_id": "69c62ba3a6a3c0e9a0969ce6",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 01:"
+                  },
+                  {
+                    "text": " Visit the National Awards Portal: "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "https://www.awards.gov.in"
+                      }
+                    ],
+                    "link": "https://awards.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 02:"
+                  },
+                  {
+                    "text": " Register/Login using the official credentials of the recommending authority"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 03:"
+                  },
+                  {
+                    "text": " Fill in the nomination form with complete details"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 04:"
+                  },
+                  {
+                    "text": " Upload required documents, including citation and verification certificate"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 01:** Visit the National Awards Portal: [https://www.awards.gov.in](https://awards.gov.in/)\n**Step 02:** Register/Login using the official credentials of the recommending authority\n**Step 03:** Fill in the nomination form with complete details\n**Step 04:** Upload required documents, including citation and verification certificate\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry of Ports,Shipping and Waterways",
+            "value": 1580
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Sagar Samman Award- Sagar Samman Varuna Award",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "SSA-SSVA",
+          "schemeSubCategory": [
+            {
+              "label": "Apprenticeship",
+              "value": "Apprenticeship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Award",
+            "Company",
+            "Firms",
+            "Organization",
+            "Association"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            },
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be an Indian citizen, Person of Indian Origin (PIO), or Overseas Citizen of India (OCI)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should have at least 5 years of outstanding contributions."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should have contributed significantly in at least 2 major maritime areas."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should demonstrate leadership, innovation, and institutional impact."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should have impeccable integrity and reputation."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be nominated by at least 2 entities or peers; self-nomination requires 2 recommendations."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should not have any reputational or ethical issues."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Government serving officers are not eligible."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant should be an Indian citizen, Person of Indian Origin (PIO), or Overseas Citizen of India (OCI).\n1. The applicant should have at least 5 years of outstanding contributions.\n1. The applicant should have contributed significantly in at least 2 major maritime areas.\n1. The applicant should demonstrate leadership, innovation, and institutional impact.\n1. The applicant should have impeccable integrity and reputation.\n1. The applicant should be nominated by at least 2 entities or peers; self-nomination requires 2 recommendations.\n1. The applicant should not have any reputational or ethical issues.\n1. Government serving officers are not eligible.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 2,
+            "label": "In Kind",
+            "value": "in-kind"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Statue of Lord Varuna"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Citation Certificate"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "National-level recognition and prestige"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n- Statue of Lord Varuna\n- Citation Certificate\n- National-level recognition and prestige\n\n<br>\n\n",
+          "briefDescription": "This scheme aims to recognize outstanding maritime contributions by providing top national recognition to distinguished maritime professionals.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The \"Sagar Samman Award- Sagar Samman Varuna Award\" scheme has been launched by the Ministry of Ports,Shipping and Waterways under the Directorate General of Shipping, Government of India aims to recognize exceptionally outstanding and lifelong contributions in the Indian maritime sector. Under this scheme, the highest level of national recognition in the maritime domain is provided to distinguished individuals or entities demonstrating leadership and excellence."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The &quot;Sagar Samman Award- Sagar Samman Varuna Award&quot; scheme has been launched by the Ministry of Ports,Shipping and Waterways under the Directorate General of Shipping, Government of India aims to recognize exceptionally outstanding and lifelong contributions in the Indian maritime sector. Under this scheme, the highest level of national recognition in the maritime domain is provided to distinguished individuals or entities demonstrating leadership and excellence.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://dgshipping.gov.in/WriteReadData/userfiles/file/2026%20-%20Revised%20Guidelines%20for%20Sagar%20Samman%20Awards%20(NMDC%20Awards).pdf"
+            },
+            {
+              "title": "Scheme Details",
+              "url": "https://awards.gov.in/Home/AwardLibrary"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "ssa-ssva"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69c62bcc3a55ddf0964016ba",
+      "en": {
+        "documentsRequired_md": "\n- Bio-Data/Curriculum Vitae\n- Recommendation Letters (Minimum 2)\n- Proof Of Citizenship (For PIO/OCI If Applicable)\n- Detailed Contribution Report\n- Self-Declaration And Undertaking\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Bio-Data/Curriculum Vitae"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Recommendation Letters (Minimum 2)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Proof Of Citizenship (For PIO/OCI If Applicable)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Detailed Contribution Report"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Self-Declaration And Undertaking"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69c62ba3a6a3c0e9a0969ce6"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69c62e5f9d266e207251f515",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Only one Sagar Samman Varuna Award is given in a year."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Only one Sagar Samman Varuna Award is given in a year.\n<br>\n\n",
+            "question": "How many awards are given each year?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the award may not be conferred if no suitable candidate is found."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the award may not be conferred if no suitable candidate is found.\n<br>\n\n",
+            "question": "Can the award be skipped in a year?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, self-nomination is allowed, but it must be supported by 2 recommendations."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, self-nomination is allowed, but it must be supported by 2 recommendations.\n<br>\n\n",
+            "question": "Is self-nomination allowed for this award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant must have made contributions in the maritime field for at least 5 years."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant must have made contributions in the maritime field for at least 5 years.\n<br>\n\n",
+            "question": "What is the minimum duration of contribution required?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Both individuals and entities involved in the maritime sector can apply for the award."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Both individuals and entities involved in the maritime sector can apply for the award.\n<br>\n\n",
+            "question": "Who can apply for the award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The award includes a statue and a citation as recognition of excellence."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The award includes a statue and a citation as recognition of excellence.\n<br>\n\n",
+            "question": "What does the award consist of?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, government officers are not eligible for the Sagar Samman Varuna Award."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, government officers are not eligible for the Sagar Samman Varuna Award.\n<br>\n\n",
+            "question": "Are government officers eligible for this award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applications are evaluated by an expert committee constituted for this purpose."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applications are evaluated by an expert committee constituted for this purpose.\n<br>\n\n",
+            "question": "Who evaluates the applications for the award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The award recognizes innovation, leadership, and significant contributions in the maritime sector."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The award recognizes innovation, leadership, and significant contributions in the maritime sector.\n<br>\n\n",
+            "question": "What type of contributions are recognized under this award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications must be submitted online through the award portal."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications must be submitted online through the award portal.\n<br>\n\n",
+            "question": "How can applications be submitted?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The award is announced in the month of March."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The award is announced in the month of March.\n<br>\n\n",
+            "question": "When is the award announced?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The award reflects national-level prestige and recognition in the maritime domain."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The award reflects national-level prestige and recognition in the maritime domain.\n<br>\n\n",
+            "question": "What is the significance of this award?"
+          }
+        ]
+      },
+      "schemeId": "69c62ba3a6a3c0e9a0969ce6"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

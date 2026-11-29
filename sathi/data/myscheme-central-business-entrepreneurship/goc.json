@@ -1,0 +1,2924 @@
+{
+  "slug": "goc",
+  "source_url": "https://www.myscheme.gov.in/schemes/goc",
+  "listing_card": "AICTE Grant for Organizing Conference\nMinistry of Education\nThe scheme provides financial assistance to institutions for organizing conferences in various fields of science and technology, management, and hotel management, including BBA, BCA and BMS institutions.\nConference\nGrant\nInstitutions\nOrganization",
+  "detail": {
+    "data": {
+      "_id": "638d73a416383aac8cc203aa",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Application"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(a) Applications are invited throughout the year."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(b) Institute must apply through its login ID at "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "http://www.aicte-india.org"
+                      }
+                    ],
+                    "link": "http://www.aicte-india.org",
+                    "type": "link"
+                  },
+                  {
+                    "text": " and must apply at least:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(i) 6 months prior to the date of the National Conference."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(ii) 8 months prior to the date of the International Conference."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "AICTE Portal Login"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Visit the AICTE website https://www.aicte-india.org "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:"
+                  },
+                  {
+                    "text": " Click on the “Web Portal Login” button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " Log in to the AICTE portal with the credentials provided by the AICTE."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:"
+                  },
+                  {
+                    "text": " After successful logging, the home page of the institute appears."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "AQIS Application"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " After login, navigate to the AQIS application screen please click on the “AICTE Quality Improvement Schemes (Financially Funded Scheme)” icon."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:"
+                  },
+                  {
+                    "text": " The AQIS application page of the institute is open."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " Click on the “AQIS Application- Institute details” "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:"
+                  },
+                  {
+                    "text": " Institute and Bank Details will auto-populate in “AQIS Application – Institute Details” Please check and update according to changes."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Note:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "1) Bank Account should be Saving Account."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": " 2) Account Holder's name should not be a personal name."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": " "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 5:"
+                  },
+                  {
+                    "text": " Check the declaration flag, then click on the “Save Bank Details” button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 6:"
+                  },
+                  {
+                    "text": " To confirm the bank details entered, kindly click on the “Confirm Bank Details” button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 7:"
+                  },
+                  {
+                    "text": " If the bank details are incorrect, click on the Cancel button to edit the bank details again otherwise click on OK to confirm the details."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Note:"
+                  },
+                  {
+                    "text": " Once the ‘OK’ button is clicked. The Institute details and Bank details will become read-only mode."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 8: "
+                  },
+                  {
+                    "text": "Click on the “All AQIS Application Information”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 9: "
+                  },
+                  {
+                    "text": "Click on the “Download Mandate Form” and “Download Declaration Certificate”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 10:"
+                  },
+                  {
+                    "text": " Click on the “AQIS Document Attachment”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 11:"
+                  },
+                  {
+                    "text": " Click on the new record ( ) button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 12:"
+                  },
+                  {
+                    "text": " After attaching the Mandate form, click on the save ( ) button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Note: Please attach the Verified Bank Mandate Form in scanned PDF format (Maximum Size10 MB). "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Application for ‘Grant for Organising Conference’"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "• Initiating New application"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " After uploading the attachment of the mandate form, Click on the “All AQIS Application Information”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:"
+                  },
+                  {
+                    "text": " Click on the new record ( ) button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " Select the “GOC- Grant for Organising Conference” in AQIS Schemes dropdown. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:"
+                  },
+                  {
+                    "text": " Click on AQIS Application ID "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 5: "
+                  },
+                  {
+                    "text": "AQIS Detail Application for GOC."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section A: Coordinator/PI/Applicant Details"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " Click on the Coordinator/PI/Applicant Details"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "“Has the Institute been sanctioned any conference by AICTE in the last 2 financial years?”, Select the appropriate option. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " Click on the selection menu icon ( ) in the Faculty ID field to add details of the conference coordinator. Select the faculty ID from the Faculty ID list and click on the OK button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:"
+                  },
+                  {
+                    "text": " Fill in all the fields of the Details of the Coordinator section."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 5:"
+                  },
+                  {
+                    "text": " Click on the selection menu icon ( ) in the Co-coordinator Faculty ID field to add details of the conference Co-coordinator. Select the faculty ID from the Faculty ID list and click on the OK button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 6:"
+                  },
+                  {
+                    "text": " Fill in all the fields of Details of the Co-coordinator section."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 7:"
+                  },
+                  {
+                    "text": " AICTE has identified conferences of repute, organized/sponsored by leading Professional Bodies/institutions organized at a set frequency. Select the appropriate field."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 8:"
+                  },
+                  {
+                    "text": " Confirm the declaration "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section B: AQIS Application Details"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the AQIS Application Details"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Navigate to the AQIS Application Details, fill in all the fields "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "After filling in all the required details in the fields, click on the Save ( ) button. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section C: Academic Credentials of Coordinator /PI/Applicant"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the Academic Credentials of Coordinator /PI/Applicant"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the new record ( ) button to add the Record and select the parameter Criteria."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Select “YES/NO” according to the parameter, fill in the Count/Number, and fill in the Area of Specialisation. Click on the save ( ) button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Note:"
+                  },
+                  {
+                    "text": " Further repeat the above Steps 2 and 3 for the following Parameters/Criteria"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Any state / National/International awards received?"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Membership of the Professional / Learned bodies/ Societies"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• No. of National/International conferences organized"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Number of Patents Registered"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Number of Ph. D students Guided"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Papers published in International Journals in the last 3 years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Papers published in national Journals in the last 3 years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Relevant experience of conducting/coordinating similar programs from AICTE and other funding agencies in the past three years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Research Experience in years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Teaching/Industry Experience in years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Whether the Coordinator has Ph.D."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "After filling in all the required details in the fields, click on the Save ( ) button. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section D: Credentials of Co-coordinator "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the Credentials of Co-coordinator"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the new record ( ) button to add the Record and select the parameter Criteria."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " Select “YES/NO” according to the parameter, fill in the Count/Number, and fill in the Area of Specialisation/Details. Click on the save ( ) button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Note: "
+                  },
+                  {
+                    "text": "Further repeat the above Steps 2 and 3 for the following Parameters/Criteria"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• No. of National/International conferences organized"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Number of Ph. D students Guided"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Membership of the Professional / Learned bodies/ Societies"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Papers published in International Journals in the last 3 years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Papers published in national Journals in the last 3 years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Whether the Coordinator has Ph.D."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Teaching/Industry Experience in years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Relevant experience in conducting/coordinating similar programs from AICTE and other funding agencies in the past three years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Research Experience in years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:"
+                  },
+                  {
+                    "text": " After filling in all the required details in the fields, click on the Save ( ) button. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section E: Credentials of Institution / Department"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " Click on the Credentials of Institution / Department"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the new record ( ) button to add the Record and select the parameter Criteria."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Select “YES/NO” according to the parameter, fill in the Count/Number, and fill in the Details. Click on the save ( ) button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Note:"
+                  },
+                  {
+                    "text": " Further repeat the above Steps 2 and 3 for the following Parameters/Criteria"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• For organizing the conference institute is collaborating with Industry"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Is the institute collaborating with the technical Society for organizing a conference"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Number of conferences already conducted in the institute in the last 3 years"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Number of courses Accredited in the Institute"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Is the institute collaborating with any reputed Institute or Laboratory for organizing the conference"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Number of Years of Establishment of the Institute"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Whether the level of the course under which the conference is to be conducted PG?"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Whether the course under which the proposal is submitted, is accredited by NBA?"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "After filling in all the required details in the fields, click on the Save ( ) button. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section F: Justification of proposal"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the Justification of proposal"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the new record ( ) button to add the Record and select the parameter Criteria."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Select the parameter/ Criteria, fill in the Details and Click on the save ( ) button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Note: "
+                  },
+                  {
+                    "text": "Further repeat the above Steps 2 and 3 for the following Parameters/Criteria"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Benefits to Faculty"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Benefits to Students"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Expected Outcome & Impact on Academic"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Expected Outcome & Impact on Research"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Name of Guest speakers with designation and organization"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Number of participants expected"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Objectives & Context"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Relevance"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "After filling in all the required details in the fields, click on the Save ( ) button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section G: Foreign participants/invited speakers to the conference"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the Foreign participants/invited speakers to the conference"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the new record ( ) button to add the Record "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "After filling in all the fields clicks on the ( ) Save button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section H: Financial commitment from other organizations/agencies"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the Financial commitment from other organizations/agencies."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the new record ( ) button to add the Record"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "After filling in all the fields click on the ( )Save button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section I: Budget Estimates GOC"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the Budget Estimates GOC"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the new record ( ) button to add the Record"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Select ‘Head of Expenditure’, and fill in the ‘Anticipated Expenditure’ and ‘Justification’ of that expenditure. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Note: "
+                  },
+                  {
+                    "text": "Further repeat the above Steps 2 and 3 for the following ‘Head of Expenditure’"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "1) For Online Conferences "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "2) For Onsite Conferences "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "After filling in all the fields click on the ( ) Save button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Certificate/Brochure and other documents designing."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Conference website designing & updating."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Honorarium to Experts/ Resource Persons."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Publication of Proceedings."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Miscellaneous."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Pre-conference printing (announcements, abstracts, etc.)"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Banners/Folders, Pen, and other stationery material for registration and Certificate printing and brochure printing"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Hospitality to participants /resource persons (Tea, Snacks & Lunch)"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Boarding and lodging charges for out-stationed participants/ Experts/ resource persons"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• TA/DA & Honorarium to Experts/ resource persons"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Misc. expenditure including Photography, LCD projector, screen, bouquets, mementos, short visit (if any), etc."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Publication of Proceedings (Online/printed/CD)"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "• Any other required expenditure"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section J: AQIS Application Attachment"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the AQIS Application Attachment"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the new record ( ) button to add the Record"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Click on the ( ) button in ‘Attachment Name’ to attach the Declaration certificate of GOC."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "After attaching the Declaration Certificate, click on the save ( ) button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Note: Please attach a verified Declaration Certificate scanned copy in PDF format (Maximum Size10 MB). "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Section K: Keywords related to the conference"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the Keywords related to the conference"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the new record ( ) button to add the Record"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "After filling in all the fields click on the ( )Save button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Note: "
+                  },
+                  {
+                    "text": "Minimum 5 Keywords related to conference themes are required to submit the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "• Validate and submit the application"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Click on the Coordinator/PI/Applicant Details"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Click on the Validate application button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "After clicking on the Validation button the message will be populated and stated as “Validation for Scheme: 'GOC- Grant for Organizing Conference' is completed Successfully” "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Click on the OK button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "Click on the Submit button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Processing Methodology"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(a) Online submission of application by the institution."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(b) Applications received every two months will be processed in a single lot."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(c) Screening/ scrutiny of applications at Council."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(d) Evaluation of applications by the expert committee."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(e) The final decision will be taken by the Council, keeping in view the recommendations made by the experts and the availability of funds for the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(f) After the Council’s approval, the Offer Letter for the conference will be sent to the institution."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(g) Offer Letters can be used by the institute to raise funds from other sponsors."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "For more information contact us"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Scheme-related Information:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "e-mail address: gocidc@aicte-india.org Phone Number: (011) 29581334"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Technical Information:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "e-mail address: it2idc@aicte-india.org Phone Number: (011) 29581340"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Application**\n(a) Applications are invited throughout the year.\n(b) Institute must apply through its login ID at [http://www.aicte-india.org](http://www.aicte-india.org) and must apply at least:\n(i) 6 months prior to the date of the National Conference.\n(ii) 8 months prior to the date of the International Conference.\n<br>\n\n**AICTE Portal Login**\n**Step 1:** Visit the AICTE website https://www.aicte-india.org \n**Step 2:** Click on the “Web Portal Login” button.\n**Step 3:** Log in to the AICTE portal with the credentials provided by the AICTE.\n**Step 4:** After successful logging, the home page of the institute appears.\n<br>\n\n**AQIS Application**\n**Step 1:** After login, navigate to the AQIS application screen please click on the “AICTE Quality Improvement Schemes (Financially Funded Scheme)” icon.\n**Step 2:** The AQIS application page of the institute is open.\n**Step 3:** Click on the “AQIS Application- Institute details” \n**Step 4:** Institute and Bank Details will auto-populate in “AQIS Application – Institute Details” Please check and update according to changes.\n<br>\n\n**Note:**\n1) Bank Account should be Saving Account.\n 2) Account Holder&#39;s name should not be a personal name.\n \n**Step 5:** Check the declaration flag, then click on the “Save Bank Details” button.\n**Step 6:** To confirm the bank details entered, kindly click on the “Confirm Bank Details” button.\n**Step 7:** If the bank details are incorrect, click on the Cancel button to edit the bank details again otherwise click on OK to confirm the details.\n<br>\n\n**Note:** Once the ‘OK’ button is clicked. The Institute details and Bank details will become read-only mode.\n<br>\n\n**Step 8:** Click on the “All AQIS Application Information”\n**Step 9:** Click on the “Download Mandate Form” and “Download Declaration Certificate”\n**Step 10:** Click on the “AQIS Document Attachment”\n**Step 11:** Click on the new record ( ) button.\n**Step 12:** After attaching the Mandate form, click on the save ( ) button.\nNote: Please attach the Verified Bank Mandate Form in scanned PDF format (Maximum Size10 MB). \n<br>\n\n**Application for ‘Grant for Organising Conference’**\n**• Initiating New application**\n**Step 1:** After uploading the attachment of the mandate form, Click on the “All AQIS Application Information”\n**Step 2:** Click on the new record ( ) button.\n**Step 3:** Select the “GOC- Grant for Organising Conference” in AQIS Schemes dropdown. \n**Step 4:** Click on AQIS Application ID \n**Step 5:** AQIS Detail Application for GOC.\n<br>\n\n**Section A: Coordinator/PI/Applicant Details**\n**Step 1:** Click on the Coordinator/PI/Applicant Details\n**Step 2:** “Has the Institute been sanctioned any conference by AICTE in the last 2 financial years?”, Select the appropriate option. \n**Step 3:** Click on the selection menu icon ( ) in the Faculty ID field to add details of the conference coordinator. Select the faculty ID from the Faculty ID list and click on the OK button.\n**Step 4:** Fill in all the fields of the Details of the Coordinator section.\n**Step 5:** Click on the selection menu icon ( ) in the Co-coordinator Faculty ID field to add details of the conference Co-coordinator. Select the faculty ID from the Faculty ID list and click on the OK button.\n**Step 6:** Fill in all the fields of Details of the Co-coordinator section.\n**Step 7:** AICTE has identified conferences of repute, organized/sponsored by leading Professional Bodies/institutions organized at a set frequency. Select the appropriate field.\n**Step 8:** Confirm the declaration \n<br>\n\n**Section B: AQIS Application Details**\n**Step 1:** Click on the AQIS Application Details\n**Step 2:** Navigate to the AQIS Application Details, fill in all the fields \n**Step 3:** After filling in all the required details in the fields, click on the Save ( ) button. \n<br>\n\n**Section C: Academic Credentials of Coordinator /PI/Applicant**\n**Step 1:** Click on the Academic Credentials of Coordinator /PI/Applicant\n**Step 2:** Click on the new record ( ) button to add the Record and select the parameter Criteria.\n**Step 3:** Select “YES/NO” according to the parameter, fill in the Count/Number, and fill in the Area of Specialisation. Click on the save ( ) button.\n<br>\n\n**Note:** Further repeat the above Steps 2 and 3 for the following Parameters/Criteria\n• Any state / National/International awards received?\n• Membership of the Professional / Learned bodies/ Societies\n• No. of National/International conferences organized\n• Number of Patents Registered\n• Number of Ph. D students Guided\n• Papers published in International Journals in the last 3 years\n• Papers published in national Journals in the last 3 years\n• Relevant experience of conducting/coordinating similar programs from AICTE and other funding agencies in the past three years\n• Research Experience in years\n• Teaching/Industry Experience in years\n• Whether the Coordinator has Ph.D.\n<br>\n\n**Step 4:** After filling in all the required details in the fields, click on the Save ( ) button. \n<br>\n\n**Section D: Credentials of Co-coordinator** \n**Step 1:** Click on the Credentials of Co-coordinator\n**Step 2:** Click on the new record ( ) button to add the Record and select the parameter Criteria.\n**Step 3:** Select “YES/NO” according to the parameter, fill in the Count/Number, and fill in the Area of Specialisation/Details. Click on the save ( ) button.\n<br>\n\n**Note:** Further repeat the above Steps 2 and 3 for the following Parameters/Criteria\n• No. of National/International conferences organized\n• Number of Ph. D students Guided\n• Membership of the Professional / Learned bodies/ Societies\n• Papers published in International Journals in the last 3 years\n• Papers published in national Journals in the last 3 years\n• Whether the Coordinator has Ph.D.\n• Teaching/Industry Experience in years\n• Relevant experience in conducting/coordinating similar programs from AICTE and other funding agencies in the past three years\n• Research Experience in years\n<br>\n\n**Step 4:** After filling in all the required details in the fields, click on the Save ( ) button. \n<br>\n\n**Section E: Credentials of Institution / Department**\n**Step 1:** Click on the Credentials of Institution / Department\n**Step 2:** Click on the new record ( ) button to add the Record and select the parameter Criteria.\n**Step 3:** Select “YES/NO” according to the parameter, fill in the Count/Number, and fill in the Details. Click on the save ( ) button.\n<br>\n\n**Note:** Further repeat the above Steps 2 and 3 for the following Parameters/Criteria\n• For organizing the conference institute is collaborating with Industry\n• Is the institute collaborating with the technical Society for organizing a conference\n• Number of conferences already conducted in the institute in the last 3 years\n• Number of courses Accredited in the Institute\n• Is the institute collaborating with any reputed Institute or Laboratory for organizing the conference\n• Number of Years of Establishment of the Institute\n• Whether the level of the course under which the conference is to be conducted PG?\n• Whether the course under which the proposal is submitted, is accredited by NBA?\n<br>\n\n**Step 4:** After filling in all the required details in the fields, click on the Save ( ) button. \n<br>\n\n**Section F: Justification of proposal**\n**Step 1:** Click on the Justification of proposal\n**Step 2:** Click on the new record ( ) button to add the Record and select the parameter Criteria.\n**Step 3:** Select the parameter/ Criteria, fill in the Details and Click on the save ( ) button.\n<br>\n\n**Note:** Further repeat the above Steps 2 and 3 for the following Parameters/Criteria\n• Benefits to Faculty\n• Benefits to Students\n• Expected Outcome &amp; Impact on Academic\n• Expected Outcome &amp; Impact on Research\n• Name of Guest speakers with designation and organization\n• Number of participants expected\n• Objectives &amp; Context\n• Relevance\n<br>\n\n**Step 4:** After filling in all the required details in the fields, click on the Save ( ) button.\n<br>\n\n**Section G: Foreign participants/invited speakers to the conference**\n**Step 1:** Click on the Foreign participants/invited speakers to the conference\n**Step 2:** Click on the new record ( ) button to add the Record \n**Step 3:** After filling in all the fields clicks on the ( ) Save button.\n<br>\n\n**Section H: Financial commitment from other organizations/agencies**\n**Step 1:** Click on the Financial commitment from other organizations/agencies.\n**Step 2:** Click on the new record ( ) button to add the Record\n**Step 3:** After filling in all the fields click on the ( )Save button.\n<br>\n\n**Section I: Budget Estimates GOC**\n**Step 1:** Click on the Budget Estimates GOC\n**Step 2:** Click on the new record ( ) button to add the Record\n**Step 3:** Select ‘Head of Expenditure’, and fill in the ‘Anticipated Expenditure’ and ‘Justification’ of that expenditure. \n<br>\n\n**Note:** Further repeat the above Steps 2 and 3 for the following ‘Head of Expenditure’\n1) For Online Conferences \n2) For Onsite Conferences \n<br>\n\n**Step 4:** After filling in all the fields click on the ( ) Save button.\n• Certificate/Brochure and other documents designing.\n• Conference website designing &amp; updating.\n• Honorarium to Experts/ Resource Persons.\n• Publication of Proceedings.\n• Miscellaneous.\n• Pre-conference printing (announcements, abstracts, etc.)\n• Banners/Folders, Pen, and other stationery material for registration and Certificate printing and brochure printing\n• Hospitality to participants /resource persons (Tea, Snacks &amp; Lunch)\n• Boarding and lodging charges for out-stationed participants/ Experts/ resource persons\n• TA/DA &amp; Honorarium to Experts/ resource persons\n• Misc. expenditure including Photography, LCD projector, screen, bouquets, mementos, short visit (if any), etc.\n• Publication of Proceedings (Online/printed/CD)\n• Any other required expenditure\n<br>\n\n**Section J: AQIS Application Attachment**\n**Step 1:** Click on the AQIS Application Attachment\n**Step 2:** Click on the new record ( ) button to add the Record\n**Step 3:** Click on the ( ) button in ‘Attachment Name’ to attach the Declaration certificate of GOC.\n**Step 4:** After attaching the Declaration Certificate, click on the save ( ) button.\nNote: Please attach a verified Declaration Certificate scanned copy in PDF format (Maximum Size10 MB). \n<br>\n\n**Section K: Keywords related to the conference**\n**Step 1:** Click on the Keywords related to the conference\n**Step 2:** Click on the new record ( ) button to add the Record\n**Step 3:** After filling in all the fields click on the ( )Save button.\n<br>\n\n**Note:** Minimum 5 Keywords related to conference themes are required to submit the application.\n<br>\n\n**• Validate and submit the application**\n**Step 1:** Click on the Coordinator/PI/Applicant Details\n**Step 2:** Click on the Validate application button.\n**Step 3:** After clicking on the Validation button the message will be populated and stated as “Validation for Scheme: &#39;GOC- Grant for Organizing Conference&#39; is completed Successfully” \nClick on the OK button.\n**Step 4:** Click on the Submit button.\n<br>\n\n**Processing Methodology**\n(a) Online submission of application by the institution.\n(b) Applications received every two months will be processed in a single lot.\n(c) Screening/ scrutiny of applications at Council.\n(d) Evaluation of applications by the expert committee.\n(e) The final decision will be taken by the Council, keeping in view the recommendations made by the experts and the availability of funds for the scheme.\n(f) After the Council’s approval, the Offer Letter for the conference will be sent to the institution.\n(g) Offer Letters can be used by the institute to raise funds from other sponsors.\n<br>\n\n<br>\n\nFor more information contact us\n**Scheme-related Information:**\ne-mail address: gocidc@aicte-india.org Phone Number: (011) 29581334\n**Technical Information:**\ne-mail address: it2idc@aicte-india.org Phone Number: (011) 29581340\n",
+            "url": "http://www.aicte-india.org"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": null,
+          "implementingAgency": "All India Council For Technical Education (AICTE)",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department Of Higher Education",
+            "value": 1608
+          },
+          "nodalMinistryName": {
+            "label": "Ministry of Education",
+            "value": 488
+          },
+          "schemeCategory": [
+            {
+              "label": "Education & Learning",
+              "value": "628ce76cd6d1a3bde4685292"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Grant For Organizing Conference",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "GOC",
+          "schemeSubCategory": [
+            {
+              "label": "Universities and higher education",
+              "value": "Universities and higher education"
+            },
+            {
+              "label": "Education and training grants, fellowship, stipend",
+              "value": "Education and training grants, fellowship, stipend"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Grant",
+            "Conference"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Institution",
+              "value": "institution"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "(a) AICTE-approved institute with at least 8 years of existence."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(b) Coordinator must:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "(i) be a full-time regular Associate Professor or Professor or a senior faculty with at least 10-year experience in teaching and research with publications and"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "(ii) have organized at least three conferences if applying for an international conference and one conference if applying for the national conference."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": "(c) Institute should also identify a Co-coordinator who must be a faculty with "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "(i) at least 7 years of experience in teaching and research and"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "(ii) have organized at least one conference if applying for an international conference."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": "(d) The department organizing the conference should preferably be NBA accredited."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(e) Weightage will be given to conferences supported by organizations (working on the theme of the conference) like:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "(i) leading professional bodies like IEEE/ ASME/ ASCE etc."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "(ii) reputed organizations/ departments/ technical universities etc."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "(iii) industry/ industry associations/ R&D labs etc."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Terms and Conditions - "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For the Coordinator:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(a) The approved Onsite Conference is required to be conducted within twelve months and the Online Conference within six months, from the date of receipt of the sanction letter from AICTE."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(b) At least 15% and 25% participation from other states is a must for onsite conferences and online conferences respectively."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(c) Papers from the host institution should not be more than 10% of the total papers."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(d) Coordinator will maintain an electronic record of papers, participants, their institution & their location, to ensure that norms of Pan-India participation, overseas participants in International Conferences, and papers from local faculty, are adhered to and also shared with AICTE."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(e) Coordinator should maintain a web page for the Conference on the institute’s website."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(f) The academic background of the coordinator, co-coordinator, and paper presenters must be in conformity with the theme of the proposed conference."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For the institution:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(a) Institute will be eligible to receive the grant for Conference once in two years."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(b) Any change in the program for holding the Conference, change of Coordinator name, and Venue/ date would require prior approval of the council, failing which the offer for the grant already issued would be treated as automatically withdrawn."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(c) The institution is required to post the link of funding schemes of AICTE on its website and conference webpage."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Fund utilization:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(a) 10% of the funds sanctioned by AICTE should be utilized for a registration fee of participants belonging to the SC/ST category."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(b) Funds once released/ sanctioned for organizing the particular Conference cannot be utilized for any other program/ conference."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(c) In case the conference is canceled, it must be informed to AICTE immediately."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Use of Logo of AICTE:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(a) Wherever online information regarding a conference is displayed, the AICTE logo must be prominently displayed."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(b) All publicity materials/ advertisements/ brochures/ invitation cards/ any other collaterals/ event backdrop etc. related to the conference, must carry AICTE logo."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(c) The Conference venue in terms of stage backdrop/ podium must prominently display the AICTE logo."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "(a) AICTE-approved institute with at least 8 years of existence.\n(b) Coordinator must:\n\n- (i) be a full-time regular Associate Professor or Professor or a senior faculty with at least 10-year experience in teaching and research with publications and\n\n\n- (ii) have organized at least three conferences if applying for an international conference and one conference if applying for the national conference.\n\n(c) Institute should also identify a Co-coordinator who must be a faculty with \n\n- (i) at least 7 years of experience in teaching and research and\n\n\n- (ii) have organized at least one conference if applying for an international conference.\n\n(d) The department organizing the conference should preferably be NBA accredited.\n(e) Weightage will be given to conferences supported by organizations (working on the theme of the conference) like:\n\n- (i) leading professional bodies like IEEE/ ASME/ ASCE etc.\n- (ii) reputed organizations/ departments/ technical universities etc.\n- (iii) industry/ industry associations/ R&amp;D labs etc.\n\n<br>\n\n**Terms and Conditions -** \n<br>\n\n**For the Coordinator:**\n(a) The approved Onsite Conference is required to be conducted within twelve months and the Online Conference within six months, from the date of receipt of the sanction letter from AICTE.\n(b) At least 15% and 25% participation from other states is a must for onsite conferences and online conferences respectively.\n(c) Papers from the host institution should not be more than 10% of the total papers.\n(d) Coordinator will maintain an electronic record of papers, participants, their institution &amp; their location, to ensure that norms of Pan-India participation, overseas participants in International Conferences, and papers from local faculty, are adhered to and also shared with AICTE.\n(e) Coordinator should maintain a web page for the Conference on the institute’s website.\n(f) The academic background of the coordinator, co-coordinator, and paper presenters must be in conformity with the theme of the proposed conference.\n<br>\n\n**For the institution:**\n(a) Institute will be eligible to receive the grant for Conference once in two years.\n(b) Any change in the program for holding the Conference, change of Coordinator name, and Venue/ date would require prior approval of the council, failing which the offer for the grant already issued would be treated as automatically withdrawn.\n(c) The institution is required to post the link of funding schemes of AICTE on its website and conference webpage.\n<br>\n\n**Fund utilization:**\n(a) 10% of the funds sanctioned by AICTE should be utilized for a registration fee of participants belonging to the SC/ST category.\n(b) Funds once released/ sanctioned for organizing the particular Conference cannot be utilized for any other program/ conference.\n(c) In case the conference is canceled, it must be informed to AICTE immediately.\n<br>\n\n**Use of Logo of AICTE:**\n(a) Wherever online information regarding a conference is displayed, the AICTE logo must be prominently displayed.\n(b) All publicity materials/ advertisements/ brochures/ invitation cards/ any other collaterals/ event backdrop etc. related to the conference, must carry AICTE logo.\n(c) The Conference venue in terms of stage backdrop/ podium must prominently display the AICTE logo.\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "label": "Cash",
+            "value": "Cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Onsite Conference"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "italic": true,
+                  "text": "National Level Conference:"
+                },
+                {
+                  "text": " One-third of the total expenditure incurred on organizing the Conference is subject to a maximum of ₹ 3,00,000."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "italic": true,
+                  "text": "International Level Conference:"
+                },
+                {
+                  "text": " One-third of the total expenditure incurred on organizing the Conference is subject to a maximum of ₹ 4,00,000."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Online Conference"
+                },
+                {
+                  "text": " "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(including e-Conference, Virtual Conference, web-conference, and Digital Conference)"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "italic": true,
+                  "text": "National/ International Level Conference:"
+                },
+                {
+                  "text": " One-third of the total expenditure incurred on organizing the online Conference is subject to a maximum of ₹ 50,000."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "italic": true,
+                  "text": "The disbursement of the Funds is on a reimbursement basis after the successful completion of the conference and submission of requisite documents by the institute."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "**Onsite Conference**\n_National Level Conference:_ One-third of the total expenditure incurred on organizing the Conference is subject to a maximum of ₹ 3,00,000.\n_International Level Conference:_ One-third of the total expenditure incurred on organizing the Conference is subject to a maximum of ₹ 4,00,000.\n<br>\n\n**Online Conference** \n(including e-Conference, Virtual Conference, web-conference, and Digital Conference)\n_National/ International Level Conference:_ One-third of the total expenditure incurred on organizing the online Conference is subject to a maximum of ₹ 50,000.\n<br>\n\n_The disbursement of the Funds is on a reimbursement basis after the successful completion of the conference and submission of requisite documents by the institute._\n",
+          "briefDescription": "The \"Grant for Organizing Conference (GOC)\" scheme by AICTE provides financial assistance to institutions for organizing conferences in various fields of technical education. Both Onsite Conferences and Online Conferences are supported.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The scheme of \"Grant for Organizing Conference (GOC)\" is a grant scheme by the All India Council for Technical Education (AICTE), Department of Higher Education (DoHE). The scheme provides financial assistance to institutions for organizing conferences in various fields of technical education. Both Onsite Conferences and Online Conferences are supported. The objective is to promote high standards in technical education by way of extending opportunities to academicians and working professionals by providing a forum for sharing their knowledge, experiences, innovations, and inventions."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Expected Outcomes"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(a) Dissemination of knowledge and sharing of new innovative ideas among participants"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "and delegates from across the globe which would further help them in developing new ideas relevant to their research work."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(b) Awareness of the recent developments in the field."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(c) Publication of the papers in a high-impact journal."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(d) Novel ideas for impact on the UG/ PG student projects."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(e) New research areas or improvement in ongoing research."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(f) Ideas to create a roadmap for upcoming projects and possibilities for opening new avenues for research."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(g) Collaborations between institutions and industry."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "(h) Learning of best practices."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The scheme of &quot;Grant for Organizing Conference (GOC)&quot; is a grant scheme by the All India Council for Technical Education (AICTE), Department of Higher Education (DoHE). The scheme provides financial assistance to institutions for organizing conferences in various fields of technical education. Both Onsite Conferences and Online Conferences are supported. The objective is to promote high standards in technical education by way of extending opportunities to academicians and working professionals by providing a forum for sharing their knowledge, experiences, innovations, and inventions.\n<br>\n\n**Expected Outcomes**\n(a) Dissemination of knowledge and sharing of new innovative ideas among participants\nand delegates from across the globe which would further help them in developing new ideas relevant to their research work.\n(b) Awareness of the recent developments in the field.\n(c) Publication of the papers in a high-impact journal.\n(d) Novel ideas for impact on the UG/ PG student projects.\n(e) New research areas or improvement in ongoing research.\n(f) Ideas to create a roadmap for upcoming projects and possibilities for opening new avenues for research.\n(g) Collaborations between institutions and industry.\n(h) Learning of best practices.\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://www.aicte-india.org/sites/default/files/IDC/GOC%20Scheme%20Doc%20Oct_2022.pdf"
+            },
+            {
+              "title": "Proformas",
+              "url": "https://www.aicte-india.org/sites/default/files/IDC/Proformas.pdf"
+            },
+            {
+              "title": "User Guide - Application Process",
+              "url": "https://www.aicte-india.org/sites/default/files/User%20Manual%20for%20GOC%20scheme_compressed.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "goc"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "638d77eb2df2f8494cc8fe1c",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "Documents to be uploaded on AICTE Portal"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "On receipt of Sanction Letter:"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "The Acceptance Letter with dates of the Conference, within 15 days from the date of receipt of the Offer Letter duly signed and seal affixed by the Coordinator and Head of the Institutions along with proforma for permission/ clearance of the Government of India for organizing International Conference."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "After the conduct of the Conference:"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "Institute has to fill up the Report on the AICTE portal and upload the following documents:"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "(a) Copy of proceedings of the conference."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "(b) Feedback from the participants."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "(c) Geotagged photographs (maximum 15) of the conference."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "Documents to be submitted after the conduct of the conference"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "(a) Statement of Accounts and Expenditure in prescribed format duly audited by the Chartered Accountant in the case of a private institution and by the Finance Officer/Account Officer in respect of government/government-aided institution."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "(b) Supporting bills/documents on account of expenses incurred for the purpose duly attested by the Head of the Institute."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "(c) Soft copy of the final report submitted on the portal as mentioned above (in section 10)."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "Note:"
+              },
+              {
+                "text": " AICTE may withhold fund release to the Institute in its other schemes if the"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "project is not closed by submitting the documents after 30 days of the conference."
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "638d73a416383aac8cc203aa"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "638d88316d75c5c919e8b82f",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "On receipt of Sanction Letter:\nThe Acceptance Letter with dates of the Conference, within 15 days from the date of receipt of the Offer Letter duly signed and seal affixed by the Coordinator and Head of the Institutions along with proforma for permission/ clearance of the Government of India for organizing International Conference."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "On receipt of Sanction Letter:\nThe Acceptance Letter with dates of the Conference, within 15 days from the date of receipt of the Offer Letter duly signed and seal affixed by the Coordinator and Head of the Institutions along with proforma for permission/ clearance of the Government of India for organizing International Conference.\n",
+            "question": "What Documents Are Required To Be Produced Upon The Receipt Of Sanction Letter?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Documents to be submitted after the conduct of the conference:\n(a) Statement of Accounts and Expenditure in prescribed format duly audited by the Chartered Accountant in the case of a private institution and by the Finance Officer/Account Officer in respect of government/government-aided institution.\n(b) Supporting bills/documents on account of expenses incurred for the purpose duly attested by the Head of the Institute.\n(c) Soft copy of the final report submitted on the portal as mentioned above (in section 10)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Documents to be submitted after the conduct of the conference:\n(a) Statement of Accounts and Expenditure in prescribed format duly audited by the Chartered Accountant in the case of a private institution and by the Finance Officer/Account Officer in respect of government/government-aided institution.\n(b) Supporting bills/documents on account of expenses incurred for the purpose duly attested by the Head of the Institute.\n(c) Soft copy of the final report submitted on the portal as mentioned above (in section 10).\n",
+            "question": "What Documents Are Required To Be Produced Upon The Conduct Of The Conference?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "In such a case, the AICTE may withhold fund release to the Institute in its other schemes if the project is not closed by submitting the documents after 30 days of the conference."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "In such a case, the AICTE may withhold fund release to the Institute in its other schemes if the project is not closed by submitting the documents after 30 days of the conference.\n",
+            "question": "What Would Happen If The Institute Does Not Submit The Required Documents After Conducting The Conference?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The \"Statement of Accounts and Expenditure\" in the prescribed format should be duly audited by the Chartered Accountant in the case of a private institution and by the Finance Officer/Account Officer in respect of government/government-aided institution."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The \"Statement of Accounts and Expenditure\" in the prescribed format should be duly audited by the Chartered Accountant in the case of a private institution and by the Finance Officer/Account Officer in respect of government/government-aided institution.\n",
+            "question": "Who Should Be Auditing The \"Statement Of Accounts And Expenditure\"?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "In the Geotagged photographs of the conference, at least 15 participants should be visible."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "In the Geotagged photographs of the conference, at least 15 participants should be visible.\n",
+            "question": "How Many Participants Must Be Visible In The Geotagged Photographs Of The Conference?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Supporting bills/documents on account of expenses incurred for the purpose duly attested by the Head of the Institute."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Supporting bills/documents on account of expenses incurred for the purpose duly attested by the Head of the Institute.\n",
+            "question": "Who Must Attest The Supporting Bills/Documents Reg. The Expenses Incurred?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Acceptance Letter must be signed and sealed affixed by the Coordinator and Head of the Institution."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Acceptance Letter must be signed and sealed affixed by the Coordinator and Head of the Institution.\n",
+            "question": "Who Must Be The Competent Authority For Signing The Acceptance Letter?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Acceptance Letter with dates of the Conference, within 15 days from the date of receipt of the Offer Letter."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Acceptance Letter with dates of the Conference, within 15 days from the date of receipt of the Offer Letter.\n",
+            "question": "Is There A Deadline To Submitting The Acceptance Letter?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "There is no deadline, the applications are invited throughout the year."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "There is no deadline, the applications are invited throughout the year.\n",
+            "question": "Is There A Deadline To The Submission Of The Applications?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, this scheme is only open to AICTE-approved institutes with at least 8 years of existence."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, this scheme is only open to AICTE-approved institutes with at least 8 years of existence.\n",
+            "question": "Are All AICTE-Approved Institutes Eligible To Apply To This Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Coordinator must:\n(i) be a full-time regular Associate Professor or Professor or a senior faculty with at least 10-year experience in teaching and research with publications and\n(ii) have organized at least three conferences if applying for an international conference and one conference if applying for the national conference."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Coordinator must:\n(i) be a full-time regular Associate Professor or Professor or a senior faculty with at least 10-year experience in teaching and research with publications and\n(ii) have organized at least three conferences if applying for an international conference and one conference if applying for the national conference.\n",
+            "question": "Who Can Be The Coordinator For This Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "(i) at least 7 years of experience in teaching and research and\n(ii) have organized at least one conference if applying for an international conference."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "(i) at least 7 years of experience in teaching and research and\n(ii) have organized at least one conference if applying for an international conference.\n",
+            "question": "Who Can Be The Co-Coordinator For This Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Weightage will be given to conferences supported by organizations (working on the theme of the conference) like:\n(i) leading professional bodies like IEEE/ ASME/ ASCE etc.\n(ii) reputed organizations/ departments/ technical universities etc.\n(iii) industry/ industry associations/ R&D labs etc."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Weightage will be given to conferences supported by organizations (working on the theme of the conference) like:\n(i) leading professional bodies like IEEE/ ASME/ ASCE etc.\n(ii) reputed organizations/ departments/ technical universities etc.\n(iii) industry/ industry associations/ R&D labs etc.\n",
+            "question": "Will Certain Organizations Be Given Weightage Over The Others?"
+          }
+        ]
+      },
+      "schemeId": "638d73a416383aac8cc203aa"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

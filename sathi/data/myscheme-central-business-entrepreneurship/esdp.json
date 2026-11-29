@@ -1,0 +1,732 @@
+{
+  "slug": "esdp",
+  "source_url": "https://www.myscheme.gov.in/schemes/esdp",
+  "listing_card": "Entrepreneurship and Skill Development Programme\nMinistry Of Micro, Small and Medium Enterprises\nThe scheme aims to promote entrepreneurship and skill development among youth by providing training and support for setting up MSMEs and self-employment ventures.\nEntrepreneurship\nESDP\nMSME\nSelf-employment\nSkill Development",
+  "detail": {
+    "data": {
+      "_id": "652e2a374c46bfe12b20d547",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Application Process:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "The interested & eligible candidates may please contact the nearby MSME Development Institute, MSME-Technology Centre."
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Addresses and contact details of these organizations are available on Web Portal: "
+                          },
+                          {
+                            "children": [
+                              {
+                                "text": "https://dcmsme.gov.in/All_MSME_DIs_TCs.aspx"
+                              }
+                            ],
+                            "link": "https://dcmsme.gov.in/All_MSME_DIs_TCs.aspx",
+                            "type": "link"
+                          },
+                          {
+                            "text": ""
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ul_list"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Procedure for selection of candidates:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "Web-based MIS shall be developed for developing an integrated database of existing and potential entrepreneurs. Implementing Agencies (IAs) shall upload their progress data on MIS under ESOP on real real-time basis and each IA shall develop its own MIS for the said purpose and integrate the same with MIS under ESOP managed by % DC MSME. Aadhaar's authenticated attendance is mandatory to prevent duplication of beneficiaries under the scheme. All the field offices of DC MSME shall be involved in identifying the candidates for the programme, through inviting online applications."
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "The minimum age of participants in the programmes should be 18 years. However, the head of the programme conducting organization may grant relaxation in special cases like school drop-outs etc. based on his/her judicious discretion. Generally, there would be no upper age limit. The qualification for participation in a particular programme shall be mentioned in the programme notification taking into consideration the subject of the training programme."
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Preference would be given to the candidates from SC, ST, Women, Ex-Service Persons of Defence Forces, Differently abled and BPL category persons."
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "For Advanced E-SDP and Advanced MDP programmes, the selection of candidates will be based on the recommendations of Field Offices/Headquarter/Other Implementing Agencies. Whereas, the final decision on the selection criteria rests with the AS&DC (MSME)/Headquarters."
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ul_list"
+                  }
+                ],
+                "type": "align_justify"
+              }
+            ],
+            "process_md": "&gt; **Application Process:**\n\n\n  - The interested &amp;amp; eligible candidates may please contact the nearby MSME Development Institute, MSME-Technology Centre.\n  - Addresses and contact details of these organizations are available on Web Portal: [https://dcmsme.gov.in/All_MSME_DIs_TCs.aspx](https://dcmsme.gov.in/All_MSME_DIs_TCs.aspx)\n&gt; **Procedure for selection of candidates:**\n\n\n  - Web-based MIS shall be developed for developing an integrated database of existing and potential entrepreneurs. Implementing Agencies (IAs) shall upload their progress data on MIS under ESOP on real real-time basis and each IA shall develop its own MIS for the said purpose and integrate the same with MIS under ESOP managed by % DC MSME. Aadhaar&amp;#39;s authenticated attendance is mandatory to prevent duplication of beneficiaries under the scheme. All the field offices of DC MSME shall be involved in identifying the candidates for the programme, through inviting online applications.\n  - The minimum age of participants in the programmes should be 18 years. However, the head of the programme conducting organization may grant relaxation in special cases like school drop-outs etc. based on his/her judicious discretion. Generally, there would be no upper age limit. The qualification for participation in a particular programme shall be mentioned in the programme notification taking into consideration the subject of the training programme.\n  - Preference would be given to the candidates from SC, ST, Women, Ex-Service Persons of Defence Forces, Differently abled and BPL category persons.\n  - For Advanced E-SDP and Advanced MDP programmes, the selection of candidates will be based on the recommendations of Field Offices/Headquarter/Other Implementing Agencies. Whereas, the final decision on the selection criteria rests with the AS&amp;amp;DC (MSME)/Headquarters.\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Ministry Of Micro, Small & Medium Enterprises, Government Of India",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Individual",
+          "schemeName": "Entrepreneurship and Skill Development Programme ",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "ESDP",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Training and Skill Up-gradation",
+              "value": "Training and Skill Up-gradation"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Entrepreneurship",
+            "Skill Development",
+            "MSME",
+            "ESDP",
+            "Self-employment"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The age of the participants will be 18 years and above."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Youth and other people interested in setting up their own industrial/business/self-employment venture."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The qualification of the participants and structure of the fees will be decided by the Implementing Agencies i.e. Director/Officer in charge of the programme conducting organization."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "About 40% of the targeted beneficiaries of E-SDPs should be from weaker sections of the Society (SC/ST/Women/Physically Handicapped)."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note:"
+                    },
+                    {
+                      "text": " Payment of fee will be exempted for SC, ST, Differently- Abled Persons, Ex-Servicemen, Below Poverty Line (BPL) category participants and women."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "eligibilityDescription_md": "\n   1. The age of the participants will be 18 years and above.\n   1. Youth and other people interested in setting up their own industrial/business/self-employment venture.\n   1. The qualification of the participants and structure of the fees will be decided by the Implementing Agencies i.e. Director/Officer in charge of the programme conducting organization.\n   1. About 40% of the targeted beneficiaries of E-SDPs should be from weaker sections of the Society (SC/ST/Women/Physically Handicapped).\n\n**Note:** Payment of fee will be exempted for SC, ST, Differently- Abled Persons, Ex-Servicemen, Below Poverty Line (BPL) category participants and women.\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 2,
+            "label": "In Kind",
+            "value": "in-kind"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Assistance under the ESDP Scheme:"
+                    },
+                    {
+                      "text": " The programme includes the following modules-"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "1.\tEntrepreneurship Awareness Programme (EAP): "
+                    },
+                    {
+                      "text": "One Day Entrepreneurship Awareness Programme is an activity to identify and motivate traditional/non-traditional entrepreneurs, who have the potential to set up MSEs with the objective of leading them towards entrepreneurship/self-employment. It consists of formal inaugural and technical sessions and one-to-one discussions with interested participants for counselling and mentoring. At least one EAP should be organized in each district. The intake capacity for the programme will be 50 to 100 persons."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "2.\tEntrepreneurship-cum-Skill Development Programme (E-SDP)"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Existing E-SDP:"
+                        },
+                        {
+                          "text": " This six-week activity is aimed at conducting special entrepreneurship development programmes for new livelihood enterprise creation and rural enterprise development. This is a product-cum-process oriented activity-based programme. Comprehensive training programmes will be organized to upgrade the skills of prospective entrepreneurs coupled with specific skills in hands-on practice or demonstration relating to activities. The programme is suitably tailored to the needs of trade or specific activity and the target group of trainees covered under the specific training programme."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Advanced E-SDP:"
+                        },
+                        {
+                          "text": " The Minimum One-Week Advanced E-SDP Programme will have to be conducted with the intake capacity for the programme will be about 20 participants. The advanced ESOP programmes will be conducted through IIMs/IITs/ICAR/CSIR/BARC/IISC/NIT/Agricultural University of Central and State government etc. of repute will be roped in to provide ESDP training."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "3.\tManagement Development Programme (MDP)"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Existing MDP:"
+                        },
+                        {
+                          "text": " This one-week activity is aimed at capacity building of MSMEs through inputs on management practice systems to improve their decision-making capabilities resulting in higher productivity and profitability of existing and potential entrepreneurs and developing new enterprises. Inputs on a variety of topics of managerial functions will be provided to the participants by experts, which aim at the dissemination of knowledge of scientific/modern management techniques/practices. The intake capacity for the programme will be 25-30 participants. The age of the participants will be 18 years and above."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Advanced MOP:"
+                        },
+                        {
+                          "text": " The Minimum One-week Advanced MOP Programme will have an intake capacity for the programme will be about 25 participants. The Advance MDP Training Programmes will be conducted through State Administrative Training Institutes (ATIs) and/or other reputed institutions in this domain of Central or State Governments/NITs/Regional Engineering Colleges/Agricultural colleges/Autonomous bodies of Central/State Governments to provide MDP training to MSMEs promoters/executives. In this programme Central/State Governments (including the Ministry of MSME)/Bank officers and other stakeholders can also participate to enhance their knowledge with a minimum of 75% MSME participants."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 01:"
+                    },
+                    {
+                      "text": " The activities/programmes will be conducted through different field offices of the office of DC (MSME), MSME-DIs, Technology Centres and State Government Agencies, as approved by the Empowered committee headed by AS&DC( MSME) from time to time."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 02:"
+                    },
+                    {
+                      "text": " Information on flagship programmes/schemes such as MUDRA, Start-up India and Stand-up India, ASPIRE, PMEGP and SC/ST Hub shall be provided to the participants."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 03:"
+                    },
+                    {
+                      "text": " While providing in-puts on financing, a couple of sessions on alternate sources of funding like Angel Funding, Venture Capital, Crowd Funding etc. may be included in the programme syllabus."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 04:"
+                    },
+                    {
+                      "text": " Some State Governments have introduced schemes for new entrepreneurs. Adequate care should be taken to provide information on these schemes as well."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 05:"
+                    },
+                    {
+                      "text": " Special programmes should be organized in Aspirational, Backward Districts and the North Eastern Region (NER) based on the local strength and potential."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "benefits_md": "&gt; **Assistance under the ESDP Scheme:** The programme includes the following modules-\n\n**1.\tEntrepreneurship Awareness Programme (EAP):** One Day Entrepreneurship Awareness Programme is an activity to identify and motivate traditional/non-traditional entrepreneurs, who have the potential to set up MSEs with the objective of leading them towards entrepreneurship/self-employment. It consists of formal inaugural and technical sessions and one-to-one discussions with interested participants for counselling and mentoring. At least one EAP should be organized in each district. The intake capacity for the programme will be 50 to 100 persons.\n**2.\tEntrepreneurship-cum-Skill Development Programme (E-SDP)**\n\n  - **Existing E-SDP:** This six-week activity is aimed at conducting special entrepreneurship development programmes for new livelihood enterprise creation and rural enterprise development. This is a product-cum-process oriented activity-based programme. Comprehensive training programmes will be organized to upgrade the skills of prospective entrepreneurs coupled with specific skills in hands-on practice or demonstration relating to activities. The programme is suitably tailored to the needs of trade or specific activity and the target group of trainees covered under the specific training programme.  - **Advanced E-SDP:** The Minimum One-Week Advanced E-SDP Programme will have to be conducted with the intake capacity for the programme will be about 20 participants. The advanced ESOP programmes will be conducted through IIMs/IITs/ICAR/CSIR/BARC/IISC/NIT/Agricultural University of Central and State government etc. of repute will be roped in to provide ESDP training.\n**3.\tManagement Development Programme (MDP)**\n\n  - **Existing MDP:** This one-week activity is aimed at capacity building of MSMEs through inputs on management practice systems to improve their decision-making capabilities resulting in higher productivity and profitability of existing and potential entrepreneurs and developing new enterprises. Inputs on a variety of topics of managerial functions will be provided to the participants by experts, which aim at the dissemination of knowledge of scientific/modern management techniques/practices. The intake capacity for the programme will be 25-30 participants. The age of the participants will be 18 years and above.  - **Advanced MOP:** The Minimum One-week Advanced MOP Programme will have an intake capacity for the programme will be about 25 participants. The Advance MDP Training Programmes will be conducted through State Administrative Training Institutes (ATIs) and/or other reputed institutions in this domain of Central or State Governments/NITs/Regional Engineering Colleges/Agricultural colleges/Autonomous bodies of Central/State Governments to provide MDP training to MSMEs promoters/executives. In this programme Central/State Governments (including the Ministry of MSME)/Bank officers and other stakeholders can also participate to enhance their knowledge with a minimum of 75% MSME participants.\n**Note 01:** The activities/programmes will be conducted through different field offices of the office of DC (MSME), MSME-DIs, Technology Centres and State Government Agencies, as approved by the Empowered committee headed by AS&amp;amp;DC( MSME) from time to time.\n**Note 02:** Information on flagship programmes/schemes such as MUDRA, Start-up India and Stand-up India, ASPIRE, PMEGP and SC/ST Hub shall be provided to the participants.\n**Note 03:** While providing in-puts on financing, a couple of sessions on alternate sources of funding like Angel Funding, Venture Capital, Crowd Funding etc. may be included in the programme syllabus.\n**Note 04:** Some State Governments have introduced schemes for new entrepreneurs. Adequate care should be taken to provide information on these schemes as well.\n**Note 05:** Special programmes should be organized in Aspirational, Backward Districts and the North Eastern Region (NER) based on the local strength and potential.\n",
+          "briefDescription": "The O/o DC-MSME under \"Development of MSMEs\" vertical has launched the \"Entrepreneurship and Skill Development Programme (ESDP)\". The Programme is being organized regularly to nurture the talent of youth by enlightening them on various aspects of industrial/business activity required for setting up ",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The O/o DC-MSME under the \"Development of MSMEs\" vertical has launched the \"Entrepreneurship and Skill Development Programme (ESDP)\". The Programme is being organized regularly to nurture the talent of youth by enlightening them on various aspects of industrial/business activity required for setting up MSMEs. These Programmes are conducted for youth and other people interested in setting up their own industrial/self-employment venture. Such activities are also organized in ITIs, Polytechnics and other technical institutions/business schools, where skill/talent is available to motivate them towards self-employment."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Aims and objectives:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "To make aware/train entrepreneurial culture among people."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To motivate young persons (Men and Women) representing different sections of society, including SC, ST, Women and Physically Handicapped, Ex-Servicemen and BPL persons, to consider entrepreneurship or self-employment as one of the career options."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To enable the target group to think and act in an entrepreneurial way by imparting technical and business skills at an early stage in their career, so that it not only encourages them to consider entrepreneurship as a career opportunity but also helps them become successful in any profession."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To provide basic entrepreneurship training aimed at helping entrepreneurs to put their ideas into action, bring an attitudinal & behavioural change in the target group and build their personal entrepreneurial skills."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To provide advanced entrepreneurship and advanced management training aimed at helping entrepreneurs by providing high-end/advanced training in the domains of e-commerce, BPO, software, Biotech, Modern Agricultural & Animal Husbandry and processing, Drug Discovery, Genomics, Tech. acquisition from premier labs like BARC/CSIR/DRDO, etc. with the help of premier institutes such as IIMs/IITs/ICAR/CSIR/NIT/Administrative Training Institutes (ATIs), post harvesting and Food Processing institutes, Engineering Institutes, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To develop technical and vocational skills or upgrade existing skills of the target group."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To support the establishment of new MSMEs and enhance growth of existing ones which will result in improved productivity and job creation. The Implementing Agencies (IAs) will be entrusted with the task of Udyam Registration of ESDP beneficiaries."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To support MBA/Engineering students by providing opportunities for Vocational Training and in-depth study and outcome of a few typical ESDP programmes conducted, preparing a compendium of available technology with premier lab for dissemination of technology, etc. to MSMEs. Besides, they will be assigned other work which will be an opportunity to work in the Govt. setup. The hired students will be provided with an experience certificate and stipend."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "The O/o DC-MSME under the &amp;quot;Development of MSMEs&amp;quot; vertical has launched the &amp;quot;Entrepreneurship and Skill Development Programme (ESDP)&amp;quot;. The Programme is being organized regularly to nurture the talent of youth by enlightening them on various aspects of industrial/business activity required for setting up MSMEs. These Programmes are conducted for youth and other people interested in setting up their own industrial/self-employment venture. Such activities are also organized in ITIs, Polytechnics and other technical institutions/business schools, where skill/talent is available to motivate them towards self-employment.\n&gt; **Aims and objectives:**\n\n\n   1. To make aware/train entrepreneurial culture among people.\n   1. To motivate young persons (Men and Women) representing different sections of society, including SC, ST, Women and Physically Handicapped, Ex-Servicemen and BPL persons, to consider entrepreneurship or self-employment as one of the career options.\n   1. To enable the target group to think and act in an entrepreneurial way by imparting technical and business skills at an early stage in their career, so that it not only encourages them to consider entrepreneurship as a career opportunity but also helps them become successful in any profession.\n   1. To provide basic entrepreneurship training aimed at helping entrepreneurs to put their ideas into action, bring an attitudinal &amp;amp; behavioural change in the target group and build their personal entrepreneurial skills.\n   1. To provide advanced entrepreneurship and advanced management training aimed at helping entrepreneurs by providing high-end/advanced training in the domains of e-commerce, BPO, software, Biotech, Modern Agricultural &amp;amp; Animal Husbandry and processing, Drug Discovery, Genomics, Tech. acquisition from premier labs like BARC/CSIR/DRDO, etc. with the help of premier institutes such as IIMs/IITs/ICAR/CSIR/NIT/Administrative Training Institutes (ATIs), post harvesting and Food Processing institutes, Engineering Institutes, etc.\n   1. To develop technical and vocational skills or upgrade existing skills of the target group.\n   1. To support the establishment of new MSMEs and enhance growth of existing ones which will result in improved productivity and job creation. The Implementing Agencies (IAs) will be entrusted with the task of Udyam Registration of ESDP beneficiaries.\n   1. To support MBA/Engineering students by providing opportunities for Vocational Training and in-depth study and outcome of a few typical ESDP programmes conducted, preparing a compendium of available technology with premier lab for dissemination of technology, etc. to MSMEs. Besides, they will be assigned other work which will be an opportunity to work in the Govt. setup. The hired students will be provided with an experience certificate and stipend.\n\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "MSME-Website",
+              "url": "https://msme.gov.in/entrepreneurship-and-skill-development-programs"
+            },
+            {
+              "title": "Guidelines",
+              "url": "https://msmedi.dcmsme.gov.in/Manuals/Approved%20ESDP%20Guidelines_new.pdf"
+            },
+            {
+              "title": "Official Website",
+              "url": "https://msmedi.dcmsme.gov.in/"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "esdp"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "652e2a4e4c46bfe12b20d567",
+      "en": {
+        "documentsRequired_md": "1.\tIdentity proof i.e. Aadhaar Card, Voter ID Card, etc.\n2.\tProof of age\n3.\tCaste certificate, if applicable\n4.\tDisability certificate, if applicable\n5.\tAny other document, if required.\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "1.\tIdentity proof i.e. Aadhaar Card, Voter ID Card, etc."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "2.\tProof of age"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "3.\tCaste certificate, if applicable"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "4.\tDisability certificate, if applicable"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "5.\tAny other document, if required."
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "652e2a374c46bfe12b20d547"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "652e32042a298fe1b485ffc9",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Programme is being organized regularly to nurture the talent of youth by enlightening them on various aspects of industrial/business activity required for setting up MSEs. These Programmes are conducted for youth and other people interested to set up their own industrial/self-employment venture. Such activities are also organized in ITIs, Polytechnics and other technical institutions/business schools, where skill/talent is available to motivate them towards self-employment."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Programme is being organized regularly to nurture the talent of youth by enlightening them on various aspects of industrial/business activity required for setting up MSEs. These Programmes are conducted for youth and other people interested to set up their own industrial/self-employment venture. Such activities are also organized in ITIs, Polytechnics and other technical institutions/business schools, where skill/talent is available to motivate them towards self-employment.\n",
+            "question": "What is the “Entrepreneurship and Skill Development Programme”?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The objective of the programme is to motivate young persons (Men and Women) representing different sections of the society including SC/ST women, physically handicapped, Ex- servicemen, and BPL persons to consider self-employment or entrepreneurship as one of the career options. The ultimate objective is to promote new enterprises, build capacity of existing MSMEs and inculcate entrepreneurial culture in the country."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The objective of the programme is to motivate young persons (Men and Women) representing different sections of the society including SC/ST women, physically handicapped, Ex- servicemen, and BPL persons to consider self-employment or entrepreneurship as one of the career options. The ultimate objective is to promote new enterprises, build capacity of existing MSMEs and inculcate entrepreneurial culture in the country.\n",
+            "question": "What is the objective of this programme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Ministry of Micro, Small & Medium Enterprises, Government of India"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Ministry of Micro, Small & Medium Enterprises, Government of India\n",
+            "question": "Which is the implementing agency of this programme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The youth and other people interested in setting up their own industrial/business/self-employment venture are eligible to avail of the assistance under the programme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The youth and other people interested in setting up their own industrial/business/self-employment venture are eligible to avail of the assistance under the programme.\n",
+            "question": "Who is eligible under the programme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The age of the participants will be 18 years and above."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The age of the participants will be 18 years and above.\n",
+            "question": "What is the minimum age criterion for the programme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The qualification of the participants and structure of the fees will be decided by the Implementing Agencies i.e. Director/Officer in charge of the programme conducting organization."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The qualification of the participants and structure of the fees will be decided by the Implementing Agencies i.e. Director/Officer in charge of the programme conducting organization.\n",
+            "question": "What are the qualification criteria for the participants?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the participants need to pay the fee but the participants belonging to SC, ST, Differently-Abled Persons, Ex-Servicemen, Below Poverty Line (BPL) category, and women participants will be exempted from the fee."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the participants need to pay the fee but the participants belonging to SC, ST, Differently-Abled Persons, Ex-Servicemen, Below Poverty Line (BPL) category, and women participants will be exempted from the fee.\n",
+            "question": "Will participants have to pay any fees for the programme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The following activities are conducted under the ESDP Scheme – (a) Entrepreneurship Awareness Programme (EAP) – Two Weeks (b) Entrepreneurship-cum-Skill Development Programme (E-SDP) – Six Weeks and (c) Management Development Programme (MDP) – One Week"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The following activities are conducted under the ESDP Scheme - (a) Entrepreneurship Awareness Programme (EAP) - Two Weeks (b) Entrepreneurship-cum-Skill Development Programme (E-SDP) - Six Weeks and (c) Management Development Programme (MDP) - One Week\n",
+            "question": "What is the nature of assistance under the ESDP programme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The activities/programmes will be conducted through Implementing Agencies (IAs) i.e. MSME-DIs & MSME-TCs under the Office of Development Commissioner (MSME); Ministries, Departments, organizations/, Corporations, PSUs, agencies under the administrative control of Central/State Governments, as approved by the Empowered Committee headed by AS & DC (MSME) from time to time. Respective IAs (other than MSME-DIs) will be responsible for submitting utilization certificates for grants/funds issued to them by the end of financial year. Overall 40% of the targeted beneficiaries of EAPs and E-SDPs should be Women. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The activities/programmes will be conducted through Implementing Agencies (IAs) i.e. MSME-DIs & MSME-TCs under the Office of Development Commissioner (MSME); Ministries, Departments, organizations/, Corporations, PSUs, agencies under the administrative control of Central/State Governments, as approved by the Empowered Committee headed by AS & DC (MSME) from time to time. Respective IAs (other than MSME-DIs) will be responsible for submitting utilization certificates for grants/funds issued to them by the end of financial year. Overall 40% of the targeted beneficiaries of EAPs and E-SDPs should be Women. \n",
+            "question": "Through whom will the activities/programmes be implemented?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The eligible & interested candidates may please contact the nearby MSME Development Institute, MSME-Technology Centre. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The eligible & interested candidates may please contact the nearby MSME Development Institute, MSME-Technology Centre. \n",
+            "question": "How to participate in the programme?"
+          }
+        ]
+      },
+      "schemeId": "652e2a374c46bfe12b20d547"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

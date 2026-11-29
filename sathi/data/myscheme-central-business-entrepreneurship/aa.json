@@ -1,0 +1,937 @@
+{
+  "slug": "aa",
+  "source_url": "https://www.myscheme.gov.in/schemes/aa",
+  "listing_card": "Advance Authorisation(AA)\nMinistry Of Commerce And Industry\nAdvance Authorisation scheme enables duty free import of inputs for export production, including replenishment of inputs or duty remission Advance Authorisation covers manufacturer exporters or merchant exporters tied to supporting manufacturer(s).\nDGFTScheme\nEnterpreneurship\nPAN Based IEC\nSION",
+  "detail": {
+    "data": {
+      "_id": "65e564ef938a0b13cca2b38b",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "i)  Application Link:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "bold": true,
+                            "text": ""
+                          },
+                          {
+                            "children": [
+                              {
+                                "bold": true,
+                                "text": "www.dgft.gov.in"
+                              }
+                            ],
+                            "link": "https://www.dgft.gov.in",
+                            "type": "link"
+                          },
+                          {
+                            "bold": true,
+                            "text": " "
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "bold": true,
+                            "text": "Then follow the steps: For AA under Services > Advance Authorisation /DFIA > Apply for Advance Authorisation (ANF 4A)."
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ol_list"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "ii) Steps Of Application Process:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "   Prerequisite:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "Log onto DGFT’s website https://www.dgft.gov.in/ in and get your PAN based IEC"
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Link the existing IEC (For more details please see IEC section FAQ's)"
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "bold": true,
+                            "text": "Register the DSC under My Dashboards > View and Register Digital Signatures Token"
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "IEC is issued for lifetime, to be updated yearly without any charges"
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ol_list"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": ""
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "For RCMC:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "Obtain Registration cum Membership Certificate (RCMC) from  the concerned Export Promotion Council (EPC) or Commodity  Board concerned"
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Listed in Appendix 2T to the FTP available on www.dgft.gov.in "
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Necessity of RCMC"
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "RCMC is a must to claim export benefits, participation in international trade fairs, to get restricted licenses and applying for imposition of anti dumping duty"
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ol_list"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Then they can apply for"
+                      },
+                      {
+                        "bold": true,
+                        "text": " AA under Services > Advance Authorisation /DFIA > Apply for Advance Authorisation (ANF 4A)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  }
+                ],
+                "type": "align_justify"
+              }
+            ],
+            "process_md": "**i)  Application Link:**\n\n   1. [**www.dgft.gov.in**](https://www.dgft.gov.in)****    1. **Then follow the steps: For AA under Services &amp;gt; Advance Authorisation /DFIA &amp;gt; Apply for Advance Authorisation (ANF 4A).**\n\n&lt;br&gt;\n\n**ii) Steps Of Application Process:**\n   Prerequisite:\n\n   1. Log onto DGFT’s website https://www.dgft.gov.in/ in and get your PAN based IEC\n   1. Link the existing IEC (For more details please see IEC section FAQ&amp;#39;s)\n   1. **Register the DSC under My Dashboards &amp;gt; View and Register Digital Signatures Token**\n   1. IEC is issued for lifetime, to be updated yearly without any charges\n\n&lt;br&gt;\n\n**For RCMC:**\n\n   1. Obtain Registration cum Membership Certificate (RCMC) from  the concerned Export Promotion Council (EPC) or Commodity  Board concerned\n   1. Listed in Appendix 2T to the FTP available on www.dgft.gov.in \n   1. Necessity of RCMC\n   1. RCMC is a must to claim export benefits, participation in international trade fairs, to get restricted licenses and applying for imposition of anti dumping duty\n\nThen they can apply for **AA under Services &amp;gt; Advance Authorisation /DFIA &amp;gt; Apply for Advance Authorisation (ANF 4A)**\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Directorate General of Foreign Trade",
+            "value": 1591
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Commerce And Industry",
+            "value": 1565
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Advance Authorisation(AA)",
+          "schemeOpenDate": "2023-08-01",
+          "schemeShortTitle": "AA",
+          "schemeSubCategory": [
+            {
+              "label": "Imports and exports",
+              "value": "Imports and exports"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Enterpreneurship",
+            "SION",
+            "DGFTScheme",
+            "PAN Based IEC"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Advance Authorisation can be issued either to a manufacturer exporter or merchant exporter tied to supporting manufacturer,."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Advance Authorisation for pharmaceutical products manufactured through Non-Infringing (NI) process (as indicated in paragraph 4.18 of Handbook of Procedures) shall be issued to manufacturer exporter only."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Advance Authorisation shall be issued for:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Physical export (including export to SEZ)"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Intermediate supply; and/or"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Supply of goods to the categories mentioned in paragraph 7.02 (b), (c), (d), (e), (f) and (g) of this FTP."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Supply of ‘stores’ on board of foreign going vessel / aircraft, subject to condition that there is specific Standard Input Output Norms in respect of item supplied"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "paragraph"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Export Obligation:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "1. Minimum value addition of 15%"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "2. Period for fulfilment of export obligation - 18 months from the date of issue of Authorisation or as notified by DGFT."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "eligibilityDescription_md": "\n   1. Advance Authorisation can be issued either to a manufacturer exporter or merchant exporter tied to supporting manufacturer,.\n   1. Advance Authorisation for pharmaceutical products manufactured through Non-Infringing (NI) process (as indicated in paragraph 4.18 of Handbook of Procedures) shall be issued to manufacturer exporter only.\n\n&lt;br&gt;\n\nAdvance Authorisation shall be issued for:\n\n   1. Physical export (including export to SEZ)\n   1. Intermediate supply; and/or\n   1. Supply of goods to the categories mentioned in paragraph 7.02 (b), (c), (d), (e), (f) and (g) of this FTP.\n   1. Supply of ‘stores’ on board of foreign going vessel / aircraft, subject to condition that there is specific Standard Input Output Norms in respect of item supplied\n\n**Export Obligation:**\n1. Minimum value addition of 15%\n2. Period for fulfilment of export obligation - 18 months from the date of issue of Authorisation or as notified by DGFT.\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Input for exports exempted from payment of Basic Customs Duty, Additional Customs Duty, Education Cess, Anti-dumping Duty, Safeguard Duty and Transition Product Specific Safeguard Duty, wherever applicable."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Exempted from IGST and Compensation cess."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "benefits_md": "\n1. Input for exports exempted from payment of Basic Customs Duty, Additional Customs Duty, Education Cess, Anti-dumping Duty, Safeguard Duty and Transition Product Specific Safeguard Duty, wherever applicable.\n1. Exempted from IGST and Compensation cess.\n\n",
+          "briefDescription": "Advance Authorisation scheme enables duty free import of inputs for export production, including replenishment of inputs or duty remission Advance Authorisation covers manufacturer exporters or merchant exporters tied to supporting manufacturer(s).",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Advance Authorisation Scheme",
+                      "underline": true
+                    },
+                    {
+                      "text": ":",
+                      "underline": true
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": " Advance Authorisation is issued to allow duty free import of input, which is physically incorporated in export product (making normal allowance for wastage). In addition, fuel, oil, catalyst which is consumed / utilized in the process of production of export product, may also be allowed. Authorisation shall be issued in accordance with the Policy and Procedures in force on the date of issue of the Authorisation."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Advance Authorisation is issued for inputs in relation to resultant product, on the following basis:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "As per Standard Input Output Norms (SION) notified (available in Hand Book of Procedures); "
+                        },
+                        {
+                          "bold": true,
+                          "text": "OR"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "On the basis of self declaration as per paragraph 4.07 of Handbook of Procedures. "
+                        },
+                        {
+                          "bold": true,
+                          "text": "OR"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Applicant-specific prior fixation of norm by Norms Committee as per para 4.06 of Handbook of procedures. "
+                        },
+                        {
+                          "bold": true,
+                          "text": "OR"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "On the basis of Self Ratification Scheme in terms of para 4.06 of foreign trade policy."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The quantity of inputs allowed for a given product is based on specific norms defined for that export product, which considers the wastage generated in the manufacturing process. DGFT provides a sector-wise list of Standard Input-Output Norms (SION) under which the exporters may choose to apply. Alternatively, exporters may apply for their own ad-hoc norms in cases where the SION does not suit the exporter."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Advance Authorisation covers manufacturer exporters or merchant exporters tied to supporting manufacturer(s).The inputs imported are exempt from duties like Basic Customs Duty, Additional Customs Duty, Education Cess, Anti-dumping duty, Safeguard Duty and Transition Product-Specific Safeguard duty, Integrated tax, and Compensation Cess, wherever applicable, subject to certain conditions. Duty-free importable items under the scheme"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The following items can be imported without payment of duty under this scheme:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Inputs that are physically incorporated in the product to be exported after making normal allowance for wastage"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Fuel, oil, catalysts which are consumed or utilized to obtain the export product."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "paragraph"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Advance Authorisation for Spices:",
+                      "underline": true
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Duty free import of spices covered under Chapter-9 of ITC (HS) shall be permitted only for activities like crushing / grinding / sterilization / manufacture of oils or oleoresins. Authorisation shall not be available for simply cleaning, grading, re-packing, etc."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "**Advance Authorisation Scheme**:\n Advance Authorisation is issued to allow duty free import of input, which is physically incorporated in export product (making normal allowance for wastage). In addition, fuel, oil, catalyst which is consumed / utilized in the process of production of export product, may also be allowed. Authorisation shall be issued in accordance with the Policy and Procedures in force on the date of issue of the Authorisation.\n&lt;br&gt;\n\nAdvance Authorisation is issued for inputs in relation to resultant product, on the following basis:\n\n   1. As per Standard Input Output Norms (SION) notified (available in Hand Book of Procedures); **OR**   1. On the basis of self declaration as per paragraph 4.07 of Handbook of Procedures. **OR**   1. Applicant-specific prior fixation of norm by Norms Committee as per para 4.06 of Handbook of procedures. **OR**   1. On the basis of Self Ratification Scheme in terms of para 4.06 of foreign trade policy.\n\n&lt;br&gt;\n\nThe quantity of inputs allowed for a given product is based on specific norms defined for that export product, which considers the wastage generated in the manufacturing process. DGFT provides a sector-wise list of Standard Input-Output Norms (SION) under which the exporters may choose to apply. Alternatively, exporters may apply for their own ad-hoc norms in cases where the SION does not suit the exporter.\n&lt;br&gt;\n\nAdvance Authorisation covers manufacturer exporters or merchant exporters tied to supporting manufacturer(s).The inputs imported are exempt from duties like Basic Customs Duty, Additional Customs Duty, Education Cess, Anti-dumping duty, Safeguard Duty and Transition Product-Specific Safeguard duty, Integrated tax, and Compensation Cess, wherever applicable, subject to certain conditions. Duty-free importable items under the scheme\n&lt;br&gt;\n\nThe following items can be imported without payment of duty under this scheme:\n\n  - Inputs that are physically incorporated in the product to be exported after making normal allowance for wastage\n  - Fuel, oil, catalysts which are consumed or utilized to obtain the export product.\n\n&gt; **Advance Authorisation for Spices:**\n\nDuty free import of spices covered under Chapter-9 of ITC (HS) shall be permitted only for activities like crushing / grinding / sterilization / manufacture of oils or oleoresins. Authorisation shall not be available for simply cleaning, grading, re-packing, etc.\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "AA Module User Manual V0.2",
+              "url": "https://content.dgft.gov.in/Website/Advance%20Authorisation%20Help%20Document%20V2.0.pdf"
+            },
+            {
+              "title": "Advance Authorisation FAQs",
+              "url": "https://www.dgft.gov.in/CP/?opt=application-help"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "aa"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "684fd06dc19e14f0a84210b9",
+      "en": {
+        "documentsRequired_md": "\n   1. IEC Copy.\n   1. Export Item Description.\n   1. ITC HS code of the export product.\n   1. Quantity of Export item.\n   1. FOB value of item to be exported.\n   1. Import Item description.\n   1. ITC HS code of the import product.\n   1. Quantity of Import item.\n   1. CIF value of imported item.\n   1. IGST duty percentage on item to be imported (%).\n   1. Custom duty percentage on item to be imported (%).\n   1. Port of Registration to be mentioned.\n   1. Valid RCMC from an Export Promotion Council suitable to the export product.\n   1. Industrial license.\n   1. CA certificate.\n   1. CA certificate of consumption for last 3 years.\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "IEC Copy."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Export Item Description."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "ITC HS code of the export product."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Quantity of Export item."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "FOB value of item to be exported."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Import Item description."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "ITC HS code of the import product."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Quantity of Import item."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "CIF value of imported item."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "IGST duty percentage on item to be imported (%)."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Custom duty percentage on item to be imported (%)."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Port of Registration to be mentioned."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Valid RCMC from an Export Promotion Council suitable to the export product."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Industrial license."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "CA certificate."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "CA certificate of consumption for last 3 years."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "type": "align_left"
+          }
+        ]
+      },
+      "schemeId": "65e564ef938a0b13cca2b38b"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "65e56912da55878ebe1035ac",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Manufacturer exporters or merchant exporters tied to supporting manufacturers are eligible to apply under this scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Manufacturer exporters or merchant exporters tied to supporting manufacturers are eligible to apply under this scheme.\n",
+            "question": "Who can apply for the Advance Authorisation Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, but Advance Authorisation for pharmaceutical products made through Non-Infringing (NI) process is issued only to manufacturer exporters."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, but Advance Authorisation for pharmaceutical products made through Non-Infringing (NI) process is issued only to manufacturer exporters.\n",
+            "question": "Can I apply for Advance Authorisation if I am a pharmaceutical exporter?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It allows duty-free import of inputs physically incorporated in the export product, including fuel, oil, and catalysts consumed during production."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It allows duty-free import of inputs physically incorporated in the export product, including fuel, oil, and catalysts consumed during production.\n",
+            "question": "What benefits does this scheme offer for imported inputs?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, inputs are exempted from Basic Customs Duty, Additional Customs Duty, Education Cess, Anti-dumping Duty, Safeguard Duty, IGST, and Compensation Cess."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, inputs are exempted from Basic Customs Duty, Additional Customs Duty, Education Cess, Anti-dumping Duty, Safeguard Duty, IGST, and Compensation Cess.\n",
+            "question": "Are there any exemptions from taxes and duties under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, duty-free import of spices under Chapter 9 is allowed only for crushing, grinding, sterilization, or oil/oleoresin manufacturing, not for cleaning or repacking."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, duty-free import of spices under Chapter 9 is allowed only for crushing, grinding, sterilization, or oil/oleoresin manufacturing, not for cleaning or repacking.\n",
+            "question": "Is there any provision for importing spices under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Please follow the given path:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "The export obligation must be fulfilled within 18 months from the date of issue of the Authorisation or as notified by DGFT."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Please follow the given path:\n<br>\n\nThe export obligation must be fulfilled within 18 months from the date of issue of the Authorisation or as notified by DGFT.\n",
+            "question": "What is the time limit to complete the export obligation?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "SION (Standard Input Output Norms) are sector-wise norms notified by DGFT that define input-output ratios for specific export products."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "SION (Standard Input Output Norms) are sector-wise norms notified by DGFT that define input-output ratios for specific export products.\n",
+            "question": "What are SION norms?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, it can be issued for physical exports, including SEZ supplies, intermediate supplies, and other specified categories under FTP para 7.02."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, it can be issued for physical exports, including SEZ supplies, intermediate supplies, and other specified categories under FTP para 7.02.\n",
+            "question": "Is Advance Authorisation applicable for SEZ or intermediate supplies?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "You must visit www.dgft.gov.in and apply under Services > Advance Authorisation / DFIA > Apply for Advance Authorisation (ANF 4A)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "You must visit www.dgft.gov.in and apply under Services &gt; Advance Authorisation / DFIA &gt; Apply for Advance Authorisation (ANF 4A).\n",
+            "question": "How do I start the application process for Advance Authorisation?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Please follow the given path:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "RCMC (Registration cum Membership Certificate) from the relevant Export Promotion Council is required to claim export benefits and apply for restricted licenses."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Please follow the given path:\nRCMC (Registration cum Membership Certificate) from the relevant Export Promotion Council is required to claim export benefits and apply for restricted licenses.\n",
+            "question": "What is RCMC and why is it necessary?"
+          }
+        ]
+      },
+      "schemeId": "65e564ef938a0b13cca2b38b"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

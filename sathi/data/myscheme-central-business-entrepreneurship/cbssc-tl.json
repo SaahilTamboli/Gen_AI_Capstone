@@ -1,0 +1,589 @@
+{
+  "slug": "cbssc-tl",
+  "source_url": "https://www.myscheme.gov.in/schemes/cbssc-tl",
+  "listing_card": "Credit Based Schemes For SC - Term Loan (TL)\nMinistry Of Social Justice and Empowerment\nThe scheme aims to provide financial assistance for viable income-generating activities of Scheduled Caste beneficiaries. Through this scheme, term loans of up to 95% of the project cost are provided for projects costing up to ₹50,00,000/-.\nCompanies\nEntrepreneur\nScheduled Caste\nSocities",
+  "detail": {
+    "data": {
+      "_id": "62a3214ef038bd8499a5f871",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "text": "The interested eligible person shall contact the nearest Channeling Agency (https://nsfdc.nic.in/channel-patrners/ ) ."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Indicative Format"
+                  }
+                ],
+                "type": "heading_four"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "https://nsfdc.nic.in/UploadedFiles/other/form/termloan-english.pdf"
+                      }
+                    ],
+                    "link": "https://nsfdc.nic.in/UploadedFiles/other/form/termloan-english.pdf",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "The loan applications are to be submitted by the eligible target group (Scheduled Castes persons having annual family income up to Rs. 3.00 lakhs ) to the District Offices of State Channelizing Agencies (SCAs). "
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The District Offices of SCAs/CAs forward these applications, after scrutiny, to their Head Offices. The viability of the project proposals are appraised by the SCAs and the viable projects are forwarded to NSFDC along with their recommendations for sanction. "
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Eligible target group can also submit their loan application to other Channelising Agencies of NSFDC such as Regional Rural Banks/ Public Sector Banks/ NBFC-MFIs etc. with whom NSFDC has signed Memorandum of Agreements."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The said project proposals are appraised by the Project and Banking Desk. The appraisal report is submitted to the Project Clearance Committee (PCC) for their concurrence. "
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The proposals which are found to be in order are recommended for sanction. After sanction, Sanction Letters called as Letter of Intents(LOIs), along with Terms & Conditions are issued to the SCAs/ RRBs/ Public Sector Banks/ NBFC-MFIs etc.  for acceptance."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "After acceptance of the terms and conditions of the sanction and fulfillment of Prudential Norms, as applicable, funds are disbursed to the SCAs/ RRBs/ Nationalized Bank for onward disbursement to the beneficiaries. "
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The disbursement of funds is made by NSFDC on receipt of demand from the SCAs/ RRBs/ Public Sector Banks/ NBFC MFIs. The loans are to be repaid by the beneficiaries as per the repayment schedule  stipulated  by the SCAs/CAs"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "type": "paragraph"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "url": ""
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "National Scheduled Castes Finance And Development Corporation (NSFDC)",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Social Justice and Empowerment",
+            "value": 712
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Social welfare & Empowerment",
+              "value": "628ce87cd6d1a3bde4685312"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Infra",
+          "schemeName": "Credit Based Schemes For SC - Term Loan (TL)",
+          "schemeOpenDate": "2014-07-18",
+          "schemeShortTitle": "CBSSC-TL",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Citizen empowerment",
+              "value": "Citizen empowerment"
+            },
+            {
+              "label": "Loan",
+              "value": "Loan"
+            }
+          ],
+          "tags": [
+            "Entrepreneur",
+            "Scheduled Caste",
+            "Socities",
+            "Companies"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            },
+            {
+              "label": "Registered Societies",
+              "value": "registered-societies"
+            },
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "The scheme is for entrepreneurs of the Scheduled Caste Category."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "The scheme is for entrepreneurs of the Scheduled Caste Category.\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "label": "Cash",
+            "value": "Cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Term loan up to 95% of the cost of project "
+                    },
+                    {
+                      "bold": true,
+                      "text": " Upto Rs.5.00 lakh "
+                    },
+                    {
+                      "text": "at Interest rates of"
+                    },
+                    {
+                      "bold": true,
+                      "text": " 6%"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Term loan up to 95% of the cost of project  "
+                    },
+                    {
+                      "bold": true,
+                      "text": "Above Rs. 5.00 lakh & upto Rs.10.00 lakh "
+                    },
+                    {
+                      "text": "at Interest rates of "
+                    },
+                    {
+                      "bold": true,
+                      "text": "8%"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Term loan up to 95% of the cost of project  "
+                    },
+                    {
+                      "bold": true,
+                      "text": "Above Rs. 10.00 lakh & upto Rs.50.00 lakh"
+                    },
+                    {
+                      "text": " at Interest rates of "
+                    },
+                    {
+                      "bold": true,
+                      "text": "9%"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Repayment Period"
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": " A term loan is to be repaid in quarterly/half-yearly/yearly installments, within a maximum period of 10 years."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Moratorium Period"
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": " 6 months to 12 months depending upon the nature of the business activity"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "briefDescription": "A loan scheme by Ministry of Social justice and Empowerment for Entrepreneur of Scheduled Caste Category.  ",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "A loan scheme by Ministry of Social justice and Empowerment for Entrepreneur of Scheduled Caste Category.  "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Quantum of Assistance"
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "NSFDC provides term loan up to 95% of the cost of project, subject to the condition that the SCAs contribute their share of assistance as per their schemes and also provide the required subsidy besides tying up of the financial resources from other sources available. "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "At least 50% of funding to the beneficiaries having annual family income up to Rs. 1.50 lakh and balance 50% funding to the beneficiaries having annual family income above Rs. 1.50 lakh and up to Rs. 3.00 lakh."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "A loan scheme by Ministry of Social justice and Empowerment for Entrepreneur of Scheduled Caste Category.  \n<br>\n\n#### Quantum of Assistance\n<br>\n\nNSFDC provides term loan up to 95% of the cost of project, subject to the condition that the SCAs contribute their share of assistance as per their schemes and also provide the required subsidy besides tying up of the financial resources from other sources available. \n<br>\n\nAt least 50% of funding to the beneficiaries having annual family income up to Rs. 1.50 lakh and balance 50% funding to the beneficiaries having annual family income above Rs. 1.50 lakh and up to Rs. 3.00 lakh.\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "references": [
+            {
+              "title": "Scheme Guidelines",
+              "url": "https://socialjustice.gov.in/writereaddata/UploadFile/About_NSFDC_08_2021.pdf  "
+            },
+            {
+              "title": "Additional Guidelines",
+              "url": "https://nsfdc.nic.in/en/term-loan"
+            }
+          ],
+          "schemeImageUrl": "https://uttara-s3-bucket.s3.ap-south-1.amazonaws.com/schemes/cbssc-tl/cbssc-tl.svg"
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "cbssc-tl"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "62a323bef038bd8499a5f8fe",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "The applicants are required to submit an application in NSFDC's format with details of business and copies of caste, income and experience etc. at the channelizing agency office."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "Indicative Documents"
+              }
+            ],
+            "type": "heading_four"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Aadhaar Card"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Income certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Caste certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Bank account statement"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "62a3214ef038bd8499a5f871"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "62a323fcf038bd8499a5f909",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A moratorium period refers to a particular period of a loan tenure during which the borrower does not have repay anything. It can be described as a waiting period before the borrower will have to start paying the equated monthly installments (EMIs) for his or her loan."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A moratorium period refers to a particular period of a loan tenure during which the borrower does not have repay anything. It can be described as a waiting period before the borrower will have to start paying the equated monthly installments (EMIs) for his or her loan.\n",
+            "question": "What is moratorium period?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, NSFDC provides loans only to economically poor sections of Scheduled Castes whose annual family income is  up to Rs. 3.00 lakh both in rural & urban areas."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, NSFDC provides loans only to economically poor sections of Scheduled Castes whose annual family income is  up to Rs. 3.00 lakh both in rural & urban areas.\n",
+            "question": "Does the scheme provide loans to all Scheduled Castes persons?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicants should contact the Channelizing Agencies if they wish to avail the scheme. \n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicants should contact the Channelizing Agencies if they wish to avail the scheme. \n\n",
+            "question": "How does the scheme provide assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "These are indicative list of projects: \nAgricultural & Allied Sector\nAgricultural Land Purchase\nIrrigation Borewells/Minor Irrigation\nHorticulture\nSericulture\nPoultry\nDairy\nPiggery\nBullock/Camel Cart\nFloriculture\nHatcheries\nDuckery\nGoatery\nSheep Farming\nFisheries\nOrnamental Fish Rearing\nTractors\nPower Tillers etc.\nCultivation & Processing of Medicinal Plants\nHoney Bee Cultivation\nAgricultural Implements\n\nSmall Industries Sector\nBricks Making\nReadymade Garments Manufacturing\nHandlooms/Powerlooms\nHandicrafts Making\nFootwear Manufacturing\nSilver Ornaments making\nBakery\nBamboo Furniture Making\nBattery Making\nBicycle Repairing Shops\nBicycle Seat Cover Making\nBio-gas Plant\nCandles Manufacturing\nCar Upholstery & Seat Making\nCement Solid Blocks\nCoir Industry\nCarpet Manufacturing\nCopperware/Utensils Manufacturing\nExercise Books & Registers Making\nGinger & Turmeric Processing\nGranite Tiles\nHandmade Papers\nOrnaments Polishing Units\nStone Crushing\nSupari Manufacturing\nPrinting Press\nFurniture Making\nFlour Mill\nSoft Toys making\nEmbroidery/Knitting\nWoollen Garments/Shawls making etc.\nHosiery Units\nJute Fabrics/Bags\nLeather Garments\nLeather Processing\nLeather&Rexine Articles\nLime Kilns\nPlastic Bags Manufacturing\nPotteries\nPouch Making\nPowerlooms\nPrawn Culture\nRubber Industry\nShoe/Chappal Manufacturing\nUmbrella Making\nFiber Glass Manufacturing\nMineral Water Bottling Plant\nOil mills\nSaw Mills\nSoft/Stuffed Toys Making\n\nService & Transport Sector\nDepartmental Stores\nStationery Shops\nPhotography/Videography\nChemist Shops\nBangle/Cosmetic Shop\nGarments Shop\nCommercial Centre (STD/Photocopier/Scanner)\nInternet Cafe\nCable TV\nTent House\nBeautician\nBand Party\nFish/Meat Shops\nPetty Shops\nBicycle Repairing Shops\nBlood Bank\nBook Binding/Book Shops\nCards Shop\nClinical Labs\nCloth Merchant\nComputer Centres\nComputer Hardware & Servicing\nDental Clinics\nDesk Top Printing\nDriving School\nEye Clinics\nFood Processing\nGas Agency\nGem Stone Cutting & Polishing\nShopping Complex\nShuttering\nSpice Grinding\nSpray Painting\nSilk Weaving\nSpray Painting Unit\nSteel Fabrication\nSweet Shop\nTailoring\nWater Sports Equipments\nWooden/Steel Furniture\nDhabas/Mini Hotels\nTourist Lodge\nAutomobile Repairs\nElectrical Items Shop\nHardware Shop\nElectrical Winding\nWelding & Refrigeration\nVegetable vending\nWatch Repair/Sales Shop\nDigital Mixing Lab\nSeeds/Fertilizers/Pesticides Shops\nAuto rickshaws/Auto Load Carrier\nLight Commercial Vehicles/Mini Buses\nJeeps/Car Taxies\nEarth Movers (JCB) etc.\nLaundry/Dry-cleaning Shops\nMachine Shops\nMarble Polishing\nMilk Chilling Centres/Booths\nMobile Crane\nNursing Home/Hospitals\nNursery School\nPassenger/Fishing Boats\nPublic Address System\nPump set/Minor Irrigation\nRopeway\nSales & Servicing of Electric Items\nSaw Mills\nSupplying Unit\nSeeds & Pesticides Shops\nTannery\nTent House/Decorators\nTransport Vehicles (Autos , Taxies, LCVs, Buses,Trucks)\nTravel Agency\nT.V./Audio-Video/Refrigerator/A.C. Repair\nTyping School\nTyre Retreading\nTyre Servicing &Vulcanising\nXerox/Fax/Typing/Lamination Centre\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "These are indicative list of projects: \nAgricultural & Allied Sector\nAgricultural Land Purchase\nIrrigation Borewells/Minor Irrigation\nHorticulture\nSericulture\nPoultry\nDairy\nPiggery\nBullock/Camel Cart\nFloriculture\nHatcheries\nDuckery\nGoatery\nSheep Farming\nFisheries\nOrnamental Fish Rearing\nTractors\nPower Tillers etc.\nCultivation & Processing of Medicinal Plants\nHoney Bee Cultivation\nAgricultural Implements\n\nSmall Industries Sector\nBricks Making\nReadymade Garments Manufacturing\nHandlooms/Powerlooms\nHandicrafts Making\nFootwear Manufacturing\nSilver Ornaments making\nBakery\nBamboo Furniture Making\nBattery Making\nBicycle Repairing Shops\nBicycle Seat Cover Making\nBio-gas Plant\nCandles Manufacturing\nCar Upholstery & Seat Making\nCement Solid Blocks\nCoir Industry\nCarpet Manufacturing\nCopperware/Utensils Manufacturing\nExercise Books & Registers Making\nGinger & Turmeric Processing\nGranite Tiles\nHandmade Papers\nOrnaments Polishing Units\nStone Crushing\nSupari Manufacturing\nPrinting Press\nFurniture Making\nFlour Mill\nSoft Toys making\nEmbroidery/Knitting\nWoollen Garments/Shawls making etc.\nHosiery Units\nJute Fabrics/Bags\nLeather Garments\nLeather Processing\nLeather&Rexine Articles\nLime Kilns\nPlastic Bags Manufacturing\nPotteries\nPouch Making\nPowerlooms\nPrawn Culture\nRubber Industry\nShoe/Chappal Manufacturing\nUmbrella Making\nFiber Glass Manufacturing\nMineral Water Bottling Plant\nOil mills\nSaw Mills\nSoft/Stuffed Toys Making\n\nService & Transport Sector\nDepartmental Stores\nStationery Shops\nPhotography/Videography\nChemist Shops\nBangle/Cosmetic Shop\nGarments Shop\nCommercial Centre (STD/Photocopier/Scanner)\nInternet Cafe\nCable TV\nTent House\nBeautician\nBand Party\nFish/Meat Shops\nPetty Shops\nBicycle Repairing Shops\nBlood Bank\nBook Binding/Book Shops\nCards Shop\nClinical Labs\nCloth Merchant\nComputer Centres\nComputer Hardware & Servicing\nDental Clinics\nDesk Top Printing\nDriving School\nEye Clinics\nFood Processing\nGas Agency\nGem Stone Cutting & Polishing\nShopping Complex\nShuttering\nSpice Grinding\nSpray Painting\nSilk Weaving\nSpray Painting Unit\nSteel Fabrication\nSweet Shop\nTailoring\nWater Sports Equipments\nWooden/Steel Furniture\nDhabas/Mini Hotels\nTourist Lodge\nAutomobile Repairs\nElectrical Items Shop\nHardware Shop\nElectrical Winding\nWelding & Refrigeration\nVegetable vending\nWatch Repair/Sales Shop\nDigital Mixing Lab\nSeeds/Fertilizers/Pesticides Shops\nAuto rickshaws/Auto Load Carrier\nLight Commercial Vehicles/Mini Buses\nJeeps/Car Taxies\nEarth Movers (JCB) etc.\nLaundry/Dry-cleaning Shops\nMachine Shops\nMarble Polishing\nMilk Chilling Centres/Booths\nMobile Crane\nNursing Home/Hospitals\nNursery School\nPassenger/Fishing Boats\nPublic Address System\nPump set/Minor Irrigation\nRopeway\nSales & Servicing of Electric Items\nSaw Mills\nSupplying Unit\nSeeds & Pesticides Shops\nTannery\nTent House/Decorators\nTransport Vehicles (Autos , Taxies, LCVs, Buses,Trucks)\nTravel Agency\nT.V./Audio-Video/Refrigerator/A.C. Repair\nTyping School\nTyre Retreading\nTyre Servicing &Vulcanising\nXerox/Fax/Typing/Lamination Centre\n\n",
+            "question": "With what type of Projects can I avail this schemes?"
+          }
+        ]
+      },
+      "schemeId": "62a3214ef038bd8499a5f871"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

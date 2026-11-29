@@ -1,0 +1,1020 @@
+{
+  "slug": "mszcs",
+  "source_url": "https://www.myscheme.gov.in/schemes/mszcs",
+  "listing_card": "MSME Sustainable (ZED) Certification Scheme\nMinistry Of Micro, Small and Medium Enterprises\nMSME Sustainable (ZED) Certification Scheme is an extensive drive to create awareness amongst MSMEs about Zero Defect Zero Effect (ZED) practices and motivate and incentivize them for ZED Cerficaon while also encouraging them to become MSME Champions.\nBusiness & Entreurprneurship\nCertification\nIncentives\nRewards\nZero Defect Zero Effect",
+  "detail": {
+    "data": {
+      "_id": "6597d9c0a733b1d7327708e9",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration:"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 01: "
+                  },
+                  {
+                    "text": "Visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "official website. "
+                      }
+                    ],
+                    "link": "https://zed.msme.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "bold": true,
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 02: "
+                  },
+                  {
+                    "text": "Click on"
+                  },
+                  {
+                    "bold": true,
+                    "text": " Register Now"
+                  },
+                  {
+                    "text": " button under Zed Certification window."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 03: "
+                  },
+                  {
+                    "text": "First time user click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Register Now"
+                  },
+                  {
+                    "text": " button to register."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 04: "
+                  },
+                  {
+                    "text": "Click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Proceed"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 05: "
+                  },
+                  {
+                    "text": "Provide Udyam Registration Number and associated Mobile Number for Validation then Click on Proceed button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 06: "
+                  },
+                  {
+                    "text": "Select Plant Location and its Associated Plant Activity then Click on Proceed."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 07: "
+                  },
+                  {
+                    "text": "Provide and Confirm Email ID, then Click on proceed."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 08: "
+                  },
+                  {
+                    "text": "Click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Proceed "
+                  },
+                  {
+                    "text": "to take pledge."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 09: "
+                  },
+                  {
+                    "text": "ZED ID & Password and ZED Pledge Certificate will be sent on the email ID provided."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Login:"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 01: "
+                  },
+                  {
+                    "text": "Visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "official website. "
+                      }
+                    ],
+                    "link": "https://zed.msme.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "bold": true,
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 02: "
+                  },
+                  {
+                    "text": "Click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Register Now"
+                  },
+                  {
+                    "text": " button under Zed Certification window."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 03: "
+                  },
+                  {
+                    "text": "Click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Log In"
+                  },
+                  {
+                    "text": " button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 04: "
+                  },
+                  {
+                    "text": "Provide login credentials which has already been sent to the registered Email ID , and click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Log In"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 05: "
+                  },
+                  {
+                    "text": "Access to user dashboard and collect various joining rewards."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "> **Registration:**\n\n**Step 01:** Visit the [official website. ](https://zed.msme.gov.in/)\n**Step 02:** Click on **Register Now** button under Zed Certification window.\n**Step 03:** First time user click on **Register Now** button to register.\n**Step 04:** Click on **Proceed**.\n**Step 05:** Provide Udyam Registration Number and associated Mobile Number for Validation then Click on Proceed button.\n**Step 06:** Select Plant Location and its Associated Plant Activity then Click on Proceed.\n**Step 07:** Provide and Confirm Email ID, then Click on proceed.\n**Step 08:** Click on **Proceed** to take pledge.\n**Step 09:** ZED ID &amp; Password and ZED Pledge Certificate will be sent on the email ID provided.\n<br>\n\n> **Login:**\n\n**Step 01:** Visit the [official website. ](https://zed.msme.gov.in/)\n**Step 02:** Click on **Register Now** button under Zed Certification window.\n**Step 03:** Click on **Log In** button.\n**Step 04:** Provide login credentials which has already been sent to the registered Email ID , and click on **Log In**.\n**Step 05:** Access to user dashboard and collect various joining rewards.\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Quality Council Of India (QCI)",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "MSME Sustainable (ZED) Certification Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "MSZCS",
+          "schemeSubCategory": [
+            {
+              "label": "Waste and environmental impact",
+              "value": "Waste and environmental impact"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Certification",
+            "Incentives",
+            "Rewards",
+            "Zero Defect Zero Effect",
+            "Business & Entreurprneurship"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Should be a  Micro, Small and Medium Enterprises (MSMEs) unit."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Should be registered in Udyam portal."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ul_list"
+            }
+          ],
+          "eligibilityDescription_md": "\n- Should be a  Micro, Small and Medium Enterprises (MSMEs) unit.\n- Should be registered in Udyam portal.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Cost of Certification:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Certification Level 1: BRONZE: ₹ 10,000/-"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Certification Level 2: SILVER: ₹ 40,000/-"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Certification Level 3: GOLD: ₹ 90,000/-"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Subsidy on cost of ZED certification:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Joining Reward of ₹ 10,000/- (Bronze will become free if availed)"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• 80-60-50% for Micro, Small & Medium Enterprises Additional subsidy:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• 10% for Women/SC/ST owned MSMEs OR MSMEs in North Eastern Region (NER)/Himalayan/Left Wing Extremism(LWE)/Island territories/aspirational districts."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• 5% for MSMEs which are also a part of the SFURTI OR Micro & Small Enterprises - Cluster Development Programme (MSE-CDP) of the Ministry"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Additional subsidy:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "• 10% for Women/SC/ST owned MSMEs OR MSMEs in NER/Himalayan/LWE/Island territories/aspirational districts."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• 5% for MSMEs which are also a part of the SFURTI OR Micro & Small Enterprises - Cluster Development Programme (MSE-CDP) of the Ministry."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Financial Assistance in Testing/Quality/Product Certification:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Up to 75% of the total cost of Testing/Certification, with the maximum ceiling of subsidy being ₹. 50,000/-."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Handholding Support :"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Up-to ₹ 2,000,00/- for consultancy for all ZED certified"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "MSMEs."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Support in Technology Upgradation for Zero Effect Solutions:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Up-to ₹ 3,000,00/- lakhs for all ZED certified MSMEs."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "MSME KAWACH (Knowledge Acquisition through WASH for an Accelerated COVID-19 Handling) Certification:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "• After taking ZED Pledge, MSMEs can avail support for their preparedness to mitigate COVID 19 risks after obtaining Certification based on WASH Standard."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Graded incentives:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "MSMEs can avail graded incentives as prescribed for the three ZED Certification Levels. Wherever possible, the incentives provided by States will be linked through API integration with the ZED portal to ensure interoperability"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "> **Cost of Certification:**\n\n• Certification Level 1: BRONZE: ₹ 10,000/-\n• Certification Level 2: SILVER: ₹ 40,000/-\n• Certification Level 3: GOLD: ₹ 90,000/-\n<br>\n\n> **Subsidy on cost of ZED certification:**\n\n• Joining Reward of ₹ 10,000/- (Bronze will become free if availed)\n• 80-60-50% for Micro, Small &amp; Medium Enterprises Additional subsidy:\n• 10% for Women/SC/ST owned MSMEs OR MSMEs in North Eastern Region (NER)/Himalayan/Left Wing Extremism(LWE)/Island territories/aspirational districts.\n• 5% for MSMEs which are also a part of the SFURTI OR Micro &amp; Small Enterprises - Cluster Development Programme (MSE-CDP) of the Ministry\n<br>\n\n> **Additional subsidy:**\n\n• 10% for Women/SC/ST owned MSMEs OR MSMEs in NER/Himalayan/LWE/Island territories/aspirational districts.\n• 5% for MSMEs which are also a part of the SFURTI OR Micro &amp; Small Enterprises - Cluster Development Programme (MSE-CDP) of the Ministry.\n<br>\n\n> **Financial Assistance in Testing/Quality/Product Certification:**\n\n• Up to 75% of the total cost of Testing/Certification, with the maximum ceiling of subsidy being ₹. 50,000/-.\n<br>\n\n> **Handholding Support :**\n\n• Up-to ₹ 2,000,00/- for consultancy for all ZED certified\nMSMEs.\n<br>\n\n> **Support in Technology Upgradation for Zero Effect Solutions:**\n\n• Up-to ₹ 3,000,00/- lakhs for all ZED certified MSMEs.\n<br>\n\n<br>\n\n> **MSME KAWACH (Knowledge Acquisition through WASH for an Accelerated COVID-19 Handling) Certification:**\n\n• After taking ZED Pledge, MSMEs can avail support for their preparedness to mitigate COVID 19 risks after obtaining Certification based on WASH Standard.\n<br>\n\n> **Graded incentives:**\n\n\n- MSMEs can avail graded incentives as prescribed for the three ZED Certification Levels. Wherever possible, the incentives provided by States will be linked through API integration with the ZED portal to ensure interoperability\n\n<br>\n\n<br>\n\n",
+          "briefDescription": "MSME Sustainable (ZED) Certification Scheme is an extensive drive to create awareness amongst MSMEs about Zero Defect Zero Effect (ZED) practices and motivate and incentivize them for ZED Cerficaon while also encouraging them to become MSME Champions.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "Launched by the Ministry Of Micro, Small & Medium Enterprises , MSME Sustainable (ZED) Certification Scheme is an extensive drive to create awareness amongst MSMEs about Zero Defect Zero Effect (ZED) practices and motivate and incentivize them for ZED Cerficaon while also encouraging them to become MSME Champions."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Objective:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The ZED Certication envisages promotion of Zero Defect Zero Effect (ZED) practices amongst MSMEs so as to: "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Encourage and enable MSMEs for manufacturing of quality products using latest technology, tools & to constantly upgrade their processes for achievement of high quality and high productivity with the least effect on the environment."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Develop an Ecosystem for ZED Manufacturing in MSMEs, for enhancing competitiveness and enabling exports."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Promote adoption of ZED practices and recognising the efforts of successful MSMEs."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Encourage MSMEs to achieve higher ZED Certification levels through graded incentives."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Increase public awareness on demanding Zero Defect and Zero Effect products through the MSME Sustainable (ZED) Certification."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Identify areas to improve upon, thereby assisting the Government in policy decisions and investment prioritization."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "Launched by the Ministry Of Micro, Small &amp; Medium Enterprises , MSME Sustainable (ZED) Certification Scheme is an extensive drive to create awareness amongst MSMEs about Zero Defect Zero Effect (ZED) practices and motivate and incentivize them for ZED Cerficaon while also encouraging them to become MSME Champions.\n<br>\n\n**Objective:**\nThe ZED Certication envisages promotion of Zero Defect Zero Effect (ZED) practices amongst MSMEs so as to: \n\n- Encourage and enable MSMEs for manufacturing of quality products using latest technology, tools &amp; to constantly upgrade their processes for achievement of high quality and high productivity with the least effect on the environment.\n- Develop an Ecosystem for ZED Manufacturing in MSMEs, for enhancing competitiveness and enabling exports.\n- Promote adoption of ZED practices and recognising the efforts of successful MSMEs.\n- Encourage MSMEs to achieve higher ZED Certification levels through graded incentives.\n- Increase public awareness on demanding Zero Defect and Zero Effect products through the MSME Sustainable (ZED) Certification.\n- Identify areas to improve upon, thereby assisting the Government in policy decisions and investment prioritization.\n\n<br>\n\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://www.dcmsme.gov.in/Guidelines_MSME%20Sustainable(ZED)%20Certification%20Scheme.pdf "
+            },
+            {
+              "title": "FAQs",
+              "url": "https://zed.msme.gov.in/faqs "
+            },
+            {
+              "title": "User Manual For Registration",
+              "url": "https://zed.msme.gov.in/uploads/User_Manual_for_ZED_Registration_20.04.2022_2022.pdf "
+            },
+            {
+              "title": "Verify ZED Certificate",
+              "url": "https://zed.msme.gov.in/verify-zed-certificate"
+            },
+            {
+              "title": "Model And Standard",
+              "url": "https://zed.msme.gov.in/uploads/MSME_Sustainable_(ZED)_Model_and_Standard.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "mszcs"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6597d9da6093f0fa3315e92e",
+      "en": {
+        "documentsRequired_md": "\n1. Udyam Registration Number of the Enterprise.\n1. Mobile Number that is associated with the Udyam Registration.\n1. Valid Email ID (Login credentials and information/document will be sent on the Unit Email ID)\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Udyam Registration Number of the Enterprise."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Mobile Number that is associated with the Udyam Registration."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Valid Email ID (Login credentials and information/document will be sent on the Unit Email ID)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "6597d9c0a733b1d7327708e9"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6597dfd06093f0fa3315eed4",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "MSME Sustainable (ZED) Certification is an extensive drive to create awareness amongst MSMEs about Zero Defect Zero Effect (ZED) practices and motivate and incentivize them for ZED Certification while also encouraging them to become MSME Champions. Through the journey of ZED Certification, MSMEs can reduce wastages substantially, increase productivity, enhance environmental consciousness, save energy, optimally use natural resources, expand their markets, etc."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "MSME Sustainable (ZED) Certification is an extensive drive to create awareness amongst MSMEs about Zero Defect Zero Effect (ZED) practices and motivate and incentivize them for ZED Certification while also encouraging them to become MSME Champions. Through the journey of ZED Certification, MSMEs can reduce wastages substantially, increase productivity, enhance environmental consciousness, save energy, optimally use natural resources, expand their markets, etc.\n",
+            "question": "What is MSME Sustainable (ZED) Certification scheme ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "ZED Certification is not mandatory by the Government; it is a voluntary scheme which will provide the MSMEs a roadmap to global competitiveness.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "ZED Certification is not mandatory by the Government; it is a voluntary scheme which will provide the MSMEs a roadmap to global competitiveness.\n\n",
+            "question": "Is MSME Sustainable (ZED) Certification mandatory for MSMEs?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "All manufacturing sector MSMEs registered with the UDYAM registration portal (of the MoMSME) will be eligible to participate in MSME Sustainable (ZED) Certification and avail related benefits/incentives."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "All manufacturing sector MSMEs registered with the UDYAM registration portal (of the MoMSME) will be eligible to participate in MSME Sustainable (ZED) Certification and avail related benefits/incentives.\n",
+            "question": "Who can apply for MSME Sustainable (ZED) Certification scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Visit the ZED website (https://zed.msme.gov.in/) and click on the ZED Certification tab. You will then be directed to the Login/Registration Page where you will have to put your Udyam registration number and associated mobile number to proceed further. Once the validation is done you have to read and take the ZED Pledge. You may also refer to the detailed User Manual for ZED Certification, which is available on the website and your dashboard under \"My Document\" section."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Visit the ZED website (https://zed.msme.gov.in/) and click on the ZED Certification tab. You will then be directed to the Login/Registration Page where you will have to put your Udyam registration number and associated mobile number to proceed further. Once the validation is done you have to read and take the ZED Pledge. You may also refer to the detailed User Manual for ZED Certification, which is available on the website and your dashboard under \"My Document\" section.\n",
+            "question": "How to apply for MSME Sustainable (ZED) Certification scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "ZED Certification is based on processes oriented quality specific standard and does not replace any other regulation/requirement or certification."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "ZED Certification is based on processes oriented quality specific standard and does not replace any other regulation/requirement or certification.\n",
+            "question": "If a unit gets certified under MSME Sustainable (ZED) Certification scheme, does it mean they don't have to follow other regulations/requirements or certifications?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "From the official ZED website."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "From the official ZED website.\n",
+            "question": "From where can a unit download the documents related to MSME Sustainable (ZED) Certification scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The ZED Scheme will be implemented nationwide through Organisations and Agencies such as QCI, NPC, Industry Chambers like CII, FICCI & ASSOCHAM, MSME-Development Institutes, MSME Technology Centres, Industry Associations, BEE, and other implementing agencies.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The ZED Scheme will be implemented nationwide through Organisations and Agencies such as QCI, NPC, Industry Chambers like CII, FICCI & ASSOCHAM, MSME-Development Institutes, MSME Technology Centres, Industry Associations, BEE, and other implementing agencies.\n\n",
+            "question": "Who is/are going to implement the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The major activities under the ZED Certification Scheme are:\nIndustry awareness programs, regional/state/national workshops, training of officials of DIs, TCs, DICs;\nTraining of Master Trainers, Assessors & Consultants;\nMSME KAWACH;\nAssessment, Certification and Surveillance;\nGap analysis & Handholding for improving processes;\nInternational Benchmarking;\nFinancial Supports."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The major activities under the ZED Certification Scheme are:\nIndustry awareness programs, regional/state/national workshops, training of officials of DIs, TCs, DICs;\nTraining of Master Trainers, Assessors & Consultants;\nMSME KAWACH;\nAssessment, Certification and Surveillance;\nGap analysis & Handholding for improving processes;\nInternational Benchmarking;\nFinancial Supports.\n",
+            "question": "What are the major activities involved in MSME Sustainable (ZED) Certification scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. This MSME Sustainable (ZED) Certification Scheme covers all the MSME sectors belonging to manufacturing."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. This MSME Sustainable (ZED) Certification Scheme covers all the MSME sectors belonging to manufacturing.\n",
+            "question": "Does the MSME Sustainable (ZED) Certification scheme cover all MSME sectors?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. All MSMEs which are registered with Ministry of MSME can avail scheme benefits irrespective of the certifications they may have.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. All MSMEs which are registered with Ministry of MSME can avail scheme benefits irrespective of the certifications they may have.\n\n",
+            "question": "If an MSME has no ISO or similar certification, will it be eligible to apply for ZED certification?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "ZED certification is independent of Certifications like ISO etc. MSMEs are free to obtain any other certifications simultaneously."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "ZED certification is independent of Certifications like ISO etc. MSMEs are free to obtain any other certifications simultaneously.\n",
+            "question": "Whether ZED certified units still need to get other certifications like ISO to establish their credence ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The office of DC-MSME is actively pursuing this and discussions are in process to establish recognition/preference to ZED certified units among CPSUs, OEMs, Large buyers etc."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The office of DC-MSME is actively pursuing this and discussions are in process to establish recognition/preference to ZED certified units among CPSUs, OEMs, Large buyers etc.\n",
+            "question": "Will CPSUS, OEMS, LARGE BUYERS give any recognition/ preference to ZED certified msmes ?"
+          }
+        ]
+      },
+      "schemeId": "6597d9c0a733b1d7327708e9"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

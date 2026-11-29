@@ -1,0 +1,759 @@
+{
+  "slug": "nca",
+  "source_url": "https://www.myscheme.gov.in/schemes/nca",
+  "listing_card": "National CSR Awards\nMinistry of Corporate Affairs\nThe objective of the scheme is to promote excellence in CSR activities, encourage effective use of CSR funds, and ensure that benefits reach marginalized and remote communities.\nAwards\nCompanies\nCorporate\nIndustries",
+  "detail": {
+    "data": {
+      "_id": "69c38090103c66427864cbd3",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Visit the o"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "fficial website"
+                      }
+                    ],
+                    "link": "https://awards.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " and click on the"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": " Registration button."
+                      }
+                    ],
+                    "link": "https://awards.gov.in/Registration/SignUp",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Select your category: Individual or Organization."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Fill in the required details:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Individual: Name, Date of Birth, Nominator Type, Mobile, Email, Aadhaar Number."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Organization: Type, Authorized Person Name, Date of Birth, Organization Description, Designation, Mobile, Email, Aadhaar Number."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "Click Submit to complete registration."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Apply:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Log in"
+                      }
+                    ],
+                    "link": "https://awards.gov.in/Login",
+                    "type": "link"
+                  },
+                  {
+                    "text": " to the portal using your registered credentials."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Select the scheme from the list of awards and click \""
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Nominate / Apply Now\"."
+                      }
+                    ],
+                    "link": "https://awards.gov.in/Home/AwardLibrary",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Fill in all mandatory fields in the online application form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:"
+                  },
+                  {
+                    "text": " Click Submit to complete your application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration:**\n**Step 1:** Visit the o[fficial website](https://awards.gov.in/) and click on the[ Registration button.](https://awards.gov.in/Registration/SignUp)\n**Step 2:** Select your category: Individual or Organization.\n**Step 3:** Fill in the required details:\nIndividual: Name, Date of Birth, Nominator Type, Mobile, Email, Aadhaar Number.\nOrganization: Type, Authorized Person Name, Date of Birth, Organization Description, Designation, Mobile, Email, Aadhaar Number.\n**Step 4:** Click Submit to complete registration.\n**Apply:**\n**Step 1:** [Log in](https://awards.gov.in/Login) to the portal using your registered credentials.\n**Step 2:** Select the scheme from the list of awards and click &quot;[Nominate / Apply Now&quot;.](https://awards.gov.in/Home/AwardLibrary)\n**Step 3:** Fill in all mandatory fields in the online application form.\n**Step 4:** Click Submit to complete your application.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry of Corporate Affairs",
+            "value": 1568
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "National CSR Awards",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "NCA",
+          "schemeSubCategory": null,
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Corporate",
+            "Awards",
+            "Industries",
+            "Companies"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be a company registered under the Companies Act, 1956 or 2013 and must comply with Section 135 of the Companies Act, 2013."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The CSR project and related expenditure should pertain to the specified financial years."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The impact of the CSR project/programme should be demonstrated based on the required reporting period as per submitted details."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant should be a company registered under the Companies Act, 1956 or 2013 and must comply with Section 135 of the Companies Act, 2013.\n1. The CSR project and related expenditure should pertain to the specified financial years.\n1. The impact of the CSR project/programme should be demonstrated based on the required reporting period as per submitted details.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 2,
+            "label": "In Kind",
+            "value": "in-kind"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "text": "The awardees are presented with a trophy and scroll and runner ups with a medal and scroll."
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "> The awardees are presented with a trophy and scroll and runner ups with a medal and scroll.\n\n<br>\n\n",
+          "briefDescription": "The objective of the scheme is to promote excellence in CSR activities, encourage effective use of CSR funds, and ensure that benefits reach marginalized and remote communities.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The National CSR Awards, instituted by the Ministry of Corporate Affairs, Government of India, aim to recognize companies that have made a positive impact on society through innovative and sustainable Corporate Social Responsibility (CSR) initiatives. These awards represent the highest recognition for CSR excellence in India."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "The objectives of the awards are:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "1. To increase competition in various categories of companies to infuse excellence in their CSR activities"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2. To encourage companies to spend the entire amount i.e, eligible CSR spend;"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "3. To recognize the impact, innovation, usage of technology, gender and environment issues, sustainability, scalability, and replicability of CSR activities; and"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "4. To channelize CSR activities of corporates so that the benefits of their activities reach the marginalized sections of society and in remote areas of the country."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Under National CSR Awards there are three main categories as under:-",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "1. Corporate Awards for Excellence in CSR"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2. CSR Awards for CSR in Aspirational Districts/Difficult Terrains"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "3. CSR Awards for contribution in National Priority Areas"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The National CSR Awards, instituted by the Ministry of Corporate Affairs, Government of India, aim to recognize companies that have made a positive impact on society through innovative and sustainable Corporate Social Responsibility (CSR) initiatives. These awards represent the highest recognition for CSR excellence in India.\n**The objectives of the awards are:**\n1. To increase competition in various categories of companies to infuse excellence in their CSR activities\n2. To encourage companies to spend the entire amount i.e, eligible CSR spend;\n3. To recognize the impact, innovation, usage of technology, gender and environment issues, sustainability, scalability, and replicability of CSR activities; and\n4. To channelize CSR activities of corporates so that the benefits of their activities reach the marginalized sections of society and in remote areas of the country.\n**Under National CSR Awards there are three main categories as under:-**\n1. Corporate Awards for Excellence in CSR\n2. CSR Awards for CSR in Aspirational Districts/Difficult Terrains\n3. CSR Awards for contribution in National Priority Areas\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://awards.gov.in/Home/AwardLibrary"
+            },
+            {
+              "title": "Website",
+              "url": "https://www.csr.gov.in/content/csr/global/master/home/national-csr-awards/national-csr-awards.html"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "nca"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69c380eb103c66427864cdd3",
+      "en": {
+        "documentsRequired_md": "\n1. Completed nomination/application form\n1. Company registration certificate (Companies Act 1956/2013)\n1. CSR project details and expenditure report\n1. Impact assessment/report of CSR activities\n1. Supporting documents or certificates related to CSR work\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Completed nomination/application form"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Company registration certificate (Companies Act 1956/2013)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "CSR project details and expenditure report"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Impact assessment/report of CSR activities"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Supporting documents or certificates related to CSR work"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69c38090103c66427864cbd3"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69c38359ba38e935e986b1ea",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The National CSR Awards recognize companies for their outstanding contributions to society through impactful CSR initiatives."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The National CSR Awards recognize companies for their outstanding contributions to society through impactful CSR initiatives.\n<br>\n\n",
+            "question": "What are the National CSR Awards?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The awards are administered by the Ministry of Corporate Affairs, Government of India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The awards are administered by the Ministry of Corporate Affairs, Government of India.\n<br>\n\n",
+            "question": "Which ministry administers these awards?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Companies registered under the Companies Act, 1956 or 2013 and complying with Section 135 are eligible."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Companies registered under the Companies Act, 1956 or 2013 and complying with Section 135 are eligible.\n<br>\n\n",
+            "question": "Who is eligible to apply for the awards?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Only projects and expenditures from the specified financial years are considered."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Only projects and expenditures from the specified financial years are considered.\n<br>\n\n",
+            "question": "Which CSR projects are considered for evaluation?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Impact, innovation, sustainability, scalability, and contribution to social and environmental issues are considered."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Impact, innovation, sustainability, scalability, and contribution to social and environmental issues are considered.\n<br>\n\n",
+            "question": "What factors are considered in evaluating CSR projects?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A total of 40 awards are given, including 20 winners and 20 runner-ups."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A total of 40 awards are given, including 20 winners and 20 runner-ups.\n<br>\n\n",
+            "question": "How many awards are given under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Winners receive a trophy and scroll, while runner-ups receive a medal and scroll."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Winners receive a trophy and scroll, while runner-ups receive a medal and scroll.\n<br>\n\n",
+            "question": "What recognition do awardees receive?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The categories include Corporate Excellence, Aspirational Districts/Difficult Terrains, and National Priority Areas."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The categories include Corporate Excellence, Aspirational Districts/Difficult Terrains, and National Priority Areas.\n<br>\n\n",
+            "question": "What are the main categories of the awards?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Government bodies, professional institutions, and industry associations can nominate companies."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Government bodies, professional institutions, and industry associations can nominate companies.\n<br>\n\n",
+            "question": "Who can nominate for the awards?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, nominations must be made through eligible nominating organizations."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, nominations must be made through eligible nominating organizations.\n<br>\n\n",
+            "question": "Can companies self-nominate for the awards?"
+          }
+        ]
+      },
+      "schemeId": "69c38090103c66427864cbd3"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

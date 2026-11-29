@@ -1,0 +1,768 @@
+{
+  "slug": "pli-pharma",
+  "source_url": "https://www.myscheme.gov.in/schemes/pli-pharma",
+  "listing_card": "Production Linked Incentive (PLI) Scheme for Pharmaceuticals\nMinistry Of Chemicals And Fertilizers\nThe scheme provides financial incentives on the incremental sales (over Base Year) of pharmaceutical goods and in-vitro diagnostic medical devices to selected applicants based on pre-defined selection criteria. The applicant must be a manufacturer of pharmaceutical goods.\nCompany\nEntrepreneur\nIncentive\nInvestment\nManufacturer\nPharmaceutical\nProduction",
+  "detail": {
+    "data": {
+      "_id": "698ae6ee8da282bbf4b96ce7",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "italic": true,
+                    "text": "The scheme is implemented through a Project Management Agency, which is the Small Industries Development Bank of India. Applicants must apply online through the designated portal."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Access the official online portal at "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "https://pli-pharma.udyamimitra.in"
+                      }
+                    ],
+                    "link": "https://pli-pharma.udyamimitra.in",
+                    "type": "link"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Register on the portal and fill out the application form with all required details regarding Global Manufacturing Revenue, investment commitments, and product categories."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Submit the non-refundable application fee as prescribed in the guidelines."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:",
+                    "underline": true
+                  },
+                  {
+                    "text": " The Project Management Agency will process the applications and select applicants based on the ranking methodology within 90 days of the application window closure."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 5:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Receive the approval letter from the Project Management Agency if selected. "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Step 6:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Submit a Bank Guarantee of the prescribed amount and an Undertaking in favor of the Department of Pharmaceuticals within two weeks of the issuance of the approval letter."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 7:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Submit claims for incentive disbursement annually through the online portal along with supporting documents within one month of the financial year's closure."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "***The scheme is implemented through a Project Management Agency, which is the Small Industries Development Bank of India. Applicants must apply online through the designated portal.***\n**Step 1:** Access the official online portal at [https://pli-pharma.udyamimitra.in](https://pli-pharma.udyamimitra.in).\n**Step 2:** Register on the portal and fill out the application form with all required details regarding Global Manufacturing Revenue, investment commitments, and product categories.\n**Step 3:** Submit the non-refundable application fee as prescribed in the guidelines.\n**Step 4:** The Project Management Agency will process the applications and select applicants based on the ranking methodology within 90 days of the application window closure.\n**Step 5:** Receive the approval letter from the Project Management Agency if selected. **Step 6:** Submit a Bank Guarantee of the prescribed amount and an Undertaking in favor of the Department of Pharmaceuticals within two weeks of the issuance of the approval letter.\n**Step 7:** Submit claims for incentive disbursement annually through the online portal along with supporting documents within one month of the financial year&#39;s closure.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Chemicals And Fertilizers",
+            "value": 1562
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Production Linked Incentive (PLI) Scheme for Pharmaceuticals",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "PLI-PHARMA",
+          "schemeSubCategory": null,
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Manufacturer",
+            "Entrepreneur",
+            "Company",
+            "Incentive",
+            "Investment",
+            "Production",
+            "Pharmaceutical"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "italic": true,
+                  "text": "Common Eligibility",
+                  "underline": true
+                }
+              ],
+              "type": "heading_five"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be a manufacturer of pharmaceutical goods registered in India."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be engaged in the manufacturing of eligible pharmaceutical products covered under the three defined categories."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must not claim incentives for the same product under the Production Linked Incentive Scheme for Bulk Drugs or any other Production Linked Incentive Scheme."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "italic": true,
+                  "text": "Group A Applicants",
+                  "underline": true
+                }
+              ],
+              "type": "heading_five"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must have a Global Manufacturing Revenue of pharmaceutical goods or in-vitro Diagnostic Medical Devices greater than or equal to ₹50,00,00,00,000/- (₹5,000 crores) in the Financial Year 2019-20."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must achieve a minimum cumulative investment of ₹10,00,00,00,000/- (₹1,000 crores) over a period of 5 years."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must achieve a minimum turnover of eligible products of ₹50,00,00,000/- (₹50 crores) in the first year (Financial Year 2022-23)."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "italic": true,
+                  "text": "Group B Applicants",
+                  "underline": true
+                }
+              ],
+              "type": "heading_five"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must have a Global Manufacturing Revenue of pharmaceutical goods or in-vitro Diagnostic Medical Devices between ₹5,00,00,00,000/- (₹500 crores) and ₹50,00,00,00,000/- (₹5,000 crores) in the Financial Year 2019-20."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must achieve a minimum cumulative investment of ₹2,50,00,00,000/- (₹250 crores) over a period of 5 years."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must achieve a minimum turnover of eligible products of ₹10,00,00,000/- (₹10 crores) in the first year (Financial Year 2022-23)."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "italic": true,
+                  "text": "Group C Applicants",
+                  "underline": true
+                }
+              ],
+              "type": "heading_five"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must have a Global Manufacturing Revenue of pharmaceutical goods or in-vitro Diagnostic Medical Devices less than ₹5,00,00,00,000/- (₹500 crores) in the Financial Year 2019-20."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must achieve a minimum cumulative investment of ₹50,00,00,000/- (₹50 crores) over a period of 5 years."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must achieve a minimum turnover of eligible products of ₹1,00,00,000/- (₹1 crore) in the first year (Financial Year 2022-23)."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "italic": true,
+                  "text": "Group C (MSME) Applicants",
+                  "underline": true
+                }
+              ],
+              "type": "heading_five"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must fall under the Micro, Small and Medium Enterprises (MSME) category within Group C."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must achieve the Committed Investment (total eligible investment committed by the applicant) over a period of 5 years."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must achieve a minimum turnover of eligible products of ₹50,00,000/- (₹50 lakhs) in the first year (Financial Year 2022-23)."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "italic": true,
+                  "text": "Continuation Criteria",
+                  "underline": true
+                }
+              ],
+              "type": "heading_five"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must achieve a 7% growth in sales over the previous Financial Year for subsequent years (Financial Year 2023-24 onwards) to claim incentives."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "##### ***Common Eligibility***\n\n- The applicant must be a manufacturer of pharmaceutical goods registered in India.\n- The applicant must be engaged in the manufacturing of eligible pharmaceutical products covered under the three defined categories.\n- The applicant must not claim incentives for the same product under the Production Linked Incentive Scheme for Bulk Drugs or any other Production Linked Incentive Scheme.\n\n##### ***Group A Applicants***\n\n- The applicant must have a Global Manufacturing Revenue of pharmaceutical goods or in-vitro Diagnostic Medical Devices greater than or equal to ₹50,00,00,00,000/- (₹5,000 crores) in the Financial Year 2019-20.\n- The applicant must achieve a minimum cumulative investment of ₹10,00,00,00,000/- (₹1,000 crores) over a period of 5 years.\n- The applicant must achieve a minimum turnover of eligible products of ₹50,00,00,000/- (₹50 crores) in the first year (Financial Year 2022-23).\n\n##### ***Group B Applicants***\n\n- The applicant must have a Global Manufacturing Revenue of pharmaceutical goods or in-vitro Diagnostic Medical Devices between ₹5,00,00,00,000/- (₹500 crores) and ₹50,00,00,00,000/- (₹5,000 crores) in the Financial Year 2019-20.\n- The applicant must achieve a minimum cumulative investment of ₹2,50,00,00,000/- (₹250 crores) over a period of 5 years.\n- The applicant must achieve a minimum turnover of eligible products of ₹10,00,00,000/- (₹10 crores) in the first year (Financial Year 2022-23).\n\n##### ***Group C Applicants***\n\n- The applicant must have a Global Manufacturing Revenue of pharmaceutical goods or in-vitro Diagnostic Medical Devices less than ₹5,00,00,00,000/- (₹500 crores) in the Financial Year 2019-20.\n- The applicant must achieve a minimum cumulative investment of ₹50,00,00,000/- (₹50 crores) over a period of 5 years.\n- The applicant must achieve a minimum turnover of eligible products of ₹1,00,00,000/- (₹1 crore) in the first year (Financial Year 2022-23).\n\n##### ***Group C (MSME) Applicants***\n\n- The applicant must fall under the Micro, Small and Medium Enterprises (MSME) category within Group C.\n- The applicant must achieve the Committed Investment (total eligible investment committed by the applicant) over a period of 5 years.\n- The applicant must achieve a minimum turnover of eligible products of ₹50,00,000/- (₹50 lakhs) in the first year (Financial Year 2022-23).\n\n##### ***Continuation Criteria***\n\n- The applicant must achieve a 7% growth in sales over the previous Financial Year for subsequent years (Financial Year 2023-24 onwards) to claim incentives.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The scheme has a total financial outlay of ₹1,50,00,00,00,000/-."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The incentive is provided on the net incremental sales of eligible products over a period of 6 years (Financial Year 2022-23 to Financial Year 2027-28)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The rate of incentive for Category 1 and Category 2 products is 10% for the first four years (Financial Year 2022-23 to 2025-26), 8% for the fifth year (Financial Year 2026-27), and 6% for the sixth year (Financial Year 2027-28)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The rate of incentive for Category 3 products is 5% for the first four years (Financial Year 2022-23 to 2025-26), 4% for the fifth year (Financial Year 2026-27), and 3% for the sixth year (Financial Year 2027-28)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The incentive allocation ceiling is ₹1,10,00,00,00,000/- for Group A, ₹22,50,00,00,000/- for Group B, and ₹17,50,00,00,000/- for Group C."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The maximum incentive per applicant is capped at ₹10,00,00,00,000/- for Group A, ₹2,50,00,00,000/- for Group B, and ₹50,00,00,000/- for Group C."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "italic": true,
+                  "text": "*Applicants must submit a claim for disbursement of incentive online on an annual basis within one month of the closure of the financial year."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "italic": true,
+                  "text": "*75% of the claim amount is released immediately upon order, and the remaining 25% is released after the submission of final audited accounts."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "italic": true,
+                  "text": "*Selected applicants must furnish a self-certified quarterly review report within 30 days from the end of each quarter."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n- The scheme has a total financial outlay of ₹1,50,00,00,00,000/-.\n- The incentive is provided on the net incremental sales of eligible products over a period of 6 years (Financial Year 2022-23 to Financial Year 2027-28).\n- The rate of incentive for Category 1 and Category 2 products is 10% for the first four years (Financial Year 2022-23 to 2025-26), 8% for the fifth year (Financial Year 2026-27), and 6% for the sixth year (Financial Year 2027-28).\n- The rate of incentive for Category 3 products is 5% for the first four years (Financial Year 2022-23 to 2025-26), 4% for the fifth year (Financial Year 2026-27), and 3% for the sixth year (Financial Year 2027-28).\n- The incentive allocation ceiling is ₹1,10,00,00,00,000/- for Group A, ₹22,50,00,00,000/- for Group B, and ₹17,50,00,00,000/- for Group C.\n- The maximum incentive per applicant is capped at ₹10,00,00,00,000/- for Group A, ₹2,50,00,00,000/- for Group B, and ₹50,00,00,000/- for Group C.\n\n****Applicants must submit a claim for disbursement of incentive online on an annual basis within one month of the closure of the financial year.***\n****75% of the claim amount is released immediately upon order, and the remaining 25% is released after the submission of final audited accounts.***\n****Selected applicants must furnish a self-certified quarterly review report within 30 days from the end of each quarter.***\n<br>\n\n",
+          "briefDescription": "The scheme provides financial incentives on the incremental sales (over Base Year) of pharmaceutical goods and in-vitro diagnostic medical devices to selected applicants based on pre-defined selection criteria. The applicant must be a manufacturer of pharmaceutical goods.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The scheme \"Production Linked Incentive (PLI) Scheme for Pharmaceuticals\" was launched by the Ministry of Chemicals and Fertilizers, Department of Pharmaceuticals. The scheme aims to enhance India’s manufacturing capabilities by increasing investment and production in the sector and contributing to product diversification to high-value goods in the pharmaceutical sector. The scheme provides financial incentives on the incremental sales (over Base Year) of pharmaceutical goods and in-vitro diagnostic medical devices to selected applicants based on pre-defined selection criteria. The scheme is implemented by the Small Industries Development Bank of India. The applications for this scheme are accepted online through the dedicated Project Management Agency portal."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The scheme &quot;Production Linked Incentive (PLI) Scheme for Pharmaceuticals&quot; was launched by the Ministry of Chemicals and Fertilizers, Department of Pharmaceuticals. The scheme aims to enhance India’s manufacturing capabilities by increasing investment and production in the sector and contributing to product diversification to high-value goods in the pharmaceutical sector. The scheme provides financial incentives on the incremental sales (over Base Year) of pharmaceutical goods and in-vitro diagnostic medical devices to selected applicants based on pre-defined selection criteria. The scheme is implemented by the Small Industries Development Bank of India. The applications for this scheme are accepted online through the dedicated Project Management Agency portal.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Scheme Guidelines [Department Of Pharmaceuticals]",
+              "url": "https://pharma-dept.gov.in/schemes/production-linked-incentive-pli-scheme-promotion-domestic-manufacturing-critical-key"
+            },
+            {
+              "title": "PIB Press Release [19th August 2025]",
+              "url": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2158120&reg=3&lang=2#:~:text=Production%20Linked%20Incentive%20(PLI)%20Scheme,June%202025%2C%20include%20the%20following:"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "pli-pharma"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "698ae6fbcb1b04954c2e4ebc",
+      "en": {
+        "documentsRequired_md": "\n- Audited Financial Statements\n- Cost Accountant Certificate (For Production Cost Certification)\n- Bank Guarantee (Upon Selection)\n- Undertaking (Upon Selection)\n- Product Registration Documents\n- Self-Certified Quarterly Review Report\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Audited Financial Statements"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Cost Accountant Certificate (For Production Cost Certification)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Bank Guarantee (Upon Selection)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Undertaking (Upon Selection)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Product Registration Documents"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Self-Certified Quarterly Review Report"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "698ae6ee8da282bbf4b96ce7"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "698ae71cb3c2d7b0a51b6e21",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applicants must have a Global Manufacturing Revenue of pharmaceutical goods or *in-vitro* Diagnostic Medical Devices of ₹50,00,00,00,000/- or more in the Financial Year 2019-20 to qualify for this category."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applicants must have a Global Manufacturing Revenue of pharmaceutical goods or *in-vitro* Diagnostic Medical Devices of ₹50,00,00,00,000/- or more in the Financial Year 2019-20 to qualify for this category.\n<br>\n\n",
+            "question": " If an applicant is considering applying for the incentive program based on their Global Manufacturing Revenue, what is the specific revenue threshold required to be categorized under Group A?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Financial Year 2019-20 is designated as the base year for the computation of incremental sales as well as for establishing the pre-qualification criteria for all applicants."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Financial Year 2019-20 is designated as the base year for the computation of incremental sales as well as for establishing the pre-qualification criteria for all applicants.\n<br>\n\n",
+            "question": "Which specific financial year serves as the reference point for calculating the incremental sales of eligible products and determining the pre-qualification eligibility criteria for applicants?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, any investment made towards the acquisition of land required for the project or unit is explicitly excluded from the calculation of eligible investment under this initiative."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, any investment made towards the acquisition of land required for the project or unit is explicitly excluded from the calculation of eligible investment under this initiative.\n<br>\n\n",
+            "question": "Can the capital expenditure incurred by the company towards the acquisition of land for setting up the manufacturing unit be considered as part of the eligible investment?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "For the Financial Year 2023-24 and onwards, the applicant is required to achieve a growth of 7% in sales over the sales of the previous financial year to claim incentives."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "For the Financial Year 2023-24 and onwards, the applicant is required to achieve a growth of 7% in sales over the sales of the previous financial year to claim incentives.\n<br>\n\n",
+            "question": "What is the mandatory sales growth percentage that applicants must strictly achieve in subsequent years to ensure they continue receiving the financial incentives?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The selected applicant is required to submit the bank guarantee of the prescribed amount along with an undertaking within two weeks from the date of issuance of the approval letter."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The selected applicant is required to submit the bank guarantee of the prescribed amount along with an undertaking within two weeks from the date of issuance of the approval letter.\n<br>\n\n",
+            "question": "What is the specific timeline for submitting the required bank guarantee after an applicant receives the official approval letter from the Project Management Agency?"
+          }
+        ]
+      },
+      "schemeId": "698ae6ee8da282bbf4b96ce7"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

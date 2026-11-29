@@ -1,0 +1,621 @@
+{
+  "slug": "is",
+  "source_url": "https://www.myscheme.gov.in/schemes/is",
+  "listing_card": "Incubation Scheme\nMinistry Of Micro, Small and Medium Enterprises\nIncubation Scheme aims to promote and support untapped creativity and to promote adoption of latest technologies in MSMEs that seek the validation of their ideas at the proof-of-concept level.\nBusiness & Entreurprneurship\nCapital Support\nFinancial Support\nPlant And Machinery",
+  "detail": {
+    "data": {
+      "_id": "6597e91ea733b1d73277175f",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration:"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 01:"
+                  },
+                  {
+                    "text": " After opening the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "official website"
+                      }
+                    ],
+                    "link": "https://my.msme.gov.in/inc/",
+                    "type": "link"
+                  },
+                  {
+                    "text": "  click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "REGISTRATION"
+                  },
+                  {
+                    "text": " button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 02:"
+                  },
+                  {
+                    "text": " Enter all the details and clicking on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Submit"
+                  },
+                  {
+                    "text": " button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 03: "
+                  },
+                  {
+                    "text": "After clicking the submit button, registration successfully message will be displayed. Clicking on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "OK "
+                  },
+                  {
+                    "text": "button, login window will be displayed."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "HI/BI Application for Approval:"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 01:"
+                  },
+                  {
+                    "text": " After successful login, the HI/BI dashboard will be open. HI/BI application will be open by clicking on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Apply for HI/BI Approval"
+                  },
+                  {
+                    "text": " button. After clicking on button Apply button will be displayed."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 02:"
+                  },
+                  {
+                    "text": " After click on Apply button, HI/BI application window will be display, fill all the detail and click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Final Submit"
+                  },
+                  {
+                    "text": " button."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "> **Registration:**\n\n**Step 01:** After opening the [official website](https://my.msme.gov.in/inc/)  click on **REGISTRATION** button.\n**Step 02:** Enter all the details and clicking on **Submit** button.\n**Step 03:** After clicking the submit button, registration successfully message will be displayed. Clicking on **OK** button, login window will be displayed.\n<br>\n\n> **HI/BI Application for Approval:**\n\n**Step 01:** After successful login, the HI/BI dashboard will be open. HI/BI application will be open by clicking on **Apply for HI/BI Approval** button. After clicking on button Apply button will be displayed.\n**Step 02:** After click on Apply button, HI/BI application window will be display, fill all the detail and click on **Final Submit** button.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Incubation Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "IS",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Capital Support",
+            "Plant And Machinery",
+            "Financial Support",
+            "Business & Entreurprneurship"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "University / Institution",
+              "value": "institution"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Institutions such as Technical Colleges, Universities, other Professional Colleges/Institutes, R&D Institutes, NGOs involved in incubation activities, MSME-DIs/ Technology Centres or any Institute/Organization of Central/State Government."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            }
+          ],
+          "eligibilityDescription_md": "\n- Institutions such as Technical Colleges, Universities, other Professional Colleges/Institutes, R&amp;D Institutes, NGOs involved in incubation activities, MSME-DIs/ Technology Centres or any Institute/Organization of Central/State Government.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Up to maximum of ₹ 15,000,00 /-per idea shall be provided to HI for developing and nurturing the ideas."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Up to ₹ 1,00,000,00 /- (max) shall be provided to HI for procurement and installation of relevant plant and machines including hardware and software etc. in BI for R&D activities and common facilities for incubatees of BI."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n- Up to maximum of ₹ 15,000,00 /-per idea shall be provided to HI for developing and nurturing the ideas.\n- Up to ₹ 1,00,000,00 /- (max) shall be provided to HI for procurement and installation of relevant plant and machines including hardware and software etc. in BI for R&amp;D activities and common facilities for incubatees of BI.\n\n<br>\n\n<br>\n\n",
+          "briefDescription": "Incubation Scheme aims to promote and support untapped creativity and to promote adoption of latest technologies in MSMEs that seek the validation of their ideas at the proof-of-concept level.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "Launched by the Ministry of Micro, Small & Medium Enterprises , Incubation Scheme Under MSME Innovative Scheme aims to promote and support untapped creativity and to promote adoption of latest technologies in MSMEs that seek the validation of their ideas at the proof-of-concept level. The scheme also supports engagement with enablers who will advise such MSMEs in expanding the business by supporting them in design, strategy and execution."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Activities:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Recognition of eligible institutions as Host Institute (HI) to act as Business Incubator (BI);"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Approval of Ideas of Incubatees submitted through Host Institute (HI);"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Assistance for nurturing of Ideas to HI;"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Assistance towards Capital Support to HI for Plant and Machiner."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "Launched by the Ministry of Micro, Small &amp; Medium Enterprises , Incubation Scheme Under MSME Innovative Scheme aims to promote and support untapped creativity and to promote adoption of latest technologies in MSMEs that seek the validation of their ideas at the proof-of-concept level. The scheme also supports engagement with enablers who will advise such MSMEs in expanding the business by supporting them in design, strategy and execution.\n<br>\n\n**Activities:**\n\n- Recognition of eligible institutions as Host Institute (HI) to act as Business Incubator (BI);\n- Approval of Ideas of Incubatees submitted through Host Institute (HI);\n- Assistance for nurturing of Ideas to HI;\n- Assistance towards Capital Support to HI for Plant and Machiner.\n\n<br>\n\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://my.msme.gov.in/inc/AboutIncubation.aspx"
+            },
+            {
+              "title": "FAQs",
+              "url": "https://innovative.msme.gov.in/Documents/MSME_InnovativeFAQ.pdf"
+            },
+            {
+              "title": "User Manual",
+              "url": "https://my.msme.gov.in/inc/Download_Documents.aspx"
+            },
+            {
+              "title": "List Of Host Institute (HI)",
+              "url": "https://my.msme.gov.in/inc/HIList.aspx"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "is"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6597ec776093f0fa3315fa9d",
+      "en": {
+        "documentsRequired_md": "\n1. University Affliation;\n1. All India Council for Technical Education (AICTE) Approval;\n1. National Accreditation Board for Testing and Calibration Laboratories (NABL) or Other Accreditation;\n1. Last two years audited annual accounts with auditor’s report;\n1. Any other documents as required.\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "University Affliation;"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "All India Council for Technical Education (AICTE) Approval;"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "National Accreditation Board for Testing and Calibration Laboratories (NABL) or Other Accreditation;"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Last two years audited annual accounts with auditor’s report;"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Any other documents as required."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6597e91ea733b1d73277175f"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6597ee086093f0fa3315fbd4",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The main objective of this Schemeis to promote and support untapped creativity and to promote adoption of latest technologies in MSMEs that seek the validation of their ideas at the proof-of-concept level."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The main objective of this Schemeis to promote and support untapped creativity and to promote adoption of latest technologies in MSMEs that seek the validation of their ideas at the proof-of-concept level.\n",
+            "question": "What is the objective of Incubation Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Any person as individual or MSME, having the innovative ideas are eligible to avail the benefits of this scheme. The person should have innovative sort of idea which can be converted into prototype and further in business activity. The person is being called Incubatee.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Any person as individual or MSME, having the innovative ideas are eligible to avail the benefits of this scheme. The person should have innovative sort of idea which can be converted into prototype and further in business activity. The person is being called Incubatee.\n\n",
+            "question": "Who are eligible?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "There is no qualification bar to become incubatee. However, MSME should have valid Udyam Registration (UM) and individual should have Aadhar card number."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "There is no qualification bar to become incubatee. However, MSME should have valid Udyam Registration (UM) and individual should have Aadhar card number.\n",
+            "question": "Is there any qualification to become Incubatee?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The person (incubatee) should get attached with any Host Institute (HI) for nurturing of their idea in Business incubator (BI) being set up by HI.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The person (incubatee) should get attached with any Host Institute (HI) for nurturing of their idea in Business incubator (BI) being set up by HI.\n\n",
+            "question": "How to take benefit of scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Host Institute (HI) : Institute which set up Business Incubator and provides the infrastructural and technical facilities for nurturing of new innovative ideas is called Host Institutes (HI).\nBusiness Incubator (BI): A specific place/workshop located in HI having facilities for nurturing of idea of Incubatee is called Business Incubator."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Host Institute (HI) : Institute which set up Business Incubator and provides the infrastructural and technical facilities for nurturing of new innovative ideas is called Host Institutes (HI).\nBusiness Incubator (BI): A specific place/workshop located in HI having facilities for nurturing of idea of Incubatee is called Business Incubator.\n",
+            "question": "What is “Host Institute & Business Incubator”?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Institutions such as Technical Colleges, Universities, other Professional Colleges/Institutes, R&D Institutes, NGOs involved in incubation activities, MSME-DIs/ Technology Centres or any Institute/Organization of Central/State Government may apply for HI and set up a Business Incubator (BI)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Institutions such as Technical Colleges, Universities, other Professional Colleges/Institutes, R&D Institutes, NGOs involved in incubation activities, MSME-DIs/ Technology Centres or any Institute/Organization of Central/State Government may apply for HI and set up a Business Incubator (BI).\n",
+            "question": "Who can become Host Institute(HI)?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Host Institutes will set up Business Incubator (BI) and provides the space, equipments, lab and all the auxiliary support to the incubatee for nurture of his ideas for the business activities."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Host Institutes will set up Business Incubator (BI) and provides the space, equipments, lab and all the auxiliary support to the incubatee for nurture of his ideas for the business activities.\n",
+            "question": "What is the role of Host Institutes?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Incubatees and eligible institutes of all states/UTs can take benefit of the scheme. However, Institutes in the North East Region will be given priority for supporting BIs.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Incubatees and eligible institutes of all states/UTs can take benefit of the scheme. However, Institutes in the North East Region will be given priority for supporting BIs.\n\n",
+            "question": "How to become HI?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The person (incubatee) should get attached with any Host Institute (HI) for nurturing of their idea in Business incubator (BI) being set up by HI."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The person (incubatee) should get attached with any Host Institute (HI) for nurturing of their idea in Business incubator (BI) being set up by HI.\n",
+            "question": " How the financial assistance can be taken under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Financial support for all activities will be given to HI only and no funds can be transferred to incubatee’s account.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Financial support for all activities will be given to HI only and no funds can be transferred to incubatee's account.\n\n",
+            "question": "Can funds be given to Incubatee directly?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Incubatee can get support from BI on all issues related to technology,innovation,mentor, plant & machinery required for nurturing of idea. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Incubatee can get support from BI on all issues related to technology,innovation,mentor, plant & machinery required for nurturing of idea. \n",
+            "question": "Which type of assistance /support incubate can get from BI?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "If any facilities of plant & machinery which are essential for nurturing of idea and same are not available in HI/BI , then incubate can utilize the facilities of machines available in other places . Incubatee can utilize these facilities on pay as usage basis through HI/BI only."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "If any facilities of plant & machinery which are essential for nurturing of idea and same are not available in HI/BI , then incubate can utilize the facilities of machines available in other places . Incubatee can utilize these facilities on pay as usage basis through HI/BI only.\n",
+            "question": "Can incubaee take any technical support outside the BI?"
+          }
+        ]
+      },
+      "schemeId": "6597e91ea733b1d73277175f"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

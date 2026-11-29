@@ -1,0 +1,532 @@
+{
+  "slug": "nssw",
+  "source_url": "https://www.myscheme.gov.in/schemes/nssw",
+  "listing_card": "New Swarnima Scheme For Women\nMinistry Of Social Justice and Empowerment\nA term loan scheme by the Ministry of Social Justice and Empowerment for women entrepreneurs from backward classes to obtain a loan of up to ₹ 2,00,000/- @ 5% per annum, thereby providing them social & financial security.\nBackward Class\nBusiness\nEmpowerment\nEntrepreneur\nFinancial Assistance\nWomen",
+  "detail": {
+    "data": {
+      "_id": "628620db006d968be8d60866",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " Eligible applicant needs to visit nearest SCA office, apply on prescribed form for Swarnima Scheme for Women. You can find your nearest SCA office at this link - https://nsfdc.nic.in/channel-patrners/scas  "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:"
+                  },
+                  {
+                    "text": " Enter the necessary details in the application form and mention the needs and choice of vocation and training requirements, if any."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " Submit your application form and the required documents to the same SCA office. After reviewing the application, the loan will be sanctioned by SCA."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "url": ""
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "State Channelising Agencies (SCAs) Of National Backward Classes Finance & Development Corporation (NBCFDC)",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Social Justice and Empowerment",
+            "value": 712
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Social welfare & Empowerment",
+              "value": "628ce87cd6d1a3bde4685312"
+            },
+            {
+              "label": "Women and Child",
+              "value": "64f57d10ffb93104c7006c97"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Individual",
+          "schemeName": "New Swarnima Scheme For Women",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "NSSW",
+          "schemeSubCategory": [
+            {
+              "label": "Loan",
+              "value": "Loan"
+            },
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Micro finance",
+              "value": "Micro finance"
+            },
+            {
+              "label": "Financial assistance",
+              "value": "Financial assistance"
+            },
+            {
+              "label": "Citizen empowerment",
+              "value": "Citizen empowerment"
+            }
+          ],
+          "tags": [
+            "Entrepreneur",
+            "Women",
+            "Business",
+            "Empowerment",
+            "Backward Class",
+            "Financial Assistance"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be a "
+                    },
+                    {
+                      "bold": true,
+                      "text": "FEMALE"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The age of the applicant must be between "
+                    },
+                    {
+                      "bold": true,
+                      "text": "18 and 55 years"
+                    },
+                    {
+                      "text": "."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be an "
+                    },
+                    {
+                      "bold": true,
+                      "text": "Entrepreneur"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The Total Annual "
+                    },
+                    {
+                      "bold": true,
+                      "text": "Family Income"
+                    },
+                    {
+                      "text": " of the Applicant must be Less than "
+                    },
+                    {
+                      "bold": true,
+                      "text": "₹ 3 Lakh per Annum"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant must be a **FEMALE**.1. The age of the applicant must be between **18 and 55 years**.1. The applicant must be an **Entrepreneur**1. The Total Annual **Family Income** of the Applicant must be Less than **₹ 3 Lakh per Annum**\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "label": "Cash",
+            "value": "Cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "A subsidy amount of ₹2,00,000/- @ 5% per annum, for self-employment. (The remaining amount has to be self-owned by the beneficiary.)"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The beneficiary woman is not required to invest any amount of her own on the projects upto cost of Rs.2,00,000/-."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "briefDescription": "A term loan scheme by the Ministry of Social Justice and Empowerment for women entrepreneurs from backward classes to obtain a loan of up to ₹2,00,000/- @ 5% per annum, thereby providing them social & financial security.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "A term loan scheme by the Ministry of Social Justice and Empowerment for women entrepreneurs from backward classes to obtain a loan of up to ₹2,00,000/- @ 5% per annum, thereby providing them social & financial security. The scheme is introduced by National Backward Classes Finance and Development Corporation (NBCFDC) and implemented by State Channelising Agencies (SCAs) which act as the nodal agency."
+                }
+              ],
+              "type": "heading_five"
+            }
+          ],
+          "detailedDescription_md": "##### A term loan scheme by the Ministry of Social Justice and Empowerment for women entrepreneurs from backward classes to obtain a loan of up to ₹2,00,000/- @ 5% per annum, thereby providing them social &amp; financial security. The scheme is introduced by National Backward Classes Finance and Development Corporation (NBCFDC) and implemented by State Channelising Agencies (SCAs) which act as the nodal agency.\n",
+          "references": [
+            {
+              "title": "Entrepreneurial Schemes Of NBCFDC",
+              "url": "https://socialjustice.gov.in/schemes/13"
+            },
+            {
+              "title": "Scheme Guidelines By NBCFDC",
+              "url": "https://nbcfdc.gov.in/loan-scheme-description/2/en#:~:text=The%20target%20group%20of%20the,3.00%20Lakh"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": [
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "such backward classes of citizens other than the Scheduled Castes and the Scheduled Tribes as may be specified by the Central Government in the lists."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "backward classes",
+            "source": "https://legislative.gov.in/sites/default/files/A1993-27.pdf"
+          }
+        ]
+      },
+      "slug": "nssw"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "628f08cc52e5ec343bdc9c58",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Proof of Identity (Aadhaar card)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Ration Card"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Domicile Certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Caste Certificate (for reserved category)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Passport size Photograph of the applicant"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "628620db006d968be8d60866"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "628e07fd35869ac00e2bac62",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Under this scheme, the eligible woman entrepreneur can obtain a term loan of max. ₹1,00,000/- @ 5% per annum."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Under this scheme, the eligible woman entrepreneur can obtain a term loan of max. [?]1,00,000/- @ 5% per annum.\n",
+            "question": "What is the maximum size of the loan under the Swarnima Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The beneficiary women is not required to invest any amount of her own on the projects upto cost of Rs.2,00,000/-."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The beneficiary women is not required to invest any amount of her own on the projects upto cost of Rs.2,00,000/-.\n",
+            "question": "What is the minimum amount that I am required to invest on my own if the project cost is under Rs.2 LPA?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The rate of interest would be as follows - \nNBCFDC to SCA: 2% per annum\nSCA to Beneficiary: 5% per annum"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The rate of interest would be as follows - \nNBCFDC to SCA: 2% per annum\nSCA to Beneficiary: 5% per annum\n",
+            "question": "How much will be the interest rate for the loan?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Loan is to be repaid in quarterly instalments with maximum 8 years (including the moratorium period of six months on the recovery of principal)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Loan is to be repaid in quarterly instalments with maximum 8 years (including the moratorium period of six months on the recovery of principal).\n",
+            "question": "By when am I expected to repay the loan?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The loan will be provided up to 95% and balance 5% provided by the State Channelizing Agencies (SCAs) or Beneficiary contribution. The utilization period is 4 months from the date of disbursement of the loan."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The loan will be provided up to 95% and balance 5% provided by the State Channelizing Agencies (SCAs) or Beneficiary contribution. The utilization period is 4 months from the date of disbursement of the loan.\n",
+            "question": "I seek to know more about the Pattern of Financing?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the scheme is open to women entrepreneurs from all the categories."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the scheme is open to women entrepreneurs from all the categories.\n",
+            "question": "Can women entrepreneurs from GENERAL category also apply to this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the applicant should be atleast 18 years in age in order to be eligible to apply to this scheme. You are therefore eligible to apply."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the applicant should be atleast 18 years in age in order to be eligible to apply to this scheme. You are therefore eligible to apply.\n",
+            "question": "I am a 21 years old female entrepreneur. I wish to know if there is an age-criteria to be eligible to apply to this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, as per the latest guidelines, this scheme is not meant for male entrepreneurs."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, as per the latest guidelines, this scheme is not meant for male entrepreneurs.\n",
+            "question": "Can a male entrepreneur from OBC category also apply to this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "NBCFDC supports the economically weaker section in developing self-employment ventures only under the following sectors:\nAgriculture and Allied Activities.\nSmall Business.\nArtisan and Traditional Occupation.\nTechnical and Professional Trades/Courses.\nTransport and Service Sector."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "NBCFDC supports the economically weaker section in developing self-employment ventures only under the following sectors:\nAgriculture and Allied Activities.\nSmall Business.\nArtisan and Traditional Occupation.\nTechnical and Professional Trades/Courses.\nTransport and Service Sector.\n",
+            "question": "Should the project / venture need to be from a specific sector in order to be eligible for the Swarnima scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the Toll Free Number is 18001023399."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the Toll Free Number is 18001023399.\n",
+            "question": "Is there a helpline number where I can get answers for my queries reg. the application process?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "NBCFDC grants financial assistance through State Channelising Agencies (SCAs). Also, they provide funding through SCAs/ Self Help Groups (SHGs). The SCAs or Banks will release up to 50% of total funding to women with annual income up to Rs.1.50 Lakh."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "NBCFDC grants financial assistance through State Channelising Agencies (SCAs). Also, they provide funding through SCAs/ Self Help Groups (SHGs). The SCAs or Banks will release up to 50% of total funding to women with annual income up to Rs.1.50 Lakh.\n",
+            "question": "What are SCAs?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The mandatory fields have a red asterisk (*) mark at the end."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The mandatory fields have a red asterisk (*) mark at the end.\n",
+            "question": "How do I know if a field in the application form is mandatory?"
+          }
+        ]
+      },
+      "schemeId": "628620db006d968be8d60866"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

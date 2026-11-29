@@ -1,0 +1,807 @@
+﻿[
+    {
+        "url":  "https://static.investindia.gov.in/s3fs-public/2025-07/v31_odop_product_list_20250702.pdf",
+        "owners":  [
+                       "odopa",
+                       "odopa"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 403: Forbidden"
+    },
+    {
+        "url":  "https://www.dsir.gov.in/sites/default/files/2019-09/guide_ph1_cat2.pdf",
+        "owners":  [
+                       "prism-c2-fwmpkhttptt",
+                       "prism-c2-fwmpkhttptt",
+                       "prism-c2-fwmpkhttptt"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://www.dcmsme.gov.in/ebook/MSMESchemebooklet2025-26.pdf",
+        "owners":  [
+                       "kvyoj",
+                       "gvyoj"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/fb0887d62b_MSMESchemebooklet2025-26.pdf",
+        "bytes":  5625686,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://tourism.gov.in/sites/default/files/2022-03/Revised%20MDA%20Guidelines%2010032022.pdf",
+        "owners":  [
+                       "mdas",
+                       "mdas",
+                       "mdas",
+                       "mdas",
+                       "mdas"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "http://coirboard.gov.in/wp-content/uploads/2015/06/OperationalGuidelines_CUY.pdf",
+        "owners":  [
+                       "cuy"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond\u003e"
+    },
+    {
+        "url":  "https://nttm.texmin.gov.in/pdf/WhatsNew/General%20Guidelines%20for%20Skill%20Development%20\u0026%20Training%20of%20Candidates%20in%20Technical%20Textiles.pdf",
+        "owners":  [
+                       "sdatocitt"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/e55cf36255_General_Guidelines_for_Skill_Development_Training_of_Candidates_in_Technical_Textiles.pdf",
+        "bytes":  818856,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.aicte.gov.in/sites/default/files/User_Manual_-_AQIS_Application_-_SAMRIDDHI_OUI.pdf",
+        "owners":  [
+                       "ssscstsssu"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/c1d822cf56_User_Manual_-_AQIS_Application_-_SAMRIDDHI_OUI.pdf",
+        "bytes":  1915749,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://msh.meity.gov.in/assets/SchemeReport.pdf",
+        "owners":  [
+                       "ssaomfpidg"
+                   ],
+        "status":  "not_pdf",
+        "content_type":  "text/html",
+        "bytes":  19172
+    },
+    {
+        "url":  "https://chemicals.gov.in/sites/default/files/national_award_document/Petrochemicals_Research_and_Innovation_Commendation_Guidelines%202023.pdf",
+        "owners":  [
+                       "pric"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/136f717286_Petrochemicals_Research_and_Innovation_Commendation_Guidelines_202023.pdf",
+        "bytes":  479516,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://chemicals.gov.in/sites/default/files/national_award_document/Letter_for_website_for_Invitation_for_National_PC_Awards.pdf",
+        "owners":  [
+                       "pric"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/b3b6e3b8c1_Letter_for_website_for_Invitation_for_National_PC_Awards.pdf",
+        "bytes":  1173263,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://msmedi.dcmsme.gov.in/Manuals/Approved%20ESDP%20Guidelines_new.pdf",
+        "owners":  [
+                       "esdp"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/bb72365b20_Approved_ESDP_Guidelines_new.pdf",
+        "bytes":  6905889,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://socialjustice.gov.in/writereaddata/UploadFile/List%20of%2027%20SCDCs%20with%20addresses.pdf",
+        "owners":  [
+                       "sasscdc",
+                       "sasscdc",
+                       "sasscdc"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 503: Service Unavailable"
+    },
+    {
+        "url":  "https://socialjustice.gov.in/writereaddata/UploadFile/FAQs635790415250814999.pdf",
+        "owners":  [
+                       "sasscdc"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 503: Service Unavailable"
+    },
+    {
+        "url":  "https://pliwg.dpiit.gov.in/docs/PLIWG%20Notification-16042021.pdf",
+        "owners":  [
+                       "pliwg"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/260904c542_PLIWG_Notification-16042021.pdf",
+        "bytes":  1988108,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://pliwg.dpiit.gov.in/docs/Guidelines%20for%20the%20PLI%20Scheme04062021.pdf",
+        "owners":  [
+                       "pliwg"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/3f3ce45732_Guidelines_for_the_PLI_Scheme04062021.pdf",
+        "bytes":  10467896,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://mohua.gov.in/pm_svandhi/guidelines.pdf",
+        "owners":  [
+                       "pm-svanidhi",
+                       "pm-svanidhi"
+                   ],
+        "status":  "not_pdf",
+        "content_type":  "text/html; charset=utf-8",
+        "bytes":  4742
+    },
+    {
+        "url":  "https://mohua.gov.in/pm_svandhi/FAQ.pdf",
+        "owners":  [
+                       "pm-svanidhi"
+                   ],
+        "status":  "not_pdf",
+        "content_type":  "text/html; charset=utf-8",
+        "bytes":  4742
+    },
+    {
+        "url":  "https://legislative.gov.in/sites/default/files/A1993-27.pdf",
+        "owners":  [
+                       "nssw"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://www.dahd.gov.in/sites/default/files/2023-11/NLMGuidelinesFinalApprovedByEC.pdf",
+        "owners":  [
+                       "smbdlp",
+                       "epscpl",
+                       "eebdrp",
+                       "eebdrp",
+                       "eebdrp",
+                       "ppe",
+                       "iepg"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://www.dahd.gov.in/sites/default/files/2023-07/NLM-Leaflet-E.pdf",
+        "owners":  [
+                       "smbdlp",
+                       "eebdrp",
+                       "ppe"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "http://janaushadhi.gov.in/Data/PMBJKs%20new%20form.pdf",
+        "owners":  [
+                       "pmbjp"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e"
+    },
+    {
+        "url":  "https://mines.gov.in/admin/download/69147a7c06e181762949756.pdf",
+        "owners":  [
+                       "nga"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/51c7855b93_69147a7c06e181762949756.pdf",
+        "bytes":  896804,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2024/02/GENESIS_Admin_Approval-1.pdf",
+        "owners":  [
+                       "genesis"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/cce6660d75_GENESIS_Admin_Approval-1.pdf",
+        "bytes":  2827999,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2024/02/Brochure_GENESIS.pdf",
+        "owners":  [
+                       "genesis"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/babaa1815e_Brochure_GENESIS.pdf",
+        "bytes":  635810,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://socialjustice.gov.in/writereaddata/UploadFile/19381713958575.pdf",
+        "owners":  [
+                       "mcfnsfdc"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 503: Service Unavailable"
+    },
+    {
+        "url":  "https://nidhi.tourism.gov.in/uploads/gallery/1659456723.pdf",
+        "owners":  [
+                       "iibbe"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/415e746e18_1659456723.pdf",
+        "bytes":  1765839,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://dst.gov.in/sites/default/files/75-Promising-Startups-NIDHI-Seed-Support-Program.pdf",
+        "owners":  [
+                       "nssp"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://pmvishwakarma.gov.in/FileHandling/GetPdf/MiscFiles%5Ceng_v28.0_PM_Vishwakarma_Guidelines_final.pdf",
+        "owners":  [
+                       "pmv"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://mha.gov.in/sites/default/files/Scheme_24012017.pdf",
+        "owners":  [
+                       "otsdfpc"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://legislative.gov.in/sites/default/files/A2013-30.pdf",
+        "owners":  [
+                       "otsdfpc"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://innovative.msme.gov.in/Documents/MSME_InnovativeFAQ.pdf",
+        "owners":  [
+                       "is",
+                       "ipr",
+                       "ds"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/d567525a8d_MSME_InnovativeFAQ.pdf",
+        "bytes":  702630,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://pli.texmin.gov.in/frontend/images/Documents/4.%20PLI%20Guidelines_28.12.2021.pdf",
+        "owners":  [
+                       "plitexttiles",
+                       "plitextile2"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/b5cb7653c9_4._PLI_Guidelines_28.12.2021.pdf",
+        "bytes":  194310,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://msme.gov.in/sites/default/files/Revised_Operation_Guidelines_of_CVY.pdf",
+        "owners":  [
+                       "cvy-sumcy"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://msme.gov.in/sites/default/files/Coir-Vikas-YojanaContents.pdf",
+        "owners":  [
+                       "cvy-sumcy"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "http://coirboard.gov.in/wp-content/uploads/2018/03/coir-final.pdf",
+        "owners":  [
+                       "cvy-sumcy",
+                       "cvy-citus"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond\u003e"
+    },
+    {
+        "url":  "https://tdf.drdo.gov.in/sites/default/files/2022-11/Technology%20Development%20Fund%20%28TDF%29%20Scheme_v11-1.pdf",
+        "owners":  [
+                       "tdfs"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond\u003e"
+    },
+    {
+        "url":  "https://tdf.drdo.gov.in/sites/default/files/2021-06/SOP%2B%20Appendix_v2.4_Final.pdf",
+        "owners":  [
+                       "tdfs"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond\u003e"
+    },
+    {
+        "url":  "https://usof.gov.in/web_assets/img/ttdf_guidelines.pdf",
+        "owners":  [
+                       "ttdf"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond\u003e"
+    },
+    {
+        "url":  "https://socialjustice.gov.in/writereaddata/UploadFile/creditguide09082019.pdf",
+        "owners":  [
+                       "cegssc"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 503: Service Unavailable"
+    },
+    {
+        "url":  "https://content.dgft.gov.in/Website/EPCG_CP_User_Manual_v0.3.1.pdf",
+        "owners":  [
+                       "epcg"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/ea02a0f7b8_EPCG_CP_User_Manual_v0.3.1.pdf",
+        "bytes":  16091227,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.startupindia.gov.in/content/dam/invest-india/Templates/public/National%20Startup%20Awards%202023_Guidelines_010423.pdf",
+        "owners":  [
+                       "nsa"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/f113d7cc4d_National_20Startup_20Awards_202023_Guidelines_010423.pdf",
+        "bytes":  219713,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf",
+        "owners":  [
+                       "ics-mda"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/125d0adadd_Revised_IC_Scheme_2324.pdf",
+        "bytes":  853077,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://msme.gov.in/sites/default/files/Khadi_MPDA_Guidelines.pdf",
+        "owners":  [
+                       "mmdas"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://msme.gov.in/sites/default/files/RevisedOperationalKVYguidelines.pdf",
+        "owners":  [
+                       "mmdas"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "http://coirboard.gov.in/wp-content/uploads/2018/12/CITUS.pdf",
+        "owners":  [
+                       "cvy-citus"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond\u003e"
+    },
+    {
+        "url":  "https://dmeo.gov.in/sites/default/files/2022-05/Rubber_Board.pdf",
+        "owners":  [
+                       "spdmtfptantner"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/94ab5196c4_Rubber_Board.pdf",
+        "bytes":  592489,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.dsir.gov.in/sites/default/files/2019-09/guide_ph1_cat1.pdf",
+        "owners":  [
+                       "prism-c1-pcpm",
+                       "prism-c1-pcpm",
+                       "prism-c1-pcpm"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://dfpd.gov.in/WriteReadData/Other/Scheme-for-extending-sug-5.pdf",
+        "owners":  [
+                       "sefasmea",
+                       "sefasmea",
+                       "sefasmea"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/839e531c60_Scheme-for-extending-sug-5.pdf",
+        "bytes":  557039,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://sfurti.msme.gov.in/WriteReadData/Circular/Instruction\u0026UserMannual.pdf",
+        "owners":  [
+                       "sfurti",
+                       "sfurti"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "retry_error":  "The remote server returned an error: (400) Bad Request."
+    },
+    {
+        "url":  "https://sfurti.msme.gov.in/WriteReadData/Circular/SFURTI_NEW.pdf",
+        "owners":  [
+                       "sfurti"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/8312dfb766_SFURTI_NEW.pdf",
+        "bytes":  2553045,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.kviconline.gov.in/sfurti/jsp/FrequentlyAskedQuestions.pdf",
+        "owners":  [
+                       "sfurti"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [Errno 11002] getaddrinfo failed\u003e"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2025/02/a18bed57594e0a832ec79b029d7e65e2.pdf",
+        "owners":  [
+                       "emcs",
+                       "emcs",
+                       "emcbes",
+                       "emcbes",
+                       "emcbes"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/ece6e3df43_a18bed57594e0a832ec79b029d7e65e2.pdf",
+        "bytes":  222668,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://heavyindustries.gov.in/writereaddata/UploadFile/PLI%20AUto%20Guidelines.pdf",
+        "owners":  [
+                       "plisaaci"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://heavyindustries.gov.in/writereaddata/UploadFile/PLI%20Auto%20Scheme.pdf",
+        "owners":  [
+                       "plisaaci"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://zed.msme.gov.in/uploads/User_Manual_for_ZED_Registration_20.04.2022_2022.pdf",
+        "owners":  [
+                       "mszcs"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/98988c2580_User_Manual_for_ZED_Registration_20.04.2022_2022.pdf",
+        "bytes":  1236972,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "http://coirboard.gov.in/wp-content/uploads/2018/03/emp.pdf",
+        "owners":  [
+                       "cvy-emps"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond\u003e"
+    },
+    {
+        "url":  "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2023/08/2023080898.pdf",
+        "owners":  [
+                       "plinphespvm"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/3633265756_2023080898.pdf",
+        "bytes":  1052692,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://dgt.gov.in/sites/default/files/2024-08/Flexi%20MoU%20Guidelines%20Revised%20June%202024_with%20letter_0.pdf",
+        "owners":  [
+                       "flexi-mou"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/e7968dd7b5_Flexi_20MoU_20Guidelines_20Revised_20June_202024_with_20letter_0.pdf",
+        "bytes":  1408406,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://msme.gov.in/sites/default/files/ATIguidelinesEnglish.pdf",
+        "owners":  [
+                       "ati"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2025/04/30e8672a53f05b9f90d86d16901b23d2.pdf",
+        "owners":  [
+                       "ecms",
+                       "ecms",
+                       "ecms"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/5c4427caaf_30e8672a53f05b9f90d86d16901b23d2.pdf",
+        "bytes":  2000685,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2024/03/Guidelines_PLI-Scheme-ITHW-min.pdf",
+        "owners":  [
+                       "pliit20"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/98df767450_Guidelines_PLI-Scheme-ITHW-min.pdf",
+        "bytes":  3341807,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2024/02/SPECS-Guidelines-01062020.pdf",
+        "owners":  [
+                       "specs",
+                       "specs",
+                       "specs",
+                       "specs",
+                       "specs"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/f60a39cb20_SPECS-Guidelines-01062020.pdf",
+        "bytes":  6199729,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2024/02/scheme_for_promotion_of_manufacturing_of_electronic_components_and_semiconductors.pdf",
+        "owners":  [
+                       "specs"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/3acbd8c05e_scheme_for_promotion_of_manufacturing_of_electronic_components_and_semiconductors.pdf",
+        "bytes":  2028612,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2024/02/SPECS-Guidelines-Presentation.pdf",
+        "owners":  [
+                       "specs"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/d2ad28ea94_SPECS-Guidelines-Presentation.pdf",
+        "bytes":  649268,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2024/02/Frequently_Asked_Questions_on_SPECS_Scheme.pdf",
+        "owners":  [
+                       "specs"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/6ef62e6851_Frequently_Asked_Questions_on_SPECS_Scheme.pdf",
+        "bytes":  684955,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://dpiit.gov.in/sites/default/files/Guidelines-FundScheme-Startup-29January2021.pdf",
+        "owners":  [
+                       "sisfs-fs",
+                       "sisfs-fi"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://dpiit.gov.in/sites/default/files/guidelines_FundScheme_02September2021_0.pdf",
+        "owners":  [
+                       "sisfs-fs",
+                       "sisfs-fi"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://dpiit.gov.in/sites/default/files/Guidelines_FFS_07January2022.pdf",
+        "owners":  [
+                       "sisfs-fs",
+                       "sisfs-fi"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://socialjustice.gov.in/writereaddata/UploadFile/About_NSFDC_08_2021.pdf",
+        "owners":  [
+                       "cbssc-tl"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 503: Service Unavailable"
+    },
+    {
+        "url":  "https://content.dgft.gov.in/Website/Advance%20Authorisation%20Help%20Document%20V2.0.pdf",
+        "owners":  [
+                       "aa"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/146b2c79d7_Advance_20Authorisation_20Help_20Document_20V2.0.pdf",
+        "bytes":  15124916,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://nceg.gov.in/assets/pdf/award_scheme_2026.pdf",
+        "owners":  [
+                       "naeg"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/4ad21f9e0d_award_scheme_2026.pdf",
+        "bytes":  314437,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2026/01/6cd916e208315e98cfbbe9006aabb4a7.pdf",
+        "owners":  [
+                       "pliit"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/5168d6d24a_6cd916e208315e98cfbbe9006aabb4a7.pdf",
+        "bytes":  5115904,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://www.meity.gov.in/static/uploads/2025/06/837f9d009185a3e2061fb12ba8ef4d17.pdf",
+        "owners":  [
+                       "srtccst",
+                       "srtccst",
+                       "srtccst"
+                   ],
+        "status":  "downloaded",
+        "file":  "referenced-pdfs/7aa5c51aa6_837f9d009185a3e2061fb12ba8ef4d17.pdf",
+        "bytes":  804115,
+        "content_type":  "application/pdf"
+    },
+    {
+        "url":  "https://ayush.gov.in/resources/pdf/schemes/aoushdhi.pdf",
+        "owners":  [
+                       "aogeusy"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: "
+    },
+    {
+        "url":  "https://dsir.gov.in/sites/default/files/2022-01/rdi_guidelines_201511.pdf",
+        "owners":  [
+                       "irdpp-rihrdu"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://dsir.gov.in/sites/default/files/2022-01/dir_rdi_2021e.pdf",
+        "owners":  [
+                       "irdpp-rihrdu"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://dsir.gov.in/sites/default/files/2022-11/rdiren23le.pdf",
+        "owners":  [
+                       "irdpp-rihrdu"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Drfat%20signed.pdf",
+        "owners":  [
+                       "pmegp",
+                       "pmegp",
+                       "pmegp",
+                       "pmegp",
+                       "pmegp"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [Errno 11002] getaddrinfo failed\u003e"
+    },
+    {
+        "url":  "https://msme.gov.in/sites/default/files/Revisedguidelines07.12.2023.pdf",
+        "owners":  [
+                       "pmegp"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/PMEGP_Guidelines_Certified_2022_3.pdf",
+        "owners":  [
+                       "pmegp"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [Errno 11002] getaddrinfo failed\u003e"
+    },
+    {
+        "url":  "https://msme.gov.in/sites/default/files/final-guidlines-for-2nd-loan.pdf",
+        "owners":  [
+                       "pmegp"
+                   ],
+        "status":  "error",
+        "error":  "HTTP Error 404: Not Found"
+    },
+    {
+        "url":  "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/Circular%20-%20issued.pdf",
+        "owners":  [
+                       "pmegp"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [Errno 11002] getaddrinfo failed\u003e"
+    },
+    {
+        "url":  "https://www.kviconline.gov.in/pmegpeportal/dashboard/notification/SoP_Compendium_14_12_2023.pdf",
+        "owners":  [
+                       "pmegp"
+                   ],
+        "status":  "error",
+        "error":  "\u003curlopen error [Errno 11002] getaddrinfo failed\u003e"
+    },
+    {
+        "url":  "https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/FinalCBFTEComponentofICScheme.pdf",
+        "owners":  [
+                       "ics-cbfte"
+                   ],
+        "status":  "downloaded",
+        "error":  "\u003curlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)\u003e",
+        "file":  "referenced-pdfs/e321bd3ccb_FinalCBFTEComponentofICScheme.pdf",
+        "bytes":  233559,
+        "content_type":  "application/pdf"
+    }
+]

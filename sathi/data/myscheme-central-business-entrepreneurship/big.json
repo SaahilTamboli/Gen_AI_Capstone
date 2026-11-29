@@ -1,0 +1,1711 @@
+{
+  "slug": "big",
+  "source_url": "https://www.myscheme.gov.in/schemes/big",
+  "listing_card": "Biotechnology Ignition Grant Scheme\nMinistry Of Science And Technology\nThe “Biotechnology Ignition Grant Scheme (BIG)” is a flagship scheme of BIRAC which recognizes and invests in innovative ideas in the biotech sector. BIG scheme supports individual entrepreneurs/ start-ups from ideation to Proof of Concept.\nBIG\nBiotechnology\nBIRAC\nEntrepreneur\nIgnition Grant\nStart-up",
+  "detail": {
+    "data": {
+      "_id": "658c3ba9a733b1d7326cd2a1",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Application process:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01:"
+                      },
+                      {
+                        "text": " BIRAC issues a national call inviting applications under BIG at least twice a year (1st of January & 1st of July). The Call for Proposals is advertised through one or more means that may include the BIRAC website, newspapers, journals, and magazines. The Call for Proposals is typically open for a period of up to one and a half months."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " Application for BIG needs to be submitted online ONLY through the BIRAC website "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "www.birac.nic.in"
+                          }
+                        ],
+                        "link": "https://birac.nic.in/login.php",
+                        "type": "link"
+                      },
+                      {
+                        "text": "."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " For proposal submission, the applicant can register on the BIRAC website under “BIG User”. "
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 04:"
+                      },
+                      {
+                        "text": " The eligible applicants can fill up and submit their applications by visiting the official website."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Note 01:"
+                      },
+                      {
+                        "text": " The BIG Scheme is implemented across the country through BIRAC’s BIG Partners. The Call will mention the names of BIG Partners for the particular call. Names of the BIG Partners and their responsibilities are mentioned in Annexure 2."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Note 02: "
+                      },
+                      {
+                        "text": "Applicants are advised to provide sufficient details in their applications to allow for an informed and fair evaluation/review."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Note 03: "
+                      },
+                      {
+                        "text": "Requests for changes in a proposal once submitted will not be entertained."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Note 04:"
+                      },
+                      {
+                        "text": " Providing incorrect information intentionally is viewed adversely and may lead to disqualification."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Selection process:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "BIG selection is a multi-tier process involving the following steps:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01: "
+                      },
+                      {
+                        "text": "Eligibility Check: BIG Partners screen the applications for eligibility requirements as laid out in the scheme document and appropriateness under the BIG scheme."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " Examination by Preliminary Selection Committee (PSC): The PSC examines all eligible proposals on the following contours:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tScheme fit"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tAvailability of adequate technical details which are minimally required for online review"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tPlagiarism"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " Online review by subject matter experts: Proposals recommended by PSC are reviewed online by 3 or more subject matter experts."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 04:"
+                      },
+                      {
+                        "text": " Presentation before Thematic Technical Expert Panel (TEP): Based on expert reviews, shortlisted applications are called for a Face-to-face presentation before the Technical Expert Panel (TEP). The TEPs are conducted in a thematic manner where all proposals of a particular theme are evaluated together by a common committee. All proposals are scored by individual TEP Experts and the Geometric Mean of Individual Scores is used to arrive at the final score for a particular proposal."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tProposals with score ≥60 are considered at the next step (ESC)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tProposals with score <60 are not considered further"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 05:"
+                      },
+                      {
+                        "text": " Scoring Cut-off decision by the Expert Selection Committee (ESC): ESC takes the final decision with regard to the cut-off score for final selection. Proposals above the decided cut-off will be considered for further due diligence. ESC may choose to have either the same or differential scoring cut off across the themes."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 06:"
+                      },
+                      {
+                        "text": " ESC-recommended applications are then subjected to final financial and technical due diligence by the BIG Partner. This may require a visit by BIG partner representative(s) to the applicant’s site and involves the following steps:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tReconfirming eligibility by verification of original documents"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tLegal, technical, and financial due diligence"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "• Confirming applicant’s claimed resources: Space, equipment, manpower, advisors, incubation services, samples, etc."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tConfirming compliance strategy with regard to safety, ethics, waste disposal, etc."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tConfirming for any special guidance by ESC"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tJustification of budget (usually by verifying quotations); meeting budget caps and other requirements"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tFinalization of milestones, budget, and payment schedule; defining clear measurable milestones."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Indicative evaluation criteria:"
+                      },
+                      {
+                        "text": " BIG Proposals are reviewed on the following parameters during online review and TEP Stage:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "1.\tUnmet Need (max 20)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "2.\tValue Proposition/Differentiation (max 20)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "3.\tTechnical Viability (max 30)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "4.\tTeam Strength/Passion (max 15)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "5.\tBusiness Perspective (max 15)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tPotential"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tClarity/Team’s view"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tCommercialization Potential (Yes/No)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": ""
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Registration guidelines for BIG Scheme(Company/Individual)"
+                          }
+                        ],
+                        "link": "https://birac.nic.in/webcontent/1547451412_big_registration_guidelines_14_01_2019.pdf",
+                        "type": "link"
+                      },
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "type": "paragraph"
+                  }
+                ],
+                "type": "align_justify"
+              }
+            ],
+            "process_md": "&gt; **Application process:**\n\n**Step 01:** BIRAC issues a national call inviting applications under BIG at least twice a year (1st of January &amp;amp; 1st of July). The Call for Proposals is advertised through one or more means that may include the BIRAC website, newspapers, journals, and magazines. The Call for Proposals is typically open for a period of up to one and a half months.\n**Step 02:** Application for BIG needs to be submitted online ONLY through the BIRAC website [www.birac.nic.in](https://birac.nic.in/login.php).\n**Step 03:** For proposal submission, the applicant can register on the BIRAC website under “BIG User”. \n**Step 04:** The eligible applicants can fill up and submit their applications by visiting the official website.\n**Note 01:** The BIG Scheme is implemented across the country through BIRAC’s BIG Partners. The Call will mention the names of BIG Partners for the particular call. Names of the BIG Partners and their responsibilities are mentioned in Annexure 2.\n**Note 02:** Applicants are advised to provide sufficient details in their applications to allow for an informed and fair evaluation/review.\n**Note 03:** Requests for changes in a proposal once submitted will not be entertained.\n**Note 04:** Providing incorrect information intentionally is viewed adversely and may lead to disqualification.\n&gt; **Selection process:**\n\nBIG selection is a multi-tier process involving the following steps:\n**Step 01:** Eligibility Check: BIG Partners screen the applications for eligibility requirements as laid out in the scheme document and appropriateness under the BIG scheme.\n**Step 02:** Examination by Preliminary Selection Committee (PSC): The PSC examines all eligible proposals on the following contours:\n•\tScheme fit\n•\tAvailability of adequate technical details which are minimally required for online review\n•\tPlagiarism\n**Step 03:** Online review by subject matter experts: Proposals recommended by PSC are reviewed online by 3 or more subject matter experts.\n**Step 04:** Presentation before Thematic Technical Expert Panel (TEP): Based on expert reviews, shortlisted applications are called for a Face-to-face presentation before the Technical Expert Panel (TEP). The TEPs are conducted in a thematic manner where all proposals of a particular theme are evaluated together by a common committee. All proposals are scored by individual TEP Experts and the Geometric Mean of Individual Scores is used to arrive at the final score for a particular proposal.\n•\tProposals with score ≥60 are considered at the next step (ESC)\n•\tProposals with score &amp;lt;60 are not considered further\n**Step 05:** Scoring Cut-off decision by the Expert Selection Committee (ESC): ESC takes the final decision with regard to the cut-off score for final selection. Proposals above the decided cut-off will be considered for further due diligence. ESC may choose to have either the same or differential scoring cut off across the themes.\n**Step 06:** ESC-recommended applications are then subjected to final financial and technical due diligence by the BIG Partner. This may require a visit by BIG partner representative(s) to the applicant’s site and involves the following steps:\n•\tReconfirming eligibility by verification of original documents\n•\tLegal, technical, and financial due diligence\n• Confirming applicant’s claimed resources: Space, equipment, manpower, advisors, incubation services, samples, etc.\n•\tConfirming compliance strategy with regard to safety, ethics, waste disposal, etc.\n•\tConfirming for any special guidance by ESC\n•\tJustification of budget (usually by verifying quotations); meeting budget caps and other requirements\n•\tFinalization of milestones, budget, and payment schedule; defining clear measurable milestones.\n&gt; **Indicative evaluation criteria:** BIG Proposals are reviewed on the following parameters during online review and TEP Stage:\n\n1.\tUnmet Need (max 20)\n2.\tValue Proposition/Differentiation (max 20)\n3.\tTechnical Viability (max 30)\n4.\tTeam Strength/Passion (max 15)\n5.\tBusiness Perspective (max 15)\n•\tPotential\n•\tClarity/Team’s view\n•\tCommercialization Potential (Yes/No)\n[Registration guidelines for BIG Scheme(Company/Individual)](https://birac.nic.in/webcontent/1547451412_big_registration_guidelines_14_01_2019.pdf)\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Biotechnology Industry Research Assistance Council",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department Of Biotechnology",
+            "value": 1614
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Science And Technology",
+            "value": 1579
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Biotechnology Ignition Grant Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "BIG",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Biotechnology",
+            "Ignition Grant",
+            "BIRAC",
+            "BIG",
+            "Entrepreneur",
+            "Start-up"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Eligibility criteria for an Individual:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "1.\tThe individual applicant should be an Indian citizen."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "2.\tThe primary applicant should be the Project Leader."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "3.\tThe applicant has to be incubated in an incubator (Incubator could be located anywhere in the country and may/may not be supported by BIRAC). At the time of application, the applicant is expected to have identified a preferred incubator. LoI/MoU with the incubator is required for final approval."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "4.\tIf the applicant is formally employed (or registered as a student) with an academic or research organization, then"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tthe applicant has to produce a No Objection Certificate (NOC) from the competent authority of the organization indicating that the organization has policies in place to allow the applicant while in service/ on sabbatical/on Extraordinary Leave:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\taccept funding support (if successful) as an individual,"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tmanage the funds through a separate no-lien account in individual capacity"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tundertake the BIG project in an incubator"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tto create an enterprise."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tAlternatively, the applicant needs to provide an undertaking that he/she plans to terminate his/her association with the current employer and take up the project full-time in the event of grant approval. A resignation/ relieving/ retirement letter will be needed as a supporting document before final approval and release of the grant."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "5.\tIf the applicant is formally employed with a for-profit company/LLP,"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tthe applicant needs to provide an undertaking that he/she plans to terminate his/her association with the current employer and take up the project full-time in the event of grant approval (A resignation/ relieving/retirement letter will be needed as supporting document before final approval and release of the grant.), or,"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tAlternatively, the application should be submitted under the Company/LLP category."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "6.\tAn individual who is a promoter shareholder of a Biotech company or one of the partners in a Biotech LLP will not be allowed to apply as an individual, irrespective of the percentage of shareholding of the applicant in the company. (In such a case, the application can be submitted through the company/LLP route, in case the company/LLP meets the required eligibility criteria as detailed below)."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Eligibility criteria for Company/ LLP:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The Company/LLP should be registered under the Indian Companies Act, 1956/2013."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The incorporation date of the Company/LLP should not be earlier than 5 years from the date of closing of a particular BIG call."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "A company is considered as 'owned’ by resident Indian citizen(s) if minimum 51% of the capital is beneficially owned by resident Indian citizen(s) and/or Indian companies, which are ultimately owned and controlled by resident Indian citizens."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Company/LLP’s application should be represented by a Project Leader."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The Company/LLP must have its own in-house R&D facility that is functional and adequate to execute the project. If the Company/LLP does not have a functional and adequate laboratory of its own then it should be incubated at an incubator (This shall be verified and confirmed by BIG Partner ),"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "If an applicant company, in which any promoter holding more than or equal to 20% of the shares, is a co-promoter of another ineligible company or a partner in another ineligible LLP, then the applicant will not be eligible. The only exception to this shall be a situation wherein the latter ineligible company/LLP is operating in a non-biotech domain. In case the applicant is an LLP: An applicant LLP, in which any of the partners is also a partner in another ineligible LLP or is a co-promoter in another ineligible company, then the applicant will not be eligible. The only exception to this shall be a situation wherein the latter ineligible LLP/company is operating in a non-biotech domain."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 01:"
+                    },
+                    {
+                      "text": " Every proposal must clearly identify a Project Leader who will take responsibility for the technical and managerial aspects of the project execution."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 02:"
+                    },
+                    {
+                      "text": " The Project Leader must be technically qualified to undertake the project. The Project Leader must have completed basic undergraduate training in any discipline."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 03:"
+                    },
+                    {
+                      "text": " In the event that the proposal is shortlisted for presentation in front of the Selection Committee(s), the Project Leader will be required to present the case for support. In the event that a proposal is shortlisted for funding support, the Project Leader will be required to sign the project agreement."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 04:"
+                    },
+                    {
+                      "text": " The project Leader must be a shareholder in the applicant company."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 05:"
+                    },
+                    {
+                      "text": " The proposed objectives and deliverables should not have received funding support from any other agency."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 06:"
+                    },
+                    {
+                      "text": " BIG support can be provided only once to any individual/startup."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 07:"
+                    },
+                    {
+                      "text": " Biotech Start-ups and Individual Entrepreneurs with innovative ideas having potential for commercialization are eligible to apply."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 08:"
+                    },
+                    {
+                      "text": " Scientists, Faculty, Research Scholars, and Graduates in any discipline incubating/ intend to incubate at a Bio Incubator."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "eligibilityDescription_md": "&gt; **Eligibility criteria for an Individual:**\n\n1.\tThe individual applicant should be an Indian citizen.\n2.\tThe primary applicant should be the Project Leader.\n3.\tThe applicant has to be incubated in an incubator (Incubator could be located anywhere in the country and may/may not be supported by BIRAC). At the time of application, the applicant is expected to have identified a preferred incubator. LoI/MoU with the incubator is required for final approval.\n4.\tIf the applicant is formally employed (or registered as a student) with an academic or research organization, then\n•\tthe applicant has to produce a No Objection Certificate (NOC) from the competent authority of the organization indicating that the organization has policies in place to allow the applicant while in service/ on sabbatical/on Extraordinary Leave:\n•\taccept funding support (if successful) as an individual,\n•\tmanage the funds through a separate no-lien account in individual capacity\n•\tundertake the BIG project in an incubator\n•\tto create an enterprise.\n•\tAlternatively, the applicant needs to provide an undertaking that he/she plans to terminate his/her association with the current employer and take up the project full-time in the event of grant approval. A resignation/ relieving/ retirement letter will be needed as a supporting document before final approval and release of the grant.\n5.\tIf the applicant is formally employed with a for-profit company/LLP,\n•\tthe applicant needs to provide an undertaking that he/she plans to terminate his/her association with the current employer and take up the project full-time in the event of grant approval (A resignation/ relieving/retirement letter will be needed as supporting document before final approval and release of the grant.), or,\n•\tAlternatively, the application should be submitted under the Company/LLP category.\n6.\tAn individual who is a promoter shareholder of a Biotech company or one of the partners in a Biotech LLP will not be allowed to apply as an individual, irrespective of the percentage of shareholding of the applicant in the company. (In such a case, the application can be submitted through the company/LLP route, in case the company/LLP meets the required eligibility criteria as detailed below).\n&gt; **Eligibility criteria for Company/ LLP:**\n\n\n   1. The Company/LLP should be registered under the Indian Companies Act, 1956/2013.\n   1. The incorporation date of the Company/LLP should not be earlier than 5 years from the date of closing of a particular BIG call.\n   1. A company is considered as &amp;#39;owned’ by resident Indian citizen(s) if minimum 51% of the capital is beneficially owned by resident Indian citizen(s) and/or Indian companies, which are ultimately owned and controlled by resident Indian citizens.\n   1. Company/LLP’s application should be represented by a Project Leader.\n   1. The Company/LLP must have its own in-house R&amp;amp;D facility that is functional and adequate to execute the project. If the Company/LLP does not have a functional and adequate laboratory of its own then it should be incubated at an incubator (This shall be verified and confirmed by BIG Partner ),\n   1. If an applicant company, in which any promoter holding more than or equal to 20% of the shares, is a co-promoter of another ineligible company or a partner in another ineligible LLP, then the applicant will not be eligible. The only exception to this shall be a situation wherein the latter ineligible company/LLP is operating in a non-biotech domain. In case the applicant is an LLP: An applicant LLP, in which any of the partners is also a partner in another ineligible LLP or is a co-promoter in another ineligible company, then the applicant will not be eligible. The only exception to this shall be a situation wherein the latter ineligible LLP/company is operating in a non-biotech domain.\n\n**Note 01:** Every proposal must clearly identify a Project Leader who will take responsibility for the technical and managerial aspects of the project execution.\n**Note 02:** The Project Leader must be technically qualified to undertake the project. The Project Leader must have completed basic undergraduate training in any discipline.\n**Note 03:** In the event that the proposal is shortlisted for presentation in front of the Selection Committee(s), the Project Leader will be required to present the case for support. In the event that a proposal is shortlisted for funding support, the Project Leader will be required to sign the project agreement.\n**Note 04:** The project Leader must be a shareholder in the applicant company.\n**Note 05:** The proposed objectives and deliverables should not have received funding support from any other agency.\n**Note 06:** BIG support can be provided only once to any individual/startup.\n**Note 07:** Biotech Start-ups and Individual Entrepreneurs with innovative ideas having potential for commercialization are eligible to apply.\n**Note 08:** Scientists, Faculty, Research Scholars, and Graduates in any discipline incubating/ intend to incubate at a Bio Incubator.\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "text": "Support provided to grantees under the scheme:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "1. Under the BIG scheme, BIRAC provides a grant-in-aid of up to INR 50 lakhs (approx. USD 75,000) for a period of 18 months."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2. BIG Partners and BIRAC provide continuous mentoring support to the grantees, including but not limited to the following:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Technical Mentoring (Connect with Technical Experts)"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• IP Support"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Legal Support"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Networking and Outreach"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Trainings"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Regulatory Advice"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Business Mentoring"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Connect with Investors"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Any other assistance on a case basis"
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "Support provided to grantees under the scheme:\n1. Under the BIG scheme, BIRAC provides a grant-in-aid of up to INR 50 lakhs (approx. USD 75,000) for a period of 18 months.\n2. BIG Partners and BIRAC provide continuous mentoring support to the grantees, including but not limited to the following:\n• Technical Mentoring (Connect with Technical Experts)\n• IP Support\n• Legal Support\n• Networking and Outreach\n• Trainings\n• Regulatory Advice\n• Business Mentoring\n• Connect with Investors\n• Any other assistance on a case basis\n",
+          "briefDescription": "The “Biotechnology Ignition Grant Scheme (BIG)” is a flagship scheme of BIRAC which recognizes and invests in innovative ideas in the biotech sector. BIG scheme supports individual entrepreneurs/ start-ups from ideation to Proof of Concept.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The “Biotechnology Ignition Grant Scheme (BIG)” is a flagship scheme of the Biotechnology Industry Research Assistance Council (BIRAC), (a not-for-profit Section 8, Schedule B, Public Sector Enterprise, set up by the Department of Biotechnology (DBT), Government of India), which recognizes and invests in innovative ideas in the biotech sector. The ideas should have clear potential to translate into commercial products/technologies. BIG supports individual entrepreneurs/ start-ups from ideation to Proof of Concept (PoC)."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Purpose of the BIG scheme:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Supports ideation to Proof of Concept"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Nurtures entrepreneurship to enable translation of ideas into commercially viable products/ technologies to address unmet need"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Enables Biotech Startup Ecosystem in the country to become globally competitive"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Types of projects supported:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "BIG scheme supports innovation under Healthcare, Lifesciences, Diagnostics, Medical Devices, Drugs, Vaccines, Drug Formulations and delivery systems, Industrial Biotechnology, Agriculture, Secondary agriculture, Waste Management, Sanitation, Clean Energy, and related areas."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "The project proposals can be submitted in any of the following seven categories:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Devices & Diagnostics"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Drugs including drug delivery"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Industrial Biotechnology including Secondary Agriculture"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Agriculture"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Biosimilars & Stem Cells"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Vaccines"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Bioinformatics & facilities"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "BIRAC encourages proposals involving integration of Biotech with applied sciences that may include Engineering, Artificial Intelligence, Internet of Things, Sensors, Big Data Analytics, Cloud Computing, Machine Learning, Automation, Robotics, and related disciplines to potentially facilitate transforming healthcare, life sciences, agriculture, secondary agriculture, and other bio-based industry/ markets."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Types of projects not supported:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Basic/exploratory research projects"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Projects having a low element of novelty"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Projects involving systematic clinical trials, field trials or late-stage validation/certification of the technology."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note:"
+                    },
+                    {
+                      "text": " BIG grant is not a research fellowship and cannot be used to support PhD or any other academic research."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Project Duration:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The funding is provided for a period of up to 18 months. The project is implemented in a milestone-based manner."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "The “Biotechnology Ignition Grant Scheme (BIG)” is a flagship scheme of the Biotechnology Industry Research Assistance Council (BIRAC), (a not-for-profit Section 8, Schedule B, Public Sector Enterprise, set up by the Department of Biotechnology (DBT), Government of India), which recognizes and invests in innovative ideas in the biotech sector. The ideas should have clear potential to translate into commercial products/technologies. BIG supports individual entrepreneurs/ start-ups from ideation to Proof of Concept (PoC).\n&gt; **Purpose of the BIG scheme:**\n\n\n  - Supports ideation to Proof of Concept\n  - Nurtures entrepreneurship to enable translation of ideas into commercially viable products/ technologies to address unmet need\n  - Enables Biotech Startup Ecosystem in the country to become globally competitive\n\n&gt; **Types of projects supported:**\n\nBIG scheme supports innovation under Healthcare, Lifesciences, Diagnostics, Medical Devices, Drugs, Vaccines, Drug Formulations and delivery systems, Industrial Biotechnology, Agriculture, Secondary agriculture, Waste Management, Sanitation, Clean Energy, and related areas.\n**The project proposals can be submitted in any of the following seven categories:**\n\n  - Devices &amp;amp; Diagnostics\n  - Drugs including drug delivery\n  - Industrial Biotechnology including Secondary Agriculture\n  - Agriculture\n  - Biosimilars &amp;amp; Stem Cells\n  - Vaccines\n  - Bioinformatics &amp;amp; facilities\n\nBIRAC encourages proposals involving integration of Biotech with applied sciences that may include Engineering, Artificial Intelligence, Internet of Things, Sensors, Big Data Analytics, Cloud Computing, Machine Learning, Automation, Robotics, and related disciplines to potentially facilitate transforming healthcare, life sciences, agriculture, secondary agriculture, and other bio-based industry/ markets.\n&gt; **Types of projects not supported:**\n\n\n  - Basic/exploratory research projects\n  - Projects having a low element of novelty\n  - Projects involving systematic clinical trials, field trials or late-stage validation/certification of the technology.\n\n**Note:** BIG grant is not a research fellowship and cannot be used to support PhD or any other academic research.\n&gt; **Project Duration:**\n\nThe funding is provided for a period of up to 18 months. The project is implemented in a milestone-based manner.\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://birac.nic.in/webcontent/BIG_Guidelines_Version_8_Jul_2020.pdf"
+            },
+            {
+              "title": "Official Website",
+              "url": "https://birac.nic.in/big.php"
+            },
+            {
+              "title": "FAQs",
+              "url": "https://birac.nic.in/webcontent/1596458927_updated_faq_big_scheme.pdf"
+            },
+            {
+              "title": "Scheme Details",
+              "url": "https://www.birac.nic.in/cfp_view.php?id=30&scheme_type=5"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "big"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "658c3c26a733b1d7326cd321",
+      "en": {
+        "documentsRequired_md": "**Documentary evidence for verification by BIG Partners: Before the Technical Expert Panel (TEP)**\n\n1. Letter of commitment from Scientific Advisors/ Mentors to serve as honorary advisors\n1. Letter of intent of key members of the technical team\n1. Letter of interest/intent from the incubator\n1. Evidence of access to the unique facility(ies) needed to execute a project\n1. Evidence of access to key samples needed to execute the project (eg: bio-fluids)\n1. Any other relevant document\n\n**Post Expert Selection Panel (ESC):**\n\n1. Letter of acceptance or MoU with incubator\n1. Formal agreements/ MoUs with other key facility(ies) providers/ suppliers\n1. Any other due diligence documents requested on a case-to-case basis by BIG Partners (e.g. technology in licensing; IP rights clarification; NoC from Institute etc.)\n1. Undertaking by the applicant that the project with the same objectives and deliverables has not received funding from any other agency.\n1. Any other relevant document\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "Documentary evidence for verification by BIG Partners: Before the Technical Expert Panel (TEP)",
+                "underline": true
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Letter of commitment from Scientific Advisors/ Mentors to serve as honorary advisors"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Letter of intent of key members of the technical team"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Letter of interest/intent from the incubator"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Evidence of access to the unique facility(ies) needed to execute a project"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Evidence of access to key samples needed to execute the project (eg: bio-fluids)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Any other relevant document"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "Post Expert Selection Panel (ESC):",
+                "underline": true
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Letter of acceptance or MoU with incubator"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Formal agreements/ MoUs with other key facility(ies) providers/ suppliers"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Any other due diligence documents requested on a case-to-case basis by BIG Partners (e.g. technology in licensing; IP rights clarification; NoC from Institute etc.)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Undertaking by the applicant that the project with the same objectives and deliverables has not received funding from any other agency."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Any other relevant document"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "658c3ba9a733b1d7326cd2a1"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "658c42eda733b1d7326cd9d3",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Biotechnology Ignition Grant (BIG) Scheme is grant-in-aid funding to support individuals and startups in the field of Biotechnology. The BIG scheme invests in ideas that have clear potential to translate into commercial products/technologies. The scheme provides funding, mentorship, access to incubation, and other support for ideation to proof of concept. Funding will be in the form of Grant-in-Aid up to ₹50 Lakhs. So, if you have an idea, a strong rationale supporting it, addressing an unmet need, you can apply for BIG funding to progress from ideation to Proof-of-concept."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Biotechnology Ignition Grant (BIG) Scheme is grant-in-aid funding to support individuals and startups in the field of Biotechnology. The BIG scheme invests in ideas that have clear potential to translate into commercial products/technologies. The scheme provides funding, mentorship, access to incubation, and other support for ideation to proof of concept. Funding will be in the form of Grant-in-Aid up to [?]50 Lakhs. So, if you have an idea, a strong rationale supporting it, addressing an unmet need, you can apply for BIG funding to progress from ideation to Proof-of-concept.\n",
+            "question": "What is BIG scheme and its salient features?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Healthcare, Life sciences including Drugs, Biologics, Delivery systems, Medical Devices, Diagnostics, Biomaterials, others; Industrial Biotechnology including enzymes, biofertilizers, bioprocesses, waste treatment, others; Agriculture and allied areas such as Nutrition, Fisheries, Poultry, Sericulture, Animal Husbandry, Aquaponics, others; Waste to value; Sanitation; Biofuels, Clean Energy; Bioservices and Bioanalytics including Big Data, Artificial intelligence, Machine Learning, Internet of Things, Automation integrated in Biotech applications"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Healthcare, Life sciences including Drugs, Biologics, Delivery systems, Medical Devices, Diagnostics, Biomaterials, others; Industrial Biotechnology including enzymes, biofertilizers, bioprocesses, waste treatment, others; Agriculture and allied areas such as Nutrition, Fisheries, Poultry, Sericulture, Animal Husbandry, Aquaponics, others; Waste to value; Sanitation; Biofuels, Clean Energy; Bioservices and Bioanalytics including Big Data, Artificial intelligence, Machine Learning, Internet of Things, Automation integrated in Biotech applications\n",
+            "question": "What are the Biotechnology areas supported under BIG?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The BIG award provides funding support for buying equipment, reagents, and components, hiring skilled manpower for team building, travel, incubation charges, rentals, engaging services, etc. in the 18 months period of the BIG grant. During the BIG tenure, BIRAC extends several networking opportunities to connect with experts, mentors, industry, investors, peer-to-peer learning, specialized training & workshops, and exposure to various platforms on a merit basis. These opportunities are made available through BIRAC’s ecosystem-supporting partners including BIG partners, BioNEST clusters, and a huge network of extended partners."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The BIG award provides funding support for buying equipment, reagents, and components, hiring skilled manpower for team building, travel, incubation charges, rentals, engaging services, etc. in the 18 months period of the BIG grant. During the BIG tenure, BIRAC extends several networking opportunities to connect with experts, mentors, industry, investors, peer-to-peer learning, specialized training & workshops, and exposure to various platforms on a merit basis. These opportunities are made available through BIRAC's ecosystem-supporting partners including BIG partners, BioNEST clusters, and a huge network of extended partners.\n",
+            "question": "What all is supported under the upto ₹ 50 Lakhs grant?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Individual Entrepreneur, a registered Startup including LLP."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Individual Entrepreneur, a registered Startup including LLP.\n",
+            "question": "Who all can apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, only Indians with Indian passports are eligible to apply for this scheme. OCIs are not eligible to apply."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, only Indians with Indian passports are eligible to apply for this scheme. OCIs are not eligible to apply.\n",
+            "question": "I am a person of Indian origin but hold a foreign passport can I apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, the Project leader must have completed basic graduation at the time of application submission."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, the Project leader must have completed basic graduation at the time of application submission.\n",
+            "question": "Can I apply as an undergraduate student?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, if you are pursuing translational research leading to the formation of a startup. As a procedural requirement, you are required to obtain a No Objection Certificate (NOC) from your institute/employer. Faculty members who are not willing to create a Startup within the BIG term of 18 months are encouraged to apply under other schemes of BIRAC for Faculty."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, if you are pursuing translational research leading to the formation of a startup. As a procedural requirement, you are required to obtain a No Objection Certificate (NOC) from your institute/employer. Faculty members who are not willing to create a Startup within the BIG term of 18 months are encouraged to apply under other schemes of BIRAC for Faculty.\n",
+            "question": "Can I apply as a faculty/scientist/research scholar/PG student?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, you can apply as an individual but need to provide an undertaking that you will terminate your association with the current employer and take up the project full time, if selected.\nOr, your application should be submitted under the Company/LLP category with the employer company being the applicant company."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, you can apply as an individual but need to provide an undertaking that you will terminate your association with the current employer and take up the project full time, if selected.\nOr, your application should be submitted under the Company/LLP category with the employer company being the applicant company.\n",
+            "question": "I am employed with a company; can I apply for this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The date of incorporation of the Company/LLP should not be earlier than 5 years from the date of BIG Call launch."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The date of incorporation of the Company/LLP should not be earlier than 5 years from the date of BIG Call launch.\n",
+            "question": "What age of startup is considered as eligible age to apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the Project Leader must be a shareholder in the applicant company ."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the Project Leader must be a shareholder in the applicant company .\n",
+            "question": "Does Project Leader have to be a shareholder in the Company/LLP?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "There is no such criterion of minimum percentage."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "There is no such criterion of minimum percentage.\n",
+            "question": "What minimum percentage of shares does a PI must own to be eligible for the BIG?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, the legal entity should be a company registered under the Companies Act."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, the legal entity should be a company registered under the Companies Act.\n",
+            "question": "Can proprietorship firm apply for BIG scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, Institutes/Universities are not eligible to apply for this scheme. Students may be eligible to apply."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, Institutes/Universities are not eligible to apply for this scheme. Students may be eligible to apply.\n",
+            "question": "Can Institute apply for BIG scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, the legal entity should be a company registered under the Companies Act."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, the legal entity should be a company registered under the Companies Act.\n",
+            "question": "Our firm is registered under Society’s act, are we eligible to apply for BIG scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, DSIR certification is not needed to apply for this scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, DSIR certification is not needed to apply for this scheme.\n",
+            "question": "Is DSIR recognition needed to apply for this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Only online applications are accepted. To apply under BIG Scheme, applicant needs to register on BIRAC website “https://www.birac.nic.in/desc_new.php?id=327”under ‘New User’ and submit the application."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Only online applications are accepted. To apply under BIG Scheme, applicant needs to register on BIRAC website \"https://www.birac.nic.in/desc_new.php?id=327\"under 'New User' and submit the application.\n",
+            "question": "Where to apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Please use a different user name and e‐mail id for submitting BIG proposal."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Please use a different user name and e-mail id for submitting BIG proposal.\n",
+            "question": "I have registered for BIPP, CRS and want to register using the same user name, e-mail ID for BIG."
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The indicative criteria for evaluation of an application include Unmet need, Value proposition/differentiation, Technical viability, Team strength. Proposed product/ technology must have Commercialization Potential."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The indicative criteria for evaluation of an application include Unmet need, Value proposition/differentiation, Technical viability, Team strength. Proposed product/ technology must have Commercialization Potential.\n",
+            "question": "What are the evaluation criteria for selection of BIG Grantees?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It is 4 tier selection process. All eligible applications go through following steps:\na. Preliminary Selection Committee (PSC) screens the proposals for scheme fit, adequacy of details, and plagiarism\nb. The PSC-recommended proposals are then reviewed Online by subject experts\nc. The recommended applicants are then called for F2F presentations before the Technical Evaluation Panel (TEP). The proposal will be scored on a scale of 100.\nd. Expert Selection Committee (ESC) will decide the final cutoff of marks and recommend the proposals for BIG funding.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It is 4 tier selection process. All eligible applications go through following steps:\na. Preliminary Selection Committee (PSC) screens the proposals for scheme fit, adequacy of details, and plagiarism\nb. The PSC-recommended proposals are then reviewed Online by subject experts\nc. The recommended applicants are then called for F2F presentations before the Technical Evaluation Panel (TEP). The proposal will be scored on a scale of 100.\nd. Expert Selection Committee (ESC) will decide the final cutoff of marks and recommend the proposals for BIG funding.\n\n",
+            "question": "What is the process of selection?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It typically takes 4 months for the final announcement of BIG results from closing of the call. You will be updated at each stage by BIG Partners about your application status."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It typically takes 4 months for the final announcement of BIG results from closing of the call. You will be updated at each stage by BIG Partners about your application status.\n",
+            "question": "When can I get to know the final decision made by ESC?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The project must complete within 18 months"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The project must complete within 18 months\n",
+            "question": "What is the duration of the BIG project?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, but only ONE will be eventually funded. It is encouraged to submit the best one proposal (the most prioritized) by the applicant. Submitting more than one project reflects poorly on the applicant’s ability to prioritize options."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, but only ONE will be eventually funded. It is encouraged to submit the best one proposal (the most prioritized) by the applicant. Submitting more than one project reflects poorly on the applicant's ability to prioritize options.\n",
+            "question": "Is there any limit on number of projects to be submitted?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A Guide or Mentor is mostly preferable but not mandatory.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A Guide or Mentor is mostly preferable but not mandatory.\n\n",
+            "question": "Should we have a guide/mentor?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "An Incubator is defined as a facility designed for housing R&D-driven start-up companies or individual incubatees. It typically provides the incubation space, access to equipment, mentoring, and other required services to start-up companies/individuals for their initial growth.\n\nAn Incubatee is defined as an individual or a company located in an Incubator and availing its services after formally associating with the incubator."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "An Incubator is defined as a facility designed for housing R&D-driven start-up companies or individual incubatees. It typically provides the incubation space, access to equipment, mentoring, and other required services to start-up companies/individuals for their initial growth.\n\nAn Incubatee is defined as an individual or a company located in an Incubator and availing its services after formally associating with the incubator.\n",
+            "question": "What do Incubator and Incubatee mean?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No. Only a Letter of Intent for incubation from an incubator shall suffice. It is applicant’s discretion to choose any of the 50 BIRAC’s BioNEST incubators / BIRAC’s BIG partner incubators / any other incubator present in the country."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No. Only a Letter of Intent for incubation from an incubator shall suffice. It is applicant's discretion to choose any of the 50 BIRAC's BioNEST incubators / BIRAC's BIG partner incubators / any other incubator present in the country.\n",
+            "question": "Is it necessary to be incubated at the time of application?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Write to the incubator where you intend to incubate."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Write to the incubator where you intend to incubate.\n",
+            "question": "Where to obtain Letter of Intent?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Incubator is a center that has the required lab infrastructure, required network to support your proposed BIG work. Certain BioNEST incubators have been officially recognized as BIRAC’s BIG Partners. These incubators are mandated to implent the BIG Scheme (Facilitate and mentor the aspirant applicants and BIG grantees). BIG Partners are responsible for initial screening of the proposal, technical due diligence, financial due diligence, project monitoring, fund disbursement, arranging for workshops etc."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Incubator is a center that has the required lab infrastructure, required network to support your proposed BIG work. Certain BioNEST incubators have been officially recognized as BIRAC's BIG Partners. These incubators are mandated to implent the BIG Scheme (Facilitate and mentor the aspirant applicants and BIG grantees). BIG Partners are responsible for initial screening of the proposal, technical due diligence, financial due diligence, project monitoring, fund disbursement, arranging for workshops etc.\n",
+            "question": "What is an Incubator and BIG Partner and their relationship?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Incubators should have a legal status i.e. should be either a registered society or a\nregistered trust or a registered company.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Incubators should have a legal status i.e. should be either a registered society or a\nregistered trust or a registered company.\n\n",
+            "question": "Can my institute be my Incubator?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, but it is NOT mandatory. You may choose to incubate at the incubator of your choice. This may include BIG partner or any other incubator offering facilities and services required for the execution of your project.\na)  BIRAC supported BioNEST Bio Incubators list can be viewed here:<https://www.birac.nic.in/bionest.php>"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, but it is NOT mandatory. You may choose to incubate at the incubator of your choice. This may include BIG partner or any other incubator offering facilities and services required for the execution of your project.\na)  BIRAC supported BioNEST Bio Incubators list can be viewed here:<https://www.birac.nic.in/bionest.php>\n",
+            "question": "Can my BIG Partner be my incubator?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant will receive the fund in a separate dedicated, auditable no-lien account. The fund disbursement is linked with milestones through BIRAC’s BIG Partners.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant will receive the fund in a separate dedicated, auditable no-lien account. The fund disbursement is linked with milestones through BIRAC's BIG Partners.\n\n",
+            "question": "In case of Individual applicants, who will receive the funds?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "BIG grantees on successful progression to commercialization are required to pay 5% royalty on net sales of the product/technology developed through BIRAC support till the time such royalty payment becomes equivalent to the grant-in aid assistance disbursed by BIRAC for the Project.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "BIG grantees on successful progression to commercialization are required to pay 5% royalty on net sales of the product/technology developed through BIRAC support till the time such royalty payment becomes equivalent to the grant-in aid assistance disbursed by BIRAC for the Project.\n\n",
+            "question": "Do I have to pay royalty?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Confidentiality is maintained for all the proposals that are received under different schemes. All the external reviewers sign a non-disclosure agreement and no conflict agreement before viewing the proposals."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Confidentiality is maintained for all the proposals that are received under different schemes. All the external reviewers sign a non-disclosure agreement and no conflict agreement before viewing the proposals.\n",
+            "question": "Is the information provided by me kept Confidential?"
+          }
+        ]
+      },
+      "schemeId": "658c3ba9a733b1d7326cd2a1"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

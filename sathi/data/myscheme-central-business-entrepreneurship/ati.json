@@ -1,0 +1,687 @@
+{
+  "slug": "ati",
+  "source_url": "https://www.myscheme.gov.in/schemes/ati",
+  "listing_card": "Assistance to Training Institutions Scheme\nMinistry Of Micro, Small and Medium Enterprises\nThe scheme aims to provide financial assistance for creation, strengthening, and expansion of training institutions under MSME for skill development and entrepreneurship training.\nATI\nEDI\nFinancial Assistance\nMSME\nTraining",
+  "detail": {
+    "data": {
+      "_id": "652d235f4c46bfe12b2033d2",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Application Process:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The proposals from national and state level EDIs, training institutions of M/o MSME etc. for grant of financial assistance under the scheme shall be submitted to the Deputy Secretary/Director (EDI), M/o MSME, Udyog Bhawan, New Delhi 110011."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Post-Application Process:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01: "
+                      },
+                      {
+                        "text": "The proposals for assistance shall be processed for submission to the Screening Committee for consideration."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " The Screening Committee shall examine all the proposals received under the scheme and submit its recommendations to the Secretary (MSME)."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " After approval of the Secretary (MSME), administrative approval shall be conveyed to the applicant organization, and admissible financial assistance shall be released in accordance with the approval letter. It is clarified that private training institutions/NGOs are not covered under the scheme for assistance for infrastructure support and training programmes.   "
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Miscellaneous:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "An online mechanism for maintaining the details related to beneficiaries is already in place @ "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "www.ati.msme.gov.in."
+                          }
+                        ],
+                        "link": "https://ati.msme.gov.in/ATI/home.aspx",
+                        "type": "link"
+                      },
+                      {
+                        "text": " To meet the expenditure related to Aadhaar authentication services and maintenance/development of online software and other miscellaneous/administrative expenses related to the Scheme will be met from the budget provision (General Head) under the Scheme."
+                      }
+                    ],
+                    "type": "paragraph"
+                  }
+                ],
+                "type": "align_justify"
+              }
+            ],
+            "process_md": "&gt; **Application Process:**\n\nThe proposals from national and state level EDIs, training institutions of M/o MSME etc. for grant of financial assistance under the scheme shall be submitted to the Deputy Secretary/Director (EDI), M/o MSME, Udyog Bhawan, New Delhi 110011.\n&gt; **Post-Application Process:**\n\n**Step 01:** The proposals for assistance shall be processed for submission to the Screening Committee for consideration.\n**Step 02:** The Screening Committee shall examine all the proposals received under the scheme and submit its recommendations to the Secretary (MSME).\n**Step 03:** After approval of the Secretary (MSME), administrative approval shall be conveyed to the applicant organization, and admissible financial assistance shall be released in accordance with the approval letter. It is clarified that private training institutions/NGOs are not covered under the scheme for assistance for infrastructure support and training programmes.   \n&gt; **Miscellaneous:**\n\nAn online mechanism for maintaining the details related to beneficiaries is already in place @ [www.ati.msme.gov.in.](https://ati.msme.gov.in/ATI/home.aspx) To meet the expenditure related to Aadhaar authentication services and maintenance/development of online software and other miscellaneous/administrative expenses related to the Scheme will be met from the budget provision (General Head) under the Scheme.\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Ministry Of Micro, Small & Medium Enterprises, Government Of India",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Infra",
+          "schemeName": "Assistance to Training Institutions Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "ATI",
+          "schemeSubCategory": [
+            {
+              "label": "Training and Skill Up-gradation",
+              "value": "Training and Skill Up-gradation"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Training",
+            "ATI",
+            "MSME",
+            "EDI",
+            "Financial Assistance"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Eligibility criteria for assistance to Training Institutions of the Ministry of MSME:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Assistance may be provided under the scheme for the creation or strengthening/expansion of infrastructure, including the opening of new branches/centres to training institutions of the Ministry of MSME and for meeting the revenue deficit, if any, of the National Institute for Micro, Small and Medium Enterprises (NI-MSME)."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Eligibility criteria for assistance to State Level EDIs:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Assistance may be provided under the scheme to existing State Level EDIs (Entrepreneurship Development Institutes) i.e. owned and controlled by a State Government/UT for creation or strengthening/expansion of their infrastructure."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The financial assistance will be for the specific needs of each case for the construction of the building, purchase of training aids/equipment, office equipment, computers and for providing other support services e.g. libraries/databases, etc. The costs of land, construction of staff quarters, etc. would not qualify for the calculation of a grant from the Central Government."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Financial assistance under the scheme will not be available, henceforth, for setting up of a new EDI. However, the proposals approved or committed earlier would be processed for financial assistance in accordance with the pre-revised guidelines.  "
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Eligibility criteria for assistance for Training Programmes:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Assistance may be provided under the scheme to conduct training programmes in the areas of Skill Development to the following Training Institutions:- (a) NI-MSME, (b) NSIC, (c) KVIC, (d) Coir Board, (e) Tool Rooms/Technology Centres, and (f) MGIRI."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The financial assistance under this scheme would be of a revenue nature."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Central Government may prescribe such other conditions, as necessary, before sanction/release of assistance."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "eligibilityDescription_md": "&gt; **Eligibility criteria for assistance to Training Institutions of the Ministry of MSME:**\n\n\n  - Assistance may be provided under the scheme for the creation or strengthening/expansion of infrastructure, including the opening of new branches/centres to training institutions of the Ministry of MSME and for meeting the revenue deficit, if any, of the National Institute for Micro, Small and Medium Enterprises (NI-MSME).\n\n&gt; **Eligibility criteria for assistance to State Level EDIs:**\n\n\n  - Assistance may be provided under the scheme to existing State Level EDIs (Entrepreneurship Development Institutes) i.e. owned and controlled by a State Government/UT for creation or strengthening/expansion of their infrastructure.\n  - The financial assistance will be for the specific needs of each case for the construction of the building, purchase of training aids/equipment, office equipment, computers and for providing other support services e.g. libraries/databases, etc. The costs of land, construction of staff quarters, etc. would not qualify for the calculation of a grant from the Central Government.\n  - Financial assistance under the scheme will not be available, henceforth, for setting up of a new EDI. However, the proposals approved or committed earlier would be processed for financial assistance in accordance with the pre-revised guidelines.  \n\n&gt; **Eligibility criteria for assistance for Training Programmes:**\n\n\n  - Assistance may be provided under the scheme to conduct training programmes in the areas of Skill Development to the following Training Institutions:- (a) NI-MSME, (b) NSIC, (c) KVIC, (d) Coir Board, (e) Tool Rooms/Technology Centres, and (f) MGIRI.\n  - The financial assistance under this scheme would be of a revenue nature.\n  - Central Government may prescribe such other conditions, as necessary, before sanction/release of assistance.\n\n&lt;br&gt;\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Assistance under the Scheme:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Scale of Assistance to Training Institutions of the Ministry of MSME:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The amount of assistance will not exceed the actual amount required for the creation or strengthening/expansion of the infrastructure of the training institution and meeting the revenue deficit, etc. of NI-MSME."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Scale of Assistance to State-Level EDIs:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The maximum assistance under the scheme to a State level EDI will be restricted to ₹3.00 Crore in each case. This grant would be utilized for the development of physical infrastructure, equipment, faculty training, and development of capability for imparting skill development training related to the MSME sector. This grant would be over and above the grant, if any, received by that institution earlier under the ATI scheme."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "For the purpose of grant under this category, an EDI owned and controlled by a State Government/UT would be selected as recommended by the State Government."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note:"
+                    },
+                    {
+                      "text": " The assisted EDI shall be required to complete the construction within the given timeframe and shall have to furnish the utilization certificate of the assistance sanctioned within the period prescribed in the sanction letter. In the event of a delay in the completion of the project, an extension of the time limit will have to be obtained from the Ministry of MSME with justifications."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Scale of Assistance for Training Programmes:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "1. Assistance for skill development programmes under the scheme would be provided based on the duration of the NSQF-compliant training programmes (number of hours of training inputs). The cost of a training programme would be determined as per the following base rates notified by the Ministry of Skill Development and Entrepreneurship vide Notification No.H22011/2/2014-SDE-I dated 15.07.2015 as amended from time to time:-"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "   Category I Courses: ₹38.50 per head per hour of training."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "   Category II Courses: ₹33.00 per head per hour of training."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "   Category III Courses: ₹27.50 per head per hour of training. "
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "2. The first installment of the grant would be released in advance. The subsequent installments would be released based on the progress of the utilization of funds already released."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "3. Assistance for Training of Trainers (ToTs) programmes would be provided @ ₹60 per trainee per hour (or, the rate prescribed under the common norms/NSQF, whichever is less)."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "4. Assistance for other types of training programmes would be decided based on the actual requirement in each case."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "5. The total amount of assistance to be considered for release as per the above rate will include the cost of overheads such as, motivation camps the for selection of eligible trainees, charges towards hiring of space and equipment (if any), electricity/water, stationary, man hour cost of deployment of project personnel, post-training follow-up activities, etc."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "6. The trainees would be expected to make their own arrangements for travel and stay during the training period. In case the residential facility is provided by the Training Institution, it may charge the same from the trainee (subject to common norms/NSQF). It would be permissible to dovetail the assistance under this scheme with facilities/benefits available under schemes of other Ministries/Departments/State/UT Governments etc. for reimbursement of travel, boarding, and lodging expenses and stipend, etc. However, it would be the responsibility of the Training Institution to ensure that there is no duplication and that assistance for the same purpose is not claimed under more than one scheme."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "benefits_md": "**Assistance under the Scheme:**\n&gt; **Scale of Assistance to Training Institutions of the Ministry of MSME:**\n\n\n   1. The amount of assistance will not exceed the actual amount required for the creation or strengthening/expansion of the infrastructure of the training institution and meeting the revenue deficit, etc. of NI-MSME.\n\n&gt; **Scale of Assistance to State-Level EDIs:**\n\n\n   1. The maximum assistance under the scheme to a State level EDI will be restricted to ₹3.00 Crore in each case. This grant would be utilized for the development of physical infrastructure, equipment, faculty training, and development of capability for imparting skill development training related to the MSME sector. This grant would be over and above the grant, if any, received by that institution earlier under the ATI scheme.\n   1. For the purpose of grant under this category, an EDI owned and controlled by a State Government/UT would be selected as recommended by the State Government.\n\n**Note:** The assisted EDI shall be required to complete the construction within the given timeframe and shall have to furnish the utilization certificate of the assistance sanctioned within the period prescribed in the sanction letter. In the event of a delay in the completion of the project, an extension of the time limit will have to be obtained from the Ministry of MSME with justifications.\n&gt; **Scale of Assistance for Training Programmes:**\n\n1. Assistance for skill development programmes under the scheme would be provided based on the duration of the NSQF-compliant training programmes (number of hours of training inputs). The cost of a training programme would be determined as per the following base rates notified by the Ministry of Skill Development and Entrepreneurship vide Notification No.H22011/2/2014-SDE-I dated 15.07.2015 as amended from time to time:-\n\n  -    Category I Courses: ₹38.50 per head per hour of training.\n  -    Category II Courses: ₹33.00 per head per hour of training.\n  -    Category III Courses: ₹27.50 per head per hour of training. \n\n2. The first installment of the grant would be released in advance. The subsequent installments would be released based on the progress of the utilization of funds already released.\n3. Assistance for Training of Trainers (ToTs) programmes would be provided @ ₹60 per trainee per hour (or, the rate prescribed under the common norms/NSQF, whichever is less).\n4. Assistance for other types of training programmes would be decided based on the actual requirement in each case.\n5. The total amount of assistance to be considered for release as per the above rate will include the cost of overheads such as, motivation camps the for selection of eligible trainees, charges towards hiring of space and equipment (if any), electricity/water, stationary, man hour cost of deployment of project personnel, post-training follow-up activities, etc.\n6. The trainees would be expected to make their own arrangements for travel and stay during the training period. In case the residential facility is provided by the Training Institution, it may charge the same from the trainee (subject to common norms/NSQF). It would be permissible to dovetail the assistance under this scheme with facilities/benefits available under schemes of other Ministries/Departments/State/UT Governments etc. for reimbursement of travel, boarding, and lodging expenses and stipend, etc. However, it would be the responsibility of the Training Institution to ensure that there is no duplication and that assistance for the same purpose is not claimed under more than one scheme.\n",
+          "briefDescription": "Under the scheme, assistance would be provided to the training institutions under the Ministry of MSME for creation, strengthening and expansion of infrastructure, including setting-up of new branches and centres.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The scheme “Assistance to Training Institutions (ATI) Scheme” was launched by the Ministry of Micro, Small & Medium Enterprises, Government of India. Under the scheme, assistance would be provided to the training institutions under the Ministry of MSME for the creation, strengthening and expansion of infrastructure, including the setting up of new branches and centres. Further, assistance would be provided for meeting any revenue deficit with the National Institute for Micro, Small and Medium Enterprises (NIMSME)."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "            The financial assistance under the scheme to a state-level EDI will be restricted to a maximum of ₹300 lakhs in each case. This financial assistance would be utilized for the development of physical infrastructure, procuring equipment, faculty training and the development of capability in undertaking studies and research on issues related to the MSME sector. This financial assistance would be over and above the grant, if any, received by that institution earlier under the ATI scheme. To receive financial assistance under this scheme, an EDI owned and controlled by a State Government or UT would be selected on the recommendation of the State Government or the UT."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Objective:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The objective of the ATI Scheme is to strengthen the capacity for training for Skill Development, and entrepreneurship, providing training to staff of DICs and related Government institutions dealing with MSMEs and strengthening the overall capacity of National Institutions under the Ministry of MSME to undertake these trainings. Under the Skill India Programme, skill training is being given in accordance with the modules approved by the National Skill Qualification Framework (NSQF). The major objective of the scheme is the upgradation of physical infrastructure and training skills of Trainers in National Level Institutions under the Ministry of MSME. The scheme also proposes to improve the capacity of staff working in District Industries Centres and Industries Departments in the states."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "The scheme “Assistance to Training Institutions (ATI) Scheme” was launched by the Ministry of Micro, Small &amp;amp; Medium Enterprises, Government of India. Under the scheme, assistance would be provided to the training institutions under the Ministry of MSME for the creation, strengthening and expansion of infrastructure, including the setting up of new branches and centres. Further, assistance would be provided for meeting any revenue deficit with the National Institute for Micro, Small and Medium Enterprises (NIMSME).\n            The financial assistance under the scheme to a state-level EDI will be restricted to a maximum of ₹300 lakhs in each case. This financial assistance would be utilized for the development of physical infrastructure, procuring equipment, faculty training and the development of capability in undertaking studies and research on issues related to the MSME sector. This financial assistance would be over and above the grant, if any, received by that institution earlier under the ATI scheme. To receive financial assistance under this scheme, an EDI owned and controlled by a State Government or UT would be selected on the recommendation of the State Government or the UT.\n&gt; **Objective:**\n\nThe objective of the ATI Scheme is to strengthen the capacity for training for Skill Development, and entrepreneurship, providing training to staff of DICs and related Government institutions dealing with MSMEs and strengthening the overall capacity of National Institutions under the Ministry of MSME to undertake these trainings. Under the Skill India Programme, skill training is being given in accordance with the modules approved by the National Skill Qualification Framework (NSQF). The major objective of the scheme is the upgradation of physical infrastructure and training skills of Trainers in National Level Institutions under the Ministry of MSME. The scheme also proposes to improve the capacity of staff working in District Industries Centres and Industries Departments in the states.\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://msme.gov.in/sites/default/files/ATIguidelinesEnglish.pdf"
+            },
+            {
+              "title": "Invest India Portal",
+              "url": "https://www.investindia.gov.in/schemes-msmes-india/assistance-training-institutions-ati-scheme"
+            },
+            {
+              "title": "Website",
+              "url": "https://ati.msme.gov.in/ATI/home.aspx"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "ati"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "652d23734c46bfe12b2033e7",
+      "en": {
+        "documentsRequired_md": "1.\tCopy of PAN Card\n2.\tMSME registration certificate/ Udyam Registration of the unit\n3.\tBank account details\n4.\tAny other document, as required\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "1.\tCopy of PAN Card"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "2.\tMSME registration certificate/ Udyam Registration of the unit"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "3.\tBank account details"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "4.\tAny other document, as required"
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "652d235f4c46bfe12b2033d2"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "652d29984c46bfe12b2037f1",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Under the scheme, assistance would be provided to the training institutions under the Ministry of MSME for creation, strengthening and expansion of infrastructure, including setting-up of new branches and centres. Further, assistance would be provided for meeting any revenue deficit with the National Institute for Micro, Small and Medium Enterprises (NIMSME)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Under the scheme, assistance would be provided to the training institutions under the Ministry of MSME for creation, strengthening and expansion of infrastructure, including setting-up of new branches and centres. Further, assistance would be provided for meeting any revenue deficit with the National Institute for Micro, Small and Medium Enterprises (NIMSME).\n",
+            "question": "What is the “Assistance to Training Institutions Scheme”?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The objective of the scheme is to strengthen and create infrastructure and facilitate and provide assistance for entrepreneurship and related skill development training programmes."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The objective of the scheme is to strengthen and create infrastructure and facilitate and provide assistance for entrepreneurship and related skill development training programmes.\n",
+            "question": "What is the objective of the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Ministry of Micro, Small & Medium Enterprises, Government of India"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Ministry of Micro, Small & Medium Enterprises, Government of India\n",
+            "question": "Which is the implementing department of this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The benefits, under the scheme, can be availed only by the training institutions of the Ministry of MSME and the State-level EDIs."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The benefits, under the scheme, can be availed only by the training institutions of the Ministry of MSME and the State-level EDIs.\n",
+            "question": "Which types of institutions are eligible to get the benefits of the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Under the scheme, support would be provided for infrastructure and capacity building of training institutions under the Ministry of MSME and the existing State level EDIs. Further, the scheme would provide support to all skill development programmes, carried by the training institutions of the Ministry of MSME."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Under the scheme, support would be provided for infrastructure and capacity building of training institutions under the Ministry of MSME and the existing State level EDIs. Further, the scheme would provide support to all skill development programmes, carried by the training institutions of the Ministry of MSME.\n",
+            "question": "What are the key benefits of the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The proposals from national and state level EDIs, training institutions of M/o MSME etc. for grant of financial assistance under the scheme shall be submitted to the Deputy Secretary/Director (EDI), M/o MSME, Udyog Bhawan, New Delhi 110011."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The proposals from national and state level EDIs, training institutions of M/o MSME etc. for grant of financial assistance under the scheme shall be submitted to the Deputy Secretary/Director (EDI), M/o MSME, Udyog Bhawan, New Delhi 110011.\n",
+            "question": "How to apply under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The progress of the scheme shall be regularly monitored by the Screening Committee/Secretary\n(MSME) from time to time. An online mechanism for maintaining the details related to beneficiaries is also in place. The overall impact of the scheme shall be got evaluated by an independent agency at the end of the Fifteenth Finance Commission Cycle i.e. 2025-26. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The progress of the scheme shall be regularly monitored by the Screening Committee/Secretary\n(MSME) from time to time. An online mechanism for maintaining the details related to beneficiaries is also in place. The overall impact of the scheme shall be got evaluated by an independent agency at the end of the Fifteenth Finance Commission Cycle i.e. 2025-26. \n",
+            "question": "How shall the progress of the scheme regularly be monitored?"
+          }
+        ]
+      },
+      "schemeId": "652d235f4c46bfe12b2033d2"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

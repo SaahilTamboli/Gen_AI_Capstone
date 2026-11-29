@@ -1,0 +1,857 @@
+{
+  "slug": "nhdp-iandts-emporia",
+  "source_url": "https://www.myscheme.gov.in/schemes/nhdp-iandts-emporia",
+  "listing_card": "National Handicrafts Development Programme: Infrastructure And Technology Support: EMPORIA\nMinistry Of Textiles\nIn the scheme \"Infrastructure and Technology Support: EMPORIA\" assistance would be provided for the setting up of emporia. These would be set up in commercially viable locations in the implementing agencies' own/rented buildings.\nArtisan\nBusiness\nEntrepreneurship\nExhibition\nWeaver",
+  "detail": {
+    "data": {
+      "_id": "644b528a8a310f6ae8a835f8",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "For the Implementing Agencies:"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "text": "The proposals in the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "prescribed proforma"
+                      }
+                    ],
+                    "link": "http://www.handicrafts.nic.in/cmsUpload/20221026154722Emporia.pdf",
+                    "type": "link"
+                  },
+                  {
+                    "text": " along with all the (self-attested) "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "supporting documents"
+                      }
+                    ],
+                    "link": "http://www.handicrafts.nic.in/Pdf/final_citizen.pdf",
+                    "type": "link"
+                  },
+                  {
+                    "text": " in hard copy should reach the concerned "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Handicraft Service Center (HSC)"
+                      }
+                    ],
+                    "link": "http://www.handicrafts.nic.in/Pdf/dc_hc_hmsec.pdf",
+                    "type": "link"
+                  },
+                  {
+                    "text": ", O/o the DC (HC) in time."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "NOTE 1: "
+                  },
+                  {
+                    "text": "The proposal sent earlier without any invitation or received after the timeline/last date, mentioned above, will not be entertained."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "NOTE 2: "
+                  },
+                  {
+                    "text": "Incomplete proposals without the mandatory enclosures and proposals that are not clearly recommended and received after the due date will not be considered."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "url": "http://www.handicrafts.nic.in/cmsUpload/20221026154722Emporia.pdf"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": null,
+          "implementingAgency": "Central/ State Handloom And Handicrafts Development Corporations And Any Other Eligible Govt. Corporations/ Agencies Promoted By State Government Or Local Govt. Bodies Etc. Eligible Non-Governmental Organizations, Registered SHGs, Local Statutory Bodies, Exporter Bodies/ Associations, Apex Cooperative Societies, And National Level Apex Societies (registered Under The Society Act/ Trust Act, Etc.), And Organizations Like IICT, MHSC, HMCM, NIFT, And Export Promotion Councils. Producer Companies Registered Under Section 8 Of The Companies Act. And Working For The Promotion And Development Of Handicrafts & Handlooms.",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Textiles",
+            "value": 504
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Infra",
+          "schemeName": "National Handicrafts Development Programme: Infrastructure And Technology Support: EMPORIA",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "NHDP-I&TS-EMPORIA",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Sales of goods, services & data protection",
+              "value": "Sales of goods, services & data protection"
+            },
+            {
+              "label": "Exhibitions/Trade fairs/Buyer-seller meet, market development",
+              "value": "Exhibitions/Trade fairs/Buyer-seller meet, market development"
+            },
+            {
+              "label": "Entrepreneurship development",
+              "value": "Entrepreneurship development"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Artisan",
+            "Weaver",
+            "Entrepreneurship",
+            "Business",
+            "Exhibition"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Government Organisation",
+              "value": "government-organisation"
+            },
+            {
+              "label": "Individual",
+              "value": "individual"
+            },
+            {
+              "label": "NGO",
+              "value": "ngo"
+            },
+            {
+              "label": "Registered Societies",
+              "value": "registered-societies"
+            },
+            {
+              "label": "Institution",
+              "value": "institution"
+            },
+            {
+              "label": "State Government",
+              "value": "state-government"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Central/ State Handloom and Handicrafts Development Corporations and any other eligible Govt. Corporations/ agencies promoted by State Government or local govt. Bodies etc. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Eligible Non-Governmental Organizations, Registered SHGs, local statutory bodies, exporter bodies/ associations, Apex Cooperative Societies, and National level Apex Societies (registered under the society act/ trust act, etc.), and organizations like IICT, MHSC, HMCM, NIFT, and Export Promotion Councils. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Producer companies registered under Section 8 of the Companies Act. and working for the promotion and development of Handicrafts & Handlooms."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Any component can be implemented by the department as well."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. Central/ State Handloom and Handicrafts Development Corporations and any other eligible Govt. Corporations/ agencies promoted by State Government or local govt. Bodies etc. \n1. Eligible Non-Governmental Organizations, Registered SHGs, local statutory bodies, exporter bodies/ associations, Apex Cooperative Societies, and National level Apex Societies (registered under the society act/ trust act, etc.), and organizations like IICT, MHSC, HMCM, NIFT, and Export Promotion Councils. \n1. Producer companies registered under Section 8 of the Companies Act. and working for the promotion and development of Handicrafts &amp; Handlooms.\n1. Any component can be implemented by the department as well.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Financial Assistance and Funding Pattern:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The component-wise financial ceiling for emporia will be as mentioned: New emporia (Rented/Own building); Per Unit Cost (₹): 60,00,000. Strengthening / Renovation; Per Unit Cost (₹): 15,00,000."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "80% of the admissible amount shall be borne by the O/o the DC (H) and 20% will be contributed by the implementing agency subject to the ceiling specified."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "In the case of NER, Jammu & Kashmir, Ladakh, and Andaman & Nicobar Islands, Lakshadweep- 90% of the admissible amount will be borne by the O/o the DC (H) and 10% shall be contributed by the implementing agency."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "100% assistance will be borne by the Office of the DC (Handicrafts) for the Strengthening / Renovation of the existing Emporia."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The rental amount will be borne by the IA."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "briefDescription": "In the scheme \"Infrastructure and Technology Support: EMPORIA\" assistance would be provided for the setting up of emporia. These would be set up in commercially viable locations in the implementing agencies' own/rented buildings.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The scheme \"Infrastructure and Technology Support: EMPORIA\" is a Component/Sub-Scheme under the Umbrella Scheme \"National Handicrafts Development Programme\". Under this component, assistance would be provided for the setting up of emporia. These would be set up in commercially viable locations in the implementing agencies' own/rented buildings. The basic objective of the component is to provide a marketing platform to the Local Handicrafts Artisans in their respective area through the outlet and emporia."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "The scheme &amp;quot;Infrastructure and Technology Support: EMPORIA&amp;quot; is a Component/Sub-Scheme under the Umbrella Scheme &amp;quot;National Handicrafts Development Programme&amp;quot;. Under this component, assistance would be provided for the setting up of emporia. These would be set up in commercially viable locations in the implementing agencies&amp;#39; own/rented buildings. The basic objective of the component is to provide a marketing platform to the Local Handicrafts Artisans in their respective area through the outlet and emporia.\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "http://handicrafts.nic.in/pdf/Scheme.pdf#page=1"
+            },
+            {
+              "title": "Proforma For Proposal",
+              "url": "http://www.handicrafts.nic.in/cmsUpload/20221026154722Emporia.pdf"
+            },
+            {
+              "title": "Documents Required",
+              "url": "http://www.handicrafts.nic.in/Pdf/final_citizen.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "nhdp-iandts-emporia"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "644b59bc8a310f6ae8a836ca",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "For Fresh Proposals:"
+              }
+            ],
+            "type": "block_quote"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Proposal in prescribed proforma."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Recommendation letter of Field office/Regional Office."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Valid Registration Certificate."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Article & Memorandum of Association."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Bye-Laws."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Three years Balance Sheet & audited statement of accounts. "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Annual Report of last Year."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Affidavit in respect of Non-Corrupt Practice and validity of Registration."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Land ownership document/ Lease agreement for the proposed project/Detailed Project Report."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Feasibility report of the project to be certified by a scheduled commercial bank."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Construction plan and cost estimate duly authenticated by Architect/ Chartered Engineer."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Third-party assessment report from a recognized Chartered Engineer/ technical valuer for equipment/ machines to be installed"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Undertaking that balance of the total cost to be borne by the implementing agency, along with escalated cost, if any."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Any other documents mentioned in Proforma/ desired by the competent authority."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "NOTE 1: "
+              },
+              {
+                "text": "All documents should be attested by Implementing Agency. "
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "NOTE 2:"
+              },
+              {
+                "text": " The implementing agency will be required to sign a Memorandum of understanding specifying quantified deliverables. "
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": " "
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "For Reimbursement Proposals:"
+              }
+            ],
+            "type": "block_quote"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Monthly Performance Report/ Performance cum Achievement Report (as applicable) with photographs."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Verification report (Gist of expenditure) with the mode of payment from concerned Asst. Director, Handicrafts Service Centre/Field formation"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Utilization Certification in GFR 12A duly verified/certified by Chartered Accountant with membership No. and countersigned by Implementing Agency."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "An audited statement of accounts and statement of expenditure duly verified/certified by Chartered Accountant with membership No. and countersigned by Implementing Agency."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "An inspection report from the concerned AD of the field office."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Any other documents desired by the competent authority."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "For Fresh Proposals as well as Reimbursement Proposals, the applicant is required to certify the following:"
+              }
+            ],
+            "type": "block_quote"
+          },
+          {
+            "children": [
+              {
+                "text": "1. No financial assistance has been received from any other source for the same purpose."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "2. The provisions of the scheme have been fully understood and we take responsibility for the successful completion of the project within the stipulated time."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "3. All infrastructures are available with the organization to implement the project."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "4. There is no duplication of efforts that takes place with existing schemes of other ministries."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "5. The Organization is not involved in any corrupt practices and has not been black-listed by any central/state agencies."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "6. No UC is pending in any scheme of the O/o DC (Handicrafts)."
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "644b528a8a310f6ae8a835f8"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "644b5b1d37bb0311af02524b",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Full Form of NHDP is \"National Handicrafts Development Programme\"."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Full Form of NHDP is \"National Handicrafts Development Programme\".\n",
+            "question": "What Is The Full Form Of NHDP?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The basic objective of the component is to provide a marketing platform to the Local Handicrafts Artisans in their respective area through the outlet and emporia."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The basic objective of the component is to provide a marketing platform to the Local Handicrafts Artisans in their respective area through the outlet and emporia.\n",
+            "question": "What Are The Objectives Of This Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "These would be set up in commercially viable locations in the implementing agencies' own/rented buildings."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "These would be set up in commercially viable locations in the implementing agencies' own/rented buildings.\n",
+            "question": "At What Locations Shall The EMPORIA Be Set Up?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": " Under this component, assistance would be provided for the setting up of emporia."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": " Under this component, assistance would be provided for the setting up of emporia.\n",
+            "question": "For What Purposes Is The Financial Assistance Provided To The Implementing Agencies?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "For setting up a New Emporia (Rented/Own building), the Per Unit Cost shall be ₹ 60,00,000."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "For setting up a New Emporia (Rented/Own building), the Per Unit Cost shall be [?] 60,00,000.\n",
+            "question": "What Shall Be The Financial Ceiling For Setting Up A New Emporia?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "For Strengthening / Renovation, the Per Unit Cost shall be ₹ 15,00,000."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "For Strengthening / Renovation, the Per Unit Cost shall be [?] 15,00,000.\n",
+            "question": "What Shall Be The Financial Ceiling For Strengthening / Renovation?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "80% of the admissible amount shall be borne by the O/o the DC (H) "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "80% of the admissible amount shall be borne by the O/o the DC (H) \n",
+            "question": "What Percentage Of The Admissible Amount Shall Be Borne By The O/O The DC (H)?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "20% will be contributed by the implementing agency subject to the ceiling specified."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "20% will be contributed by the implementing agency subject to the ceiling specified.\n",
+            "question": "What Percentage Of The Admissible Amount Shall Be Borne By The Implementing Agency?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "100% assistance will be borne by the Office of the DC (Handicrafts) for the Strengthening / Renovation of the existing Emporia."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "100% assistance will be borne by the Office of the DC (Handicrafts) for the Strengthening / Renovation of the existing Emporia.\n",
+            "question": "What Percent Of The Assistance Shall Be Borne By The Office Of The DC (Handicrafts) For The Strengthening / Renovation Of The Existing Emporia?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme guidelines can be found at this link - http://handicrafts.nic.in/pdf/Scheme.pdf#page=1"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme guidelines can be found at this link - http://handicrafts.nic.in/pdf/Scheme.pdf#page=1\n",
+            "question": "Where Can I Find The Link To The Scheme Guidelines?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Proforma For Proposal can be found at this link - http://www.handicrafts.nic.in/cmsUpload/20221026154722Emporia.pdf"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Proforma For Proposal can be found at this link - http://www.handicrafts.nic.in/cmsUpload/20221026154722Emporia.pdf\n",
+            "question": "Where Can I Find The Link To The Proforma For Proposal?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The proposals in the prescribed proforma along with all the (self-attested) supporting documents in hard copy should be addressed to the concerned Handicraft Service Center (HSC), O/o the DC (HC)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The proposals in the prescribed proforma along with all the (self-attested) supporting documents in hard copy should be addressed to the concerned Handicraft Service Center (HSC), O/o the DC (HC).\n",
+            "question": "To Whom Shall The Proposal Be Addressed?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the National level Apex Societies (registered under the society act/ trust act, etc.) are also eligible to apply for the role of Implementing Agency."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the National level Apex Societies (registered under the society act/ trust act, etc.) are also eligible to apply for the role of Implementing Agency.\n",
+            "question": "Are The National Level Apex Societies (Registered Under The Society Act/ Trust Act, Etc.) Also Eligible To Apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, this scheme accepts offline applications."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, this scheme accepts offline applications.\n",
+            "question": "Does This Scheme Accept Online Applications?"
+          }
+        ]
+      },
+      "schemeId": "644b528a8a310f6ae8a835f8"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

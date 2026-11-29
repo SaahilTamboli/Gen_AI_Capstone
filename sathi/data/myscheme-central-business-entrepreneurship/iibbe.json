@@ -1,0 +1,872 @@
+{
+  "slug": "iibbe",
+  "source_url": "https://www.myscheme.gov.in/schemes/iibbe",
+  "listing_card": "Incredible India Bed & Breakfast Establishments\nMinistry Of Tourism\nThe scheme aims to provide standardized world-class Bed & Breakfast accommodation facilities, supplement tourist accommodation, and promote clean, affordable, and homely stays for domestic and foreign tourists in States and Union Territories where no State/UT approval scheme exists.\nGuest Accommodation\nHome Stay Business\nHospitality\nIncredible India\nTourism Accommodation Approval\nTourist Facilities",
+  "detail": {
+    "data": {
+      "_id": "6a571c7d0e140d1161be8d98",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "official portal"
+                      }
+                    ],
+                    "link": "https://wvvw.hotelclould.nic.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Select the appropriate category (Silver or Gold) for the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Fill in the online application form with the required details."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "Upload the prescribed documents and complete the online checklist, wherever applicable."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 5: "
+                  },
+                  {
+                    "text": "Pay the prescribed application fee through digital mode only."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 6: "
+                  },
+                  {
+                    "text": "Submit the online application for approval."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 7: "
+                  },
+                  {
+                    "text": "If applying for an extension of the approval, submit the extension application online through the same portal and pay the applicable fee through digital mode."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 8: "
+                  },
+                  {
+                    "text": "After submission, the application will be processed by the Ministry of Tourism in accordance with the scheme guidelines."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Contact Us: "
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Click here"
+                      }
+                    ],
+                    "link": "https://nidhi.tourism.gov.in/home/page/contact-us",
+                    "type": "link"
+                  },
+                  {
+                    "bold": true,
+                    "text": "."
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 1:** Visit the [official portal](https://wvvw.hotelclould.nic.in/).\n**Step 2:** Select the appropriate category (Silver or Gold) for the application.\n**Step 3:** Fill in the online application form with the required details.\n**Step 4:** Upload the prescribed documents and complete the online checklist, wherever applicable.\n**Step 5:** Pay the prescribed application fee through digital mode only.\n**Step 6:** Submit the online application for approval.\n**Step 7:** If applying for an extension of the approval, submit the extension application online through the same portal and pay the applicable fee through digital mode.\n**Step 8:** After submission, the application will be processed by the Ministry of Tourism in accordance with the scheme guidelines.\n> **Contact Us:** [**Click here**](https://nidhi.tourism.gov.in/home/page/contact-us)**.**\n\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Ministry of Tourism",
+            "value": 1620
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Tourism",
+            "value": 1582
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Incredible India Bed & Breakfast Establishments",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "IIBBE",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Credit Linked Subsidy",
+              "value": "Credit Linked Subsidy"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Incredible India",
+            "Tourism Accommodation Approval",
+            "Home Stay Business",
+            "Hospitality",
+            "Tourist Facilities",
+            "Guest Accommodation"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant must be the owner or promoter of the establishment."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The owner or promoter must not reside in the establishment."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant must appoint an agent or operator who resides at the establishment premises."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The agent or operator must provide necessary services to guests."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The establishment must have a minimum of 1 lettable room."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The establishment must have a maximum of 6 lettable rooms."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The establishment must have a maximum capacity of 12 beds."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The establishment must operate on a bed and breakfast basis."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The breakfast type offered must be specified."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The applicable charges must be displayed."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Guests must be informed of the charges in advance."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n  - The applicant must be the owner or promoter of the establishment.\n  - The owner or promoter must not reside in the establishment.\n  - The applicant must appoint an agent or operator who resides at the establishment premises.\n  - The agent or operator must provide necessary services to guests.\n  - The establishment must have a minimum of 1 lettable room.\n  - The establishment must have a maximum of 6 lettable rooms.\n  - The establishment must have a maximum capacity of 12 beds.\n  - The establishment must operate on a bed and breakfast basis.\n  - The breakfast type offered must be specified.\n  - The applicable charges must be displayed.\n  - Guests must be informed of the charges in advance.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Standardized Classification:"
+                        },
+                        {
+                          "text": " Eligible establishments receive classification as Silver or Gold category."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Official Recognition: "
+                        },
+                        {
+                          "text": "Approved establishments are recognized by the Ministry of Tourism."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Publicity: "
+                        },
+                        {
+                          "text": "Approved establishments are publicized by the Ministry of Tourism. These are also included in the official directory for tourists."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Hospitality Training: "
+                        },
+                        {
+                          "text": "Interested operators may receive short-term hospitality training."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Tourist Promotion:"
+                        },
+                        {
+                          "text": " The scheme promotes domestic and international tourism through quality accommodation."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n  - **Standardized Classification:** Eligible establishments receive classification as Silver or Gold category.  - **Official Recognition:** Approved establishments are recognized by the Ministry of Tourism.  - **Publicity:** Approved establishments are publicized by the Ministry of Tourism. These are also included in the official directory for tourists.  - **Hospitality Training:** Interested operators may receive short-term hospitality training.  - **Tourist Promotion:** The scheme promotes domestic and international tourism through quality accommodation.\n<br>\n\n",
+          "briefDescription": "The scheme aims to provide standardized world-class Bed & Breakfast accommodation facilities, supplement tourist accommodation, and promote clean, affordable, and homely stays for domestic and foreign tourists in States and Union Territories where no State/UT approval scheme exists.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The \"Incredible India Bed & Breakfast Establishments\" scheme implemented by the Ministry of Tourism, Government of India, aims to provide standardized world-class Bed & Breakfast accommodation by classifying eligible establishments in States and Union Territories where no State or Union Territory approval or accreditation scheme exists. The scheme promotes clean, affordable, and homely accommodation for domestic and foreign tourists while encouraging them to experience Indian traditions and hospitality. Eligible establishments are classified under Silver and Gold categories after inspection by the Regional Classification Committee. Approved establishments are publicized by the Ministry of Tourism and included in an official directory, and hospitality training may also be organized for interested operators."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The &amp;quot;Incredible India Bed &amp;amp; Breakfast Establishments&amp;quot; scheme implemented by the Ministry of Tourism, Government of India, aims to provide standardized world-class Bed &amp;amp; Breakfast accommodation by classifying eligible establishments in States and Union Territories where no State or Union Territory approval or accreditation scheme exists. The scheme promotes clean, affordable, and homely accommodation for domestic and foreign tourists while encouraging them to experience Indian traditions and hospitality. Eligible establishments are classified under Silver and Gold categories after inspection by the Regional Classification Committee. Approved establishments are publicized by the Ministry of Tourism and included in an official directory, and hospitality training may also be organized for interested operators.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://nidhi.tourism.gov.in/uploads/gallery/1659456723.pdf"
+            },
+            {
+              "title": "Official Website",
+              "url": "https://nidhi.tourism.gov.in/home/page/guidelines"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "iibbe"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a571ca70e140d1161be8e7f",
+      "en": {
+        "documentsRequired_md": "\n1. GST &amp; PAN Number of the unit\n1. FSSAI License Number, if applicable\n1. Any other documents as required.\n\n<br>\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "GST & PAN Number of the unit"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "FSSAI License Number, if applicable"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Any other documents as required."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a571c7d0e140d1161be8d98"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a571ed3f9baeba57b50f429",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to classify eligible Bed & Breakfast establishments and provide standardized accommodation for domestic and foreign tourists."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to classify eligible Bed &amp; Breakfast establishments and provide standardized accommodation for domestic and foreign tourists.\n<br>\n\n",
+            "question": "What is the purpose of this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is implemented by the Ministry of Tourism, Government of India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is implemented by the Ministry of Tourism, Government of India.\n<br>\n\n",
+            "question": "Who implements this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Owners or promoters of eligible Bed & Breakfast establishments fulfilling the prescribed conditions can apply."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Owners or promoters of eligible Bed &amp; Breakfast establishments fulfilling the prescribed conditions can apply.\n<br>\n\n",
+            "question": "Who can apply under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "An establishment must have at least 1 lettable room and not more than 6 lettable rooms with a maximum of 12 beds."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "An establishment must have at least 1 lettable room and not more than 6 lettable rooms with a maximum of 12 beds.\n<br>\n\n",
+            "question": "How many rooms are permitted under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The establishment may be classified under Silver or Gold category."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The establishment may be classified under Silver or Gold category.\n<br>\n\n",
+            "question": "What categories are available under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No. The owner does not reside at the establishment, but an appointed agent or operator must reside there to provide services."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No. The owner does not reside at the establishment, but an appointed agent or operator must reside there to provide services.\n<br>\n\n",
+            "question": "Is the owner required to stay at the establishment?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The establishment must operate on a bed and breakfast basis."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The establishment must operate on a bed and breakfast basis.\n<br>\n\n",
+            "question": "What type of accommodation should be provided?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The classification remains valid for 2 years."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The classification remains valid for 2 years.\n<br>\n\n",
+            "question": "How long is the classification valid?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Regional Classification Committee evaluates the facilities and services through inspection."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Regional Classification Committee evaluates the facilities and services through inspection.\n<br>\n\n",
+            "question": "How is the establishment evaluated?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Preference is given to establishments offering authentic Indian décor, cuisine, and cultural experiences."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Preference is given to establishments offering authentic Indian décor, cuisine, and cultural experiences.\n<br>\n\n",
+            "question": "Is there any preference during evaluation?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The establishment must rectify the deficiencies within the stipulated period, which cannot exceed 3 months."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The establishment must rectify the deficiencies within the stipulated period, which cannot exceed 3 months.\n<br>\n\n",
+            "question": "What happens if deficiencies are found during inspection?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The application is rejected if the deficiencies are not rectified within the prescribed time."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The application is rejected if the deficiencies are not rectified within the prescribed time.\n<br>\n\n",
+            "question": "What happens if deficiencies are not rectified?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications complete in all respects are finalized within 30 days after online submission and confirmation of fee payment."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications complete in all respects are finalized within 30 days after online submission and confirmation of fee payment.\n<br>\n\n",
+            "question": "How long does it take to process an application?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. An appeal may be submitted to the Chairman, Hotel and Restaurant Approval and Classification Committee, Ministry of Tourism, within 30 days of receiving the communication."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. An appeal may be submitted to the Chairman, Hotel and Restaurant Approval and Classification Committee, Ministry of Tourism, within 30 days of receiving the communication.\n<br>\n\n",
+            "question": "Can an applicant appeal against the classification decision?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The establishment must inform the Regional Director, Indiatourism Office, within 30 days of any change in facilities, failing which the classification may be withdrawn or terminated."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The establishment must inform the Regional Director, Indiatourism Office, within 30 days of any change in facilities, failing which the classification may be withdrawn or terminated.\n<br>\n\n",
+            "question": "What happens if facilities are changed after approval?"
+          }
+        ]
+      },
+      "schemeId": "6a571c7d0e140d1161be8d98"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

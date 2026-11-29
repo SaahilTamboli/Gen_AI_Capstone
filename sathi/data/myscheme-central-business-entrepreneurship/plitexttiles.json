@@ -1,0 +1,1051 @@
+{
+  "slug": "plitexttiles",
+  "source_url": "https://www.myscheme.gov.in/schemes/plitexttiles",
+  "listing_card": "Production Linked Incentive (PLI) Scheme for Textiles Part-1\nMinistry Of Textiles\nThe scheme aims to promote MMF and technical textile production for global competitiveness and employment generation. Through this scheme, performance-based financial incentives are provided to textile manufacturers.\nEmployment Generation\nMMF Apparel\nMMF Fabrics\nTechnical Textiles\nTextile Manufacturers\nTextile Production",
+  "detail": {
+    "data": {
+      "_id": "69e873ffc9e1e72295ed13eb",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " The applicant should visit the official portal: "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "http://PLI.texmin.gov.in"
+                      }
+                    ],
+                    "link": "https://pli.texmin.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "The applicant should fill out the online application form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "The applicant should upload documents and submit an undertaking."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "The applicant should pay the ₹50,000/- application fee online."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 5: "
+                  },
+                  {
+                    "text": "The applicant will receive an acknowledgement with the Application ID."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 6: "
+                  },
+                  {
+                    "text": "The Ministry/PMA may raise queries, which must be responded to within the prescribed time."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 7: "
+                  },
+                  {
+                    "text": "Applications are evaluated and selected by the Selection Committee."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 8: "
+                  },
+                  {
+                    "text": "Selected applicants receive a Letter of Approval."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 9: "
+                  },
+                  {
+                    "text": "The applicant should commence manufacturing and achieve the required targets."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 10: "
+                  },
+                  {
+                    "text": "The participant should submit annual incentive claims online."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 11: "
+                  },
+                  {
+                    "text": "Claims are verified and approved."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 12: "
+                  },
+                  {
+                    "text": "The incentive is disbursed to the bank account."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 1:** The applicant should visit the official portal: [http://PLI.texmin.gov.in](https://pli.texmin.gov.in/).\n**Step 2:** The applicant should fill out the online application form.\n**Step 3:** The applicant should upload documents and submit an undertaking.\n**Step 4:** The applicant should pay the ₹50,000/- application fee online.\n**Step 5:** The applicant will receive an acknowledgement with the Application ID.\n**Step 6:** The Ministry/PMA may raise queries, which must be responded to within the prescribed time.\n**Step 7:** Applications are evaluated and selected by the Selection Committee.\n**Step 8:** Selected applicants receive a Letter of Approval.\n**Step 9:** The applicant should commence manufacturing and achieve the required targets.\n**Step 10:** The participant should submit annual incentive claims online.\n**Step 11:** Claims are verified and approved.\n**Step 12:** The incentive is disbursed to the bank account.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Textiles",
+            "value": 504
+          },
+          "schemeCategory": [
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Production Linked Incentive (PLI) Scheme for Textiles Part-1",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "PLITEXTTILES",
+          "schemeSubCategory": [
+            {
+              "label": "Employment services and jobs",
+              "value": "Employment services and jobs"
+            },
+            {
+              "label": "Machine & skill up-Gradation",
+              "value": "Machine & skill up-Gradation"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "MMF Fabrics",
+            "Technical Textiles",
+            "MMF Apparel",
+            "Textile Production",
+            "Textile Manufacturers",
+            "Employment Generation"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should establish a new company under Companies Act, 2013."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should invest a minimum of ₹300 crore (excluding land and administrative building)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should achieve minimum ₹600 crore turnover in the first performance year."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be a company/firm/LLP/trust incorporated in India."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should manufacture notified products only."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should maintain minimum value addition (60% or 30% for processing)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should have PAN, GST, and DIN."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Preference / Priority:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "Preference is given based on investment, employment, technical capacity, and location (higher preference to aspirational districts and Category C cities)."
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant should establish a new company under Companies Act, 2013.\n1. The applicant should invest a minimum of ₹300 crore (excluding land and administrative building).\n1. The applicant should achieve minimum ₹600 crore turnover in the first performance year.\n1. The applicant should be a company/firm/LLP/trust incorporated in India.\n1. The applicant should manufacture notified products only.\n1. The applicant should maintain minimum value addition (60% or 30% for processing).\n1. The applicant should have PAN, GST, and DIN.\n\n> **Preference / Priority:**\n\n> Preference is given based on investment, employment, technical capacity, and location (higher preference to aspirational districts and Category C cities).\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Financial Incentive:"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Incentive is provided to selected participants based on incremental turnover of notified products manufactured in India."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The incentive is available for a maximum period of 5 years from the first performance year."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Incentive Structure:"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Scheme Part-1"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "children": [
+                                {
+                                  "text": "Year 1: 15% on achieving ₹600 crore turnover"
+                                }
+                              ],
+                              "type": "list_item"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "text": "Year 2: 14% on ₹750 crore"
+                                }
+                              ],
+                              "type": "list_item"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "text": "Year 3: 13% on ₹937.5 crore"
+                                }
+                              ],
+                              "type": "list_item"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "text": "Year 4: 12% on ₹1171.87 crore"
+                                }
+                              ],
+                              "type": "list_item"
+                            },
+                            {
+                              "children": [
+                                {
+                                  "text": "Year 5: 11% on ₹1464.84 crore"
+                                }
+                              ],
+                              "type": "list_item"
+                            }
+                          ],
+                          "type": "ul_list"
+                        }
+                      ],
+                      "type": "ol_list"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Conditions Linked to Benefits:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The participant should achieve the minimum threshold investment and prescribed turnover to qualify for incentives."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The participant should achieve 25% incremental turnover over the previous year from Year 2 onwards."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Incentive is provided only when both turnover targets and incremental growth conditions are met."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Incremental turnover considered for incentive is capped at 35% growth."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Mode of Disbursement: "
+                },
+                {
+                  "text": "Incentive is disbursed through Direct Bank Transfer to the participant’s account via the Public Financial Management System (PFMS)."
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Frequency of Disbursement:"
+                },
+                {
+                  "text": " Incentive claims are processed and disbursed on an annual basis."
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Time of Disbursement: "
+                },
+                {
+                  "text": "Claims are processed within 45 days of submission by the Project Management Agency (PMA). Disbursement is made within 15 days after approval by the competent authority."
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Validity of Benefits: "
+                },
+                {
+                  "text": "The scheme is operational till 31 March 2030. Incentives are available for 5 consecutive performance years, subject to meeting eligibility conditions."
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n1. **Financial Incentive:**\n\n  - Incentive is provided to selected participants based on incremental turnover of notified products manufactured in India.\n  - The incentive is available for a maximum period of 5 years from the first performance year.\n\n1. **Incentive Structure:**\n\n  - **Scheme Part-1**\n\n\n\n\n      - Year 1: 15% on achieving ₹600 crore turnover\n      - Year 2: 14% on ₹750 crore\n      - Year 3: 13% on ₹937.5 crore\n      - Year 4: 12% on ₹1171.87 crore\n      - Year 5: 11% on ₹1464.84 crore\n\n\n\n\n> **Conditions Linked to Benefits:**\n\n\n- The participant should achieve the minimum threshold investment and prescribed turnover to qualify for incentives.\n- The participant should achieve 25% incremental turnover over the previous year from Year 2 onwards.\n- Incentive is provided only when both turnover targets and incremental growth conditions are met.\n- Incremental turnover considered for incentive is capped at 35% growth.\n\n> **Mode of Disbursement:** Incentive is disbursed through Direct Bank Transfer to the participant’s account via the Public Financial Management System (PFMS).\n\n> **Frequency of Disbursement:** Incentive claims are processed and disbursed on an annual basis.\n\n> **Time of Disbursement:** Claims are processed within 45 days of submission by the Project Management Agency (PMA). Disbursement is made within 15 days after approval by the competent authority.\n\n> **Validity of Benefits:** The scheme is operational till 31 March 2030. Incentives are available for 5 consecutive performance years, subject to meeting eligibility conditions.\n\n<br>\n\n",
+          "briefDescription": "The scheme aims to promote MMF and technical textile production for global competitiveness and employment generation. Through this scheme, performance-based financial incentives are provided to textile manufacturers.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The scheme \"Production Linked Incentive (PLI) Scheme for Textiles Part-1\" has been launched by the Ministry of Textiles, Government of India, and aims to promote the production of MMF Apparel, MMF Fabrics, and Technical Textiles to achieve scale, enhance global competitiveness, and generate employment. Through this scheme, financial incentives based on incremental turnover are provided to companies investing in the manufacturing of notified textile products under two components, Part-1 and Part-2. The scheme is implemented by the Ministry of Textiles with support from a Project Management Agency (PMA) and monitored by the Empowered Group of Secretaries (EGoS)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Objectives: ",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "To promote the production of MMF Apparel & Fabrics and Technical Textiles products in the country."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To enable the textile industry to achieve size and scale."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To become globally competitive and a creator of employment opportunities for people. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To support the creation of a viable enterprise and a competitive textile industry."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The scheme &quot;Production Linked Incentive (PLI) Scheme for Textiles Part-1&quot; has been launched by the Ministry of Textiles, Government of India, and aims to promote the production of MMF Apparel, MMF Fabrics, and Technical Textiles to achieve scale, enhance global competitiveness, and generate employment. Through this scheme, financial incentives based on incremental turnover are provided to companies investing in the manufacturing of notified textile products under two components, Part-1 and Part-2. The scheme is implemented by the Ministry of Textiles with support from a Project Management Agency (PMA) and monitored by the Empowered Group of Secretaries (EGoS).\n> **Objectives:** \n\n\n- To promote the production of MMF Apparel &amp; Fabrics and Technical Textiles products in the country.\n- To enable the textile industry to achieve size and scale.\n- To become globally competitive and a creator of employment opportunities for people. \n- To support the creation of a viable enterprise and a competitive textile industry.\n\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should not be bankrupt or a defaulter."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should not be blacklisted by any government authority."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Turnover from trading or job work is not considered."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "\n- The applicant should not be bankrupt or a defaulter.\n- The applicant should not be blacklisted by any government authority.\n- Turnover from trading or job work is not considered.\n\n<br>\n\n",
+          "references": [
+            {
+              "title": "Official Website",
+              "url": "https://pli.texmin.gov.in/Scheme-Notifications"
+            },
+            {
+              "title": "Guidelines",
+              "url": "https://pli.texmin.gov.in/frontend/images/Documents/4.%20PLI%20Guidelines_28.12.2021.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "plitexttiles"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69e87444add8ffad636b6a35",
+      "en": {
+        "documentsRequired_md": "\n1. Application Form\n1. Undertaking (Duly Signed and Notarised)\n1. Auditor’s Certificate\n1. Chartered Engineer Certificate\n1. Audited Financial Statements\n1. GST Invoices\n1. Quarterly Review Reports (QRRs)\n1. Consumption And Inventory Register\n1. Proof Of Investment\n1. Company Incorporation Documents\n1. PAN, GST, DIN Details\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Application Form"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Undertaking (Duly Signed and Notarised)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Auditor’s Certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Chartered Engineer Certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Audited Financial Statements"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "GST Invoices"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Quarterly Review Reports (QRRs)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Consumption And Inventory Register"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Proof Of Investment"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Company Incorporation Documents"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "PAN, GST, DIN Details"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69e873ffc9e1e72295ed13eb"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69e87a28add8ffad636b82a8",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Scheme Part-1 is a component of the Production Linked Incentive (PLI) Scheme for Textiles that provides financial incentives to applicants making higher investments and achieving higher turnover in notified textile products."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Scheme Part-1 is a component of the Production Linked Incentive (PLI) Scheme for Textiles that provides financial incentives to applicants making higher investments and achieving higher turnover in notified textile products.\n<br>\n\n",
+            "question": "What is Scheme Part-1 under the PLI Scheme for Textiles?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant should make a minimum investment of ₹300 crore (excluding land and administrative building costs)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant should make a minimum investment of ₹300 crore (excluding land and administrative building costs).\n<br>\n\n",
+            "question": "What is the minimum investment required under Scheme Part-1?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant should achieve a minimum turnover of ₹600 crore from notified products in the first performance year."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant should achieve a minimum turnover of ₹600 crore from notified products in the first performance year.\n<br>\n\n",
+            "question": "What is the minimum turnover required under Scheme Part-1?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant should be a company/firm/LLP/trust incorporated in India and, upon selection, should form a new company under the Companies Act, 2013."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant should be a company/firm/LLP/trust incorporated in India and, upon selection, should form a new company under the Companies Act, 2013.\n<br>\n\n",
+            "question": "Who can apply under Scheme Part-1?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant should manufacture notified MMF Apparel, MMF Fabrics, and Technical Textile products as specified under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant should manufacture notified MMF Apparel, MMF Fabrics, and Technical Textile products as specified under the scheme.\n<br>\n\n",
+            "question": "What kind of products are covered under Scheme Part-1?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The incentive is calculated based on incremental turnover of notified products over the base year, subject to achieving prescribed thresholds and conditions."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The incentive is calculated based on incremental turnover of notified products over the base year, subject to achieving prescribed thresholds and conditions.\n<br>\n\n",
+            "question": "How is the incentive calculated under Scheme Part-1?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Incentives range from 15% in the first year to 11% in the fifth year, depending on the achieved turnover levels."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Incentives range from 15% in the first year to 11% in the fifth year, depending on the achieved turnover levels.\n<br>\n\n",
+            "question": "What are the incentive rates under Scheme Part-1?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the applicant should achieve a minimum 25% incremental turnover growth over the previous year from the second year onwards."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the applicant should achieve a minimum 25% incremental turnover growth over the previous year from the second year onwards.\n<br>\n\n",
+            "question": "Is there any growth condition to receive incentives?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Incentives are available for a maximum of 5 years, subject to meeting all conditions."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Incentives are available for a maximum of 5 years, subject to meeting all conditions.\n<br>\n\n",
+            "question": "For how many years are incentives available under Scheme Part-1?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Incentives are disbursed through Direct Bank Transfer via the Public Financial Management System (PFMS) after approval of claims."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Incentives are disbursed through Direct Bank Transfer via the Public Financial Management System (PFMS) after approval of claims.\n<br>\n\n",
+            "question": "How are incentives disbursed under Scheme Part-1?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant can start claiming incentives after meeting the required investment and turnover thresholds in the performance year."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant can start claiming incentives after meeting the required investment and turnover thresholds in the performance year.\n<br>\n\n",
+            "question": "When can an applicant start claiming incentives?"
+          }
+        ]
+      },
+      "schemeId": "69e873ffc9e1e72295ed13eb"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

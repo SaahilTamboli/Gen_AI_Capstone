@@ -1,0 +1,1405 @@
+{
+  "slug": "sfurti",
+  "source_url": "https://www.myscheme.gov.in/schemes/sfurti",
+  "listing_card": "Scheme of Fund for Regeneration of Traditional Industries\nMinistry Of Micro, Small and Medium Enterprises\nTo make the traditional industries more productive and competitive and facilitating their sustainable development, the Govt. of India announced in 2005-06, setting up of a fund for the regeneration of traditional industries. Pursuant to this announcement, a Central Sector Scheme titled the “SFURTI\".\nCoir\nHard Intervention\nMSME\nSFURTI\nSoft Intervention\nThematic Intervention\nTraditional Industries",
+  "detail": {
+    "data": {
+      "_id": "65467165ca66628dc29f2333",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01:"
+                      },
+                      {
+                        "text": " Eligible agencies/organizations may submit the proposal online. The applicant/agency/organization needs to visit on "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "SFURTI Portal"
+                          }
+                        ],
+                        "link": "https://sfurti.msme.gov.in/SFURTI/Home.aspx",
+                        "type": "link"
+                      },
+                      {
+                        "text": " and register/sign up on the portal by entering their correct details."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02"
+                      },
+                      {
+                        "text": ": For applicant/organization needs to login through their ID on the "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "SFURTI Portal"
+                          }
+                        ],
+                        "link": "https://sfurti.msme.gov.in/SFURTI/SignUp.aspx",
+                        "type": "link"
+                      },
+                      {
+                        "text": " and fill out the application form completely."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " Upload all the relevant documents and verify the details."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 04:"
+                      },
+                      {
+                        "text": " Submit the application form."
+                      }
+                    ],
+                    "type": "paragraph"
+                  }
+                ],
+                "type": "align_justify"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Instructions For Filling Concept Scorecard"
+                      }
+                    ],
+                    "link": "https://sfurti.msme.gov.in/WriteReadData/Circular/Instruction&UserMannual.pdf",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 01:** Eligible agencies/organizations may submit the proposal online. The applicant/agency/organization needs to visit on [SFURTI Portal](https://sfurti.msme.gov.in/SFURTI/Home.aspx) and register/sign up on the portal by entering their correct details.\n**Step 02**: For applicant/organization needs to login through their ID on the [SFURTI Portal](https://sfurti.msme.gov.in/SFURTI/SignUp.aspx) and fill out the application form completely.\n**Step 03:** Upload all the relevant documents and verify the details.\n**Step 04:** Submit the application form.\n[Instructions For Filling Concept Scorecard](https://sfurti.msme.gov.in/WriteReadData/Circular/Instruction&UserMannual.pdf)\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Coir Board, Ministry Of Micro, Small & Medium Enterprises, Government Of India",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Infra",
+          "schemeName": "Scheme of Fund for Regeneration of Traditional Industries",
+          "schemeOpenDate": "2005-04-01",
+          "schemeShortTitle": "SFURTI",
+          "schemeSubCategory": [
+            {
+              "label": "Machine & skill up-Gradation",
+              "value": "Machine & skill up-Gradation"
+            },
+            {
+              "label": "Loan",
+              "value": "Loan"
+            },
+            {
+              "label": "Technology upgradation",
+              "value": "Technology upgradation"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "SFURTI",
+            "Traditional Industries",
+            "MSME",
+            "Coir",
+            "Soft Intervention",
+            "Hard Intervention",
+            "Thematic Intervention"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Artists",
+              "value": "artists"
+            },
+            {
+              "label": "Government Organisation",
+              "value": "government-organisation"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            },
+            {
+              "label": "NGO",
+              "value": "ngo"
+            },
+            {
+              "label": "Registered Societies",
+              "value": "registered-societies"
+            },
+            {
+              "label": "Self Help Groups (SHGS)",
+              "value": "self-help-groups"
+            },
+            {
+              "label": "State Government",
+              "value": "state-government"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Non-Government organizations (NGOs), institutions of the Central and State Governments and Semi-Government institutions, field functionaries of State and Central Govt., Panchayati Raj institutions (PRIs), Private sector by forming cluster-specific SPVs, Corporates and Corporate Responsibility (CSR) foundations with expertise to undertake cluster development."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Criteria for Selection of Clusters:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The Selection of Clusters will be based on their geographical concentration which would be around 500 beneficiary families of artisans/micro-enterprises, suppliers of raw materials, traders, service providers, etc., located within one or two revenue subdivisions in a District (or in contiguous Districts.)"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The potential for growth in production and generation of employment opportunities will also be considered in selecting clusters under SFURTI."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The geographical distribution of the clusters throughout the country, with at least 10% located in the North Eastern region will also be kept in view while selecting Clusters."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "eligibilityDescription_md": "\n   1. Non-Government organizations (NGOs), institutions of the Central and State Governments and Semi-Government institutions, field functionaries of State and Central Govt., Panchayati Raj institutions (PRIs), Private sector by forming cluster-specific SPVs, Corporates and Corporate Responsibility (CSR) foundations with expertise to undertake cluster development.\n\n&gt; **Criteria for Selection of Clusters:**\n\n\n   1. The Selection of Clusters will be based on their geographical concentration which would be around 500 beneficiary families of artisans/micro-enterprises, suppliers of raw materials, traders, service providers, etc., located within one or two revenue subdivisions in a District (or in contiguous Districts.)\n   1. The potential for growth in production and generation of employment opportunities will also be considered in selecting clusters under SFURTI.\n   1. The geographical distribution of the clusters throughout the country, with at least 10% located in the North Eastern region will also be kept in view while selecting Clusters.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "100% of Project cost excluding/except Hard Interventions."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": " 90% of Hard Intervention is eligible for the  North Eastern Region, UT of Jammu & Kashmir and Hill States, and 75% of Hard Intervention for Others."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "#"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Project Intervention"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Scheme Funding"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Financial Limit "
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Financial Limit "
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Implementing Agency Share"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "A"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Cluster Interventions"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "A1"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Soft Interventions including skill training, capacity building, and design development "
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "100%"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Subject to a maximum of 33% of A (Total cost of Cluster Interventions both hard and soft interventions) or ₹25.00 lakh, whichever is less."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Maximum ₹8 crores per project (A+B+C)"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Nil"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "A2"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Hard Interventions including CFCs, RMBs, training Centres, etc.*"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "75%"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": ""
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Maximum ₹8 crores per project (A+B+C)"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "25% of Project Cost"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "B"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Cost of Technical Agency "
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "100%"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "8% of A1+A2 (Total cost of Cluster Interventions both hard and soft interventions)"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Maximum ₹8 crores per project (A+B+C)"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Nil"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "C"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "**Cost of IA/SPV including CDE"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "100%"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Maximum ₹20.00 lakh per project."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Maximum ₹8 crores per project (A+B+C)"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Nil"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                }
+              ],
+              "type": "table"
+            },
+            {
+              "children": [
+                {
+                  "text": "* 90%:10% in the case of the North Eastern Region (NER), UT of J&K and hill states."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "** This may include remuneration of Cluster Development Executive (CDE) and other expenses incidental to the entire 3-year project implementation. "
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "benefits_md": "\n   1. 100% of Project cost excluding/except Hard Interventions.\n   1.  90% of Hard Intervention is eligible for the  North Eastern Region, UT of Jammu &amp;amp; Kashmir and Hill States, and 75% of Hard Intervention for Others.\n\n**#****Project Intervention****Scheme Funding****Financial Limit** **Financial Limit** **Implementing Agency Share**ACluster InterventionsA1Soft Interventions including skill training, capacity building, and design development 100%Subject to a maximum of 33% of A (Total cost of Cluster Interventions both hard and soft interventions) or ₹25.00 lakh, whichever is less.Maximum ₹8 crores per project (A+B+C)NilA2Hard Interventions including CFCs, RMBs, training Centres, etc.*75%Maximum ₹8 crores per project (A+B+C)25% of Project CostBCost of Technical Agency 100%8% of A1+A2 (Total cost of Cluster Interventions both hard and soft interventions)Maximum ₹8 crores per project (A+B+C)NilC**Cost of IA/SPV including CDE100%Maximum ₹20.00 lakh per project.Maximum ₹8 crores per project (A+B+C)Nil* 90%:10% in the case of the North Eastern Region (NER), UT of J&amp;K and hill states.\n** This may include remuneration of Cluster Development Executive (CDE) and other expenses incidental to the entire 3-year project implementation. \n",
+          "briefDescription": "To make the traditional industries more productive and competitive and facilitating their sustainable development, the Govt. of India announced in 2005-06, setting up of a fund for the regeneration of traditional industries. Pursuant to this announcement, a Central Sector Scheme titled the “SFURTI\".",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "“Scheme of Fund for Regeneration of Traditional Industries (SFURTI)” is a programme of the Ministry of Micro Small and Medium Enterprises, Government of India and was launched in the year 2005 with the view to make the traditional industries more competitive, market-driven, productive, profitable and capable of providing sustainable employment for traditional industry artisans and rural entrepreneurs. The Coir Board is the Nodal Agency for the implementation of the scheme. The scheme is being implemented by the Board through the Implementing Agencies engaged by the Board for each cluster. This scheme focuses on physical infrastructure creation, technology upgradation, training, product development, innovation, design interventions, marketability, improved packaging and marketing infrastructure with the aim of improving artisanal income."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Objectives of the Scheme:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "To organize the traditional industries and artisans into collectives to make them competitive and provide support for their long-term sustainability and economy of scale."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To provide sustained employment for traditional industry artisans and producers."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To enhance the marketability of products of such clusters and collectives by providing support for new products, design intervention and improved packaging and also the improvement of marketing infrastructure."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To equip traditional artisans and producers of the associated clusters with improved skills and capabilities through training and exposure visits."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To promote collective business enterprises of traditional artisans and producers."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To make provision for common facilities and improved tools and equipment for artisans and producers to promote optimum utilization of infrastructure facilities."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To provide for the setting up of a multi-product cluster with an integrated value chain and a strong market-driven approach for viability and long-term sustainability of the cluster."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To strengthen the cluster governance systems with the active participation of the stakeholders, so that they are able to gauge the emerging challenges and opportunities, respond to them in a coherent manner and ensure equitable distribution of surplus generated by the collective among all the artisans and producers."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To promote traditional skills, improved technologies, advanced processes, market intelligence and new models of public-private partnerships, to gradually replicate similar models of collective/cluster-based traditional industries."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To focus on penetrating uncovered districts, aspirational districts, etc. for setting up collectives covering traditional industries with a special focus on endangered arts and crafts."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To support traditional artisans with a special focus on disadvantaged communities like SCs, STs, women, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To ensure convergence from the design stage with each activity of the cluster formation and operations thereof."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To identify and understand the collective/cluster's target customers, understand their needs and aspirations and develop the present product lines to meet the requirements. Substantial focus should be on the buyer segment that places a premium on natural, eco-friendly, ethically sourced and the uniqueness of the Khadi and Village and Industries products."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To develop specific product lines out of the currently offered diversified basket of heterogeneous products based on the understanding of the target consumer segment. A brand unification exercise also needs to be done to maximize the value."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To make a paradigm shift from a supply-driven selling model to a market-driven model with the right branding, focus product mix and correct positioning and right pricing to make the offering holistic and optimal for each of the focus categories."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To tap E-Commerce as a major marketing channel and devise a quick strategy to make its presence felt in the E-Retail space."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To make substantial investments in the area of product design and quality improvement, Research and Development and emerging technologies based on the market trends with an eye to standardizing the quality of inputs and processes so that the products meet the quality benchmarks."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To extensively promote the latest technological advancements in order to take local to global in line with the call for 'Atma Nirbhar Bharat'."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To establish collectives with a special focus on the adoption of Industry 4.0, blockchain for traceability, digitization of turnover and artisan income, digitization of training modules, effluent treatment, fire safety, green energy, knowledge repositories, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To encourage and promote Green and sustainable products and processes. "
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Project Interventions:"
+                    },
+                    {
+                      "text": " The Scheme covers three types of interventions namely Soft Interventions, Hard Interventions and Thematic interventions."
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Soft Interventions: General awareness, counselling, motivation and trust building, Skill development and capacity building, Institution development, Exposure visits, Market promotion initiatives, Design and product development, Participation in seminars, workshops and training programmes on technology up-gradation etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Hard Interventions: Creation of facilities such as Multiple facilities for multiple products and packaging wherever needed, Common Facility centres (CFCs), Raw Material Banks (RMBs), Up-gradation of production infrastructure, Tools and technology up-gradation, Warehousing facility, Training Centre, Value addition and processing Centre."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Thematic Interventions: Cross-cutting thematic interventions at the sector level including several clusters in the same sector with emphasis on both domestic and international markets. These will primarily include Brand-building and promotion campaigns, new media marketing, e-commerce initiatives and innovation."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Institutional Arrangement:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Scheme Steering Committee (SSC)"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Nodal Agencies (NAs)"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Technical Agency (TA)"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Implementing Agency (IA)"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Implementation Methodology:"
+                    }
+                  ],
+                  "type": "block_quote"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Web-Based Project Management System (PMS)"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Identification of a tentative list of clusters"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Engagement and appointment of Technical Agencies (TAs)"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Approval from the Scheme Steering Committee (SSC)"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Pre-requisites for Release of Funds"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Release of Funds to Nodal Agencies (NAs)"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Release of Funds to Implementing Agency (IA)"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "“Scheme of Fund for Regeneration of Traditional Industries (SFURTI)” is a programme of the Ministry of Micro Small and Medium Enterprises, Government of India and was launched in the year 2005 with the view to make the traditional industries more competitive, market-driven, productive, profitable and capable of providing sustainable employment for traditional industry artisans and rural entrepreneurs. The Coir Board is the Nodal Agency for the implementation of the scheme. The scheme is being implemented by the Board through the Implementing Agencies engaged by the Board for each cluster. This scheme focuses on physical infrastructure creation, technology upgradation, training, product development, innovation, design interventions, marketability, improved packaging and marketing infrastructure with the aim of improving artisanal income.\n&gt; **Objectives of the Scheme:**\n\n\n   1. To organize the traditional industries and artisans into collectives to make them competitive and provide support for their long-term sustainability and economy of scale.\n   1. To provide sustained employment for traditional industry artisans and producers.\n   1. To enhance the marketability of products of such clusters and collectives by providing support for new products, design intervention and improved packaging and also the improvement of marketing infrastructure.\n   1. To equip traditional artisans and producers of the associated clusters with improved skills and capabilities through training and exposure visits.\n   1. To promote collective business enterprises of traditional artisans and producers.\n   1. To make provision for common facilities and improved tools and equipment for artisans and producers to promote optimum utilization of infrastructure facilities.\n   1. To provide for the setting up of a multi-product cluster with an integrated value chain and a strong market-driven approach for viability and long-term sustainability of the cluster.\n   1. To strengthen the cluster governance systems with the active participation of the stakeholders, so that they are able to gauge the emerging challenges and opportunities, respond to them in a coherent manner and ensure equitable distribution of surplus generated by the collective among all the artisans and producers.\n   1. To promote traditional skills, improved technologies, advanced processes, market intelligence and new models of public-private partnerships, to gradually replicate similar models of collective/cluster-based traditional industries.\n   1. To focus on penetrating uncovered districts, aspirational districts, etc. for setting up collectives covering traditional industries with a special focus on endangered arts and crafts.\n   1. To support traditional artisans with a special focus on disadvantaged communities like SCs, STs, women, etc.\n   1. To ensure convergence from the design stage with each activity of the cluster formation and operations thereof.\n   1. To identify and understand the collective/cluster&amp;#39;s target customers, understand their needs and aspirations and develop the present product lines to meet the requirements. Substantial focus should be on the buyer segment that places a premium on natural, eco-friendly, ethically sourced and the uniqueness of the Khadi and Village and Industries products.\n   1. To develop specific product lines out of the currently offered diversified basket of heterogeneous products based on the understanding of the target consumer segment. A brand unification exercise also needs to be done to maximize the value.\n   1. To make a paradigm shift from a supply-driven selling model to a market-driven model with the right branding, focus product mix and correct positioning and right pricing to make the offering holistic and optimal for each of the focus categories.\n   1. To tap E-Commerce as a major marketing channel and devise a quick strategy to make its presence felt in the E-Retail space.\n   1. To make substantial investments in the area of product design and quality improvement, Research and Development and emerging technologies based on the market trends with an eye to standardizing the quality of inputs and processes so that the products meet the quality benchmarks.\n   1. To extensively promote the latest technological advancements in order to take local to global in line with the call for &amp;#39;Atma Nirbhar Bharat&amp;#39;.\n   1. To establish collectives with a special focus on the adoption of Industry 4.0, blockchain for traceability, digitization of turnover and artisan income, digitization of training modules, effluent treatment, fire safety, green energy, knowledge repositories, etc.\n   1. To encourage and promote Green and sustainable products and processes. \n\n&gt; **Project Interventions:** The Scheme covers three types of interventions namely Soft Interventions, Hard Interventions and Thematic interventions.\n\n\n  - Soft Interventions: General awareness, counselling, motivation and trust building, Skill development and capacity building, Institution development, Exposure visits, Market promotion initiatives, Design and product development, Participation in seminars, workshops and training programmes on technology up-gradation etc.\n  - Hard Interventions: Creation of facilities such as Multiple facilities for multiple products and packaging wherever needed, Common Facility centres (CFCs), Raw Material Banks (RMBs), Up-gradation of production infrastructure, Tools and technology up-gradation, Warehousing facility, Training Centre, Value addition and processing Centre.\n  - Thematic Interventions: Cross-cutting thematic interventions at the sector level including several clusters in the same sector with emphasis on both domestic and international markets. These will primarily include Brand-building and promotion campaigns, new media marketing, e-commerce initiatives and innovation.\n\n&gt; **Institutional Arrangement:**\n\n\n  - Scheme Steering Committee (SSC)\n  - Nodal Agencies (NAs)\n  - Technical Agency (TA)\n  - Implementing Agency (IA)\n\n&gt; **Implementation Methodology:**\n\n\n  - Web-Based Project Management System (PMS)\n  - Identification of a tentative list of clusters\n  - Engagement and appointment of Technical Agencies (TAs)\n  - Approval from the Scheme Steering Committee (SSC)\n  - Pre-requisites for Release of Funds\n  - Release of Funds to Nodal Agencies (NAs)\n  - Release of Funds to Implementing Agency (IA)\n\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Official Website",
+              "url": "http://coirboard.gov.in/?page_id=221"
+            },
+            {
+              "title": "Guidelines",
+              "url": "https://sfurti.msme.gov.in/WriteReadData/Circular/SFURTI_NEW.pdf"
+            },
+            {
+              "title": "SFURTI Portal",
+              "url": "https://sfurti.msme.gov.in/SFURTI/Home.aspx"
+            },
+            {
+              "title": "Coir Board",
+              "url": "https://www.coirservices.gov.in/frm_login.aspx"
+            },
+            {
+              "title": "FAQs",
+              "url": "https://www.kviconline.gov.in/sfurti/jsp/FrequentlyAskedQuestions.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "sfurti"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6546717eae050a9d8fc858ab",
+      "en": {
+        "documentsRequired_md": "1.\tCertificate of Registration of the organization\n2.\tEndorsement from Promoting Organisation (if applicable)\n3.\tEstablishment date &amp; summary of registered organization\n4.\tList of Governing Body/Board of Directors\n5.\tDetails of Areas of activity\n6.\tList of organizations with which formal MoUs/linkages exist\n7.\tAnnual Audited statement &amp; IT returns for the last 3 years\n8.\tDetails of Recognitions &amp; Awards\n9.\tDetails of Team/Staff with cluster experience\n10.\tBank account details\n11.\tAny other document, as required\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "1.\tCertificate of Registration of the organization"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "2.\tEndorsement from Promoting Organisation (if applicable)"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "3.\tEstablishment date & summary of registered organization"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "4.\tList of Governing Body/Board of Directors"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "5.\tDetails of Areas of activity"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "6.\tList of organizations with which formal MoUs/linkages exist"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "7.\tAnnual Audited statement & IT returns for the last 3 years"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "8.\tDetails of Recognitions & Awards"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "9.\tDetails of Team/Staff with cluster experience"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "10.\tBank account details"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "11.\tAny other document, as required"
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "65467165ca66628dc29f2333"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "65467579ae050a9d8fc85bef",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "To make the traditional industries more productive and competitive and facilitating their sustainable development, the Govt. of India announced in 2005-06, setting up of a fund for regeneration of traditional industries. Pursuant to this announcement, a Central Sector Scheme titled the “Scheme of Fund for Regeneration of Traditional Industries (SFURTI)” was launched. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "To make the traditional industries more productive and competitive and facilitating their sustainable development, the Govt. of India announced in 2005-06, setting up of a fund for regeneration of traditional industries. Pursuant to this announcement, a Central Sector Scheme titled the \"Scheme of Fund for Regeneration of Traditional Industries (SFURTI)\" was launched. \n",
+            "question": "What is SFURTI?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Ministry of Micro, Small & Medium Enterprises is implementing the scheme with a view to organizing traditional industries and artisans into clusters to make them competitive and increase their income."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Ministry of Micro, Small & Medium Enterprises is implementing the scheme with a view to organizing traditional industries and artisans into clusters to make them competitive and increase their income.\n",
+            "question": "Which ministry is implementing this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "To develop clusters of traditional industries in the country over a period of five years.\nTo make traditional industries more competitive, market-driven, productive, and profitable.\nTo strengthen the cluster governance systems with the active participation of the stakeholders.\nTo build up innovative and traditional skills, improved technologies, advanced processes, market intelligence, and new models of public-private partnerships, so as to gradually replicate similar models of cluster-based regenerated traditional industries."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "To develop clusters of traditional industries in the country over a period of five years.\nTo make traditional industries more competitive, market-driven, productive, and profitable.\nTo strengthen the cluster governance systems with the active participation of the stakeholders.\nTo build up innovative and traditional skills, improved technologies, advanced processes, market intelligence, and new models of public-private partnerships, so as to gradually replicate similar models of cluster-based regenerated traditional industries.\n",
+            "question": "What are the objectives of SFURTI?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Following is the list of organisations/institutions that can apply for SFRUTI:\nNon-Government Organizations (NGOs)\nInstitutions of the Central and State Governments\nSemi-Government institutions\nField functionaries of State and Central Government\nPanchayati Raj Institutions (PRIs)"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Following is the list of organisations/institutions that can apply for SFRUTI:\nNon-Government Organizations (NGOs)\nInstitutions of the Central and State Governments\nSemi-Government institutions\nField functionaries of State and Central Government\nPanchayati Raj Institutions (PRIs)\n",
+            "question": "Who can apply for SFURTI? "
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The time frame for implementation of Project will be 3 years."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The time frame for implementation of Project will be 3 years.\n",
+            "question": "What is the duration of Project?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Scheme covers three types of interventions: Soft Interventions, Hard Intervention & Thematic Interventions"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Scheme covers three types of interventions: Soft Interventions, Hard Intervention & Thematic Interventions\n",
+            "question": "How many types of Interventions are covered under Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Soft Interventions under the project would consist of activities such as\ni. General Awareness, counseling, motivation and Trust building\nii. Skill development and Capacity Building\niii. Institutional development\niv. Exposure visits\nv. Market Promotion initiatives\nvi. Design and Product Development\nvii. Participation in seminars, workshops and training programmes on\ntechnology up-gradations, etc. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Soft Interventions under the project would consist of activities such as\ni. General Awareness, counseling, motivation and Trust building\nii. Skill development and Capacity Building\niii. Institutional development\niv. Exposure visits\nv. Market Promotion initiatives\nvi. Design and Product Development\nvii. Participation in seminars, workshops and training programmes on\ntechnology up-gradations, etc. \n",
+            "question": "What the activities covered under Soft Intervention?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Hard interventions will include creation of following facilities:\ni. Creation of Common Facility Centres (CFCs)\nii. Raw Material Banks (RMBs)\niii. Up-gradation of Production Infrastructure\niv. Tools and Technological up-gradation such as Charkha upgradation, tool-kits distribution, etc\nv. Warehousing Facility\nvi. Training Centre\nvii. Value addition and processing centre\nNote: The assistance for raw material bank (RMB) shall be leveraged with financial institution for enhanced credit."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Hard interventions will include creation of following facilities:\ni. Creation of Common Facility Centres (CFCs)\nii. Raw Material Banks (RMBs)\niii. Up-gradation of Production Infrastructure\niv. Tools and Technological up-gradation such as Charkha upgradation, tool-kits distribution, etc\nv. Warehousing Facility\nvi. Training Centre\nvii. Value addition and processing centre\nNote: The assistance for raw material bank (RMB) shall be leveraged with financial institution for enhanced credit.\n",
+            "question": "What the facilities covered under Hard Intervention?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No. Land should be owned by Implementing Agency."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No. Land should be owned by Implementing Agency.\n",
+            "question": "Whether the cost of land is included in the project cost?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Implementing Agencies (IAs) would be non-Governmental Organisations (NGOs), Institutions of the Central and State Governments and Semi-Government Institutions, field functionaries of State & Central Government Panchayati Raj Institutions (PRIs), etc suitable expertise to undertake cluster development. One IA may normally be assigned only one cluster (unless it is an agency with State-wide coverage). The selection of IAs, based on their regional reputation and experience of working at the grass-roots level, will be done by the Nodal Agencies (NAs), on the basis of transparent criteria. Private sector participation shall also be encouraged for the\nimplementation of the cluster projects. Corporate entities can also take up projects directly by forming cluster-specific SPVs. Corporates and Corporate Social Responsibility (CSR) foundations with expertise in cluster development will be encouraged to participate as IAs."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Implementing Agencies (IAs) would be non-Governmental Organisations (NGOs), Institutions of the Central and State Governments and Semi-Government Institutions, field functionaries of State & Central Government Panchayati Raj Institutions (PRIs), etc suitable expertise to undertake cluster development. One IA may normally be assigned only one cluster (unless it is an agency with State-wide coverage). The selection of IAs, based on their regional reputation and experience of working at the grass-roots level, will be done by the Nodal Agencies (NAs), on the basis of transparent criteria. Private sector participation shall also be encouraged for the\nimplementation of the cluster projects. Corporate entities can also take up projects directly by forming cluster-specific SPVs. Corporates and Corporate Social Responsibility (CSR) foundations with expertise in cluster development will be encouraged to participate as IAs.\n",
+            "question": "Who can play the role of Implementing Agencies (I.A.)?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No. One Implementing Agency may normally be assigned only one cluster (unless it is an\nagency with State-wide coverage)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No. One Implementing Agency may normally be assigned only one cluster (unless it is an\nagency with State-wide coverage).\n",
+            "question": "Can implementing agencies take up more than one traditional industry?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Established national/ regional level institutions, with proven expertise in artisanal and small enterprise cluster development shall be empanelled as Technical Agencies by Nodal Agency (N.A.) only can play the role of Technical Agency (T.A)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Established national/ regional level institutions, with proven expertise in artisanal and small enterprise cluster development shall be empanelled as Technical Agencies by Nodal Agency (N.A.) only can play the role of Technical Agency (T.A).\n",
+            "question": "Who can play the role of Technical Agencies (T.A.)?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Broadly, „traditional industry‟ means an activity which produces marketable products, using locally available raw materials and skills and indigenous technology. Traditional Industry Cluster, in the Context of this document, refers to a geographical concentration of a sizable number of artisans or micro-enterprises, suppliers of raw materials, traders, service providers, etc. producing, processing, and servicing the same or similar types of products and facing common opportunities and threats"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Broadly, ,,traditional industry\" means an activity which produces marketable products, using locally available raw materials and skills and indigenous technology. Traditional Industry Cluster, in the Context of this document, refers to a geographical concentration of a sizable number of artisans or micro-enterprises, suppliers of raw materials, traders, service providers, etc. producing, processing, and servicing the same or similar types of products and facing common opportunities and threats\n",
+            "question": "What is the definition of “Traditional Industry”?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Coir is generally referred to as “Golden Fibre”, which is a bye-product of coconut, extracted from the coconut husk."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Coir is generally referred to as \"Golden Fibre\", which is a bye-product of coconut, extracted from the coconut husk.\n",
+            "question": "What is Coir?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Broadly, “traditional industry‟ means an activity which produces marketable products, using\nlocally available raw material and skills and indigenous technology. Traditional Industry Cluster,\nin the context of this document, refers to a geographical concentration of a sizable number of artisans or micro enterprises, suppliers of raw materials, traders, service providers, etc. producing, processing and servicing the same or similar types of products and facing common opportunities and threats."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Broadly, \"traditional industry\" means an activity which produces marketable products, using\nlocally available raw material and skills and indigenous technology. Traditional Industry Cluster,\nin the context of this document, refers to a geographical concentration of a sizable number of artisans or micro enterprises, suppliers of raw materials, traders, service providers, etc. producing, processing and servicing the same or similar types of products and facing common opportunities and threats.\n",
+            "question": "What is the definition of “Traditional Industry”?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Clusters are defined as “geographical concentrations of inter-connected enterprises and associated institutions that face common challenges and opportunities”. This definition highlights two essential features of clusters: they consist of a critical mass of enterprises located in geographical proximity to each other and enterprises within them share many common features."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Clusters are defined as \"geographical concentrations of inter-connected enterprises and associated institutions that face common challenges and opportunities\". This definition highlights two essential features of clusters: they consist of a critical mass of enterprises located in geographical proximity to each other and enterprises within them share many common features.\n",
+            "question": "What is a cluster?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Common Facility Centre (CFC) is one of the Components in Hard Intervention where which\nartisans/end users can utilize the machineries installed thereon and manufacture coir based\nvalue added products. CFC can also be used as a warehouse for storing and maintaining\nfinished products."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Common Facility Centre (CFC) is one of the Components in Hard Intervention where which\nartisans/end users can utilize the machineries installed thereon and manufacture coir based\nvalue added products. CFC can also be used as a warehouse for storing and maintaining\nfinished products.\n",
+            "question": "What is the CFC?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The above eligible agency/organization has to submit the proposal online through the SFURTI Portal (https://sfurti.msme.gov.in/SFURTI/SignUp.aspx) and the same is to be scrutinized at the State Level and Zonal Level before submitting it to the Scheme Steering Committee for approval."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The above eligible agency/organization has to submit the proposal online through the SFURTI Portal (https://sfurti.msme.gov.in/SFURTI/SignUp.aspx) and the same is to be scrutinized at the State Level and Zonal Level before submitting it to the Scheme Steering Committee for approval.\n",
+            "question": "How to apply for SFRUTI? "
+          }
+        ]
+      },
+      "schemeId": "65467165ca66628dc29f2333"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

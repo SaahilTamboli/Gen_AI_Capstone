@@ -1,0 +1,690 @@
+{
+  "slug": "ipr",
+  "source_url": "https://www.myscheme.gov.in/schemes/ipr",
+  "listing_card": "Intellectual Property Right Scheme Under MSME Innovative Scheme\nMinistry Of Micro, Small and Medium Enterprises\nIntellectual Property Right Scheme offers legal and intellectual property filing support including patents, trademarks, copyrights, designs, geographical indications (GI) etc.\nBusiness & Entrepreneurship\nCopyrights\nDesigns\nGeographical Indications\nPatents\nTrademarks",
+  "detail": {
+    "data": {
+      "_id": "65a26cf06093f0fa331e839f",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration Process:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 01: After opening the website "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "https://innovative.msme.gov.in/"
+                      }
+                    ],
+                    "link": "https://innovative.msme.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " , click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Intellectual Property Rights (IPR)"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 02: On the next window ,scroll down click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "For registration as IPFC."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 03: Fill all the required details and click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Submit"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 04: Click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Validate"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration Process:**\nStep 01: After opening the website [https://innovative.msme.gov.in/](https://innovative.msme.gov.in/) , click on **Intellectual Property Rights (IPR)**.\nStep 02: On the next window ,scroll down click on **For registration as IPFC.**\nStep 03: Fill all the required details and click on **Submit**.\nStep 04: Click on **Validate**.\n<br>\n\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Intellectual Property Right Scheme Under MSME Innovative Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "IPR",
+          "schemeSubCategory": [
+            {
+              "label": "Intellectual property rights and patents",
+              "value": "Intellectual property rights and patents"
+            },
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Patents",
+            "Trademarks",
+            "Copyrights",
+            "Designs",
+            "Geographical Indications",
+            "Business & Entrepreneurship"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The beneficiary unit(s) must typically be a registered micro, small or medium enterprises."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Should have a valid Udyog Aadhaar Memorandum (UAM) or Udyam Registration certificate."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The beneficiary unit(s) must typically be a registered micro, small or medium enterprises.\n1. Should have a valid Udyog Aadhaar Memorandum (UAM) or Udyam Registration certificate.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "A Grant of up to ₹ 1,00,00,000/- would be provided to an IPFC in milestone-based (three or more) instalments."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Reimbursement for registration of Patent, Trademark, Geographical Indications (G.I.), and Design:"
+                    },
+                    {
+                      "text": " The maximum financial assistance to the eligible applicants under the IPR component is as follows:"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "S. No."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Item"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Maximum Financial Assistance"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "1."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Foreign Patent"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "₹ 5,000,00/-"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "2."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Domestic Patent"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "₹ 1,000,00/-"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "3."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "GI Registration"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "₹ 2,000,00/-"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "4."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Design Registration"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "₹ 15,000/-"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                }
+              ],
+              "type": "table"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n1. A Grant of up to ₹ 1,00,00,000/- would be provided to an IPFC in milestone-based (three or more) instalments.\n1. **Reimbursement for registration of Patent, Trademark, Geographical Indications (G.I.), and Design:** The maximum financial assistance to the eligible applicants under the IPR component is as follows:\n**S. No.****Item****Maximum Financial Assistance**1.Foreign Patent₹ 5,000,00/-2.Domestic Patent₹ 1,000,00/-3.GI Registration₹ 2,000,00/-4.Design Registration₹ 15,000/-<br>\n\n",
+          "briefDescription": "Intellectual Property Right Scheme offers legal and intellectual property filing support including patents, trademarks, copyrights, designs, geographical indications (GI) etc.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Launched by the Ministry of Micro, Small & Medium Enterprises , Intellectual Property Right Scheme offers legal and intellectual property filing support including patents, trademarks, copyrights, designs, geographical indications (GI) etc. The programme also provides IP advisory, consultation, Patentability Searches, Technology Gap Analyses and IP commercialisation through the establishment of Intellectual Property Facilitation Centres (IPFCs) across the country."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Objective:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The objective of the scheme is to improve the IP culture in India with the following interventions:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "• To enhance the awareness of Intellectual Property Rights (IPRs) amongst the MSMEs and to encourage creative intellectual endeavour in Indian economy;"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "• To take suitable measures for the protection of ideas, technological innovation and knowledge-driven business strategies developed by the MSMEs for their commercialization and effective utilization of IPR tools."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Activities:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "• Establishment of Intellectual Property Facilitation Centres (IPFCs)."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "• Reimbursement for registration of Patent, Trademark, Geographical Indications (G.I.), Design through IPFCs."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "Launched by the Ministry of Micro, Small &amp;amp; Medium Enterprises , Intellectual Property Right Scheme offers legal and intellectual property filing support including patents, trademarks, copyrights, designs, geographical indications (GI) etc. The programme also provides IP advisory, consultation, Patentability Searches, Technology Gap Analyses and IP commercialisation through the establishment of Intellectual Property Facilitation Centres (IPFCs) across the country.\n**Objective:**\nThe objective of the scheme is to improve the IP culture in India with the following interventions:\n• To enhance the awareness of Intellectual Property Rights (IPRs) amongst the MSMEs and to encourage creative intellectual endeavour in Indian economy;\n• To take suitable measures for the protection of ideas, technological innovation and knowledge-driven business strategies developed by the MSMEs for their commercialization and effective utilization of IPR tools.\n**Activities:**\n• Establishment of Intellectual Property Facilitation Centres (IPFCs).\n• Reimbursement for registration of Patent, Trademark, Geographical Indications (G.I.), Design through IPFCs.\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://innovative.msme.gov.in/Home/IprIndex"
+            },
+            {
+              "title": "FAQs",
+              "url": "https://innovative.msme.gov.in/Documents/MSME_InnovativeFAQ.pdf"
+            },
+            {
+              "title": "Reimbursement For Patent",
+              "url": "https://my.msme.gov.in/MyMsme/Reg/COM_IprGopAppForm.aspx"
+            },
+            {
+              "title": "Reimbursement For GI",
+              "url": "https://my.msme.gov.in/MyMsme/COM_GiAppRegistration.aspx"
+            },
+            {
+              "title": "Reimbursement For Trademark",
+              "url": "https://my.msme.gov.in/MyMsme/Reg/COM_IprTradeAppForm.aspx"
+            },
+            {
+              "title": "Reimbursement For Design Patent",
+              "url": "https://my.msme.gov.in/MyMsme/Reg/COM_IprDesignAppForm.aspx"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "ipr"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "65a26d02a733b1d7327fa4c2",
+      "en": {
+        "documentsRequired_md": "\n1. Udyog Aadhaar Memorandum (UAM) or Udyam Registration (UR) certificate.\n1. UAM Registered mobile number.\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Udyog Aadhaar Memorandum (UAM) or Udyam Registration (UR) certificate."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "UAM Registered mobile number."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "65a26cf06093f0fa331e839f"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "65a26e45a733b1d7327fa5a4",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Intellectual property (IP) refers to creations of the mind: inventions, literary and artistic works, and symbols, names, images, and designs used in commerce.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Intellectual property (IP) refers to creations of the mind: inventions, literary and artistic works, and symbols, names, images, and designs used in commerce.\n\n",
+            "question": "What is Intellectual Property (IP)?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Patents, Copyrights, Trademark,  Industrial Designs,  Geographical Indications, Trade Secrets  Inventions (patents), trademarks, industrial designs, and geographical indications are referred to as Industrial property."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Patents, Copyrights, Trademark,  Industrial Designs,  Geographical Indications, Trade Secrets  Inventions (patents), trademarks, industrial designs, and geographical indications are referred to as Industrial property.\n",
+            "question": "What are the Types of Intellectual Property Rights?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A patent is an exclusive right granted for an invention, which is a product or a process that provides, in general, a new way of doing something, or offers a new technical solution to a problem. In order to be patentable, the invention must fulfil certain conditions."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A patent is an exclusive right granted for an invention, which is a product or a process that provides, in general, a new way of doing something, or offers a new technical solution to a problem. In order to be patentable, the invention must fulfil certain conditions.\n",
+            "question": "What is patent?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "1. Exclusive Right- allows to use and exploit the invention for 20 years from date of filling.\n2. Strong Market position-prevent other from commercially using patented invention thereby reducing competition.\n3. Higher returns on investment.\n4. Opportunity to license or sell the invention.\n5. Positive image of enterprise."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "1. Exclusive Right- allows to use and exploit the invention for 20 years from date of filling.\n2. Strong Market position-prevent other from commercially using patented invention thereby reducing competition.\n3. Higher returns on investment.\n4. Opportunity to license or sell the invention.\n5. Positive image of enterprise.\n",
+            "question": "What are the benefits of Patents Registration?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Copyright is a legal term describing rights given to creators for their literary and artistic works. The kinds of works covered by copyright include: literary works such as novels, poems, plays, reference works, newspapers and computer programs; databases; films, musical compositions, and choreography; artistic works such as paintings, drawings, photographs and sculpture; architecture; and advertisements, maps and technical drawings. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Copyright is a legal term describing rights given to creators for their literary and artistic works. The kinds of works covered by copyright include: literary works such as novels, poems, plays, reference works, newspapers and computer programs; databases; films, musical compositions, and choreography; artistic works such as paintings, drawings, photographs and sculpture; architecture; and advertisements, maps and technical drawings. \n",
+            "question": "What is Copy Rights?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": " 1. Copyright is the body of law that grants authors, artists & other creator’s protection for their literary and artistic creations, which are referred to as Works.\n2. Copyright protection (other than photographs) is for life of author plus sixty years after his death.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": " 1. Copyright is the body of law that grants authors, artists & other creator's protection for their literary and artistic creations, which are referred to as Works.\n2. Copyright protection (other than photographs) is for life of author plus sixty years after his death.\n\n",
+            "question": "What are the benefits of Copyright registration?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A trademark is a distinctive sign which identifies certain goods or services as those produced or provided by a specific person or enterprise."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A trademark is a distinctive sign which identifies certain goods or services as those produced or provided by a specific person or enterprise.\n",
+            "question": "What is Trademark?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It can be applied through online portal i.e. https://innovative.msme.gov.in/Home/IprIndex ."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It can be applied through online portal i.e. https://innovative.msme.gov.in/Home/IprIndex .\n",
+            "question": "How to apply for the Patent /GIs/ Trademarks / Design Reimbursement?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Ministry of MSME has set up IP Facilitation Centres(IPFCs) for the aforesaid purpose."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Ministry of MSME has set up IP Facilitation Centres(IPFCs) for the aforesaid purpose.\n",
+            "question": "Whether there is any centre to support in counselling/ drafting & filing the Intellectual Property Rights?"
+          }
+        ]
+      },
+      "schemeId": "65a26cf06093f0fa331e839f"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

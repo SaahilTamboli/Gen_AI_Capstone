@@ -1,0 +1,996 @@
+{
+  "slug": "plinphespvm",
+  "source_url": "https://www.myscheme.gov.in/schemes/plinphespvm",
+  "listing_card": "Production Linked Incentive Scheme Tranche-I under National Programme on High Efficiency Solar PV Modules\nMinistry Of New and Renewable Energy\nThe scheme aims to promote the manufacturing of high-efficiency solar photovoltaic modules and reduce import dependence. Through this scheme, Production Linked Incentive is provided to eligible manufacturers.\nDomestic Manufacturing Capacity\nEmployment Generation\nIntegrated Plants\nLocal Material\nSolar Photovoltaic Modules\nTechnology Adoption",
+  "detail": {
+    "data": {
+      "_id": "69e5f538b35be72884b24647",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "The applicant should participate in the transparent bidding process under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:"
+                  },
+                  {
+                    "text": " The applicant should submit an application to Indian Renewable Energy Development Agency (IREDA) in response to bid/tender documents. (The PDF indicates applications are received and examined by IREDA.)"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "The applicant should undergo appraisal and inter-se ranking based on:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Extent of Integration"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Manufacturing Capacity"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Minimum Module Performance Parameters."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "Selected applicants should sign Contract Agreement with IREDA."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 5:"
+                  },
+                  {
+                    "text": " Selected applicants should submit Performance Bank Guarantee."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 6:"
+                  },
+                  {
+                    "text": " The applicant should commission manufacturing facilities within applicable timeline:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Within 3 years; or"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Within 2 years; or"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Within 1.5 years, as applicable."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 7: "
+                  },
+                  {
+                    "text": "The applicant should submit annual claims for PLI with supporting documents."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 8: "
+                  },
+                  {
+                    "text": "Claims will be verified by IREDA/MNRE and incentive may be disbursed as per scheme provisions."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 1:** The applicant should participate in the transparent bidding process under the scheme.\n**Step 2:** The applicant should submit an application to Indian Renewable Energy Development Agency (IREDA) in response to bid/tender documents. (The PDF indicates applications are received and examined by IREDA.)\n**Step 3:** The applicant should undergo appraisal and inter-se ranking based on:\n\n- Extent of Integration\n- Manufacturing Capacity\n- Minimum Module Performance Parameters.\n\n**Step 4:** Selected applicants should sign Contract Agreement with IREDA.\n**Step 5:** Selected applicants should submit Performance Bank Guarantee.\n**Step 6:** The applicant should commission manufacturing facilities within applicable timeline:\n\n- Within 3 years; or\n- Within 2 years; or\n- Within 1.5 years, as applicable.\n\n**Step 7:** The applicant should submit annual claims for PLI with supporting documents.\n**Step 8:** Claims will be verified by IREDA/MNRE and incentive may be disbursed as per scheme provisions.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": null,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of New and Renewable Energy",
+            "value": 502
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Production Linked Incentive Scheme Tranche-I under National Programme on High Efficiency Solar PV Modules",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "PLINPHESPVM",
+          "schemeSubCategory": [
+            {
+              "label": "Employment services and jobs",
+              "value": "Employment services and jobs"
+            },
+            {
+              "label": "Technology upgradation",
+              "value": "Technology upgradation"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Domestic Manufacturing Capacity",
+            "Technology Adoption",
+            "Integrated Plants",
+            "Local Material",
+            "Employment Generation",
+            "Solar Photovoltaic Modules"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be a manufacturer proposing minimum integration across solar cells and modules."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should undertake to set up a manufacturing plant of minimum 1,000 MW capacity."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should meet minimum module performance parameters:"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Minimum module efficiency of 19.50% with temperature coefficient better than -0.30% per degree Celsius; or"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Minimum module efficiency of 20% with temperature coefficient equal to or better than -0.40% per degree Celsius."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant may be a single company or Joint Venture/Consortium, subject to scheme conditions."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant may be a Greenfield project. Brownfield projects may participate subject to prescribed eligibility criteria."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant should be a manufacturer proposing minimum integration across solar cells and modules.\n1. The applicant should undertake to set up a manufacturing plant of minimum 1,000 MW capacity.\n1. The applicant should meet minimum module performance parameters:\n1. Minimum module efficiency of 19.50% with temperature coefficient better than -0.30% per degree Celsius; or\n1. Minimum module efficiency of 20% with temperature coefficient equal to or better than -0.40% per degree Celsius.\n1. The applicant may be a single company or Joint Venture/Consortium, subject to scheme conditions.\n1. The applicant may be a Greenfield project. Brownfield projects may participate subject to prescribed eligibility criteria.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Incentive Benefit:",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Production Linked Incentive (PLI) to eligible manufacturers."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Financial outlay: ₹4,500 crore."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "PLI available for 5 years from commissioning or scheduled commissioning date, whichever is earlier."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "PLI calculation formula:"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "PLI (₹) = Sales Volume (Wp) × Base PLI Rate (₹/Wp) × Tapering Factor × Local Value Addition."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Additional Benefit Conditions:",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "PLI amount increases with increased local value addition."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Brownfield projects are eligible, but the PLI rate is 50% of the Greenfield rate."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "PLI rates are subject to tapering factors:"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Year 1: 1.4"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Year 2: 1.2"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Year 3: 1.0"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Year 4: 0.8"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Year 5: 0.6"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "> **Incentive Benefit:**\n\n\n1. Production Linked Incentive (PLI) to eligible manufacturers.\n1. Financial outlay: ₹4,500 crore.\n1. PLI available for 5 years from commissioning or scheduled commissioning date, whichever is earlier.\n1. PLI calculation formula:\n1. PLI (₹) = Sales Volume (Wp) × Base PLI Rate (₹/Wp) × Tapering Factor × Local Value Addition.\n\n> **Additional Benefit Conditions:**\n\n\n1. PLI amount increases with increased local value addition.\n1. Brownfield projects are eligible, but the PLI rate is 50% of the Greenfield rate.\n1. PLI rates are subject to tapering factors:\n\n\n\n  - Year 1: 1.4\n  - Year 2: 1.2\n  - Year 3: 1.0\n  - Year 4: 0.8\n  - Year 5: 0.6\n\n\n<br>\n\n",
+          "briefDescription": "The scheme aims to promote the manufacturing of high-efficiency solar photovoltaic modules and reduce import dependence. Through this scheme, Production Linked Incentive is provided to eligible manufacturers.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The scheme “Production Linked Incentive Scheme Tranche-I under National Programme on High Efficiency Solar PV Modules\" has been implemented by the Ministry of New and Renewable Energy, Government of India. It aims to promote the manufacturing of high-efficiency solar photovoltaic modules in India and reduce import dependence on renewable energy. Through this scheme, Production Linked Incentive (PLI) is provided to eligible manufacturer-beneficiaries for sales of high-efficiency solar photovoltaic modules, based on sales volume, performance parameters, and local value addition. The scheme is implemented by the Ministry of New and Renewable Energy through the Indian Renewable Energy Development Agency (IREDA). The scheme has a financial outlay of ₹4,500 crore over 5 years and supports domestic manufacturing capacity, technology adoption, integrated plants, sourcing of local material, and employment generation. Beneficiaries are selected through a transparent bidding process, and incentives are disbursed annually, subject to scheme conditions"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Objectives:",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "To build up solar PV manufacturing capacity of high-efficiency modules."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To bring cutting-edge technology to India for manufacturing high-efficiency modules. The scheme will be technology agnostic in that it will allow all technologies. However, technologies that will result in better module performance will be incentivised."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To promote the setting up of integrated plants for better quality control and competitiveness."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To develop an ecosystem for the sourcing of local material in solar manufacturing."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Employment generation and technological self-sufficiency."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The scheme “Production Linked Incentive Scheme Tranche-I under National Programme on High Efficiency Solar PV Modules&quot; has been implemented by the Ministry of New and Renewable Energy, Government of India. It aims to promote the manufacturing of high-efficiency solar photovoltaic modules in India and reduce import dependence on renewable energy. Through this scheme, Production Linked Incentive (PLI) is provided to eligible manufacturer-beneficiaries for sales of high-efficiency solar photovoltaic modules, based on sales volume, performance parameters, and local value addition. The scheme is implemented by the Ministry of New and Renewable Energy through the Indian Renewable Energy Development Agency (IREDA). The scheme has a financial outlay of ₹4,500 crore over 5 years and supports domestic manufacturing capacity, technology adoption, integrated plants, sourcing of local material, and employment generation. Beneficiaries are selected through a transparent bidding process, and incentives are disbursed annually, subject to scheme conditions\n> **Objectives:**\n\n\n- To build up solar PV manufacturing capacity of high-efficiency modules.\n- To bring cutting-edge technology to India for manufacturing high-efficiency modules. The scheme will be technology agnostic in that it will allow all technologies. However, technologies that will result in better module performance will be incentivised.\n- To promote the setting up of integrated plants for better quality control and competitiveness.\n- To develop an ecosystem for the sourcing of local material in solar manufacturing.\n- Employment generation and technological self-sufficiency.\n\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant shall not have availed benefits under MNRE tenders linked to photovoltaic manufacturing."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant shall not have availed benefits under SIPS/M-SIPS of the Ministry of Electronics and Information Technology."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant shall not have imported capital goods for setting up the module manufacturing facility before the last date of bid submission."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "\n- The applicant shall not have availed benefits under MNRE tenders linked to photovoltaic manufacturing.\n- The applicant shall not have availed benefits under SIPS/M-SIPS of the Ministry of Electronics and Information Technology.\n- The applicant shall not have imported capital goods for setting up the module manufacturing facility before the last date of bid submission.\n\n<br>\n\n",
+          "references": [
+            {
+              "title": "Official Website",
+              "url": "https://mnre.gov.in/en/production-linked-incentive-pli/"
+            },
+            {
+              "title": "Guidelines",
+              "url": "https://cdnbbsr.s3waas.gov.in/s3716e1b8c6cd17b771da77391355749f3/uploads/2023/08/2023080898.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "plinphespvm"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69e5f58cf5f31bfc895c91a6",
+      "en": {
+        "documentsRequired_md": "\n1. Application (submitted in bidding process) (implied through application process).\n1. Performance Bank Guarantee.\n1. Self-Declaration (for PLI claims).\n1. Statutory Auditor Certificate / Chartered Accountant Certificate / Cost Accountant Certificate.\n1. Documents Supporting Sales of Modules (for PLI claim).\n1. Documents Supporting Local Value Addition (for PLI claim).\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Application (submitted in bidding process) (implied through application process)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Performance Bank Guarantee."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Self-Declaration (for PLI claims)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Statutory Auditor Certificate / Chartered Accountant Certificate / Cost Accountant Certificate."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Documents Supporting Sales of Modules (for PLI claim)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Documents Supporting Local Value Addition (for PLI claim)."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69e5f538b35be72884b24647"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69e5f6d9b35be72884b24af6",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "To build up solar photovoltaic manufacturing capacity of high efficiency modules."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "To bring cutting edge technology to India for manufacturing high efficiency modules."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "To promote setting up of integrated plants for better quality control and competitiveness."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "To develop an ecosystem for sourcing of local material in solar manufacturing."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Employment generation and technological self-sufficiency."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "\n1. To build up solar photovoltaic manufacturing capacity of high efficiency modules.\n1. To bring cutting edge technology to India for manufacturing high efficiency modules.\n1. To promote setting up of integrated plants for better quality control and competitiveness.\n1. To develop an ecosystem for sourcing of local material in solar manufacturing.\n1. Employment generation and technological self-sufficiency.\n\n<br>\n\n",
+            "question": "What is the objective of the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is implemented by the Ministry of New and Renewable Energy through Indian Renewable Energy Development Agency (IREDA)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is implemented by the Ministry of New and Renewable Energy through Indian Renewable Energy Development Agency (IREDA).\n<br>\n\n",
+            "question": "Which ministry implements this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme has a financial outlay of ₹4,500 crore over a period of 5 years."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme has a financial outlay of ₹4,500 crore over a period of 5 years.\n<br>\n\n",
+            "question": "What is the financial outlay under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Eligible manufacturers meeting the prescribed criteria relating to integration, manufacturing capacity, and minimum module performance parameters may apply through the bidding process."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Eligible manufacturers meeting the prescribed criteria relating to integration, manufacturing capacity, and minimum module performance parameters may apply through the bidding process.\n<br>\n\n",
+            "question": "Who can apply under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant should undertake to set up a manufacturing plant of minimum 1,000 MW capacity."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant should undertake to set up a manufacturing plant of minimum 1,000 MW capacity.\n<br>\n\n",
+            "question": "What is the minimum manufacturing capacity required?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Beneficiaries are selected through a transparent bidding process and inter-se ranking based on eligibility parameters."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Beneficiaries are selected through a transparent bidding process and inter-se ranking based on eligibility parameters.\n<br>\n\n",
+            "question": "How are beneficiaries selected under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Preference is given for higher extent of integration and higher manufacturing capacity."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Preference is given for higher extent of integration and higher manufacturing capacity.\n<br>\n\n",
+            "question": "Is there any preference given during selection?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Brownfield projects may participate subject to eligibility conditions. However, the PLI rate for Brownfield projects is 50% of the Greenfield rate."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Brownfield projects may participate subject to eligibility conditions. However, the PLI rate for Brownfield projects is 50% of the Greenfield rate.\n<br>\n\n",
+            "question": "Are Brownfield projects eligible under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "PLI is calculated based on sales volume, base PLI rate, tapering factor, and local value addition, as per the formula prescribed in the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "PLI is calculated based on sales volume, base PLI rate, tapering factor, and local value addition, as per the formula prescribed in the scheme.\n<br>\n\n",
+            "question": "How is the Production Linked Incentive calculated?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "PLI is available for 5 years, subject to scheme provisions and eligibility conditions."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "PLI is available for 5 years, subject to scheme provisions and eligibility conditions.\n<br>\n\n",
+            "question": "For how long is incentive available under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Manufacturing units that have availed specified benefits under certain MNRE tenders or SIPS/M-SIPS are not eligible, as per the scheme conditions."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Manufacturing units that have availed specified benefits under certain MNRE tenders or SIPS/M-SIPS are not eligible, as per the scheme conditions.\n<br>\n\n",
+            "question": "Can applicants who have availed certain other government benefits apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant should apply through the bid/tender-based process administered by IREDA, as per the scheme modalities and tender documents."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant should apply through the bid/tender-based process administered by IREDA, as per the scheme modalities and tender documents.\n<br>\n\n",
+            "question": "How can an applicant apply under the scheme?"
+          }
+        ]
+      },
+      "schemeId": "69e5f538b35be72884b24647"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

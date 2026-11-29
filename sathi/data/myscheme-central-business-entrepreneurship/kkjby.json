@@ -1,0 +1,593 @@
+{
+  "slug": "kkjby",
+  "source_url": "https://www.myscheme.gov.in/schemes/kkjby",
+  "listing_card": "Janshree Bima Yojana for Khadi Artisans\nMinistry Of Micro, Small and Medium Enterprises\nThe scheme aims to provide insurance cover to Khadi artisans. Through this scheme, group insurance benefits are provided to Khadi artisans (spinners and weavers).\nBusiness\nCitizen Empowerment\nEntrepreneur\nInsurance\nPersons With Disability",
+  "detail": {
+    "data": {
+      "_id": "62862b705c708f567e107f1a",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "text": "The nominee of the deceased person will have to follow the below procedure:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 1:"
+                      },
+                      {
+                        "text": " The beneficiary will have to furnish the original death certificate of the deceased person to the Pension Group Schemes Department of LIC of India through the Khadi Institution under which the deceased was a member."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 2:"
+                      },
+                      {
+                        "text": " In case of accidental deaths, the police enquiry report will also need to be submitted along with the application."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 3:"
+                      },
+                      {
+                        "text": " The agency will proceed further to forward the documents along with the claim records/papers to LIC as the branch which has originally finalised in the insurance cover."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 4:"
+                      },
+                      {
+                        "text": " The Life Insurance Corporation will settle all the claims by sending account Payee Cheque directly to the beneficiary. This intimation has to be furnished to the concerned State Government."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "url": ""
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Pension Group Schemes Department, Life Insurance Corporation Of India (LIC)",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Social welfare & Empowerment",
+              "value": "628ce87cd6d1a3bde4685312"
+            },
+            {
+              "label": "Education & Learning",
+              "value": "628ce76cd6d1a3bde4685292"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Infra",
+          "schemeName": "Khadi Karigar Janashree Bima Yojana",
+          "schemeOpenDate": "2003-08-15",
+          "schemeShortTitle": "KKJBY",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Insurance",
+              "value": "Insurance"
+            },
+            {
+              "label": "Scholarships and student finance",
+              "value": "Scholarships and student finance"
+            },
+            {
+              "label": "Crisis/Disaster/Accident",
+              "value": "Crisis/Disaster/Accident"
+            },
+            {
+              "label": "Annuity",
+              "value": "Annuity"
+            },
+            {
+              "label": "Financial assistance",
+              "value": "Financial assistance"
+            },
+            {
+              "label": "Citizen empowerment",
+              "value": "Citizen empowerment"
+            }
+          ],
+          "tags": [
+            "Insurance",
+            "Entrepreneur",
+            "Business",
+            "Persons With Disability",
+            "Citizen Empowerment"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be a Khadi Artisan (Khadi Karigar)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The age of the applicant must be between 18 and 59 years."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be a member of the approved vocation/occupation groups."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The group must have a minimum of 25 members."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant must be a Khadi Artisan (Khadi Karigar).\n1. The age of the applicant must be between 18 and 59 years.\n1. The applicant must be a member of the approved vocation/occupation groups.\n1. The group must have a minimum of 25 members.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "label": "Cash",
+            "value": "Cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "For death: "
+                    },
+                    {
+                      "text": "Natural causes – ₹20,000; and Accident – ₹50,000."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "For permanent disability"
+                    },
+                    {
+                      "text": " (loss of two eyes or two limbs) – ₹50,000."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "For partial disability"
+                    },
+                    {
+                      "text": " (loss of one eye or one limb) – ₹25,000."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Free add-on benefit"
+                    },
+                    {
+                      "text": ": Scholarship of ₹300 per quarter for children of Khadi Karigar, studying in class 9th to 12th standard, subject to a maximum of 2 children per family"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "briefDescription": "A group insurance scheme by MoMSME for khadi artisans (spinners and weavers). The scheme provides insurance cover against normal death, accidental death and disability of the insured member.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "A group insurance scheme by MoMSME for khadi artisans (spinners and weavers). The scheme provides insurance cover against normal death, accidental death, permanent or partial disability of the insured artisan. Scholarships are provided to the insurer’s children studying in class 9th to 12th."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The artisan must be member of the approved vocation / occupation groups. This scheme was formulated by Khadi and Village Industries Commission (KVIC) in association with the Life Insurance Corporation of India (LIC)."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "A group insurance scheme by MoMSME for khadi artisans (spinners and weavers). The scheme provides insurance cover against normal death, accidental death, permanent or partial disability of the insured artisan. Scholarships are provided to the insurer’s children studying in class 9th to 12th.\n<br>\n\nThe artisan must be member of the approved vocation / occupation groups. This scheme was formulated by Khadi and Village Industries Commission (KVIC) in association with the Life Insurance Corporation of India (LIC).\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://my.msme.gov.in/MyMsmeMob/MsmeScheme/Pages/1_3_1.html"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": [
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "An accident means sudden, unforeseen and involuntary event caused by external, visible and violent means."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "Accident",
+            "source": "https://my.msme.gov.in/MyMsmeMob/MsmeScheme/Pages/1_3_1.html"
+          },
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "the loss of two eyes or two limbs."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "permanent disability",
+            "source": "https://my.msme.gov.in/MyMsmeMob/MsmeScheme/Pages/1_3_1.html"
+          },
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": " loss of one eye or one limb."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "partial disability",
+            "source": "https://my.msme.gov.in/MyMsmeMob/MsmeScheme/Pages/1_3_1.html"
+          },
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "the groups that are identified and notified by LIC in consultation with the Nodal Agency. These groups mandatorily have 25 or more members."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "approved vocation / occupation groups",
+            "source": "https://my.msme.gov.in/MyMsmeMob/MsmeScheme/Pages/1_3_1.html"
+          }
+        ]
+      },
+      "slug": "kkjby"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "628f44a252e5ec343bdcbcb0",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Proof of Age"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Proof of Income (Income Certificate)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Proof of Occupation"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Aadhaar"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Bank Details (Aadhaar Seeded)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Death Certificate / Certificate of Disability (case specific)"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "62862b705c708f567e107f1a"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "628f459a52e5ec343bdcbd6f",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "For the purpose of this scheme, “permanent disability” means the loss of two eyes or two limbs."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "For the purpose of this scheme, \"permanent disability\" means the loss of two eyes or two limbs.\n",
+            "question": "What defines ‘permanent disability’ as per this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A financial assistance of ₹20,000 is provided for death occurring from a natural cause."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A financial assistance of [?]20,000 is provided for death occurring from a natural cause.\n",
+            "question": "What is the maximum financial assistance provided for death due to natural causes?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, there is provision for providing scholarship of ₹300 per quarter for children of a Khadi Karigar, studying in 9th to 12th standard, (subject to a maximum of 2 children per family)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, there is provision for providing scholarship of [?]300 per quarter for children of a Khadi Karigar, studying in 9th to 12th standard, (subject to a maximum of 2 children per family).\n",
+            "question": "Are there any benefits for the children of the applicant?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The upper age limit in this scheme is 59 yea₹ You are therefore eligible to apply."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The upper age limit in this scheme is 59 yea[?] You are therefore eligible to apply.\n",
+            "question": "I am a 45 year old khadi weaver. I seek to know if I am too old to apply for the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is equally applicable to citizens across all the states of India."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is equally applicable to citizens across all the states of India.\n",
+            "question": "Do I need to be from a particular state in order to be eligible for this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, partial disability, i.e. loss of one eye or one limb is completely covered in KKJBY."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, partial disability, i.e. loss of one eye or one limb is completely covered in KKJBY.\n",
+            "question": "Is partial disability covered under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, partial disability, i.e. loss of one eye or one limb is completely covered in KKJBY."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, partial disability, i.e. loss of one eye or one limb is completely covered in KKJBY.\n",
+            "question": "Is partial disability covered under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is under the LIC so it will be LIC who issues the benefit to the nominee of the deceased person."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is under the LIC so it will be LIC who issues the benefit to the nominee of the deceased person.\n",
+            "question": "By what means shall I be receiving the benefits of the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Artisan - ₹ 12.5, Khadi Institution - ₹ 25, KVIC - ₹ 12.5\nSocial Security Fund administered by LIC - ₹ 50."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Artisan - [?] 12.5, Khadi Institution - [?] 25, KVIC - [?] 12.5\nSocial Security Fund administered by LIC - [?] 50.\n",
+            "question": " I seek to know the breakup of the premium contribution?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "At the moment, the scheme only supports offline process of application."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "At the moment, the scheme only supports offline process of application.\n",
+            "question": "Is the application process online?"
+          }
+        ]
+      },
+      "schemeId": "62862b705c708f567e107f1a"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

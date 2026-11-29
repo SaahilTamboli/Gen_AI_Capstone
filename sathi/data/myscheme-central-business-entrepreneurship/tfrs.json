@@ -1,0 +1,531 @@
+{
+  "slug": "tfrs",
+  "source_url": "https://www.myscheme.gov.in/schemes/tfrs",
+  "listing_card": "Testing Fee Reimbursement Scheme\nMinistry Of Micro, Small and Medium Enterprises\nTesting Fee Reimbursement Scheme for Scheduled Caste / Scheduled Tribe is a sub scheme under National Scheduled Caste and Scheduled Tribe Hub (NSSH) scheme.\nBusiness\nEnterpremeurship",
+  "detail": {
+    "data": {
+      "_id": "6597e4b56093f0fa3315f376",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Applicant need to visit the official website "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://www.scsthub.in"
+                          }
+                        ],
+                        "link": "https://www.scsthub.in/nssh-schemes/",
+                        "type": "link"
+                      },
+                      {
+                        "text": "."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "For registration "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "click on sign-up"
+                          }
+                        ],
+                        "link": "https://scsthub.in/nssh-schemes/home/userRegistration",
+                        "type": "link"
+                      },
+                      {
+                        "text": " and provide the following details "
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "Full Name"
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Valid Email ID"
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Mobile Number"
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Password and confirm password"
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ul_list"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "For login click on "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "login."
+                          }
+                        ],
+                        "link": "https://scsthub.in/nssh-schemes/",
+                        "type": "link"
+                      },
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "After login complete the required information. "
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "process_md": "\n1. Applicant need to visit the official website [https://www.scsthub.in](https://www.scsthub.in/nssh-schemes/).1. For registration [click on sign-up](https://scsthub.in/nssh-schemes/home/userRegistration) and provide the following details \n  - Full Name\n  - Valid Email ID\n  - Mobile Number\n  - Password and confirm password\n\n1. For login click on [login.](https://scsthub.in/nssh-schemes/)1. After login complete the required information. \n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Testing Fee Reimbursement Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "TFRS",
+          "schemeSubCategory": null,
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Business",
+            "Enterpremeurship"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Applicant should have a micro or small scale industry."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Applicant should belong to Scheduled Caste (SC) or Scheduled Tribe (ST)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The enterprise must be registered with the Udyam portal or any other valid registration platform recognized by the MSME Ministry."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. Applicant should have a micro or small scale industry.\n1. Applicant should belong to Scheduled Caste (SC) or Scheduled Tribe (ST).\n1. The enterprise must be registered with the Udyam portal or any other valid registration platform recognized by the MSME Ministry.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "SC-ST MSEs can receive reimbursement of 80% or ₹1,00,000/- (excluding GST and other applicable taxes), whichever is lower, for testing fees paid to NABL or BIS accredited laboratories, labs of government departments/PSUs, and for BIS licenses/certifications."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The scheme covers testing of raw materials, semi-finished products, and finished products."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Reimbursement can be availed multiple times within a financial year, though there's a cap on the total amount."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n1. SC-ST MSEs can receive reimbursement of 80% or ₹1,00,000/- (excluding GST and other applicable taxes), whichever is lower, for testing fees paid to NABL or BIS accredited laboratories, labs of government departments/PSUs, and for BIS licenses/certifications.\n1. The scheme covers testing of raw materials, semi-finished products, and finished products.\n1. Reimbursement can be availed multiple times within a financial year, though there&#39;s a cap on the total amount.\n\n<br>\n\n",
+          "briefDescription": "Testing Fee Reimbursement Scheme for Scheduled Caste / Scheduled Tribe is a sub scheme under National Scheduled Caste and Scheduled Tribe Hub (NSSH) scheme.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "Testing Fee Reimbursement Scheme for Scheduled Caste / Scheduled Tribe is a sub scheme under National Scheduled Caste and Scheduled Tribe Hub (NSSH) scheme. This component has provision for reimbursement on testing fee charged by various National Accreditation Board for Testing(NABL) or Bureau of Indian Standards(BIS) accredited laboratories across the country to SC-ST MSEs."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "This is a financial assistance program offered to micro and small enterprises (MSEs) owned by Scheduled Castes (SCs) and Scheduled Tribes (STs) in India. The scheme aims to reduce the financial burden of quality testing for SC/ST MSEs, helping them improve product quality and compete effectively."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "Testing Fee Reimbursement Scheme for Scheduled Caste / Scheduled Tribe is a sub scheme under National Scheduled Caste and Scheduled Tribe Hub (NSSH) scheme. This component has provision for reimbursement on testing fee charged by various National Accreditation Board for Testing(NABL) or Bureau of Indian Standards(BIS) accredited laboratories across the country to SC-ST MSEs.\n<br>\n\nThis is a financial assistance program offered to micro and small enterprises (MSEs) owned by Scheduled Castes (SCs) and Scheduled Tribes (STs) in India. The scheme aims to reduce the financial burden of quality testing for SC/ST MSEs, helping them improve product quality and compete effectively.\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://www.scsthub.in/sites/default/files/schemes/NSSH_Guidelines_Sub_scheme__0.pdf"
+            },
+            {
+              "title": "Registration",
+              "url": "https://scsthub.in/nssh-schemes/home/userRegistration"
+            },
+            {
+              "title": "Login",
+              "url": "https://www.scsthub.in/nssh-schemes/"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "tfrs"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6597e4cb6093f0fa3315f391",
+      "en": {
+        "documentsRequired_md": "\n1. Self-certified copy of UAM &amp; GST\n1. Self-certified copy of PAN card - In case of proprietorship, PAN card of SC/ST proprietor ought to be submitted\n1. Self-certified copy of Caste certificate of proprietor/ all partners/ directors \n1. Details of shareholding in case of partnership / Pvt. Ltd / LLP firm. In case of partnership concerns, shareholding of the enterprise would be required to ascertain status of the MSE as SC/ST MSE (shareholding of SC/ST entrepreneur to be &gt; 51%). Attested copy of Partnership Deed for Partnership Firm / Memorandum and Article of Association in case of LLP/Private Limited Company are required\n1. Attested or original copy (signature with stamp) of payment receipt and system generated GST invoice for total amount paid to respective testing center or laboratory for availing various testing services \n1. NABL/ BIS attested copy of final testing report received from the laboratory duly stamped and signed for all tests availed by SC-ST MSE unit\n1. Proof of transferred amount as reimbursement by NSSHO/ NSIC through PFMS under the scheme, where any such assistance is availed earlier with in the same financial year\n1. Cancelled Cheque of the current account of the enterprise from which the testing charges have been debited\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Self-certified copy of UAM & GST"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Self-certified copy of PAN card - In case of proprietorship, PAN card of SC/ST proprietor ought to be submitted"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Self-certified copy of Caste certificate of proprietor/ all partners/ directors "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Details of shareholding in case of partnership / Pvt. Ltd / LLP firm. In case of partnership concerns, shareholding of the enterprise would be required to ascertain status of the MSE as SC/ST MSE (shareholding of SC/ST entrepreneur to be > 51%). Attested copy of Partnership Deed for Partnership Firm / Memorandum and Article of Association in case of LLP/Private Limited Company are required"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Attested or original copy (signature with stamp) of payment receipt and system generated GST invoice for total amount paid to respective testing center or laboratory for availing various testing services "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "NABL/ BIS attested copy of final testing report received from the laboratory duly stamped and signed for all tests availed by SC-ST MSE unit"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Proof of transferred amount as reimbursement by NSSHO/ NSIC through PFMS under the scheme, where any such assistance is availed earlier with in the same financial year"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Cancelled Cheque of the current account of the enterprise from which the testing charges have been debited"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "6597e4b56093f0fa3315f376"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "659a8bfaa733b1d73278ff28",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Testing Fee Reimbursement Scheme is a sub scheme under NSSH. Under this reimbursement is provided on testing fee charged by various National Accreditation Board for Testing(NABL) or Bureau of Indian Standards(BIS) accredited laboratories across the country to SC-ST MSEs."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Testing Fee Reimbursement Scheme is a sub scheme under NSSH. Under this reimbursement is provided on testing fee charged by various National Accreditation Board for Testing(NABL) or Bureau of Indian Standards(BIS) accredited laboratories across the country to SC-ST MSEs.\n",
+            "question": "What is Testing Free Reimbursement scheme?? "
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Reimbursement of testing fee is provided for availing testing services from NABL/BIS accredited lab or lab of any central / state department / public sector undertaking and license or certification given by Bureau of Indian Standards (BIS), in a financial year.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Reimbursement of testing fee is provided for availing testing services from NABL/BIS accredited lab or lab of any central / state department / public sector undertaking and license or certification given by Bureau of Indian Standards (BIS), in a financial year.\n\n",
+            "question": " What benefits can be availed under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "SC/ST MSEs laboratories accredited by National Accreditation Board for Testing (NABL) or Bureau of Indian Standards (BIS) are eligible for this scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "SC/ST MSEs laboratories accredited by National Accreditation Board for Testing (NABL) or Bureau of Indian Standards (BIS) are eligible for this scheme.\n",
+            "question": "What are the eligibility criteria?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "1. Applicant need to visit the official website https://www.scsthub.in.\n2. For registration click on sign-up and provide the following details \nFull Name\nValid Email ID\nMobile Number\nPassword and confirm password\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "1. Applicant need to visit the official website https://www.scsthub.in.\n2. For registration click on sign-up and provide the following details \nFull Name\nValid Email ID\nMobile Number\nPassword and confirm password\n\n",
+            "question": "How to register online ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "URL : https://scsthub.in/nssh-schemes/"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "URL : https://scsthub.in/nssh-schemes/\n",
+            "question": "What is the login URL?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "1. Self-certified copy of UAM & GST.\n2. Self-certified copy of PAN card - In case of proprietorship, PAN card of SC/ST proprietor ought to be submitted\n3. Self-certified copy of Caste certificate of proprietor/ all partners/ directors.\n4.  Details of shareholding in case of partnership / Pvt. Ltd / LLP firm. In case of partnership concerns, shareholding of the enterprise would be required to ascertain status of the MSE as SC/ST MSE (shareholding of SC/ST entrepreneur to be > 51%). Attested copy of Partnership Deed for Partnership Firm / Memorandum and Article of Association in case of LLP/Private Limited Company are required.\n5. Attested or original copy (signature with stamp) of payment receipt and system generated GST invoice for total amount paid to respective testing center or laboratory for availing various testing services.\n6. NABL/ BIS attested copy of final testing report received from the laboratory duly stamped and signed for all tests availed by SC-ST MSE unit\n7. Proof of transferred amount as reimbursement by NSSHO/ NSIC through PFMS under the scheme, where any such assistance is availed earlier with in the same financial year.\n8. Cancelled Cheque of the current account of the enterprise from which the testing charges have been debited"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "1. Self-certified copy of UAM & GST.\n2. Self-certified copy of PAN card - In case of proprietorship, PAN card of SC/ST proprietor ought to be submitted\n3. Self-certified copy of Caste certificate of proprietor/ all partners/ directors.\n4.  Details of shareholding in case of partnership / Pvt. Ltd / LLP firm. In case of partnership concerns, shareholding of the enterprise would be required to ascertain status of the MSE as SC/ST MSE (shareholding of SC/ST entrepreneur to be > 51%). Attested copy of Partnership Deed for Partnership Firm / Memorandum and Article of Association in case of LLP/Private Limited Company are required.\n5. Attested or original copy (signature with stamp) of payment receipt and system generated GST invoice for total amount paid to respective testing center or laboratory for availing various testing services.\n6. NABL/ BIS attested copy of final testing report received from the laboratory duly stamped and signed for all tests availed by SC-ST MSE unit\n7. Proof of transferred amount as reimbursement by NSSHO/ NSIC through PFMS under the scheme, where any such assistance is availed earlier with in the same financial year.\n8. Cancelled Cheque of the current account of the enterprise from which the testing charges have been debited\n",
+            "question": "What are the required documents ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "For registration provide the following details \n1. Full Name.\n2. Valid Email ID.\n3. Mobile Number.\n4. Password and confirm password"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "For registration provide the following details \n1. Full Name.\n2. Valid Email ID.\n3. Mobile Number.\n4. Password and confirm password\n",
+            "question": "What details are need to provide while registration?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Testing services related to Raw-materials, semi-finished products, and finished products from NABL/ BIS accredited Lab or Lab of any Central/State Department/Public Sector Undertaking and license or certification given by Bureau of Indian Standards (BIS), shall be eligible for reimbursement."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Testing services related to Raw-materials, semi-finished products, and finished products from NABL/ BIS accredited Lab or Lab of any Central/State Department/Public Sector Undertaking and license or certification given by Bureau of Indian Standards (BIS), shall be eligible for reimbursement.\n",
+            "question": "For which testing services reimbursement is provided?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Reimbursement can be availed multiple times within a financial year, though there's a cap on the total amount."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Reimbursement can be availed multiple times within a financial year, though there's a cap on the total amount.\n",
+            "question": "How many time benefit can be avail ?"
+          }
+        ]
+      },
+      "schemeId": "6597e4b56093f0fa3315f376"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

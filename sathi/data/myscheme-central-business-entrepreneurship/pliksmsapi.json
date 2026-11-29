@@ -1,0 +1,1315 @@
+{
+  "slug": "pliksmsapi",
+  "source_url": "https://www.myscheme.gov.in/schemes/pliksmsapi",
+  "listing_card": "Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of Critical Key Starting Materials (KSMs)/ Drug Intermediates (DIs) and Active Pharmaceutical Ingredients (APIs) in India\nMinistry Of Chemicals And Fertilizers\nThe objective of the Scheme is to attain self-reliance and reduce import dependence in critical KSMs/DIs/APIs. Under the Scheme, financial incentives shall be given based on threshold investment and domestic sales made by selected applicant for the eligible products.\nBulk Drugs\nDomestic Production\nGreenfield Projects\nPharmaceutical Manufacturing\nPLI\nProduction Linked Incentive",
+  "detail": {
+    "data": {
+      "_id": "69e5d57cb35be72884b1db87",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "The eligible applicants may apply through online mode only. The link is: "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://plibulkdrugs.ifciltd.com/login"
+                          }
+                        ],
+                        "link": "https://plibulkdrugs.ifciltd.com/login",
+                        "type": "link"
+                      },
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Contact: "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Click here"
+                      }
+                    ],
+                    "link": "https://plibulkdrugs.ifciltd.com/contact-us",
+                    "type": "link"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Application Fee under the Scheme:"
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "bold": true,
+                            "text": "S. No."
+                          }
+                        ],
+                        "type": "table_cell"
+                      },
+                      {
+                        "children": [
+                          {
+                            "bold": true,
+                            "text": "Name of the Eligible Product"
+                          }
+                        ],
+                        "type": "table_cell"
+                      },
+                      {
+                        "children": [
+                          {
+                            "bold": true,
+                            "text": "Application Fee"
+                          }
+                        ],
+                        "type": "table_cell"
+                      }
+                    ],
+                    "type": "table_row"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "1."
+                          }
+                        ],
+                        "type": "table_cell"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Penicillin G, 7-ACA, Erythromycin Thiocynate (TIOC), Clavulanic Acid"
+                          }
+                        ],
+                        "type": "table_cell"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "₹1,00,000/-"
+                          }
+                        ],
+                        "type": "table_cell"
+                      }
+                    ],
+                    "type": "table_row"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "2."
+                          }
+                        ],
+                        "type": "table_cell"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "All other eligible products"
+                          }
+                        ],
+                        "type": "table_cell"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "₹50,000/-"
+                          }
+                        ],
+                        "type": "table_cell"
+                      }
+                    ],
+                    "type": "table_row"
+                  }
+                ],
+                "type": "table"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Application Fee will be paid electronically through NEFT / RTGS to the bank account as per details given hereunder:"
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Bank Account Name : IFCI – PLI – Bulk Drugs"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Account Number : 3859475896"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Name of the Bank : Central Bank of India"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "IFSC Code : CBIN0281410"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Branch Code : 1410"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Branch Name : Nehru Place"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Bank Address : Central Bank of India, 59, Shakuntala Building, Nehru Place, New Delhi - 110019"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "\n- The eligible applicants may apply through online mode only. The link is: [https://plibulkdrugs.ifciltd.com/login](https://plibulkdrugs.ifciltd.com/login)\n> **Contact:** [Click here](https://plibulkdrugs.ifciltd.com/contact-us).\n\n\n- **Application Fee under the Scheme:**\n\n**S. No.****Name of the Eligible Product****Application Fee**1.Penicillin G, 7-ACA, Erythromycin Thiocynate (TIOC), Clavulanic Acid₹1,00,000/-2.All other eligible products₹50,000/-\n- Application Fee will be paid electronically through NEFT / RTGS to the bank account as per details given hereunder:\n\n> **Bank Account Name : IFCI – PLI – Bulk Drugs**\n\n> **Account Number : 3859475896**\n\n> **Name of the Bank : Central Bank of India**\n\n> **IFSC Code : CBIN0281410**\n\n> **Branch Code : 1410**\n\n> **Branch Name : Nehru Place**\n\n> **Bank Address : Central Bank of India, 59, Shakuntala Building, Nehru Place, New Delhi - 110019**\n\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department Of Pharmaceuticals",
+            "value": 1586
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Chemicals And Fertilizers",
+            "value": 1562
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of Critical Key Starting Materials (KSMs)/ Drug Intermediates (DIs) and Active Pharmaceutical Ingredients (APIs) in India",
+          "schemeOpenDate": "2026-07-21",
+          "schemeShortTitle": "PLIKSMSAPI",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Credit Linked Subsidy",
+              "value": "Credit Linked Subsidy"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Production Linked Incentive",
+            "PLI",
+            "Bulk Drugs",
+            "Pharmaceutical Manufacturing",
+            "Domestic Production",
+            "Greenfield Projects"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Applicability: "
+                    },
+                    {
+                      "text": "The scheme is applicable only for greenfield projects."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Eligibility"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Support under the scheme shall be provided only to manufacturers of critical KSMs/DIs and APIs registered in India."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Eligibility shall be subject to threshold investment in green field projects as given in the below-table."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Eligibility under the scheme shall not affect eligibility under any other scheme and vice-versa."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Eligibility Threshold Criteria:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "S. No"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Segment"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Threshold Investment"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "1."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Fermentation based 04 KSMs /Drug Intermediates"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "₹400,00,00,000/-"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "2."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Fermentation based 10 niche KSMs / Drug Intermediates / APIs"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "₹50,00,00,000/-"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "3."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Key Chemical Synthesis based 04 KSMs /Drug Intermediates"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "₹50,00,00,000/-"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "4."
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Other 23 Chemical Synthesis based KSMs / Drug Intermediates / APIs"
+                        }
+                      ],
+                      "type": "table_cell"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "₹20,00,00,000/-"
+                        }
+                      ],
+                      "type": "table_cell"
+                    }
+                  ],
+                  "type": "table_row"
+                }
+              ],
+              "type": "table"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n- **Applicability:** The scheme is applicable only for greenfield projects.\n\n- **Eligibility**\n\n\n1. Support under the scheme shall be provided only to manufacturers of critical KSMs/DIs and APIs registered in India.\n1. Eligibility shall be subject to threshold investment in green field projects as given in the below-table.\n1. Eligibility under the scheme shall not affect eligibility under any other scheme and vice-versa.\n\n> **Eligibility Threshold Criteria:**\n\n**S. No****Segment****Threshold Investment**1.Fermentation based 04 KSMs /Drug Intermediates₹400,00,00,000/-2.Fermentation based 10 niche KSMs / Drug Intermediates / APIs₹50,00,00,000/-3.Key Chemical Synthesis based 04 KSMs /Drug Intermediates₹50,00,00,000/-4.Other 23 Chemical Synthesis based KSMs / Drug Intermediates / APIs₹20,00,00,000/-<br>\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Financial Incentive on Sales:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Incentive is provided on sales of 41 identified products for 6 years."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Target Segments: "
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Four Target Segments covering 41 products are listed in "
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Annexure B."
+                        }
+                      ],
+                      "link": "https://plibulkdrugs.ifciltd.com/docs/Gazettee%20notification%20of%20bulk%20drug%20schemes.pdf",
+                      "type": "link"
+                    },
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For Fermentation-Based Products:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "20% incentive from FY 2023-24 to FY 2026-27."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "15% incentive in FY 2027-28."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "5% incentive in FY 2028-29."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For Chemical Synthesis-Based Products:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "10% incentive from FY 2022-23 to FY 2027-28."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Coverage of Products:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Incentives applicable for 41 products covering 53 critical APIs."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "> **Financial Incentive on Sales:**\n\n\n- Incentive is provided on sales of 41 identified products for 6 years.\n\n> **Target Segments:** \n\n\n- Four Target Segments covering 41 products are listed in [**Annexure B.**](https://plibulkdrugs.ifciltd.com/docs/Gazettee%20notification%20of%20bulk%20drug%20schemes.pdf)\n> **For Fermentation-Based Products:**\n\n\n- 20% incentive from FY 2023-24 to FY 2026-27.\n- 15% incentive in FY 2027-28.\n- 5% incentive in FY 2028-29.\n\n> **For Chemical Synthesis-Based Products:**\n\n\n- 10% incentive from FY 2022-23 to FY 2027-28.\n\n> **Coverage of Products:**\n\n\n- Incentives applicable for 41 products covering 53 critical APIs.\n\n<br>\n\n",
+          "briefDescription": "The objective of the Scheme is to attain self-reliance and reduce import dependence in critical KSMs/DIs/APIs. Under the Scheme, financial incentives shall be given based on threshold investment and domestic sales made by selected applicant for the eligible products.\n\n",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The scheme \"Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of Critical Key Starting Materials (KSMs)/ Drug Intermediates (DIs) and Active Pharmaceutical Ingredients (APIs) in India\" by the Department of Pharmaceuticals, Ministry Of Chemicals And Fertilizers, Government of India aims to boost domestic manufacturing of identified Key Starting Materials (KSMs), Drug Intermediates (DIs), and Active Pharmaceutical Ingredients (APIs) through providing financial incentives on incremental sales to manufacturers. The scheme focuses on 41 identified products covering critical APIs to reduce import dependence."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "It is applicable only for greenfield projects and encourages large investments in the pharmaceutical sector."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Tenure of the Scheme: "
+                        },
+                        {
+                          "text": "The tenure of the scheme is from FY 2020-21 to FY 2029-30."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Base Year:"
+                        },
+                        {
+                          "text": " Financial Year 2019-20."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Financial Outlay:"
+                        },
+                        {
+                          "text": " Total financial outlay of the scheme is Rs. 6,940 crore."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Basis of Computation: "
+                        },
+                        {
+                          "text": "Assessment of threshold investment and sales of manufactured products shall be based on details furnished to the Departments/Ministries/Agencies and Statutory Auditor certificates."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Project Management Agency: "
+                    },
+                    {
+                      "text": "The scheme is implemented through a Nodal Agency, namely Industrial Finance Corporation of India (IFCI), which acts as the Project Management Agency (PMA)."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The scheme &amp;quot;Production Linked Incentive (PLI) Scheme for Promotion of Domestic Manufacturing of Critical Key Starting Materials (KSMs)/ Drug Intermediates (DIs) and Active Pharmaceutical Ingredients (APIs) in India&amp;quot; by the Department of Pharmaceuticals, Ministry Of Chemicals And Fertilizers, Government of India aims to boost domestic manufacturing of identified Key Starting Materials (KSMs), Drug Intermediates (DIs), and Active Pharmaceutical Ingredients (APIs) through providing financial incentives on incremental sales to manufacturers. The scheme focuses on 41 identified products covering critical APIs to reduce import dependence.\nIt is applicable only for greenfield projects and encourages large investments in the pharmaceutical sector.\n\n  - **Tenure of the Scheme:** The tenure of the scheme is from FY 2020-21 to FY 2029-30.\n\n  - **Base Year:** Financial Year 2019-20.\n\n  - **Financial Outlay:** Total financial outlay of the scheme is Rs. 6,940 crore.\n\n  - **Basis of Computation:** Assessment of threshold investment and sales of manufactured products shall be based on details furnished to the Departments/Ministries/Agencies and Statutory Auditor certificates.\n\n- **Project Management Agency:** The scheme is implemented through a Nodal Agency, namely Industrial Finance Corporation of India (IFCI), which acts as the Project Management Agency (PMA).\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Gazette Notification",
+              "url": "https://plibulkdrugs.ifciltd.com/docs/Gazettee%20notification%20of%20bulk%20drug%20schemes.pdf"
+            },
+            {
+              "title": "Scheme Guidelines",
+              "url": "https://plibulkdrugs.ifciltd.com/docs/BD%20Guidelines.pdf"
+            },
+            {
+              "title": "Official Website",
+              "url": "https://plibulkdrugs.ifciltd.com/"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "pliksmsapi"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69e5dabdb35be72884b1ecb6",
+      "en": {
+        "documentsRequired_md": "\n   1. **Constitution of Business:** Copy of the memorandum and articles of association or equivalent registration document, Partnership Deed and any equivalent document. Shareholding pattern, share of the partners as the case may be.   1. **Business Details:**\n\n    - Self-certified copies of PAN, GST Certificate for applicant.\n    - Self-certified copies of brief profile of Chairman, CEO, CXOs, Promoter and Key Managerial Persons along with their PAN / DIN.\n    - Self-certified copies of Annual Reports including Annual Financial Reports along with schedules, audited and complete Balance Sheet, as the case may be for 3 years. Most recent reports are to be provided.\n\n   1. **Credit History:** Certificate from Company Secretary / Board of Directors/ Managing Partner or Owner of the Proprietorship Firm.   1. **Key Personnel Details:** Contact details of three senior employees of applicant. Details would include Name, Designation, Address, phone, email.   1. **Net Worth of the Applicant and/ or group companies as on the date of application:** Certificate from Statutory Auditor or Independent Chartered Accountant, as the case may be.   1. Financial Details (self-certified) (last 3 years).\n   1. Research and Development facility.\n   1. Project Details.\n   1. Domestic Value Addition.\n   1. Project Report for eligible product.\n   1. Application Fee Details.\n   1. Note: Detailed information regarding the documentation for the application process is available in the Guidelines ([Annexure 1](https://plibulkdrugs.ifciltd.com/docs/BD%20Guidelines.pdf)).\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Constitution of Business:"
+                      },
+                      {
+                        "text": " Copy of the memorandum and articles of association or equivalent registration document, Partnership Deed and any equivalent document. Shareholding pattern, share of the partners as the case may be."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Business Details:"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "children": [
+                              {
+                                "text": "Self-certified copies of PAN, GST Certificate for applicant."
+                              }
+                            ],
+                            "type": "list_item"
+                          },
+                          {
+                            "children": [
+                              {
+                                "text": "Self-certified copies of brief profile of Chairman, CEO, CXOs, Promoter and Key Managerial Persons along with their PAN / DIN."
+                              }
+                            ],
+                            "type": "list_item"
+                          },
+                          {
+                            "children": [
+                              {
+                                "text": "Self-certified copies of Annual Reports including Annual Financial Reports along with schedules, audited and complete Balance Sheet, as the case may be for 3 years. Most recent reports are to be provided."
+                              }
+                            ],
+                            "type": "list_item"
+                          }
+                        ],
+                        "type": "ul_list"
+                      }
+                    ],
+                    "type": "align_justify"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Credit History:"
+                      },
+                      {
+                        "text": " Certificate from Company Secretary / Board of Directors/ Managing Partner or Owner of the Proprietorship Firm."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Key Personnel Details:"
+                      },
+                      {
+                        "text": " Contact details of three senior employees of applicant. Details would include Name, Designation, Address, phone, email."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Net Worth of the Applicant and/ or group companies as on the date of application:"
+                      },
+                      {
+                        "text": " Certificate from Statutory Auditor or Independent Chartered Accountant, as the case may be."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Financial Details (self-certified) (last 3 years)."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Research and Development facility."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Project Details."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Domestic Value Addition."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Project Report for eligible product."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Application Fee Details."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Note: Detailed information regarding the documentation for the application process is available in the Guidelines ("
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Annexure 1"
+                          }
+                        ],
+                        "link": "https://plibulkdrugs.ifciltd.com/docs/BD%20Guidelines.pdf",
+                        "type": "link"
+                      },
+                      {
+                        "text": ")."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "type": "align_justify"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69e5d57cb35be72884b1db87"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69e5e480c9e1e72295e76578",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to promote domestic manufacturing of critical Key Starting Materials (KSMs), Drug Intermediates, and Active Pharmaceutical Ingredients (APIs) to reduce import dependence."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to promote domestic manufacturing of critical Key Starting Materials (KSMs), Drug Intermediates, and Active Pharmaceutical Ingredients (APIs) to reduce import dependence.\n<br>\n\n",
+            "question": "What is the objective of this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is implemented through a Nodal Agency, namely Industrial Finance Corporation of India (IFCI), which acts as the Project Management Agency (PMA)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is implemented through a Nodal Agency, namely Industrial Finance Corporation of India (IFCI), which acts as the Project Management Agency (PMA).\n<br>\n\n",
+            "question": "Who implements the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Any manufacturer registered in India engaged in manufacturing eligible KSMs, Drug Intermediates, or APIs can apply under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Any manufacturer registered in India engaged in manufacturing eligible KSMs, Drug Intermediates, or APIs can apply under the scheme.\n<br>\n\n",
+            "question": "Who is eligible to apply under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme operates from FY 2020-21 to FY 2029-30."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme operates from FY 2020-21 to FY 2029-30.\n<br>\n\n",
+            "question": "What is the duration of the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Incentives are provided based on the sales of eligible products manufactured by selected applicants."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Incentives are provided based on the sales of eligible products manufactured by selected applicants.\n<br>\n\n",
+            "question": "How are incentives provided under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The incentive rate is 20% for initial years, followed by 15% and then 5% in later years as per the scheme timeline."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The incentive rate is 20% for initial years, followed by 15% and then 5% in later years as per the scheme timeline.\n<br>\n\n",
+            "question": "What is the incentive rate for fermentation-based products?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The incentive rate is 10% for the specified period under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The incentive rate is 10% for the specified period under the scheme.\n<br>\n\n",
+            "question": "What is the incentive rate for chemical synthesis-based products?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The application fee is ₹1,00,000/- for certain specified products and ₹50,000/- for all other eligible products."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The application fee is ₹1,00,000/- for certain specified products and ₹50,000/- for all other eligible products.\n<br>\n\n",
+            "question": "What is the application fee under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The application fee is paid electronically through NEFT or RTGS to the designated bank account."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The application fee is paid electronically through NEFT or RTGS to the designated bank account.\n<br>\n\n",
+            "question": "How is the application fee paid?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Project Management Agency evaluates the applications and verifies eligibility."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Project Management Agency evaluates the applications and verifies eligibility.\n<br>\n\n",
+            "question": "Who evaluates the applications submitted under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Empowered Committee approves eligible applications and the disbursement of incentives."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Empowered Committee approves eligible applications and the disbursement of incentives.\n<br>\n\n",
+            "question": "Who approves the applications and disbursement of incentives?"
+          }
+        ]
+      },
+      "schemeId": "69e5d57cb35be72884b1db87"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

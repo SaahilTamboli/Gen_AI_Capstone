@@ -1,0 +1,609 @@
+{
+  "slug": "nssp",
+  "source_url": "https://www.myscheme.gov.in/schemes/nssp",
+  "listing_card": "NIDHI – Seed Support Program (SSP)\nMinistry Of Science And Technology\nThe key objective of the NIDHI- Seed Support Program (NIDHI-SSP) is to ensure availability of the seed support through incubators for providing timely support to potential startups, thereby enabling them to take their ventures to the next level and facilitate their success in the marketplace.\nBusiness\nDPIIT\nStartups\nTechnology",
+  "detail": {
+    "data": {
+      "_id": "6a4e019d1b976c8991701612",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the DST "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "e-PMS Portal."
+                      }
+                    ],
+                    "link": "https://onlinedst.gov.in/Login.aspx",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Click on \"New PI Registration\" on the homepage."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3:  Create a unique Login ID (minimum 5 characters, using only letters and numbers)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4:  Enter the required personal details, including name, date of birth, gender, department, designation, and identity proof."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5:  Select or add your Institute/Organization/Startup and provide its address."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 6:  Enter your contact details, including address, mobile number, and registered email ID."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 7:  Enter the captcha and click Submit to complete the registration."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 8: A confirmation email containing your Login ID and a Generate Password link will be sent to your registered email address. Click the link to create your password."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "Step 1: The applicant should visit the DST [e-PMS Portal.](https://onlinedst.gov.in/Login.aspx)\nStep 2: Click on &quot;New PI Registration&quot; on the homepage.\nStep 3:  Create a unique Login ID (minimum 5 characters, using only letters and numbers).\nStep 4:  Enter the required personal details, including name, date of birth, gender, department, designation, and identity proof.\nStep 5:  Select or add your Institute/Organization/Startup and provide its address.\nStep 6:  Enter your contact details, including address, mobile number, and registered email ID.\nStep 7:  Enter the captcha and click Submit to complete the registration.\nStep 8: A confirmation email containing your Login ID and a Generate Password link will be sent to your registered email address. Click the link to create your password.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Science And Technology",
+            "value": 1579
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Science, IT & Communications",
+              "value": "628ce9ced6d1a3bde46853a4"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "NIDHI – Seed Support Program (SSP)",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "NSSP",
+          "schemeSubCategory": [
+            {
+              "label": "Banking and money",
+              "value": "Banking and money"
+            },
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Centrally Sponsored Scheme",
+            "value": "centrally-sponsored-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Startups",
+            "Technology",
+            "Business",
+            "DPIIT"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            },
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "The scheme is open to entrepreneurs, startups, students, researchers, and innovators with innovative ideas."
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "> The scheme is open to entrepreneurs, startups, students, researchers, and innovators with innovative ideas.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For Incubators/TBIs:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The maximum financial support that will be made available to an incubator is INR 1000 lakh, which will be released in phases according to the needs, capacity, and capabilities of the incubator, following a proper process."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For Startups/Entrepreneurs:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The maximum support that will be given to a deserving startup is up to INR 100 lakh. This support will be provided to help startups get off the ground and grow, increasing their chances of success in the marketplace."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "**For Incubators/TBIs:**\nThe maximum financial support that will be made available to an incubator is INR 1000 lakh, which will be released in phases according to the needs, capacity, and capabilities of the incubator, following a proper process.\n**For Startups/Entrepreneurs:**\nThe maximum support that will be given to a deserving startup is up to INR 100 lakh. This support will be provided to help startups get off the ground and grow, increasing their chances of success in the marketplace.\n<br>\n\n",
+          "briefDescription": "The key objective of the NIDHI- Seed Support Program (NIDHI-SSP) is to ensure availability of the seed support through incubators for providing timely support to potential startups, thereby enabling them to take their ventures to the next level and facilitate their success in the marketplace.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The NIDHI Seed Support Program (NIDHI-SSP) is implemented by the Department of Science and Technology under the Ministry of Science and Technology. The Scheme is designed to provide timely financial assistance to the incubators to support potential startups with promising ideas, innovations and technologies. The key objective of the NIDHI- Seed Support Program (NIDHI-SSP) is to ensure availability of the seed support through incubators for providing timely support to potential startups, thereby enabling them to take their ventures to the next level and facilitate their success in the marketplace. The scheme also enables the incubators to widen their pipeline of startups and also share the success of their startups which would also result in ensuring their long term operational sustainability. This seed support is intended to act as a bridge between the development and commercialization of innovative technologies, products, and services, and to facilitate the success of incubatee startups in a relatively hassle-free manner."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The NIDHI Seed Support Program (NIDHI-SSP) is implemented by the Department of Science and Technology under the Ministry of Science and Technology. The Scheme is designed to provide timely financial assistance to the incubators to support potential startups with promising ideas, innovations and technologies. The key objective of the NIDHI- Seed Support Program (NIDHI-SSP) is to ensure availability of the seed support through incubators for providing timely support to potential startups, thereby enabling them to take their ventures to the next level and facilitate their success in the marketplace. The scheme also enables the incubators to widen their pipeline of startups and also share the success of their startups which would also result in ensuring their long term operational sustainability. This seed support is intended to act as a bridge between the development and commercialization of innovative technologies, products, and services, and to facilitate the success of incubatee startups in a relatively hassle-free manner.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Scheme Details Page No. 38",
+              "url": "file:///C:/Users/ruchi/Downloads/1782664511911.pdf"
+            },
+            {
+              "title": "Guidelines",
+              "url": "https://dst.gov.in/sites/default/files/75-Promising-Startups-NIDHI-Seed-Support-Program.pdf"
+            },
+            {
+              "title": "Website",
+              "url": "https://nidhi.dst.gov.in/nidhissp/"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "nssp"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a4e01e3c2dadf4fd76e95b8",
+      "en": {
+        "documentsRequired_md": "\n1. Aadhaar Card or any valid Government-issued Identity Proof.\n1. Startup Registration Certificate (if applicable).\n1. Business Plan / Project Proposal.\n1. Pitch Deck.\n1. Incubation Certificate or Recommendation Letter from the Incubator.\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Aadhaar Card or any valid Government-issued Identity Proof."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Startup Registration Certificate (if applicable)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Business Plan / Project Proposal."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Pitch Deck."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Incubation Certificate or Recommendation Letter from the Incubator."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a4e019d1b976c8991701612"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a4e02d1c2dadf4fd76e9bb5",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It is a scheme that provides seed funding to innovative startups through eligible incubators to help them develop and commercialize their products and technologies."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It is a scheme that provides seed funding to innovative startups through eligible incubators to help them develop and commercialize their products and technologies.\n<br>\n\n",
+            "question": "What is the NIDHI Seed Support Program (NIDHI-SSP)?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is implemented by the Department of Science and Technology under the Ministry of Science and Technology."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is implemented by the Department of Science and Technology under the Ministry of Science and Technology.\n<br>\n\n",
+            "question": "Who implements the NIDHI Seed Support Program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The objective is to provide timely seed support to innovative startups through incubators and help them successfully enter the market."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The objective is to provide timely seed support to innovative startups through incubators and help them successfully enter the market.\n<br>\n\n",
+            "question": "What is the objective of the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Startups must apply through a DST-supported Startup Incubator or Technology Business Incubator (TBI) participating in the NIDHI-SSP."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Startups must apply through a DST-supported Startup Incubator or Technology Business Incubator (TBI) participating in the NIDHI-SSP.\n<br>\n\n",
+            "question": "How can startups apply under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No. Applications are submitted through eligible incubators and not directly to the Department."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No. Applications are submitted through eligible incubators and not directly to the Department.\n<br>\n\n",
+            "question": "Can an individual innovator apply directly to the Department of Science and Technology?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A deserving startup can receive financial support of up to ₹100 lakh, subject to the incubator's evaluation and approval."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A deserving startup can receive financial support of up to ₹100 lakh, subject to the incubator&#39;s evaluation and approval.\n<br>\n\n",
+            "question": "What is the maximum financial support available to a startup?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The funding may be used for product development, technology validation, scaling up, market entry, mentoring, consultancy, intellectual property (IPR), and other startup-related activities."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The funding may be used for product development, technology validation, scaling up, market entry, mentoring, consultancy, intellectual property (IPR), and other startup-related activities.\n<br>\n\n",
+            "question": "What can the seed support be used for?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. The startup must be supported through an eligible DST-recognized incubator or TBI."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. The startup must be supported through an eligible DST-recognized incubator or TBI.\n<br>\n\n",
+            "question": "Is incubation mandatory to receive support?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Participating incubators announce applications periodically, and applicants should regularly check their websites for new calls."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Participating incubators announce applications periodically, and applicants should regularly check their websites for new calls.\n<br>\n\n",
+            "question": "How often do incubators invite applications?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Students and researchers with innovative ideas or technologies are eligible to apply through participating incubators."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Students and researchers with innovative ideas or technologies are eligible to apply through participating incubators.\n<br>\n\n",
+            "question": "Can students and researchers apply for the scheme?"
+          }
+        ]
+      },
+      "schemeId": "6a4e019d1b976c8991701612"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

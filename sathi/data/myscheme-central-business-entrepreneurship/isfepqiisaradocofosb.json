@@ -1,0 +1,640 @@
+{
+  "slug": "isfepqiisaradocofosb",
+  "source_url": "https://www.myscheme.gov.in/schemes/isfepqiisaradocofosb",
+  "listing_card": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Organic Farming: Organic Seed bank (Ha)\nMinistry Of Commerce And Industry\nTo establish organic seed banks in the growers’ field for multiplication of planting materials of indigenous varieties of ginger and turmeric having rich intrinsic value and herbal spices to retain purity and serve as a source for quality planting materials\nAgriculture\nBank\nHerbal Spices\nOrganic Seed",
+  "detail": {
+    "data": {
+      "_id": "6a2fa0fe8d2fb7dd60117d0b",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "ServicesPlus"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " website."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Click on the “"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Register” "
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/citizenRegistration.html",
+                    "type": "link"
+                  },
+                  {
+                    "text": "option on the homepage."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Review all details carefully and submit the registration form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Login",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the ServicesPlus website and click on "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "“Login.”"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/loginWindow.do",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Enter your Email ID, Password, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Select the relevant service/scheme name."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Fill in the required details in the application form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: Submit the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration**\nStep 1: The applicant should visit the [ServicesPlus](https://serviceonline.gov.in/dbt/) website.\nStep 2: Click on the “[Register” ](https://serviceonline.gov.in/dbt/citizenRegistration.html)option on the homepage.\nStep 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha.\nStep 4: Review all details carefully and submit the registration form.\nStep 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”\nStep 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email.\n**Login**\nStep 1: The applicant should visit the ServicesPlus website and click on [“Login.”](https://serviceonline.gov.in/dbt/loginWindow.do)\nStep 2: Enter your Email ID, Password, and Captcha.\nStep 3: Select the relevant service/scheme name.\nStep 4: Fill in the required details in the application form.\nStep 5: Submit the application.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Commerce And Industry",
+            "value": 1565
+          },
+          "schemeCategory": [
+            {
+              "label": "Agriculture,Rural & Environment",
+              "value": "628ce6ead6d1a3bde4685252"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Organic Farming: Organic Seed bank (Ha)",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "ISFEPQIISARADOCOFOSB",
+          "schemeSubCategory": [
+            {
+              "label": "Agricultural Inputs- seeds, fertilizer etc.",
+              "value": "Agricultural Inputs- seeds, fertilizer etc."
+            }
+          ],
+          "schemeType": {
+            "label": "Centrally Sponsored Scheme",
+            "value": "centrally-sponsored-scheme"
+          },
+          "tags": [
+            "Agriculture",
+            "Organic Seed",
+            "Herbal Spices",
+            "Bank"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "1.Preference for Sikkim, other NE States and then Kerala, Tamilnadu & Maharashtra and other states"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2. Designated Officials will conduct final inspection and recommend the eligible cases."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "1.Preference for Sikkim, other NE States and then Kerala, Tamilnadu &amp; Maharashtra and other states\n2. Designated Officials will conduct final inspection and recommend the eligible cases.\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "50% of cost of production @ ₹37,500/- per Ha for ginger and turmeric and ₹22,500/- for herbal spices whichever is less under Gen category and 75% of the cost for SC/ST at a maximum of ₹ 56,000 for Ginger and turmeric and ₹ 34,000/- per Ha for herbal spices of indigenous varieties which are selected for organic cultivation."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Individual growers of any of Indigenous varieties of spices viz., Cochin ginger of Kerala, Nadia Ginger of NE states, Alleppey finger turmeric of Kerala, Rajapuri turmeric of Maharastra, Lakadong / Megha Turmeric of Meghalaya and herbal spices of Tamil Nadu having holding size from 0.10 ha to 8 ha who are under organic certification are eligible to avail benefits under this component. A grower/group can avail assistance under the scheme for a maximum of 3 years at a maximum of 2 ha./beneficiary."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "An ICS without suitable land of its own can avail the assistance for establishing a seed bank in its name in a suitable land of a member in the group identified for the purpose, for distribution of seeds among its members on cost price, by entering into an agreement with the farmer identified for the purpose. The agreement can either be a part in the mandatory contract signed by the farmer with ICS for certification or a separate agreement with consent for sparing his/her land for the purpose and releasing the assistance from Spices Board to the ICS."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n1. 50% of cost of production @ ₹37,500/- per Ha for ginger and turmeric and ₹22,500/- for herbal spices whichever is less under Gen category and 75% of the cost for SC/ST at a maximum of ₹ 56,000 for Ginger and turmeric and ₹ 34,000/- per Ha for herbal spices of indigenous varieties which are selected for organic cultivation.\n1. Individual growers of any of Indigenous varieties of spices viz., Cochin ginger of Kerala, Nadia Ginger of NE states, Alleppey finger turmeric of Kerala, Rajapuri turmeric of Maharastra, Lakadong / Megha Turmeric of Meghalaya and herbal spices of Tamil Nadu having holding size from 0.10 ha to 8 ha who are under organic certification are eligible to avail benefits under this component. A grower/group can avail assistance under the scheme for a maximum of 3 years at a maximum of 2 ha./beneficiary.\n1. An ICS without suitable land of its own can avail the assistance for establishing a seed bank in its name in a suitable land of a member in the group identified for the purpose, for distribution of seeds among its members on cost price, by entering into an agreement with the farmer identified for the purpose. The agreement can either be a part in the mandatory contract signed by the farmer with ICS for certification or a separate agreement with consent for sparing his/her land for the purpose and releasing the assistance from Spices Board to the ICS.\n\n<br>\n\n",
+          "briefDescription": "To establish organic seed banks in the growers’ field for multiplication of planting materials of indigenous varieties of ginger and turmeric having rich intrinsic value and herbal spices to retain purity and serve as a source for quality planting materials",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Organic Farming – Organic Seed Bank (Ha) is implemented by the Spices Board, India, under the Ministry of Commerce and Industry, Government of India. The scheme aims to establish organic seed banks in the fields of spice growers for the multiplication of planting materials of indigenous varieties of ginger, turmeric, and other herbal spices with high intrinsic value. It seeks to preserve varietal purity and ensure the availability of quality planting materials for organic spice cultivation. The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom: Organic Farming – Organic Seed Bank (Ha) is implemented by the Spices Board, India, under the Ministry of Commerce and Industry, Government of India. The scheme aims to establish organic seed banks in the fields of spice growers for the multiplication of planting materials of indigenous varieties of ginger, turmeric, and other herbal spices with high intrinsic value. It seeks to preserve varietal purity and ensure the availability of quality planting materials for organic spice cultivation. The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26).\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://www.indianspices.com/export_oriented_prod.html"
+            },
+            {
+              "title": "Application Portal",
+              "url": "https://serviceonline.gov.in/dbt/login.do"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "isfepqiisaradocofosb"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a2fa1138d2fb7dd60117e29",
+      "en": {
+        "documentsRequired_md": "a) Land documents of ownership / legal possession\nb) Current year land tax paid receipt / Chitta Adangal/NoC for NE\nc) Aadhar card\nd) Bank pass book first page\ne) Details of organic certification / ICS\nf)Contract/Agreement with farmer and ICS, if ICS is setting up the seed bank in farmers field.\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "a) Land documents of ownership / legal possession"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "b) Current year land tax paid receipt / Chitta Adangal/NoC for NE"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "c) Aadhar card"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "d) Bank pass book first page"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "e) Details of organic certification / ICS"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "f)Contract/Agreement with farmer and ICS, if ICS is setting up the seed bank in farmers field."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a2fa0fe8d2fb7dd60117d0b"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a2fa2b9da5ba83f4bbdb264",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to establish organic seed banks in the fields of spice growers for the multiplication of planting materials of indigenous varieties of ginger, turmeric, and herbal spices. It seeks to preserve varietal purity and ensure the availability of quality planting materials for organic spice cultivation."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to establish organic seed banks in the fields of spice growers for the multiplication of planting materials of indigenous varieties of ginger, turmeric, and herbal spices. It seeks to preserve varietal purity and ensure the availability of quality planting materials for organic spice cultivation.\n<br>\n\n",
+            "question": "What is the objective of the Organic Seed Bank scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Individual spice growers cultivating eligible indigenous varieties of spices and having land holdings ranging from 0.10 hectare to 8 hectares under organic certification are eligible to apply for assistance under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Individual spice growers cultivating eligible indigenous varieties of spices and having land holdings ranging from 0.10 hectare to 8 hectares under organic certification are eligible to apply for assistance under the scheme.\n<br>\n\n",
+            "question": "Who is eligible to apply for assistance under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "General category beneficiaries can receive assistance of up to 50% of the production cost, subject to a maximum of ₹37,500 per hectare. SC/ST beneficiaries can receive up to 75% of the production cost, subject to a maximum of ₹56,000 per hectare."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "General category beneficiaries can receive assistance of up to 50% of the production cost, subject to a maximum of ₹37,500 per hectare. SC/ST beneficiaries can receive up to 75% of the production cost, subject to a maximum of ₹56,000 per hectare.\n<br>\n\n",
+            "question": "What financial assistance is available for ginger and turmeric seed banks?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "For herbal spices, General category beneficiaries can receive assistance of up to 50% of the production cost, subject to a maximum of ₹22,500 per hectare. SC/ST beneficiaries can receive assistance of up to 75% of the production cost, subject to a maximum of ₹34,000 per hectare."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "For herbal spices, General category beneficiaries can receive assistance of up to 50% of the production cost, subject to a maximum of ₹22,500 per hectare. SC/ST beneficiaries can receive assistance of up to 75% of the production cost, subject to a maximum of ₹34,000 per hectare.\n<br>\n\n",
+            "question": "What assistance is available for herbal spice seed banks?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Only growers who are under a valid organic certification system are eligible to receive assistance under this component of the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Only growers who are under a valid organic certification system are eligible to receive assistance under this component of the scheme.\n<br>\n\n",
+            "question": "Is organic certification mandatory for availing the benefits?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A beneficiary can avail assistance for a maximum area of 2 hectares under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A beneficiary can avail assistance for a maximum area of 2 hectares under the scheme.\n<br>\n\n",
+            "question": "What is the maximum area eligible for assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A grower or group can avail assistance under this component for a maximum period of three years, subject to compliance with the scheme guidelines."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A grower or group can avail assistance under this component for a maximum period of three years, subject to compliance with the scheme guidelines.\n<br>\n\n",
+            "question": "For how many years can a beneficiary receive assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Preference is given to beneficiaries from Sikkim and other North-Eastern States. Thereafter, priority is extended to Kerala, Tamil Nadu, Maharashtra, and other spice-growing states."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Preference is given to beneficiaries from Sikkim and other North-Eastern States. Thereafter, priority is extended to Kerala, Tamil Nadu, Maharashtra, and other spice-growing states.\n<br>\n\n",
+            "question": "Which regions are given priority under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Designated officials conduct a final inspection of the seed bank and recommend eligible cases before assistance is sanctioned."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Designated officials conduct a final inspection of the seed bank and recommend eligible cases before assistance is sanctioned.\n<br>\n\n",
+            "question": "Is inspection of the seed bank mandatory?"
+          }
+        ]
+      },
+      "schemeId": "6a2fa0fe8d2fb7dd60117d0b"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

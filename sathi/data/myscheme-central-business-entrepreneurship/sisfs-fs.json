@@ -1,0 +1,1307 @@
+{
+  "slug": "sisfs-fs",
+  "source_url": "https://www.myscheme.gov.in/schemes/sisfs-fs",
+  "listing_card": "Startup India Seed Fund Scheme- For Startups\nMinistry Of Commerce And Industry\nThe scheme “Startup India Seed Fund Scheme (SISFS)” was launched by the DPIIT on 19th April 2021 with an outlay of INR 945 Crore to provide financial assistance to startups for Proof of Concept, prototype development, product trials, market-entry, and commercialization.\nFinancial Assistance\nGrant\nIncubator\nSeed Fund\nStartup",
+  "detail": {
+    "data": {
+      "_id": "658a7adfa733b1d7326b5901",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Application Procedure:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01:"
+                      },
+                      {
+                        "text": " An online call for applications shall be hosted on an ongoing basis on the Startup India portal."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " The DPIIT-recognized startup can apply through the official Startup India Portal ("
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://seedfund.startupindia.gov.in/"
+                          }
+                        ],
+                        "link": "https://seedfund.startupindia.gov.in/",
+                        "type": "link"
+                      },
+                      {
+                        "text": ")."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " On the home page, click on the ‘Apply Now’ button and proceed with ‘Apply Now’ for startups."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 04: "
+                      },
+                      {
+                        "text": "The startup can login using the credentials used during the startup recognition process to apply for the scheme and submit the application form."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 05:"
+                      },
+                      {
+                        "text": " Applicants can apply for seed funds to any three incubators selected as disbursing partners for this scheme in order of their preference."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Note 01:"
+                      },
+                      {
+                        "text": " The application submission is completely online, and no physical submission of documents is required. "
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Note 02: "
+                      },
+                      {
+                        "text": "All applications received will be shared online with respective incubators for further evaluation."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Note 03:"
+                      },
+                      {
+                        "text": " The applicant may be asked to submit details on the team profile, problem statement, product/service overview, business model, customer profile, market size, quantum of funds needed, projected utilization plan for funds, etc."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Note 04:"
+                      },
+                      {
+                        "text": " There are no application fees for the scheme. Even after the selection of a startup by an incubator for assistance under this scheme, the startup shall not be charged any fees. The incubator or any of its staff members shall not charge any fee in cash or in kind from applicants or beneficiaries under the scheme for any process of selection, disbursement, incubation, or monitoring. "
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Selection of Startups:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "1. Each of the incubators applying for the Startup India Seed Fund Scheme will constitute a committee called the Incubator Seed Management Committee (ISMC), consisting of experts who can evaluate and select startups for seed support. The composition of ISMC would be as follows:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tNominee of Incubator (Chairman)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tRepresentative from the State Government’s Startup Nodal Team"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tRepresentative of a Venture Capital Fund or Angel Network"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tA domain expert from Industry"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tA domain expert from academia"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tTwo Successful Entrepreneurs"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tAny other relevant Stakeholder"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The final composition and members of ISMC of each incubator shall be approved by EAC and will be a critical parameter in the selection of incubators"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "2. The startups shall be selected through an open, transparent, and fair process, comprising, inter-alia:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "a) Eligible applications will be evaluated by ISMC using the following criteria:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tNeed for this Idea: Market size, market gap filling, solving a real-world problem"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tFeasibility: Feasibility and reasonability of the technical claims, methodology used/ to be used for PoC and validation, and roadmap for product development."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tPotential Impact: Customer demographic & the technology’s effect on these, national importance (if any)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tNovelty: USP of the technology, associated IP"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tTeam: Strength of the team, Technical and business expertise"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tFund Utilization Plan: Roadmap of money utilization"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tAdditional Parameters: Any additional parameters considered appropriate by the incubator"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "•\tPresentation: Overall assessment"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "b)\tThe incubator may shortlist applicants based on their evaluation for a presentation before ISMC"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "c)\tISMC shall evaluate applicants based on their submissions and presentations and select startups for Seed Fund within 45 days of receipt of the application"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "d) All incubators shall provide information about the progress of the evaluation of startups in real-time to the Startup India portal"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "e)\tSelected startups shall receive seed funding under the respective incubator that selects them as beneficiaries as per their preference shared during application (for example, if incubators at Preference 1 and Preference 2 both select a startup, the funding shall be given by Preference 1 incubator. If the Preference 1 incubator rejects and the Preference 2 incubator selects, the funding shall be given by the incubator at Preference 2, and so on.)"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "f)\tAll applicants will be able to track the progress of their application on the Startup India portal on a real-time basis"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "g) Applicants who are rejected will also be notified through email"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "h)\tAn applicant, if rejected once, may apply afresh"
+                      }
+                    ],
+                    "type": "paragraph"
+                  }
+                ],
+                "type": "align_justify"
+              }
+            ],
+            "process_md": "&gt; **Application Procedure:**\n\n**Step 01:** An online call for applications shall be hosted on an ongoing basis on the Startup India portal.\n**Step 02:** The DPIIT-recognized startup can apply through the official Startup India Portal ([https://seedfund.startupindia.gov.in/](https://seedfund.startupindia.gov.in/)).\n**Step 03:** On the home page, click on the ‘Apply Now’ button and proceed with ‘Apply Now’ for startups.\n**Step 04:** The startup can login using the credentials used during the startup recognition process to apply for the scheme and submit the application form.\n**Step 05:** Applicants can apply for seed funds to any three incubators selected as disbursing partners for this scheme in order of their preference.\n**Note 01:** The application submission is completely online, and no physical submission of documents is required. \n**Note 02:** All applications received will be shared online with respective incubators for further evaluation.\n**Note 03:** The applicant may be asked to submit details on the team profile, problem statement, product/service overview, business model, customer profile, market size, quantum of funds needed, projected utilization plan for funds, etc.\n**Note 04:** There are no application fees for the scheme. Even after the selection of a startup by an incubator for assistance under this scheme, the startup shall not be charged any fees. The incubator or any of its staff members shall not charge any fee in cash or in kind from applicants or beneficiaries under the scheme for any process of selection, disbursement, incubation, or monitoring. \n&gt; **Selection of Startups:**\n\n1. Each of the incubators applying for the Startup India Seed Fund Scheme will constitute a committee called the Incubator Seed Management Committee (ISMC), consisting of experts who can evaluate and select startups for seed support. The composition of ISMC would be as follows:\n•\tNominee of Incubator (Chairman)\n•\tRepresentative from the State Government’s Startup Nodal Team\n•\tRepresentative of a Venture Capital Fund or Angel Network\n•\tA domain expert from Industry\n•\tA domain expert from academia\n•\tTwo Successful Entrepreneurs\n•\tAny other relevant Stakeholder\nThe final composition and members of ISMC of each incubator shall be approved by EAC and will be a critical parameter in the selection of incubators\n2. The startups shall be selected through an open, transparent, and fair process, comprising, inter-alia:\na) Eligible applications will be evaluated by ISMC using the following criteria:\n•\tNeed for this Idea: Market size, market gap filling, solving a real-world problem\n•\tFeasibility: Feasibility and reasonability of the technical claims, methodology used/ to be used for PoC and validation, and roadmap for product development.\n•\tPotential Impact: Customer demographic &amp;amp; the technology’s effect on these, national importance (if any)\n•\tNovelty: USP of the technology, associated IP\n•\tTeam: Strength of the team, Technical and business expertise\n•\tFund Utilization Plan: Roadmap of money utilization\n•\tAdditional Parameters: Any additional parameters considered appropriate by the incubator\n•\tPresentation: Overall assessment\nb)\tThe incubator may shortlist applicants based on their evaluation for a presentation before ISMC\nc)\tISMC shall evaluate applicants based on their submissions and presentations and select startups for Seed Fund within 45 days of receipt of the application\nd) All incubators shall provide information about the progress of the evaluation of startups in real-time to the Startup India portal\ne)\tSelected startups shall receive seed funding under the respective incubator that selects them as beneficiaries as per their preference shared during application (for example, if incubators at Preference 1 and Preference 2 both select a startup, the funding shall be given by Preference 1 incubator. If the Preference 1 incubator rejects and the Preference 2 incubator selects, the funding shall be given by the incubator at Preference 2, and so on.)\nf)\tAll applicants will be able to track the progress of their application on the Startup India portal on a real-time basis\ng) Applicants who are rejected will also be notified through email\nh)\tAn applicant, if rejected once, may apply afresh\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Department For Promotion Of Industry And Internal Trade",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department For Promotion Of Industry And Internal Trade",
+            "value": 1587
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Commerce And Industry",
+            "value": 1565
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Startup India Seed Fund Scheme- For Startups",
+          "schemeOpenDate": "2021-04-19",
+          "schemeShortTitle": "SISFS-FS",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Startup",
+            "Seed Fund",
+            "Financial Assistance",
+            "Incubator",
+            "Grant"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The eligibility criteria for a startup to apply under the Startup India Seed Fund Scheme shall be as follows:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "A startup, recognized by DPIIT, incorporated not more than 2 years ago at the time of application."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Startups must have a business idea to develop a product or a service with market fit, viable commercialization, and scope of scaling."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "A startup should be using technology in its core product or service, or business model, or distribution model, or methodology to solve the problem being targeted."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Preference would be given to startups creating innovative solutions in sectors such as social impact, waste management, water management, financial inclusion, education, agriculture, food processing, biotechnology, healthcare, energy, mobility, defense, space, railways, oil and gas, textiles, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The startup should not have received more than ₹10 lakhs of monetary support under any other Central or State Government scheme. This does not include prize money from competitions and grand challenges, subsidized working space, founder monthly allowance, access to labs, or access to a prototyping facility."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Shareholding by Indian promoters in the startup should be at least 51% at the time of application to the incubator for the scheme, as per the Companies Act, 2013 and SEBI (ICDR) Regulations, 2018."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "A startup applicant can avail seed support in the form of grants and debt/convertible debentures each once as per the guidelines of the scheme."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "eligibilityDescription_md": "The eligibility criteria for a startup to apply under the Startup India Seed Fund Scheme shall be as follows:\n\n   1. A startup, recognized by DPIIT, incorporated not more than 2 years ago at the time of application.\n   1. Startups must have a business idea to develop a product or a service with market fit, viable commercialization, and scope of scaling.\n   1. A startup should be using technology in its core product or service, or business model, or distribution model, or methodology to solve the problem being targeted.\n   1. Preference would be given to startups creating innovative solutions in sectors such as social impact, waste management, water management, financial inclusion, education, agriculture, food processing, biotechnology, healthcare, energy, mobility, defense, space, railways, oil and gas, textiles, etc.\n   1. The startup should not have received more than ₹10 lakhs of monetary support under any other Central or State Government scheme. This does not include prize money from competitions and grand challenges, subsidized working space, founder monthly allowance, access to labs, or access to a prototyping facility.\n   1. Shareholding by Indian promoters in the startup should be at least 51% at the time of application to the incubator for the scheme, as per the Companies Act, 2013 and SEBI (ICDR) Regulations, 2018.\n   1. A startup applicant can avail seed support in the form of grants and debt/convertible debentures each once as per the guidelines of the scheme.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Seed Funds to an eligible startup by the incubator shall be disbursed as follows:",
+                      "underline": true
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Up to ₹20 Lakhs as a grant for validation of Proof of Concept, prototype development, or product trials. The grant shall be disbursed in milestone-based installments. These milestones can be related to the development of prototypes, product testing, building a product ready for market launch, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Up to ₹50 Lakhs of investment for market entry, commercialization, or scaling up through convertible debentures or debt or debt-linked instruments."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Seed funds shall strictly not be used by startups for the creation of any facilities and shall be utilized for the purpose it has been granted for."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 01:"
+                    },
+                    {
+                      "text": " Not more than 20% of the total grant to an incubator shall be given as grants to start-ups by the incubator. The rate of interest (as defined under GFR) on unutilized funds available with the incubator would also be taken into account and adjusted at the time of the next release by DPIIT."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 02:"
+                    },
+                    {
+                      "text": " For startups being supported through convertible debentures or debt, or debt-linked instruments, funds shall be provided at a rate of interest of not more than the prevailing repo rate. The tenure should be fixed at the time of sanctioning the loan by the incubator, which shall be not more than 60 months (5 years). A moratorium of up to 12 months may be provided for the startups. Because of the early stage of the startups, this shall be unsecured and no guarantee from the promoter or third party will be required."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 03:"
+                    },
+                    {
+                      "text": " The incubator shall execute a legal agreement with the selected startups before the release of the first installment. The incubators shall ensure that the necessary terms and conditions, including milestones, related to the Seed Fund are detailed in the agreement."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 04:"
+                    },
+                    {
+                      "text": " Subsequent disbursement would be linked to the achievement of previously specified milestones as per agreement between the startup and incubator."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 05: "
+                    },
+                    {
+                      "text": "Startups will receive the funds in their company bank accounts."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 06:"
+                    },
+                    {
+                      "text": " For grants, the first installment to any selected startup shall be released not more than 60 days from receipt of the application from the startup. The startup shall submit the interim progress update and utilization certificate to initiate the release of subsequent installments of the grant."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 07:"
+                    },
+                    {
+                      "text": " Startup shall submit a final report and audited utilization certificate at the end of the project duration. For failed ventures, the entrepreneur will share his/her learnings and the reasons for failure in the report and submit this along with the utilization certificate for the fund amount."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 08: "
+                    },
+                    {
+                      "text": "The incubator or any of its staff members shall not charge any fee in cash or in kind from applicants or beneficiaries under the scheme for any process of selection, disbursement, incubation, or monitoring."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note 09:"
+                    },
+                    {
+                      "text": " A grievance cell shall be set up at DPIIT for the scheme to address issues of applicants, such as delayed evaluation of applications, delayed disbursements by incubators, etc."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "benefits_md": "**Seed Funds to an eligible startup by the incubator shall be disbursed as follows:**\n\n   1. Up to ₹20 Lakhs as a grant for validation of Proof of Concept, prototype development, or product trials. The grant shall be disbursed in milestone-based installments. These milestones can be related to the development of prototypes, product testing, building a product ready for market launch, etc.\n   1. Up to ₹50 Lakhs of investment for market entry, commercialization, or scaling up through convertible debentures or debt or debt-linked instruments.\n   1. Seed funds shall strictly not be used by startups for the creation of any facilities and shall be utilized for the purpose it has been granted for.\n\n**Note 01:** Not more than 20% of the total grant to an incubator shall be given as grants to start-ups by the incubator. The rate of interest (as defined under GFR) on unutilized funds available with the incubator would also be taken into account and adjusted at the time of the next release by DPIIT.\n**Note 02:** For startups being supported through convertible debentures or debt, or debt-linked instruments, funds shall be provided at a rate of interest of not more than the prevailing repo rate. The tenure should be fixed at the time of sanctioning the loan by the incubator, which shall be not more than 60 months (5 years). A moratorium of up to 12 months may be provided for the startups. Because of the early stage of the startups, this shall be unsecured and no guarantee from the promoter or third party will be required.\n**Note 03:** The incubator shall execute a legal agreement with the selected startups before the release of the first installment. The incubators shall ensure that the necessary terms and conditions, including milestones, related to the Seed Fund are detailed in the agreement.\n**Note 04:** Subsequent disbursement would be linked to the achievement of previously specified milestones as per agreement between the startup and incubator.\n**Note 05:** Startups will receive the funds in their company bank accounts.\n**Note 06:** For grants, the first installment to any selected startup shall be released not more than 60 days from receipt of the application from the startup. The startup shall submit the interim progress update and utilization certificate to initiate the release of subsequent installments of the grant.\n**Note 07:** Startup shall submit a final report and audited utilization certificate at the end of the project duration. For failed ventures, the entrepreneur will share his/her learnings and the reasons for failure in the report and submit this along with the utilization certificate for the fund amount.\n**Note 08:** The incubator or any of its staff members shall not charge any fee in cash or in kind from applicants or beneficiaries under the scheme for any process of selection, disbursement, incubation, or monitoring.\n**Note 09:** A grievance cell shall be set up at DPIIT for the scheme to address issues of applicants, such as delayed evaluation of applications, delayed disbursements by incubators, etc.\n",
+          "briefDescription": "The scheme “Startup India Seed Fund Scheme (SISFS)” was launched by the DPIIT on 19th April 2021 with an outlay of INR 945 Crore to provide financial assistance to startups for Proof of Concept, prototype development, product trials, market-entry, and commercialization.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The scheme “Startup India Seed Fund Scheme (SISFS)” was launched by the Department for Promotion of Industry and Internal Trade (DPIIT) on 19th April 2021 with an outlay of INR 945 Crore to provide financial assistance to startups for Proof of Concept, prototype development, product trials, market-entry, and commercialization. Eligible startups can apply for the scheme on the Startup India portal. The Seed Fund will be disbursed to selected startups through eligible incubators across India."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Objective Of The Scheme:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Startup India Seed Fund Scheme (SISFS) aims to provide financial assistance to startups for proof of concept, prototype development, product trials, market-entry, and commercialization. This would enable these startups to graduate to a level where they will be able to raise investments from angel investors or venture capitalists or seek loans from commercial banks or financial institutions."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Features:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tYear-round ‘Call for Applications’ for Incubators and Startups"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tSector-agnostic"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tNo mandatory physical incubation"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tPAN-India startup programme"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tStartups can apply to 3 incubators simultaneously"
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "The scheme “Startup India Seed Fund Scheme (SISFS)” was launched by the Department for Promotion of Industry and Internal Trade (DPIIT) on 19th April 2021 with an outlay of INR 945 Crore to provide financial assistance to startups for Proof of Concept, prototype development, product trials, market-entry, and commercialization. Eligible startups can apply for the scheme on the Startup India portal. The Seed Fund will be disbursed to selected startups through eligible incubators across India.\n&gt; **Objective Of The Scheme:**\n\nStartup India Seed Fund Scheme (SISFS) aims to provide financial assistance to startups for proof of concept, prototype development, product trials, market-entry, and commercialization. This would enable these startups to graduate to a level where they will be able to raise investments from angel investors or venture capitalists or seek loans from commercial banks or financial institutions.\n&gt; **Features:**\n\n•\tYear-round ‘Call for Applications’ for Incubators and Startups\n•\tSector-agnostic\n•\tNo mandatory physical incubation\n•\tPAN-India startup programme\n•\tStartups can apply to 3 incubators simultaneously\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Official Website",
+              "url": "https://seedfund.startupindia.gov.in/"
+            },
+            {
+              "title": "Startup India Portal",
+              "url": "https://www.startupindia.gov.in/"
+            },
+            {
+              "title": "DPIIT Website",
+              "url": "https://dpiit.gov.in/startup-india/startup-india-initiative"
+            },
+            {
+              "title": "Guidelines- English",
+              "url": "https://dpiit.gov.in/sites/default/files/Guidelines-FundScheme-Startup-29January2021.pdf"
+            },
+            {
+              "title": "Guidelines- Hindi",
+              "url": "https://dpiit.gov.in/sites/default/files/guidelines_FundScheme_02September2021_0.pdf"
+            },
+            {
+              "title": "Operational Guidelines For Fund Of Funds For Startups",
+              "url": "https://dpiit.gov.in/sites/default/files/Guidelines_FFS_07January2022.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "sisfs-fs"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "658a7b06a733b1d7326b5937",
+      "en": {
+        "documentsRequired_md": "1.\tBoard resolution/Authorization Letter/PoA\n2.\tPAN Card\n3.\tGST number\n4.\tAadhaar Card\n5.\tBank account details\n6.\tCertificate of incorporation/ partnership deed\n7.\tFinancial statements \n8.\tA video about your startup describing your product, service or business model\n9.\tAny other relevant documents, as required.\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "1.\tBoard resolution/Authorization Letter/PoA"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "2.\tPAN Card"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "3.\tGST number"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "4.\tAadhaar Card"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "5.\tBank account details"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "6.\tCertificate of incorporation/ partnership deed"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "7.\tFinancial statements "
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "8.\tA video about your startup describing your product, service or business model"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "9.\tAny other relevant documents, as required."
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "658a7adfa733b1d7326b5901"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "658a7e5b6093f0fa330a3aa2",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Startup India Seed Fund Scheme (SISFS) provides financial assistance to startups for proof of concept, prototype development, product trials, market-entry, and commercialization. Eligible startups can apply for the scheme on the Startup India portal. The Seed Fund will be disbursed to selected startups through eligible incubators across India."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Startup India Seed Fund Scheme (SISFS) provides financial assistance to startups for proof of concept, prototype development, product trials, market-entry, and commercialization. Eligible startups can apply for the scheme on the Startup India portal. The Seed Fund will be disbursed to selected startups through eligible incubators across India.\n",
+            "question": "What is Startup India Seed Fund Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A startup, recognized by DPIIT, incorporated not more than 2 years ago at the time of application is invited to apply for the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A startup, recognized by DPIIT, incorporated not more than 2 years ago at the time of application is invited to apply for the scheme.\n",
+            "question": "Who can apply to SISFS?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Seed Funds to an eligible startup by the incubator shall be disbursed as follows:\n1. Up to ₹20 Lakhs as a grant for validation of Proof of Concept, or prototype development, or product trials. The grant shall be disbursed in milestone-based installments. These milestones can be related to the development of prototypes, product testing, building a product ready for market launch, etc.\n2. Up to ₹50 Lakhs of investment for market entry, commercialization, or scaling up through convertible debentures or debt or debt-linked instruments\n3. A startup applicant can avail seed support in the form of grants and debt/convertible debentures each once as per the guidelines of the scheme"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Seed Funds to an eligible startup by the incubator shall be disbursed as follows:\n1. Up to [?]20 Lakhs as a grant for validation of Proof of Concept, or prototype development, or product trials. The grant shall be disbursed in milestone-based installments. These milestones can be related to the development of prototypes, product testing, building a product ready for market launch, etc.\n2. Up to [?]50 Lakhs of investment for market entry, commercialization, or scaling up through convertible debentures or debt or debt-linked instruments\n3. A startup applicant can avail seed support in the form of grants and debt/convertible debentures each once as per the guidelines of the scheme\n",
+            "question": "How much seed funding can a startup receive under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, individual entrepreneurs are not eligible to apply for support under the scheme. Only DPIIT recognized startups can apply for the SISFS."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, individual entrepreneurs are not eligible to apply for support under the scheme. Only DPIIT recognized startups can apply for the SISFS.\n",
+            "question": "Can I apply for the scheme as an individual entrepreneur, or do I need a team?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "SISFS is a sector agnostic scheme, which means that startups from any sector can apply for the scheme. However, preference would be given to startups creating innovative solutions in sectors such as social impact, waste management, water management, financial inclusion, education, agriculture, food processing, biotechnology, healthcare, energy, mobility, defense, space, railways, oil and gas, textiles, etc. This list of sectors is indicative and not exhaustive."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "SISFS is a sector agnostic scheme, which means that startups from any sector can apply for the scheme. However, preference would be given to startups creating innovative solutions in sectors such as social impact, waste management, water management, financial inclusion, education, agriculture, food processing, biotechnology, healthcare, energy, mobility, defense, space, railways, oil and gas, textiles, etc. This list of sectors is indicative and not exhaustive.\n",
+            "question": "Does the scheme support startups from specific sectors?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "There is no minimum education qualification required for founders to apply for SISFS."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "There is no minimum education qualification required for founders to apply for SISFS.\n",
+            "question": "Are there any minimum education qualification criteria for founders to apply for SISFS?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, there are no exemptions to any of the eligibility criteria. All the criteria must be met on the date of application submission."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, there are no exemptions to any of the eligibility criteria. All the criteria must be met on the date of application submission.\n",
+            "question": "Are there any exemptions to any of the eligibility criteria?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "An entity shall be considered a “Startup” –\n1. If it’s incorporated as either Private Limited Company or Registered Partnership Firm or Limited Liability Partnership. A sole proprietorship or a public limited company is not eligible as startup.\n2. If it is up to 10 years from the date of its incorporation/ registration.\n3. If its turnover for any of the financial years has not exceeded INR 100 crore.\n4. If it is working towards innovation, development or improvement of products or processes or services, or if it is a scalable business model with a high potential of employment generation or wealth creation.\n5. Should not have been formed by splitting up or reconstruction of a business already in existence."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "An entity shall be considered a \"Startup\" -\n1. If it's incorporated as either Private Limited Company or Registered Partnership Firm or Limited Liability Partnership. A sole proprietorship or a public limited company is not eligible as startup.\n2. If it is up to 10 years from the date of its incorporation/ registration.\n3. If its turnover for any of the financial years has not exceeded INR 100 crore.\n4. If it is working towards innovation, development or improvement of products or processes or services, or if it is a scalable business model with a high potential of employment generation or wealth creation.\n5. Should not have been formed by splitting up or reconstruction of a business already in existence.\n",
+            "question": "What is a DPIIT-recognized startup?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Seed fund shall strictly not be used by startups for creation of any facilities and shall be utilized for the purpose it has been granted for. A grant can be used for validation of Proof of Concept, or prototype development, or product trials. A debt/ convertible debenture can be used for Market entry, Commercialization, or Scaling up."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Seed fund shall strictly not be used by startups for creation of any facilities and shall be utilized for the purpose it has been granted for. A grant can be used for validation of Proof of Concept, or prototype development, or product trials. A debt/ convertible debenture can be used for Market entry, Commercialization, or Scaling up.\n",
+            "question": "What all can I use the seed fund for?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "An online call for applications is hosted on an ongoing basis on the Startup India portal will be opened soon. DPIIT-recognized startups can login using the credentials used during the startup recognition process to apply for the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "An online call for applications is hosted on an ongoing basis on the Startup India portal will be opened soon. DPIIT-recognized startups can login using the credentials used during the startup recognition process to apply for the scheme.\n",
+            "question": "How can I apply to SISFS?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The application submission is completely online, and no physical submission of documents is required."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The application submission is completely online, and no physical submission of documents is required.\n",
+            "question": "Is the SISFS application process completely online?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "There are no application fees for the scheme. Even after the selection of a startup by an incubator for assistance under this scheme, the startup shall not be charged any fees. The incubator or any of its staff members shall not charge any fee in cash or in kind from applicants or beneficiaries under the scheme for any process of selection, disbursement, incubation, or monitoring."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "There are no application fees for the scheme. Even after the selection of a startup by an incubator for assistance under this scheme, the startup shall not be charged any fees. The incubator or any of its staff members shall not charge any fee in cash or in kind from applicants or beneficiaries under the scheme for any process of selection, disbursement, incubation, or monitoring.\n",
+            "question": "Is there a fee for applying to this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to maximize the chances of each startup applicant getting supported through seed funds. It also aims to give startups an opportunity to get supported by a relevant incubator that can give the necessary guidance to them. Thus, we give startups an option to apply to 3 different incubators according to their preference. For example, if incubators at Preference 1 and Preference 2 both select a startup, the funding shall be given by Preference 1 incubator. If Preference 1 incubator rejects and Preference 2 incubator selects, the funding shall be given by incubator at Preference 2, and so on."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to maximize the chances of each startup applicant getting supported through seed funds. It also aims to give startups an opportunity to get supported by a relevant incubator that can give the necessary guidance to them. Thus, we give startups an option to apply to 3 different incubators according to their preference. For example, if incubators at Preference 1 and Preference 2 both select a startup, the funding shall be given by Preference 1 incubator. If Preference 1 incubator rejects and Preference 2 incubator selects, the funding shall be given by incubator at Preference 2, and so on.\n",
+            "question": "Why is the application form allowing me to apply to 3 incubators?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The incubator preference should be filled at the startup applicants’ discretion. Applicants can choose incubators basis their sector, stage, business needs, and strategic goals. Details of the incubators which are part of the scheme will be available on Seed Fund Portal soon."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The incubator preference should be filled at the startup applicants' discretion. Applicants can choose incubators basis their sector, stage, business needs, and strategic goals. Details of the incubators which are part of the scheme will be available on Seed Fund Portal soon.\n",
+            "question": "How do I choose the incubators to apply to?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "We maintain confidentiality of all the proposals we receive under the scheme. Your application is only shared with the incubators you apply to for the purpose of evaluation, and with the EAC for the purpose of monitoring."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "We maintain confidentiality of all the proposals we receive under the scheme. Your application is only shared with the incubators you apply to for the purpose of evaluation, and with the EAC for the purpose of monitoring.\n",
+            "question": "Is the information provided by me in the application form kept confidential?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "To apply for the scheme, it is not mandatory to be physically present at the incubator’s location. For startups being monitored virtually by the incubator, it is required for both parties to touch base every 30 days. This is to ensure that an incubator will be able to keep a check on the progress of the startup and a startup will be able to take guidance for their business from the incubator."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "To apply for the scheme, it is not mandatory to be physically present at the incubator's location. For startups being monitored virtually by the incubator, it is required for both parties to touch base every 30 days. This is to ensure that an incubator will be able to keep a check on the progress of the startup and a startup will be able to take guidance for their business from the incubator.\n",
+            "question": "Do I need to be physically present at an incubator’s’ premises to avail seed funds under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, you can apply to the SISFS again after 3 months of receiving a rejection. This buffer time is given to ensure that you have worked on the feedback received from incubators and are ready to be considered again."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, you can apply to the SISFS again after 3 months of receiving a rejection. This buffer time is given to ensure that you have worked on the feedback received from incubators and are ready to be considered again.\n",
+            "question": "Can I apply to the Startup India Seed Fund Scheme again after receiving a rejection?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Application of each startup will be reviewed by an Incubator Seed Management Committee (ISMC) formed by the incubators you apply to. The committee will also be responsible for future assessment of the performance of the startup and disbursement of further tranches. Each ISMC constitutes of the following members:\n 1. Nominee of Incubator (Chairman)\n 2. A representative from the State Government’s Startup Nodal Team\n 3. A representative of a Venture Capital Fund or Angel Network\n 4. A domain expert from Industry\n 5. A domain expert from academia\n 6. Two successful Entrepreneurs\n 7. Any other relevant Stakeholder"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Application of each startup will be reviewed by an Incubator Seed Management Committee (ISMC) formed by the incubators you apply to. The committee will also be responsible for future assessment of the performance of the startup and disbursement of further tranches. Each ISMC constitutes of the following members:\n 1. Nominee of Incubator (Chairman)\n 2. A representative from the State Government's Startup Nodal Team\n 3. A representative of a Venture Capital Fund or Angel Network\n 4. A domain expert from Industry\n 5. A domain expert from academia\n 6. Two successful Entrepreneurs\n 7. Any other relevant Stakeholder\n",
+            "question": "Who is going to review my application?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "After the receipt of the application, each Incubator shall evaluate applicants based on their submissions and presentations and select startups for Seed Fund within 45 days."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "After the receipt of the application, each Incubator shall evaluate applicants based on their submissions and presentations and select startups for Seed Fund within 45 days.\n",
+            "question": "How much time will it take for my application to get processed?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Once the startup has submitted its seed fund scheme application, a dashboard can be accessed using their login credential to check the real-time application status."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Once the startup has submitted its seed fund scheme application, a dashboard can be accessed using their login credential to check the real-time application status.\n",
+            "question": "How can I track the status of my application?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications once filled and submitted are final. The preference order of the incubator cannot be changed at a later stage."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications once filled and submitted are final. The preference order of the incubator cannot be changed at a later stage.\n",
+            "question": "I had filled an order of preference for incubators while applying. Can I change this preference order after application?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The startup shall bear the cost of any consultants required to guide them through documentation, negotiations with incubator, signing of agreement with incubator, reporting progress after approval of seed fund, etc. Hiring such an external consultant is not mandatory at all, and shall be at the discretion of the startup."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The startup shall bear the cost of any consultants required to guide them through documentation, negotiations with incubator, signing of agreement with incubator, reporting progress after approval of seed fund, etc. Hiring such an external consultant is not mandatory at all, and shall be at the discretion of the startup.\n",
+            "question": "I need to hire a legal or financial consultant for my seed fund discussions with the incubator. Who will bear the cost of these services?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, it is mandatory to sign a legal agreement with the incubator to avail the seed fund you have been granted."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, it is mandatory to sign a legal agreement with the incubator to avail the seed fund you have been granted.\n",
+            "question": "I have been selected for seed fund. Is it mandatory to sign a legal agreement with the incubator?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant can discuss the quantum of seed fund and the milestones associated with the tranches to be disbursed with the Incubator Seed Management Committee. The decision of the Committee shall be final."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant can discuss the quantum of seed fund and the milestones associated with the tranches to be disbursed with the Incubator Seed Management Committee. The decision of the Committee shall be final.\n",
+            "question": "I had applied for a certain amount of seed fund, but the approved amount is lower/higher. Can I negotiate this?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The selected incubator shall provide physical infrastructure to the selected startups for regular functioning, support for testing and validating ideas, mentoring for prototype or product development or commercialization, and developing capacities in finance, human resources, legal compliances, and other functions. They are also expected to provide networking with investors and opportunities for showcasing in various national and international events. Any other expenses, including living expenses, shall be borne by the startup."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The selected incubator shall provide physical infrastructure to the selected startups for regular functioning, support for testing and validating ideas, mentoring for prototype or product development or commercialization, and developing capacities in finance, human resources, legal compliances, and other functions. They are also expected to provide networking with investors and opportunities for showcasing in various national and international events. Any other expenses, including living expenses, shall be borne by the startup.\n",
+            "question": "Will my living expenses be borne if I want to be physically incubated at the incubator that is funding me?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "For grants, the first installment to any selected startup shall be released not more than 60 days from receipt of application from the startup. The startup shall submit the interim progress update and utilization certificate to initiate the release of subsequent installment of grant. For debt or convertible debentures, a similar timeline will be aimed but it is understood that due diligence and documentation in these cases can be sometimes time-consuming."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "For grants, the first installment to any selected startup shall be released not more than 60 days from receipt of application from the startup. The startup shall submit the interim progress update and utilization certificate to initiate the release of subsequent installment of grant. For debt or convertible debentures, a similar timeline will be aimed but it is understood that due diligence and documentation in these cases can be sometimes time-consuming.\n",
+            "question": "How much time will it take for the first installment of the seed fund to be released to me?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Startups will receive the funds in their company bank accounts."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Startups will receive the funds in their company bank accounts.\n",
+            "question": "Where can I receive the seed funds?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Each startup will be required to touch base with the incubator team and share updates with them at least once in 15 days via videoconferences or physical meetings. These updates should be shared on the scheme dashboard at least on a monthly basis. In case of milestone-based disbursements, startup shall submit the interim progress update and utilisation certificate to initiate the release of subsequent installment of grant. Startup shall also submit final report and audited utilisation certificate at the end of the project duration."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Each startup will be required to touch base with the incubator team and share updates with them at least once in 15 days via videoconferences or physical meetings. These updates should be shared on the scheme dashboard at least on a monthly basis. In case of milestone-based disbursements, startup shall submit the interim progress update and utilisation certificate to initiate the release of subsequent installment of grant. Startup shall also submit final report and audited utilisation certificate at the end of the project duration.\n",
+            "question": "How often do I have to report back my progress after receiving seed fund?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A startup can choose to not avail the support being offered to them under the scheme. The procedure for the same depends on the stage of the startup in the application process.\n1. If the startup has been selected and the seed funding has been approved, they will be required to write a short letter mentioning the reason to pull out of the process. Post the acknowledgment of the letter, they will find a cancel application button on the application tracker tab of their dashboard which will allow them to cancel their application.\n2. If the startup has already received any seed fund, it will be required to write a short letter mentioning the reason to pull out of the process. Post acknowledgment of the letter, they will be required to return the fund within 15 days. Post the acknowledgment of refund, they will find a cancel application button on the application tracker tab of their dashboard."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A startup can choose to not avail the support being offered to them under the scheme. The procedure for the same depends on the stage of the startup in the application process.\n1. If the startup has been selected and the seed funding has been approved, they will be required to write a short letter mentioning the reason to pull out of the process. Post the acknowledgment of the letter, they will find a cancel application button on the application tracker tab of their dashboard which will allow them to cancel their application.\n2. If the startup has already received any seed fund, it will be required to write a short letter mentioning the reason to pull out of the process. Post acknowledgment of the letter, they will be required to return the fund within 15 days. Post the acknowledgment of refund, they will find a cancel application button on the application tracker tab of their dashboard.\n",
+            "question": "I have been selected for seed fund, but I would not like to take the process forward. What do I do?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It is understood that every startup cannot be successful. The legal agreement that you sign with the incubator will have provisions related to failure of startups supported under the scheme. For failed ventures, the entrepreneur shall share his/her learnings and the reasons for failure in the report and submit this along with the utilization certificate for the fund amount."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It is understood that every startup cannot be successful. The legal agreement that you sign with the incubator will have provisions related to failure of startups supported under the scheme. For failed ventures, the entrepreneur shall share his/her learnings and the reasons for failure in the report and submit this along with the utilization certificate for the fund amount.\n",
+            "question": "What if my startup fails after receiving the seed fund? Will there be any liability on me or my company?"
+          }
+        ]
+      },
+      "schemeId": "658a7adfa733b1d7326b5901"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

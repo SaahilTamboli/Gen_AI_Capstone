@@ -1,0 +1,830 @@
+{
+  "slug": "acandabc",
+  "source_url": "https://www.myscheme.gov.in/schemes/acandabc",
+  "listing_card": "Agri-Clinics And Agri-Business Centres Scheme\nMinistry Of Agriculture and Farmers Welfare\nA welfare scheme by the Ministry of Agriculture and Farmers' Welfare was launched in 2002. AC&ABC aims at agricultural development, supplementing the efforts of public extension by providing extension and other services to farmers either on a payment basis or free of cost as per the business model.\nAgriculture\nBusiness\nEmployment\nEntrepreneur\nStudent\nTraining",
+  "detail": {
+    "data": {
+      "_id": "62a96601f038bd8499a71b0a",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " Visit on the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Official Website"
+                      }
+                    ],
+                    "link": "https://acabcmis.gov.in/ApplicantReg.aspx",
+                    "type": "link"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "link": "https://acabcmis.gov.in/ApplicantReg.aspx",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Fill in the mandatory fields correctly. Upload the required documents in the said format and size."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " Click \"Submit\" to complete the application process."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "The applicant can check his/her application status by visiting this"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": " link"
+                      }
+                    ],
+                    "link": "https://acabcmis.gov.in/ApplicationStatus_new.aspx",
+                    "type": "link"
+                  },
+                  {
+                    "text": "."
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "link": "https://acabcmis.gov.in/ApplicationStatus_new.aspx",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "link": "https://acabcmis.gov.in/ApplicantReg.aspx",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 1:** Visit on the [Official Website](https://acabcmis.gov.in/ApplicantReg.aspx) \n**Step 2:** Fill in the mandatory fields correctly. Upload the required documents in the said format and size.\n**Step 3:** Click &quot;Submit&quot; to complete the application process.\n<br>\n\nThe applicant can check his/her application status by visiting this[ link](https://acabcmis.gov.in/ApplicationStatus_new.aspx).\n",
+            "url": "https://acabcmis.gov.in/ApplicantReg.aspx"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": true,
+          "implementingAgency": "National Bank For Agriculture And Rural Development (NABARD)",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department of Agriculture Research and Education",
+            "value": 513
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Agriculture and Farmers Welfare",
+            "value": 498
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Agriculture,Rural & Environment",
+              "value": "628ce6ead6d1a3bde4685252"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Individual",
+          "schemeName": "Agri-Clinics And Agri-Business Centres Scheme",
+          "schemeOpenDate": "2002-04-01",
+          "schemeShortTitle": "AC&ABC",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Training and Skill Up-gradation",
+              "value": "Training and Skill Up-gradation"
+            },
+            {
+              "label": "Entrepreneurship development",
+              "value": "Entrepreneurship development"
+            }
+          ],
+          "state": null,
+          "tags": [
+            "Business",
+            "Entrepreneur",
+            "Student",
+            "Training",
+            "Agriculture",
+            "Employment"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The age of the applicant must be between 18 and 60 years."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must qualify as one of the following -"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Graduates in agriculture and allied subjects from SAUs/ Central Agricultural Universities/ Universities recognized by ICAR/ UGC. Degree in Agriculture and allied subjects offered by other agencies are also considered subject to the approval of the Department of Agriculture & Cooperation, Government of India on the recommendation of the State Government."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Diploma (with at least 50% marks)/ Post Graduate Diploma holders in Agriculture and allied subjects from State Agricultural Universities, State Agriculture and Allied Departments, and State Department of Technical Education."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Diplomas in Agriculture and allied subjects offered by other agencies are also considered subject to the approval of the Department of Agriculture & Cooperation, Government of India on the recommendation of the State Government."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Biological Science Graduates with Post Graduation in Agriculture & allied subjects."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Degree courses recognized by UGC have more than 60 percent of the course content in Agriculture and allied subjects."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Diploma/Post-graduate Diploma courses with more than 60 percent of course content in Agriculture and allied subjects, after B.Sc. with Biological Sciences, from recognized colleges and universities."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Agriculture-related courses at intermediate (i.e. plus two) level, with at least 55% marks."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The age of the applicant must be between 18 and 60 years.\n1. The applicant must qualify as one of the following -\n\n\n- Graduates in agriculture and allied subjects from SAUs/ Central Agricultural Universities/ Universities recognized by ICAR/ UGC. Degree in Agriculture and allied subjects offered by other agencies are also considered subject to the approval of the Department of Agriculture &amp; Cooperation, Government of India on the recommendation of the State Government.\n- Diploma (with at least 50% marks)/ Post Graduate Diploma holders in Agriculture and allied subjects from State Agricultural Universities, State Agriculture and Allied Departments, and State Department of Technical Education.\n- Diplomas in Agriculture and allied subjects offered by other agencies are also considered subject to the approval of the Department of Agriculture &amp; Cooperation, Government of India on the recommendation of the State Government.\n- Biological Science Graduates with Post Graduation in Agriculture &amp; allied subjects.\n- Degree courses recognized by UGC have more than 60 percent of the course content in Agriculture and allied subjects.\n- Diploma/Post-graduate Diploma courses with more than 60 percent of course content in Agriculture and allied subjects, after B.Sc. with Biological Sciences, from recognized colleges and universities.\n- Agriculture-related courses at intermediate (i.e. plus two) level, with at least 55% marks.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Agri-Clinics - "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Agri-Clinics are envisaged to provide expert advice and services to farmers on various aspects to enhance the productivity of crops/animals and increase the incomes of farmers. Agri-Clinics provide support in the following areas:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Soil health"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Cropping practices"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Plant protection"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Crop insurance post-harvest technology clinical services for animals, feed and fodder management prices of various crops in the market, etc."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Agri-Business Centres - "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Agri-Business Centres are commercial units of agri-ventures established by trained agriculture professionals. These ventures may include maintenance and custom hiring of farm equipment, sale of inputs, and other services in agriculture and allied areas, including post-harvest management and market linkages for income generation and entrepreneurship development."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The scheme covers full financial support for training and handholding, provision of loans, and credit-linked back-end composite subsidy."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Project activities - "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Extension consultancy services"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Soil and water quality cum inputs testing laboratories (with Atomic Absorption Spectrophotometers)"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Pest surveillance, diagnostic and control services"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Maintenance, repairs, and custom hiring of agricultural implements and machinery including micro-irrigation systems (sprinkler and drip)"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Agri Service Centres include the three activities mentioned above (Group Activity)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Seed Processing Units"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Micro-propagation through Plant Tissue Culture Labs and Hardening Units"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Setting up of Vermiculture units, production of bio-fertilizers, bio-pesticides, and bio-control agents."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Setting up of Apiaries (bee-keeping) and honey & bee products' processing units"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Provision of Extension Consultancy Services"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Hatcheries and production of fish fingerlings for aquaculture"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Provision of livestock health cover, setting up veterinary dispensaries & services including frozen semen banks and liquid nitrogen supply"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Setting up of Information Technology Kiosks in rural areas for access to various agriculture-related portals"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Feed Processing and testing units"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Value Addition Centres"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Setting up of Cool Chain from the farm level onwards (Group Activity)"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Retail marketing outlets for processed agri-products"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Rural marketing dealerships of farm inputs and outputs"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "benefits_md": "**Agri-Clinics -** \nAgri-Clinics are envisaged to provide expert advice and services to farmers on various aspects to enhance the productivity of crops/animals and increase the incomes of farmers. Agri-Clinics provide support in the following areas:\n\n1. Soil health\n1. Cropping practices\n1. Plant protection\n1. Crop insurance post-harvest technology clinical services for animals, feed and fodder management prices of various crops in the market, etc.\n\n<br>\n\n**Agri-Business Centres -** \nAgri-Business Centres are commercial units of agri-ventures established by trained agriculture professionals. These ventures may include maintenance and custom hiring of farm equipment, sale of inputs, and other services in agriculture and allied areas, including post-harvest management and market linkages for income generation and entrepreneurship development.\n<br>\n\nThe scheme covers full financial support for training and handholding, provision of loans, and credit-linked back-end composite subsidy.\n<br>\n\n**Project activities -** \n\n1. Extension consultancy services\n1. Soil and water quality cum inputs testing laboratories (with Atomic Absorption Spectrophotometers)\n1. Pest surveillance, diagnostic and control services\n1. Maintenance, repairs, and custom hiring of agricultural implements and machinery including micro-irrigation systems (sprinkler and drip)\n1. Agri Service Centres include the three activities mentioned above (Group Activity).\n1. Seed Processing Units\n1. Micro-propagation through Plant Tissue Culture Labs and Hardening Units\n1. Setting up of Vermiculture units, production of bio-fertilizers, bio-pesticides, and bio-control agents.\n1. Setting up of Apiaries (bee-keeping) and honey &amp; bee products&#39; processing units\n1. Provision of Extension Consultancy Services\n1. Hatcheries and production of fish fingerlings for aquaculture\n1. Provision of livestock health cover, setting up veterinary dispensaries &amp; services including frozen semen banks and liquid nitrogen supply\n1. Setting up of Information Technology Kiosks in rural areas for access to various agriculture-related portals\n1. Feed Processing and testing units\n1. Value Addition Centres\n1. Setting up of Cool Chain from the farm level onwards (Group Activity)\n1. Retail marketing outlets for processed agri-products\n1. Rural marketing dealerships of farm inputs and outputs\n\n",
+          "briefDescription": "A welfare scheme by the Ministry of Agriculture and Farmers' Welfare was launched in 2002. AC&ABC aims at agricultural development, supplementing the efforts of public extension by providing extension and other services to farmers either on a payment basis or free of cost as per the business model.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "A welfare scheme by the Ministry of Agriculture and Farmers' Welfare was launched in 2002. AC&ABC aims at agricultural development by supplementing the efforts of public extension by providing extension and other services to farmers either on a payment basis or free of cost as per the business model of agri-preneur, local needs, and affordability of the target group of farmers. AC&ABC creates gainful self-employment opportunities for unemployed agricultural graduates, agricultural diploma holders, intermediate in agriculture, and biological science graduates with PG in agri-related courses. "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "NABARD is acting as a subsidy channelizing agency for this scheme."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Committed to this program, the Government is now also providing start-up training to graduates in Agriculture, or any subject allied to Agriculture like Horticulture, Sericulture, Veterinary Sciences, Forestry, Dairy, Poultry Farming, Fisheries, etc. Those completing the training can apply for special start-up loans for ventures."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "A welfare scheme by the Ministry of Agriculture and Farmers&#39; Welfare was launched in 2002. AC&amp;ABC aims at agricultural development by supplementing the efforts of public extension by providing extension and other services to farmers either on a payment basis or free of cost as per the business model of agri-preneur, local needs, and affordability of the target group of farmers. AC&amp;ABC creates gainful self-employment opportunities for unemployed agricultural graduates, agricultural diploma holders, intermediate in agriculture, and biological science graduates with PG in agri-related courses. \nNABARD is acting as a subsidy channelizing agency for this scheme.\n<br>\n\nCommitted to this program, the Government is now also providing start-up training to graduates in Agriculture, or any subject allied to Agriculture like Horticulture, Sericulture, Veterinary Sciences, Forestry, Dairy, Poultry Farming, Fisheries, etc. Those completing the training can apply for special start-up loans for ventures.\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": "Retired Employees Getting Pensionary Benefits Are Not Eligible For Subsidy. However, They Can Undergo Training And Establish Self Financed Projects."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "Retired Employees Getting Pensionary Benefits Are Not Eligible For Subsidy. However, They Can Undergo Training And Establish Self Financed Projects.\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://agricoop.nic.in/sites/default/files/ACABC.pdf"
+            },
+            {
+              "title": "Scheme Brief By NABARD",
+              "url": "https://www.nabard.org/auth/writereaddata/File/ACABC%20-%20Revised%20guidelines.pdf"
+            },
+            {
+              "title": "List Of Nodal Institutes",
+              "url": "https://acabcmis.gov.in/Institute.aspx"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "acandabc"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "62b2bd2510f3bed66162e343",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "1. Applicant Aadhaar Number."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "2. Email ID."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "3. Latest Educational Qualification."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "4. Applicant's Bank Account Details."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "5. Applicant photo"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "Till such time as Aadhaar is assigned to an individual, she/he can avail the benefit of the scheme on the production of the following documents: "
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "Aadhaar enrolment ID slip/ Copy of request for Aadhaar enrolment and Voter Identity Card/ PAN/ Passport/ Ration Card/ Employee Government ID/ Passbook of Bank or Post Office/ MGNREGS Card/ Kisan Photo Passport/ Driving Licenses/ any other document as specified by State/ UT."
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "62a96601f038bd8499a71b0a"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "62b2c2df10f3bed66162e3da",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "DBT will be given at the rate of Rs 4,000 per acre per season for cropping while zero-interest loan will be at the rate of Rs 50,000 per hectare to be capped at Rs 1 lakh per farmer, sources told BusinessToday.In. The crop loan is already offered to farmers at a subsidized rate of 4 percent only."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "DBT will be given at the rate of Rs 4,000 per acre per season for cropping while zero-interest loan will be at the rate of Rs 50,000 per hectare to be capped at Rs 1 lakh per farmer, sources told BusinessToday.In. The crop loan is already offered to farmers at a subsidized rate of 4 percent only.\n",
+            "question": "How much is a crop loan per acre?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A beneficiary cannot close the bank loans within three years from the date of availing loans."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A beneficiary cannot close the bank loans within three years from the date of availing loans.\n",
+            "question": "What is the lock in period for bank loans?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The subsidy is 36% of the Total Financial Outlay (TFO) for General Category candidates and 44% for Women, SC/ST/NE and Hilly State Candidates."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The subsidy is 36% of the Total Financial Outlay (TFO) for General Category candidates and 44% for Women, SC/ST/NE and Hilly State Candidates.\n",
+            "question": "What is the subsidy pattern?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, retired employees getting pensionary benefits are not eligible for subsidy. However, they can undergo training and establish self financed projects."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, retired employees getting pensionary benefits are not eligible for subsidy. However, they can undergo training and establish self financed projects.\n",
+            "question": "Is there any other condition for eligibility?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the upper ceiling for the project cost eligible for subsidy is Rs. 20 Lakhs for individual projects and Rs. 100 Lakh for group projects. For extremely successful individual projects the ceiling is Rs. 25 Lakh."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the upper ceiling for the project cost eligible for subsidy is Rs. 20 Lakhs for individual projects and Rs. 100 Lakh for group projects. For extremely successful individual projects the ceiling is Rs. 25 Lakh.\n",
+            "question": "Is there any upper ceiling for the project cost?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the candidates are allowed to undertake group projects, if the group consists of a total of five or more persons trained under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the candidates are allowed to undertake group projects, if the group consists of a total of five or more persons trained under the scheme.\n",
+            "question": "Can the candidates undertake group projects?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "If the project is not completed within the stipulated period, benefit of subsidy shall not be available and advance subsidy placed with the participating bank, if any, will have to be refunded forthwith to NABARD."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "If the project is not completed within the stipulated period, benefit of subsidy shall not be available and advance subsidy placed with the participating bank, if any, will have to be refunded forthwith to NABARD.\n",
+            "question": "What will happen if the project is not completed?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "45 days of residential training for the students who are desirous of setting up agri-clinics and agri-business centers."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "45 days of residential training for the students who are desirous of setting up agri-clinics and agri-business centers.\n",
+            "question": "What is the duration of the training?"
+          }
+        ]
+      },
+      "schemeId": "62a96601f038bd8499a71b0a"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

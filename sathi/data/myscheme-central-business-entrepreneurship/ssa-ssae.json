@@ -1,0 +1,612 @@
+{
+  "slug": "ssa-ssae",
+  "source_url": "https://www.myscheme.gov.in/schemes/ssa-ssae",
+  "listing_card": "Sagar Samman Award- Sagar Samman Award for Excellence\nMinistry of Ports,Shipping and Waterways\nThis scheme aims to recognize high-level maritime contributions by providing recognition to individuals with sustained excellence.\nAward\nDemonstrating\nLeadership\nMaritime Sector",
+  "detail": {
+    "data": {
+      "_id": "69c64f113a55ddf09640e0b6",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 01:"
+                  },
+                  {
+                    "text": " Visit the National Awards Portal: "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "https://www.awards.gov.in."
+                      }
+                    ],
+                    "link": "https://awards.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 02:"
+                  },
+                  {
+                    "text": " Register/Login using the official credentials of the recommending authority."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 03:"
+                  },
+                  {
+                    "text": " Fill in the nomination form with complete details."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 04:"
+                  },
+                  {
+                    "text": " Upload required documents, including citation and verification certificate."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 01:** Visit the National Awards Portal: [https://www.awards.gov.in.](https://awards.gov.in/)\n**Step 02:** Register/Login using the official credentials of the recommending authority.\n**Step 03:** Fill in the nomination form with complete details.\n**Step 04:** Upload required documents, including citation and verification certificate.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry of Ports,Shipping and Waterways",
+            "value": 1580
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Sagar Samman Award- Sagar Samman Award for Excellence",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "SSA-SSAE",
+          "schemeSubCategory": [
+            {
+              "label": "Apprenticeship",
+              "value": "Apprenticeship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Award",
+            "Demonstrating",
+            "Leadership",
+            "Maritime Sector"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            },
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be an Indian national or PIO."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should have consistent high-level contributions."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should contribute in leadership, innovation, or HR development."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should have measurable impact in the maritime sector."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant should be an Indian national or PIO.\n1. The applicant should have consistent high-level contributions.\n1. The applicant should contribute in leadership, innovation, or HR development.\n1. The applicant should have measurable impact in the maritime sector.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 2,
+            "label": "In Kind",
+            "value": "in-kind"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Ship Model"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Citation Certificate"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "National recognition"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n- Ship Model\n- Citation Certificate\n- National recognition\n\n<br>\n\n",
+          "briefDescription": "This scheme aims to recognize high-level maritime contributions by providing recognition to individuals with sustained excellence.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The \"Sagar Samman Award- Sagar Samman Award for Excellence\" scheme has been launched by the Ministry of Ports, Shipping and Waterways under the Directorate General of Shipping, Government of India, aims to recognize consistently high-quality contributions in the maritime sector. Under this scheme, a prestigious award is provided to individuals demonstrating excellence in leadership, innovation, and sector development."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The &quot;Sagar Samman Award- Sagar Samman Award for Excellence&quot; scheme has been launched by the Ministry of Ports, Shipping and Waterways under the Directorate General of Shipping, Government of India, aims to recognize consistently high-quality contributions in the maritime sector. Under this scheme, a prestigious award is provided to individuals demonstrating excellence in leadership, innovation, and sector development.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Government officers are not eligible."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "\n- Government officers are not eligible.\n\n<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://dgshipping.gov.in/WriteReadData/userfiles/file/2026%20-%20Revised%20Guidelines%20for%20Sagar%20Samman%20Awards%20(NMDC%20Awards).pdf"
+            },
+            {
+              "title": "Scheme Details",
+              "url": "https://awards.gov.in/Home/Awardpedia"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "ssa-ssae"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69c64f353a55ddf09640e1a9",
+      "en": {
+        "documentsRequired_md": "\n- Bio-Data/Curriculum Vitae\n- Recommendation Letters (Minimum 2)\n- Proof Of Citizenship (For PIO/OCI If Applicable)\n- Detailed Contribution Report\n- Self-Declaration And Undertaking\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Bio-Data/Curriculum Vitae"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Recommendation Letters (Minimum 2)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Proof Of Citizenship (For PIO/OCI If Applicable)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Detailed Contribution Report"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Self-Declaration And Undertaking"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69c64f113a55ddf09640e0b6"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69c6524ea6a3c0e9a0977ce4",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Individuals and organizations involved in maritime activities and demonstrating excellence are eligible to apply."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Individuals and organizations involved in maritime activities and demonstrating excellence are eligible to apply.\n<br>\n\n",
+            "question": "Who can apply for the Award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Contributions related to innovation, leadership, sustainability, and development in the maritime sector are considered."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Contributions related to innovation, leadership, sustainability, and development in the maritime sector are considered.\n<br>\n\n",
+            "question": "What type of contributions are considered for this award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, applicants can nominate themselves for the Sagar Samman Award for Excellence."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, applicants can nominate themselves for the Sagar Samman Award for Excellence.\n<br>\n\n",
+            "question": "Is self-nomination allowed for this award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications must be submitted online through the award portal."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications must be submitted online through the award portal.\n<br>\n\n",
+            "question": "How can applications be submitted?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, there is no application fee required to apply for this award."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, there is no application fee required to apply for this award.\n<br>\n\n",
+            "question": "Is there any application fee for this award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications are evaluated by an expert committee constituted by the concerned authority."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications are evaluated by an expert committee constituted by the concerned authority.\n<br>\n\n<br>\n\n",
+            "question": "Who evaluates the applications?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The award typically includes a citation, trophy, or certificate recognizing excellence."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The award typically includes a citation, trophy, or certificate recognizing excellence.\n<br>\n\n",
+            "question": "What does the award include?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The award is usually announced annually as per the official schedule."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The award is usually announced annually as per the official schedule.\n<br>\n\n",
+            "question": "When is the award announced?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The purpose is to promote excellence, innovation, and best practices in the maritime sector."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The purpose is to promote excellence, innovation, and best practices in the maritime sector.\n<br>\n\n",
+            "question": "What is the purpose of this award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, applications can be rejected if they do not meet eligibility criteria or contain incomplete or incorrect information."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, applications can be rejected if they do not meet eligibility criteria or contain incomplete or incorrect information.\n<br>\n\n",
+            "question": "Can an application be rejected?"
+          }
+        ]
+      },
+      "schemeId": "69c64f113a55ddf09640e0b6"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

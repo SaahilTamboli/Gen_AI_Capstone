@@ -1,0 +1,642 @@
+{
+  "slug": "otsdfpc",
+  "source_url": "https://www.myscheme.gov.in/schemes/otsdfpc",
+  "listing_card": "Central Assistance For One Time Settlement Of Displaced Families From PoK And Chhamb Under Prime Minister's Development Package\nMinistry Of Home Affairs\nThe scheme aims to provide supplementary financial assistance to displaced families for assured and sustained earnings. Through this scheme, one-time financial assistance of ₹5,50,000/- per family is provided to eligible displaced families of PoK and Chhamb settled in Jammu & Kashmir.\nBusiness\nDisplaced\nFamily\nFarming\nJammu\nKashmir\nRehabilitation",
+  "detail": {
+    "data": {
+      "_id": "629afad408f5ca097d344a25",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "text": "For identification of the beneficiaries, the government of J&K may stipulate credible and verifiable documents. The state government will verify the documents and recommend the name of the beneficiaries along with copy of Aadhar card and Aadhar linked bank account number of the beneficiaries to the MHA."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "url": ""
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": true,
+          "implementingAgency": null,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Home Affairs",
+            "value": 1574
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Agriculture,Rural & Environment",
+              "subcategories": [
+                "Fishing and hunting",
+                "Land and water resources",
+                "Rural services",
+                "Animal husbandry",
+                "Agricultural Inputs- seeds, fertilizer etc.",
+                "Soil health",
+                "Mechanization- solar power, farming systems",
+                "Entrepreneurship development",
+                "Wildlife and biodiversity",
+                "Climate change",
+                "Environmental grants",
+                "Environmental management and protection",
+                "Weather",
+                "Pollution and waste management",
+                "Financial assistance"
+              ],
+              "value": "628ce6ead6d1a3bde4685252"
+            },
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "subcategories": [
+                "Banking and money",
+                "Financial regulation",
+                "Investment",
+                "Personal finance",
+                "Superannuation",
+                "Court claims, debt and bankruptcy",
+                "Pension",
+                "Insurance",
+                "Loan",
+                "Annuity"
+              ],
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "subcategories": [
+                "Setting up / start-up / entrepreneurship",
+                "Employee management",
+                "Licenses, trademarks and copyright",
+                "Intellectual property rights and patents",
+                "Regulations & returns",
+                "Taxes",
+                "Imports and exports",
+                "Sales of goods, services & data protection",
+                "Technology upgradation",
+                "Waste and environmental impact",
+                "Closing down",
+                "Loan",
+                "Insurance",
+                "Exhibitions/Trade fairs/Buyer-seller meet, market development",
+                "Machine & skill up-Gradation",
+                "Micro finance"
+              ],
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Housing & Shelter",
+              "subcategories": [
+                "School readiness & day care",
+                "Shelter, integrated support and assistance",
+                "Having a child, parenting and adoption",
+                "Hostel service",
+                "Short home Stay",
+                "Loan",
+                "Pregnancy care",
+                "Child benefit",
+                "Adolescent girls development",
+                "Slum Rehabilitation/Redevelopment",
+                "Housing",
+                "Vocational Courses"
+              ],
+              "value": "628ce7d2d6d1a3bde46852c2"
+            },
+            {
+              "label": "Skills & Employment",
+              "subcategories": [
+                "Career information",
+                "Employment services and jobs",
+                "Information for employers",
+                "Retirement",
+                "Working conditions, health and safety",
+                "Loan",
+                "Entrepreneurship development",
+                "Training and Skill Up-gradation",
+                "Academic qualification Up-Gradation",
+                "Apprenticeship",
+                "Placement assistance",
+                "Rehabilitation",
+                "Voctional education",
+                "Welfare measures"
+              ],
+              "value": "628ce85cd6d1a3bde4685304"
+            },
+            {
+              "label": "Social welfare & Empowerment",
+              "subcategories": [
+                "Pension",
+                "Crisis/Disaster/Accident",
+                "Shelter",
+                "Rehabilitation",
+                "Loan",
+                "Insurance",
+                "Provident fund",
+                "Aids/Appliances",
+                "Micro finance",
+                "Marriage",
+                "Financial assistance",
+                "Citizen empowerment",
+                "Food Security / Public Distribution System"
+              ],
+              "value": "628ce87cd6d1a3bde4685312"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Family",
+          "schemeName": "Central Assistance For One Time Settlement Of Displaced Families From PoK And Chhamb Under Prime Minister's Development Package",
+          "schemeOpenDate": "2015-01-01",
+          "schemeShortTitle": "OTSDFPC",
+          "schemeSubCategory": [
+            {
+              "label": "Entrepreneurship development",
+              "value": "Entrepreneurship development"
+            },
+            {
+              "label": "Financial assistance",
+              "value": "Financial assistance"
+            },
+            {
+              "label": "Investment",
+              "value": "Investment"
+            },
+            {
+              "label": "Annuity",
+              "value": "Annuity"
+            },
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Housing",
+              "value": "Housing"
+            },
+            {
+              "label": "Rehabilitation",
+              "value": "Rehabilitation"
+            },
+            {
+              "label": "Welfare measures",
+              "value": "Welfare measures"
+            },
+            {
+              "label": "Crisis/Disaster/Accident",
+              "value": "Crisis/Disaster/Accident"
+            },
+            {
+              "label": "Shelter",
+              "value": "Shelter"
+            },
+            {
+              "label": "Citizen empowerment",
+              "value": "Citizen empowerment"
+            }
+          ],
+          "tags": [
+            "Rehabilitation",
+            "Displaced",
+            "Business",
+            "Farming",
+            "Jammu",
+            "Kashmir",
+            "Family"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Family",
+              "value": "family"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The Claimant/Head of the Displaced Persons family or his/her successor or heir residing within the State should be part of the overall category of 36,384 families belonging to any of the following categories: \"Pakistan occupied Jammu & Kashmir 1947 Displaced Persons\", \"Chhamb 1965 and 1971 (camp/non-camp) Displaced Persons\"."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The family must possess the required documents that can prove aforesaid."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The Claimant/Head of the Displaced Persons family or his/her successor or heir residing within the State should be part of the overall category of 36,384 families belonging to any of the following categories: &quot;Pakistan occupied Jammu &amp; Kashmir 1947 Displaced Persons&quot;, &quot;Chhamb 1965 and 1971 (camp/non-camp) Displaced Persons&quot;.\n1. The family must possess the required documents that can prove aforesaid.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "label": "Cash",
+            "value": "Cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "One-Time full and final settlement of Rs. 2,000 crore for rehabilitation package for 36,384 such families against the properties they were forced to part with due to war and hostilities."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Supplementary financial assistance so as to enable such families to run small business or to undertake scientific farming, livestock or other land-based activities, which can provide the displaced families some assured and sustained earning."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The amount of assistance can also be invested in any annuity scheme, which can give an assured monthly income on sustainable basis."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The scheme will have a State share of Rs 308/- and Central share of Rs. 5,49,692/- per family, amounting to Rs 5,50,000/- per displaced family. "
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "(subject to actuals)"
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "briefDescription": "A relief and rehabilitation scheme by the Ministry of Home Affairs provides central assistance to the displaced families from PoK And Chhamb and settled in the state of Jammu & Kashmir. The amount of Central Assistance of Rs. 5,49,692/- per family will be distributed through Direct Benefit Transfer.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "A relief and rehabilitation scheme by the Ministry of Home Affairs provides central assistance to the displaced families from PoK And Chhamb and settled in the state of Jammu & Kashmir."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The Claimant/Head of the Displaced Persons family or his/her successor or heir residing within the State should be part of the overall category of 36,384 families belonging to any of the following categories:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "i. Pakistan occupied Jammu & Kashmir 1947 Displaced Persons"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "ii. Chhamb 1965 and 1971 (camp/non-camp) Displaced Persons"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The amount of Central Assistance of Rs. 5,49,692/- per family will be distributed through Direct Benefit Transfer (DBT) method to the eligible beneficiaries by the Central Government directly and State Government will transfer the State's share of Rs. 308/- per family to the beneficiaries through DBT."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "A relief and rehabilitation scheme by the Ministry of Home Affairs provides central assistance to the displaced families from PoK And Chhamb and settled in the state of Jammu &amp; Kashmir.\n<br>\n\nThe Claimant/Head of the Displaced Persons family or his/her successor or heir residing within the State should be part of the overall category of 36,384 families belonging to any of the following categories:\n<br>\n\ni. Pakistan occupied Jammu &amp; Kashmir 1947 Displaced Persons\nii. Chhamb 1965 and 1971 (camp/non-camp) Displaced Persons\n<br>\n\nThe amount of Central Assistance of Rs. 5,49,692/- per family will be distributed through Direct Benefit Transfer (DBT) method to the eligible beneficiaries by the Central Government directly and State Government will transfer the State&#39;s share of Rs. 308/- per family to the beneficiaries through DBT.\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://mha.gov.in/sites/default/files/Scheme_24012017.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": [
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "any family, who on account of acquisition of land has to be relocated and resettled from the affected area to the resettlement area;"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "displaced family",
+            "source": "https://legislative.gov.in/sites/default/files/A2013-30.pdf"
+          }
+        ]
+      },
+      "slug": "otsdfpc"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "629afaf908f5ca097d344a3e",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Aadhaar "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Proof of having resided either in PoK or in Chhamb."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Details of Aadhaar Seeded Bank Account."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "629afad408f5ca097d344a25"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "629afbbf08f5ca097d344a58",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No. The financial assistance will be a one-time assistance."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No. The financial assistance will be a one-time assistance.\n",
+            "question": "Will the financial assistance under this scheme be provided on an yearly basis?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the amount of assistance can also be invested in any annuity scheme, which can give an assured monthly income on sustainable basis."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the amount of assistance can also be invested in any annuity scheme, which can give an assured monthly income on sustainable basis.\n",
+            "question": "Can I invest the amount of the financial assistance in an annuity scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The assistance will be Rs 5,50,000/- per displaced family."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The assistance will be Rs 5,50,000/- per displaced family.\n",
+            "question": "What if the total amount of assistance that a displaced family will receive under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The central assistance will be distributed through DBT."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The central assistance will be distributed through DBT.\n",
+            "question": "What would be the mode of payment of the assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No. All transaction should be through Bank and no cash transaction shall be made."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No. All transaction should be through Bank and no cash transaction shall be made.\n",
+            "question": "Can I opt to receive the financial assistance in cash?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, this scheme is open to nuclear families as well."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, this scheme is open to nuclear families as well.\n",
+            "question": "I have a nuclear family. Am I eligible to apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, displaced families from Ladakh are also eligible."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, displaced families from Ladakh are also eligible.\n",
+            "question": "My family was displaced from Ladakh. Is my family eligible to receive assistance under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, adopted child will also be considered as part of the family."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, adopted child will also be considered as part of the family.\n",
+            "question": "I adopted a child months after I was displaced from Chhamb. Will she be considered as part of the family for the purpose of this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, the financial assistance of Rs 5,50,000/- will be the same for all the eligible families."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, the financial assistance of Rs 5,50,000/- will be the same for all the eligible families.\n",
+            "question": "Is the amount of financial assistance subject to the number of members in the family?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "For identification of the beneficiaries, the government of J&K may stipulate credible and verifiable documents. The state government will verify the documents and recommend the name of the beneficiaries along with copy of Aadhar card and Aadhar linked bank account number of the beneficiaries to the MHA."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "For identification of the beneficiaries, the government of J&K may stipulate credible and verifiable documents. The state government will verify the documents and recommend the name of the beneficiaries along with copy of Aadhar card and Aadhar linked bank account number of the beneficiaries to the MHA.\n",
+            "question": "How will my family be identified under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "For identification of the beneficiaries, the government of J&K may stipulate credible and verifiable documents. The state government will verify the documents and recommend the name of the beneficiaries along with copy of Aadhar card and Aadhar linked bank account number of the beneficiaries to the MHA."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "For identification of the beneficiaries, the government of J&K may stipulate credible and verifiable documents. The state government will verify the documents and recommend the name of the beneficiaries along with copy of Aadhar card and Aadhar linked bank account number of the beneficiaries to the MHA.\n",
+            "question": "How will the govt. recognize/identify a displaced family?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, as per the scheme guidelines, there is no deadline."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, as per the scheme guidelines, there is no deadline.\n",
+            "question": "Is there a deadline to this scheme?"
+          }
+        ]
+      },
+      "schemeId": "629afad408f5ca097d344a25"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

@@ -1,0 +1,172 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/msme-incentive-saathi/golden-set.schema.json",
+  "title": "MSME Incentive Saathi Role 1 Golden Set Case",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "case_id",
+    "dataset_id",
+    "dataset_version",
+    "review_status",
+    "split",
+    "task_type",
+    "language",
+    "scenario",
+    "gold_answer",
+    "evaluation",
+    "source"
+  ],
+  "properties": {
+    "case_id": {
+      "type": "string",
+      "pattern": "^GS-[0-9]{3}$"
+    },
+    "dataset_id": {
+      "const": "msme-incentive-saathi-role1-golden"
+    },
+    "dataset_version": {
+      "type": "string"
+    },
+    "review_status": {
+      "enum": [
+        "draft_unreviewed",
+        "source_verified",
+        "expert_adjudicated"
+      ]
+    },
+    "split": {
+      "const": "golden_set"
+    },
+    "task_type": {
+      "enum": [
+        "scheme_purpose",
+        "benefits",
+        "eligibility",
+        "application"
+      ]
+    },
+    "language": {
+      "const": "en"
+    },
+    "scenario": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "user_query",
+        "applicant_profile",
+        "expected_eligibility_decision"
+      ],
+      "properties": {
+        "user_query": {
+          "type": "string",
+          "minLength": 1
+        },
+        "applicant_profile": {
+          "type": ["object", "null"]
+        },
+        "expected_eligibility_decision": {
+          "type": ["string", "null"]
+        }
+      }
+    },
+    "gold_answer": {
+      "type": "string",
+      "minLength": 1
+    },
+    "evaluation": {
+      "type": "object",
+      "required": [
+        "response_labels",
+        "criteria",
+        "exact_string_match"
+      ],
+      "properties": {
+        "response_labels": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "correct_supported",
+              "partially_correct",
+              "incorrect",
+              "unsupported_or_conflicting"
+            ]
+          },
+          "minItems": 4,
+          "maxItems": 4
+        },
+        "criteria": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "exact_string_match": {
+          "const": false
+        }
+      }
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "scheme_slug",
+        "scheme_name",
+        "myscheme_url",
+        "source_json_path",
+        "source_references",
+        "evidence"
+      ],
+      "properties": {
+        "scheme_slug": {
+          "type": "string"
+        },
+        "scheme_name": {
+          "type": "string"
+        },
+        "myscheme_url": {
+          "type": "string",
+          "format": "uri"
+        },
+        "source_json_path": {
+          "type": "string"
+        },
+        "source_references": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["title", "url"],
+            "properties": {
+              "title": {
+                "type": "string"
+              },
+              "url": {
+                "type": "string",
+                "format": "uri"
+              }
+            }
+          }
+        },
+        "evidence": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["source_json_path"],
+            "properties": {
+              "source_json_path": {
+                "type": "string"
+              },
+              "quote": {
+                "type": ["string", "null"]
+              },
+              "presence": {
+                "type": "string"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1586 @@
+{
+  "slug": "mmdas",
+  "source_url": "https://www.myscheme.gov.in/schemes/mmdas",
+  "listing_card": "Modified Market Development Assistance Scheme\nMinistry Of Micro, Small and Medium Enterprises\nThe scheme aims to enhance the production and sales of Khadi and Polyvastra products by supporting technology upgradation, market promotion, and providing direct incentives to artisans and Karyakartas. It targets Khadi Institutions and their associated artisans and workers.\nArtisan\nIncentive\nMarketing\nProduction\nSubsidy",
+  "detail": {
+    "data": {
+      "_id": "68b582f3a4f326c89ed101b4",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "italic": true,
+                    "text": "Registration Process",
+                    "underline": true
+                  }
+                ],
+                "type": "heading_five"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "'KVIC Online' Portal"
+                      }
+                    ],
+                    "link": "https://kviconline.gov.in/mdaclaims/#",
+                    "type": "link"
+                  },
+                  {
+                    "text": " of the Khadi and Village Industries Commission. This portal serves as the primary interface for submitting quarterly claims."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Click on \"New Registration? Click Here\". On the next page, click \"Online Registration of Khadi Institutions\". You will be taken to the registration page."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:",
+                    "underline": true
+                  },
+                  {
+                    "text": " In the registration form, fill in all the mandatory fields and upload all the mandatory documents in the specified format and size. If required, verify your Email ID and Mobile Number via OTP."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:",
+                    "underline": true
+                  },
+                  {
+                    "text": " The following details will be sent to your registered Mobile Number an Email ID:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Username and Password."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Unique ID."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Acknowledgement Letter."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "italic": true,
+                    "text": "Claim Application Process",
+                    "underline": true
+                  }
+                ],
+                "type": "heading_five"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "'KVIC Online' Portal"
+                      }
+                    ],
+                    "link": "https://kviconline.gov.in/mdaclaims/#",
+                    "type": "link"
+                  },
+                  {
+                    "text": " of the Khadi and Village Industries Commission. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Use the credentials you created during registration to log in. In the right pane, click \"MMDA\". Navigate to the application form for quarterly claim."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:",
+                    "underline": true
+                  },
+                  {
+                    "text": " In the form, fill in all the mandatory fields and upload all the mandatory documents in the specified format and size."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Carefully review all the information provided and the documents uploaded. Make any necessary corrections."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 5:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Acknowledge and agree to the terms and conditions / declaration (if any) by ticking the designated checkbox. Click \"Submit\" to submit your quarterly claim. You'll receive a confirmation message."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "italic": true,
+                    "text": "*These claims must be submitted within 15 days of the completion of the quarter through the online MDA processing system of KVIC."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "italic": true,
+                    "text": "*The specific submission deadlines are July 15th for Quarter I, October 15th for Quarter II, January 15th for Quarter III, and April 15th for Quarter IV."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "italic": true,
+                    "text": "*Claims not submitted within this stipulated timeframe will be forfeited and returned."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "italic": true,
+                    "text": "*Applicants are advised to save a copy of their submitted claims and any acknowledgment receipts for future reference."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "italic": true,
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "italic": true,
+                    "text": "Post-Application Processes",
+                    "underline": true
+                  }
+                ],
+                "type": "heading_five"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:",
+                    "underline": true
+                  },
+                  {
+                    "bold": true,
+                    "text": " "
+                  },
+                  {
+                    "bold": true,
+                    "italic": true,
+                    "text": "Processing and Recommendation by State/Divisional Directors"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "All claims received by the State/Divisional Directors of KVIC are processed for the release of Modified Market Development Assistance on a daily basis."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The State/Divisional Directors must complete their recommendation to the Directorate of Khadi through the online MDA processing system of KVIC within 7 working days."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:",
+                    "underline": true
+                  },
+                  {
+                    "bold": true,
+                    "text": " "
+                  },
+                  {
+                    "bold": true,
+                    "italic": true,
+                    "text": "Scrutiny and Recommendation by Directorate of Khadi"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Upon receiving the recommended claims from the field offices, the Directorate of Khadi is responsible for scrutinizing them."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The Directorate of Khadi must then recommend these claims to the Directorate of Accounts within 7 working days through the online system."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:",
+                    "underline": true
+                  },
+                  {
+                    "bold": true,
+                    "text": " "
+                  },
+                  {
+                    "bold": true,
+                    "italic": true,
+                    "text": "Fund Release by Directorate of Accounts"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "The Directorate of Accounts, after receiving recommendations from the Directorate of Khadi, will process and release the Modified Market Development Assistance payments. "
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The funds will be disbursed directly to the respective institution's bank account and artisans' Aadhaar-linked bank or post office accounts within 5 working days."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "##### ***Registration Process***\n**Step 1:** Visit the [&#39;KVIC Online&#39; Portal](https://kviconline.gov.in/mdaclaims/#) of the Khadi and Village Industries Commission. This portal serves as the primary interface for submitting quarterly claims.\n**Step 2:** Click on &quot;New Registration? Click Here&quot;. On the next page, click &quot;Online Registration of Khadi Institutions&quot;. You will be taken to the registration page.\n**Step 3:** In the registration form, fill in all the mandatory fields and upload all the mandatory documents in the specified format and size. If required, verify your Email ID and Mobile Number via OTP.\n**Step 4:** The following details will be sent to your registered Mobile Number an Email ID:\n\n- Username and Password.\n- Unique ID.\n- Acknowledgement Letter.\n\n<br>\n\n##### ***Claim Application Process***\n**Step 1:** Visit the [&#39;KVIC Online&#39; Portal](https://kviconline.gov.in/mdaclaims/#) of the Khadi and Village Industries Commission. \n**Step 2:** Use the credentials you created during registration to log in. In the right pane, click &quot;MMDA&quot;. Navigate to the application form for quarterly claim.\n**Step 3:** In the form, fill in all the mandatory fields and upload all the mandatory documents in the specified format and size.\n**Step 4:** Carefully review all the information provided and the documents uploaded. Make any necessary corrections.\n**Step 5:** Acknowledge and agree to the terms and conditions / declaration (if any) by ticking the designated checkbox. Click &quot;Submit&quot; to submit your quarterly claim. You&#39;ll receive a confirmation message.\n_*These claims must be submitted within 15 days of the completion of the quarter through the online MDA processing system of KVIC._\n_*The specific submission deadlines are July 15th for Quarter I, October 15th for Quarter II, January 15th for Quarter III, and April 15th for Quarter IV._\n_*Claims not submitted within this stipulated timeframe will be forfeited and returned._\n_*Applicants are advised to save a copy of their submitted claims and any acknowledgment receipts for future reference._\n<br>\n\n##### ***Post-Application Processes***\n**Step 1:****** ***Processing and Recommendation by State/Divisional Directors***\n\n- All claims received by the State/Divisional Directors of KVIC are processed for the release of Modified Market Development Assistance on a daily basis.\n- The State/Divisional Directors must complete their recommendation to the Directorate of Khadi through the online MDA processing system of KVIC within 7 working days.\n\n**Step 2:****** ***Scrutiny and Recommendation by Directorate of Khadi***\n\n- Upon receiving the recommended claims from the field offices, the Directorate of Khadi is responsible for scrutinizing them.\n- The Directorate of Khadi must then recommend these claims to the Directorate of Accounts within 7 working days through the online system.\n\n**Step 3:****** ***Fund Release by Directorate of Accounts***\n\n- The Directorate of Accounts, after receiving recommendations from the Directorate of Khadi, will process and release the Modified Market Development Assistance payments. \n- The funds will be disbursed directly to the respective institution&#39;s bank account and artisans&#39; Aadhaar-linked bank or post office accounts within 5 working days.\n\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Modified Market Development Assistance Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "MMDAS",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Imports and exports",
+              "value": "Imports and exports"
+            },
+            {
+              "label": "Exhibitions/Trade fairs/Buyer-seller meet, market development",
+              "value": "Exhibitions/Trade fairs/Buyer-seller meet, market development"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Artisan",
+            "Production",
+            "Marketing",
+            "Subsidy",
+            "Incentive"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be a Khadi Institution."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be affiliated or registered with Khadi and Village Industries Commission (KVIC), State/Union Territory Khadi and Village Industries Boards (KVIBs), or State/Union Territory Khadi and Village Industries Board units."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must hold a valid Khadi/Polyvastra Certificate."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must hold a valid Khadi Mark Certificate."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant's annual budget must be duly approved by Khadi and Village Industries Commission (KVIC)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be engaged in the activity of production of Khadi to be considered a \"Producing Institution\" for the purpose of Market Development Assistance."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be engaged in the activity of selling Khadi purchased from producing institutions to be considered a \"Selling Institution\" for the purpose of Market Development Assistance."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be engaged in both production and selling of Khadi to be considered a \"Composite Institution\"."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n- The applicant must be a Khadi Institution.\n- The applicant must be affiliated or registered with Khadi and Village Industries Commission (KVIC), State/Union Territory Khadi and Village Industries Boards (KVIBs), or State/Union Territory Khadi and Village Industries Board units.\n- The applicant must hold a valid Khadi/Polyvastra Certificate.\n- The applicant must hold a valid Khadi Mark Certificate.\n- The applicant&#39;s annual budget must be duly approved by Khadi and Village Industries Commission (KVIC).\n- The applicant must be engaged in the activity of production of Khadi to be considered a &quot;Producing Institution&quot; for the purpose of Market Development Assistance.\n- The applicant must be engaged in the activity of selling Khadi purchased from producing institutions to be considered a &quot;Selling Institution&quot; for the purpose of Market Development Assistance.\n- The applicant must be engaged in both production and selling of Khadi to be considered a &quot;Composite Institution&quot;.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Financial Assistance on Prime Cost",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Rate:",
+                  "underline": true
+                },
+                {
+                  "text": " The Modified Market Development Assistance (MMDA) is calculated at 35% on Prime Cost for Khadi (Cotton, Muslin, Wool) and Polyvastra. For Silk Khadi, the MMDA is calculated at 20% on Prime Cost."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "italic": true,
+                  "text": "*Definition of Prime Cost: Prime Cost includes the cost of raw material plus conversion charges up to grey cloth plus processing charges, explicitly excluding establishment margin, trade margin, insurance, and bank interest."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "italic": true,
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Distribution of MMDA (for Cotton, Woolen, and Polyvastra Khadi)",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Producing Institutions:",
+                  "underline": true
+                },
+                {
+                  "text": " "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "34% of the total MMDA amount."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "These funds are to be utilized for procuring tools and equipment, upgrading technology, engaging designers and consultants for new designs, value addition to post-fabric processes, and engaging technicians for maintenance of Charkhas, looms, and other equipment."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Selling Institutions:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "17% of the total MMDA amount. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "These funds are for sales promotional activities such as computerization, bar-coding, billing, debit/credit card swiping machines, accounts, renovation of sales outlets, introduction of mobile sales vans, participation in domestic and international exhibitions, extension of sales discounts, and capacity building of sales personnel."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Artisans (Spinners & Weavers):",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "35% of the total MMDA amount, passed on as an incentive or bonus through their Aadhaar-seeded bank or post office accounts."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Karyakartas:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "14% of the total MMDA amount, passed on as an incentive or bonus through their Aadhaar-seeded bank or post office accounts. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Karyakartas include persons involved in production and post-production activities such as salesmen, saleswomen, cashiers, accountants, marketing executives, helpers, tailoring staff, store-keepers, and godown-keepers."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "It also covers artisans engaged in pre-processing activities of spinning and weaving, and processing of Khadi and Polyvastra such as dyeing, who are workers of Khadi Institutions working in production centers."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Composite Institutions:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Khadi institutions involved in both production and selling activities receive 51% of the MMDA amount, to be utilized for both product development and market development purposes."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Distribution of MMDA (for Silk Khadi)",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Producing Institutions:",
+                  "underline": true
+                },
+                {
+                  "text": " 40% of the total MMDA amount."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Selling Institutions:",
+                  "underline": true
+                },
+                {
+                  "text": " 20% of the total MMDA amount."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Artisans (Reelers, Twisters, Winders & Weavers):",
+                  "underline": true
+                },
+                {
+                  "text": " 30% of the total MMDA amount, passed on as an incentive or bonus through their Aadhaar-seeded bank or post office accounts."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Karyakartas:",
+                  "underline": true
+                },
+                {
+                  "text": " 10% of the total MMDA amount, passed on as an incentive or bonus, with a maximum ceiling of ₹10,000/- per quarter per Karyakartha, whichever is less."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Composite Institutions:",
+                  "underline": true
+                },
+                {
+                  "text": " Khadi institutions involved in both production and selling activities receive 60% of the MMDA amount."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Government Supplies (Rate Contract)",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Production of Khadi and Polyvastra products for Government supplies under Rate Contract (RC) of DGS&D is not eligible for the full MMDA."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "However, only artisans and Karyakartas of Khadi Institutions engaged in production and supply for Government supply/Rate Contract will be eligible for an MMDA incentive at 17.15% on prime cost (calculated as 35 ÷ 100 × 49)."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Disbursement Conditions",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "MMDA is disbursed through an online portal via Direct Benefit Transfer (DBT). KVIC disburses the amount for artisans (spinners, weavers, and Karyakartas) directly to their Aadhaar-linked bank or post office accounts."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Funds are released on a quarterly basis based on actual claims settled in the previous quarter."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Directorate of Khadi scrutinizes claims and recommends them to the Directorate of Accounts within 7 working days, which then processes and releases funds to the respective institution and artisans' bank accounts within 5 working days."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Utilization of MMDA for specific purposes such as modernization, renovation, and research and development may be allowed up to two years from the date of actual receipt, with specific sanction from KVIC."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Conditions for Availing the Benefits",
+                  "underline": true
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Separate Bank Account:",
+                  "underline": true
+                },
+                {
+                  "text": " Institutions must maintain a separate bank account for MMDA funds, which will be subject to verification by KVIC."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Utilization Certificates:",
+                  "underline": true
+                },
+                {
+                  "text": " Khadi Institutions availing MMDA are bound to furnish utilization certificates annually as rendered by a registered Chartered Accountant (CA). Quarterly utilization certificates must also be furnished by KIs."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Artisan Payments:",
+                  "underline": true
+                },
+                {
+                  "text": " The portion of the total MMDA amount earmarked for artisans must be passed on to them in the form of incentive or 'bonus' through their bank or post office accounts, in addition to their normal earnings. Such additional incentives/bonus out of the MMDA grant should not be included in the cost of Khadi."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Transfer to Selling Institutions:",
+                  "underline": true
+                },
+                {
+                  "text": " Producing institutions transferring Khadi wholesale must pass on the relevant percentage (e.g., 17% for Cotton/Wool/Polyvastra or 20% for Silk Khadi) of the MMDA amount to purchasing/selling institutions through wholesale invoices."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Timely Claims:",
+                  "underline": true
+                },
+                {
+                  "text": " Claims not submitted within 15 days of the quarter's completion will be forfeited and returned to the institutions."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Aadhaar Linkage:",
+                  "underline": true
+                },
+                {
+                  "text": " KVIC must ensure that 100% Aadhaar-linked bank/post office accounts are opened for all artisans and that MMDA funds are routed through these accounts only."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Target Achievement:",
+                  "underline": true
+                },
+                {
+                  "text": " KVIC ensures that institution-wise specified targets fixed for increasing production and sales have been achieved and stock holding has been reduced."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Recovery of Dues:",
+                  "underline": true
+                },
+                {
+                  "text": " Recovery of dues out of MMDA claims shall not exceed 75% of the eligible amount for institutions having a combined production target (Khadi + Polyvastra) up to ₹1,00,00,000/- per annum."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "> **Financial Assistance on Prime Cost**\n\n**Rate:** The Modified Market Development Assistance (MMDA) is calculated at 35% on Prime Cost for Khadi (Cotton, Muslin, Wool) and Polyvastra. For Silk Khadi, the MMDA is calculated at 20% on Prime Cost.\n_*Definition of Prime Cost: Prime Cost includes the cost of raw material plus conversion charges up to grey cloth plus processing charges, explicitly excluding establishment margin, trade margin, insurance, and bank interest._\n<br>\n\n> **Distribution of MMDA (for Cotton, Woolen, and Polyvastra Khadi)**\n\n**Producing Institutions:** \n\n- 34% of the total MMDA amount.\n- These funds are to be utilized for procuring tools and equipment, upgrading technology, engaging designers and consultants for new designs, value addition to post-fabric processes, and engaging technicians for maintenance of Charkhas, looms, and other equipment.\n\n**Selling Institutions:**\n\n- 17% of the total MMDA amount. \n- These funds are for sales promotional activities such as computerization, bar-coding, billing, debit/credit card swiping machines, accounts, renovation of sales outlets, introduction of mobile sales vans, participation in domestic and international exhibitions, extension of sales discounts, and capacity building of sales personnel.\n\n**Artisans (Spinners &amp; Weavers):**\n35% of the total MMDA amount, passed on as an incentive or bonus through their Aadhaar-seeded bank or post office accounts.\n**Karyakartas:**\n\n- 14% of the total MMDA amount, passed on as an incentive or bonus through their Aadhaar-seeded bank or post office accounts. \n- Karyakartas include persons involved in production and post-production activities such as salesmen, saleswomen, cashiers, accountants, marketing executives, helpers, tailoring staff, store-keepers, and godown-keepers.\n- It also covers artisans engaged in pre-processing activities of spinning and weaving, and processing of Khadi and Polyvastra such as dyeing, who are workers of Khadi Institutions working in production centers.\n\n**Composite Institutions:**\nKhadi institutions involved in both production and selling activities receive 51% of the MMDA amount, to be utilized for both product development and market development purposes.\n<br>\n\n> **Distribution of MMDA (for Silk Khadi)**\n\n**Producing Institutions:** 40% of the total MMDA amount.\n**Selling Institutions:** 20% of the total MMDA amount.\n**Artisans (Reelers, Twisters, Winders &amp; Weavers):** 30% of the total MMDA amount, passed on as an incentive or bonus through their Aadhaar-seeded bank or post office accounts.\n**Karyakartas:** 10% of the total MMDA amount, passed on as an incentive or bonus, with a maximum ceiling of ₹10,000/- per quarter per Karyakartha, whichever is less.\n**Composite Institutions:** Khadi institutions involved in both production and selling activities receive 60% of the MMDA amount.\n<br>\n\n> **Government Supplies (Rate Contract)**\n\n\n- Production of Khadi and Polyvastra products for Government supplies under Rate Contract (RC) of DGS&amp;D is not eligible for the full MMDA.\n- However, only artisans and Karyakartas of Khadi Institutions engaged in production and supply for Government supply/Rate Contract will be eligible for an MMDA incentive at 17.15% on prime cost (calculated as 35 ÷ 100 × 49).\n\n<br>\n\n> **Disbursement Conditions**\n\n\n- MMDA is disbursed through an online portal via Direct Benefit Transfer (DBT). KVIC disburses the amount for artisans (spinners, weavers, and Karyakartas) directly to their Aadhaar-linked bank or post office accounts.\n- Funds are released on a quarterly basis based on actual claims settled in the previous quarter.\n- Directorate of Khadi scrutinizes claims and recommends them to the Directorate of Accounts within 7 working days, which then processes and releases funds to the respective institution and artisans&#39; bank accounts within 5 working days.\n- Utilization of MMDA for specific purposes such as modernization, renovation, and research and development may be allowed up to two years from the date of actual receipt, with specific sanction from KVIC.\n\n<br>\n\n> **Conditions for Availing the Benefits**\n\n**Separate Bank Account:** Institutions must maintain a separate bank account for MMDA funds, which will be subject to verification by KVIC.\n**Utilization Certificates:** Khadi Institutions availing MMDA are bound to furnish utilization certificates annually as rendered by a registered Chartered Accountant (CA). Quarterly utilization certificates must also be furnished by KIs.\n**Artisan Payments:** The portion of the total MMDA amount earmarked for artisans must be passed on to them in the form of incentive or &#39;bonus&#39; through their bank or post office accounts, in addition to their normal earnings. Such additional incentives/bonus out of the MMDA grant should not be included in the cost of Khadi.\n**Transfer to Selling Institutions:** Producing institutions transferring Khadi wholesale must pass on the relevant percentage (e.g., 17% for Cotton/Wool/Polyvastra or 20% for Silk Khadi) of the MMDA amount to purchasing/selling institutions through wholesale invoices.\n**Timely Claims:** Claims not submitted within 15 days of the quarter&#39;s completion will be forfeited and returned to the institutions.\n**Aadhaar Linkage:** KVIC must ensure that 100% Aadhaar-linked bank/post office accounts are opened for all artisans and that MMDA funds are routed through these accounts only.\n**Target Achievement:** KVIC ensures that institution-wise specified targets fixed for increasing production and sales have been achieved and stock holding has been reduced.\n**Recovery of Dues:** Recovery of dues out of MMDA claims shall not exceed 75% of the eligible amount for institutions having a combined production target (Khadi + Polyvastra) up to ₹1,00,00,000/- per annum.\n<br>\n\n",
+          "briefDescription": "The scheme aims to enhance the production and sales of Khadi and Polyvastra products by supporting technology upgradation, market promotion, and providing direct incentives to artisans and Karyakartas. It targets Khadi Institutions and their associated artisans and workers.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The scheme \"Modified Market Development Assistance Scheme\" was launched on 1st April 2010 by the Ministry of Micro, Small & Medium Enterprises (MSME), Government of India. The scheme aims to rationalize financial assistance, promote market segmentation, strengthen marketing networks, and provide incentives to artisans and Karyakartas. The scheme provides financial assistance, calculated at 35% on Prime Cost for Khadi (Cotton, Muslin, Wool) and Polyvastra, and 20% on Prime Cost for Silk Khadi, distributed among producing institutions, selling institutions, artisans, and Karyakartas. This assistance supports technology upgradation, engaging design consultants, value addition, modernization and computerization of sales outlets, and direct incentives to artisans and Karyakartas, thereby improving production and sales of Khadi. The scheme is implemented by the Khadi and Village Industries Commission (KVIC), primarily through its Directorate of Khadi. The applications for this scheme are accepted online."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The scheme &quot;Modified Market Development Assistance Scheme&quot; was launched on 1st April 2010 by the Ministry of Micro, Small &amp; Medium Enterprises (MSME), Government of India. The scheme aims to rationalize financial assistance, promote market segmentation, strengthen marketing networks, and provide incentives to artisans and Karyakartas. The scheme provides financial assistance, calculated at 35% on Prime Cost for Khadi (Cotton, Muslin, Wool) and Polyvastra, and 20% on Prime Cost for Silk Khadi, distributed among producing institutions, selling institutions, artisans, and Karyakartas. This assistance supports technology upgradation, engaging design consultants, value addition, modernization and computerization of sales outlets, and direct incentives to artisans and Karyakartas, thereby improving production and sales of Khadi. The scheme is implemented by the Khadi and Village Industries Commission (KVIC), primarily through its Directorate of Khadi. The applications for this scheme are accepted online.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The production of Khadi and Polyvastra products for Government supplies under Rate Contract (RC) of DGS&D is not eligible for the full Modified Market Development Assistance, as these items are not sold through retail outlets. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "However, artisans and Karyakartas of Khadi Institutions engaged in such production and supply are eligible for a specific MMDA incentive."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "\n- The production of Khadi and Polyvastra products for Government supplies under Rate Contract (RC) of DGS&amp;D is not eligible for the full Modified Market Development Assistance, as these items are not sold through retail outlets. \n- However, artisans and Karyakartas of Khadi Institutions engaged in such production and supply are eligible for a specific MMDA incentive.\n\n<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://msme.gov.in/sites/default/files/Khadi_MPDA_Guidelines.pdf"
+            },
+            {
+              "title": "Revised Guidelines Of Khadi Vikas Yojana",
+              "url": "https://msme.gov.in/sites/default/files/RevisedOperationalKVYguidelines.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "mmdas"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "68b58325a4f326c89ed102e9",
+      "en": {
+        "documentsRequired_md": "> **At Application Stage**\n\n\n- Detailed Claims as per the Prescribed Format (The MMDA guidelines specifically reference Annexure-III and Annexure-IV for utilization statements, which are part of the claim submission).\n- Quarterly Claims of Modified Market Development Assistance on Prime Cost for the Production Achieved during the Preceding Quarter.\n\n> **At Benefit Disbursal / Post-Disbursal / Monitoring Stage**\n\n\n- Quarterly Utilization Statement of Modified Market Development Assistance Grant (in Annexure-III format).\n- Annual Utilization Certificate rendered by a Registered Chartered Accountant (CA), clearly indicating registration number and address of the CA (in Annexure-IV format).\n- Receipt of Remittance of Fund to the State Level Artisans Welfare Fund (This was required under previous MDA guidelines to ensure artisan welfare measures).\n- Certificate from the Producing Institution confirming release of the Modified Market Development Assistance portion to spinners, weavers, and selling institutions for the previous quarter.\n- Records for Verification of Payments Made to Each Artisan, preferably through bank or post office account (for KVIC verification).\n- Annual Stock Taking Statement (center-wise) duly signed by authorized stock-taking persons and authorized office bearers of the institution (to be furnished immediately after completion of the financial year).\n- Audited Balance Sheet duly certified by the Chartered Accountant (for authentication of closing stock position).\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "At Application Stage",
+                "underline": true
+              }
+            ],
+            "type": "block_quote"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Detailed Claims as per the Prescribed Format (The MMDA guidelines specifically reference Annexure-III and Annexure-IV for utilization statements, which are part of the claim submission)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Quarterly Claims of Modified Market Development Assistance on Prime Cost for the Production Achieved during the Preceding Quarter."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "At Benefit Disbursal / Post-Disbursal / Monitoring Stage",
+                "underline": true
+              }
+            ],
+            "type": "block_quote"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Quarterly Utilization Statement of Modified Market Development Assistance Grant (in Annexure-III format)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Annual Utilization Certificate rendered by a Registered Chartered Accountant (CA), clearly indicating registration number and address of the CA (in Annexure-IV format)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Receipt of Remittance of Fund to the State Level Artisans Welfare Fund (This was required under previous MDA guidelines to ensure artisan welfare measures)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Certificate from the Producing Institution confirming release of the Modified Market Development Assistance portion to spinners, weavers, and selling institutions for the previous quarter."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Records for Verification of Payments Made to Each Artisan, preferably through bank or post office account (for KVIC verification)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Annual Stock Taking Statement (center-wise) duly signed by authorized stock-taking persons and authorized office bearers of the institution (to be furnished immediately after completion of the financial year)."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Audited Balance Sheet duly certified by the Chartered Accountant (for authentication of closing stock position)."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "68b582f3a4f326c89ed101b4"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "68b5946fa4f326c89ed170bc",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Modified Market Development Assistance is calculated at 35% on Prime Cost for Khadi (Cotton, Muslin, Wool) and Polyvastra products."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Modified Market Development Assistance is calculated at 35% on Prime Cost for Khadi (Cotton, Muslin, Wool) and Polyvastra products.\n<br>\n\n",
+            "question": "What percentage of financial assistance is calculated on Prime Cost for Cotton, Muslin, and Wool Khadi products under this market development program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Artisans including spinners and weavers receive 35% of the total Modified Market Development Assistance amount as incentive or bonus through their Aadhaar-seeded bank or post office accounts."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Artisans including spinners and weavers receive 35% of the total Modified Market Development Assistance amount as incentive or bonus through their Aadhaar-seeded bank or post office accounts.\n<br>\n\n",
+            "question": "How much of the total assistance amount do artisans like spinners and weavers receive as direct incentive for Cotton and Woolen Khadi production?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Prime Cost excludes establishment margin, trade margin, insurance, and bank interest, covering only raw material cost plus conversion charges up to grey cloth plus processing charges."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Prime Cost excludes establishment margin, trade margin, insurance, and bank interest, covering only raw material cost plus conversion charges up to grey cloth plus processing charges.\n<br>\n\n",
+            "question": "What specific costs are excluded when calculating the Prime Cost for determining the financial assistance under this market development scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, Composite Institutions involved in both production and selling activities receive 51% of the Modified Market Development Assistance amount for Cotton, Woolen, and Polyvastra Khadi."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, Composite Institutions involved in both production and selling activities receive 51% of the Modified Market Development Assistance amount for Cotton, Woolen, and Polyvastra Khadi.\n<br>\n\n",
+            "question": "Can institutions engaged in both production and selling activities receive assistance under this scheme, and what percentage do they get?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Karyakartas in Silk Khadi category receive 10% of the total Modified Market Development Assistance amount with a maximum ceiling of ₹10,000/- per quarter per Karyakartha, whichever is less."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Karyakartas in Silk Khadi category receive 10% of the total Modified Market Development Assistance amount with a maximum ceiling of ₹10,000/- per quarter per Karyakartha, whichever is less.\n<br>\n\n",
+            "question": "What is the maximum quarterly limit for Karyakartas receiving incentive payments under the Silk Khadi category of this assistance program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Funds are released on a quarterly basis based on actual claims settled in the previous quarter through the online portal via Direct Benefit Transfer system."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Funds are released on a quarterly basis based on actual claims settled in the previous quarter through the online portal via Direct Benefit Transfer system.\n<br>\n\n",
+            "question": "How frequently are the Modified Market Development Assistance funds released to institutions and artisans under this financial support program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Your institution must hold a valid Khadi/Polyvastra Certificate and a valid Khadi Mark Certificate to be eligible for Modified Market Development Assistance."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Your institution must hold a valid Khadi/Polyvastra Certificate and a valid Khadi Mark Certificate to be eligible for Modified Market Development Assistance.\n<br>\n\n",
+            "question": "What essential certificates must my Khadi institution possess to be eligible for participation in this market development assistance program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Claims not submitted within 15 days of the quarter's completion will be forfeited and returned to the institutions, so timely submission is mandatory."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Claims not submitted within 15 days of the quarter&#39;s completion will be forfeited and returned to the institutions, so timely submission is mandatory.\n<br>\n\n",
+            "question": "Within what timeframe must institutions submit their quarterly claims to avoid forfeiture of their assistance under this market development scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Institutions must maintain a separate bank account specifically for Modified Market Development Assistance funds, which will be subject to verification by Khadi and Village Industries Commission."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Institutions must maintain a separate bank account specifically for Modified Market Development Assistance funds, which will be subject to verification by Khadi and Village Industries Commission.\n<br>\n\n",
+            "question": "What type of bank account arrangement is mandatory for institutions receiving Modified Market Development Assistance funds under this program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Directorate of Khadi scrutinizes claims and recommends them to Directorate of Accounts within 7 working days, which processes and releases funds within 5 working days."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Directorate of Khadi scrutinizes claims and recommends them to Directorate of Accounts within 7 working days, which processes and releases funds within 5 working days.\n<br>\n\n",
+            "question": "Who is responsible for processing and releasing the Modified Market Development Assistance funds after institutions submit their quarterly claims?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Karyakartas include salesmen, saleswomen, cashiers, accountants, marketing executives, helpers, tailoring staff, store-keepers, godown-keepers, and artisans engaged in pre-processing and processing activities like dyeing."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Karyakartas include salesmen, saleswomen, cashiers, accountants, marketing executives, helpers, tailoring staff, store-keepers, godown-keepers, and artisans engaged in pre-processing and processing activities like dyeing.\n<br>\n\n",
+            "question": "What specific workers and staff members are classified as Karyakartas eligible for incentive payments under this market development assistance scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, Government Rate Contract production is not eligible for full Modified Market Development Assistance, but artisans and Karyakartas receive a specific incentive at 17.15% on prime cost."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, Government Rate Contract production is not eligible for full Modified Market Development Assistance, but artisans and Karyakartas receive a specific incentive at 17.15% on prime cost.\n<br>\n\n",
+            "question": "Can institutions producing Khadi for Government Rate Contract supplies receive the full Modified Market Development Assistance under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Institutions must furnish annual utilization certificates rendered by registered Chartered Accountants and quarterly utilization certificates to demonstrate proper fund utilization to Khadi and Village Industries Commission."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Institutions must furnish annual utilization certificates rendered by registered Chartered Accountants and quarterly utilization certificates to demonstrate proper fund utilization to Khadi and Village Industries Commission.\n<br>\n\n",
+            "question": "What annual documentation must institutions provide to maintain their eligibility and ensure proper utilization of the assistance funds received?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Utilization for modernization, renovation, and research and development may be allowed up to two years from actual receipt date with specific sanction from Khadi and Village Industries Commission."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Utilization for modernization, renovation, and research and development may be allowed up to two years from actual receipt date with specific sanction from Khadi and Village Industries Commission.\n<br>\n\n",
+            "question": "How long can institutions utilize their Modified Market Development Assistance funds for specific purposes like modernization and technology upgradation projects?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Silk Khadi receives Modified Market Development Assistance calculated at 20% on Prime Cost, which is lower than the 35% rate for Cotton, Muslin, Wool Khadi and Polyvastra products."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Silk Khadi receives Modified Market Development Assistance calculated at 20% on Prime Cost, which is lower than the 35% rate for Cotton, Muslin, Wool Khadi and Polyvastra products.\n<br>\n\n",
+            "question": "What percentage of financial assistance is available for Silk Khadi products and how does this differ from other Khadi product categories?"
+          }
+        ]
+      },
+      "schemeId": "68b582f3a4f326c89ed101b4"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

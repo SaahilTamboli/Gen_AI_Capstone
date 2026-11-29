@@ -1,0 +1,737 @@
+{
+  "slug": "isfepqisaradocphiqspgiic",
+  "source_url": "https://www.myscheme.gov.in/schemes/isfepqisaradocphiqspgiic",
+  "listing_card": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement: QGBG (Quality Gap Bridging Group) - Spice Producer’s Groups in Identified Clusters\nMinistry Of Commerce And Industry\nThe objective of the scheme is to strengthen the capacity of Spice Producer Groups (SPGs) to produce spices that meet quality, safety, and traceability standards by providing support to identified groups.\nAgriculture\nFarmer\nFarming\nSpices Board",
+  "detail": {
+    "data": {
+      "_id": "6a475f7fd14513fc59e00778",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "ServicesPlus"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " website."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Click on the “"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Register” "
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/citizenRegistration.html",
+                    "type": "link"
+                  },
+                  {
+                    "text": "option on the homepage."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Review all details carefully and submit the registration form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Login",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the ServicesPlus website and click on "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "“Login.”"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/loginWindow.do",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Enter your Email ID, Password, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Select the relevant service/scheme name."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Fill in the required details in the application form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: Submit the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration**\nStep 1: The applicant should visit the [ServicesPlus](https://serviceonline.gov.in/dbt/) website.\nStep 2: Click on the “[Register” ](https://serviceonline.gov.in/dbt/citizenRegistration.html)option on the homepage.\nStep 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha.\nStep 4: Review all details carefully and submit the registration form.\nStep 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”\nStep 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email.\n**Login**\nStep 1: The applicant should visit the ServicesPlus website and click on [“Login.”](https://serviceonline.gov.in/dbt/loginWindow.do)\nStep 2: Enter your Email ID, Password, and Captcha.\nStep 3: Select the relevant service/scheme name.\nStep 4: Fill in the required details in the application form.\nStep 5: Submit the application.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Commerce And Industry",
+            "value": 1565
+          },
+          "schemeCategory": [
+            {
+              "label": "Agriculture,Rural & Environment",
+              "value": "628ce6ead6d1a3bde4685252"
+            },
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement: QGBG (Quality Gap Bridging Group) - Spice Producer’s Groups in Identified Clusters",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "ISFEPQISARADOCPHIQSPGIIC",
+          "schemeSubCategory": [
+            {
+              "label": "Agricultural Inputs- seeds, fertilizer etc.",
+              "value": "Agricultural Inputs- seeds, fertilizer etc."
+            },
+            {
+              "label": "Financial assistance",
+              "value": "Financial assistance"
+            }
+          ],
+          "schemeType": {
+            "label": "Centrally Sponsored Scheme",
+            "value": "centrally-sponsored-scheme"
+          },
+          "tags": [
+            "Agriculture",
+            "Farming",
+            "Farmer",
+            "Spices Board"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "1.All spice growing States and regions in India preferably in the ODOP (One District One Product) and clusters of Spices under AEP of MoC and operational area of collaborative national and international projects of Spices Board"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2.On receipt of application with documents, the Officer concerned will visit the Reg. Office of the group and evaluate the status, facility and arrangements available with the group for taking up the activity components successfully. Eligible application will be recommended to Divisional Officer/Regional Officer as the case may be for further scrutiny and issue of permission letter to the group to sign MoU with the Board. Recommending Officer will arrange signing of MoU and collection of documents proving purchase and physically verify the installation of the equipment/device and recommend Eligible case for sanction of assistance."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "3.Other assistance on IT support, establishment of GAP plot and support for technical manpower under the component will be extended based on the terms and conditions stipulated in the MoU. Number of members in a group will be a deciding factor for selection of the group and quantum of assistance. The subcomponents (1 to 4) will be implemented together in exemplary groups with good track record and singly or clubbing 2 components as decided by the Board."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "1.All spice growing States and regions in India preferably in the ODOP (One District One Product) and clusters of Spices under AEP of MoC and operational area of collaborative national and international projects of Spices Board\n2.On receipt of application with documents, the Officer concerned will visit the Reg. Office of the group and evaluate the status, facility and arrangements available with the group for taking up the activity components successfully. Eligible application will be recommended to Divisional Officer/Regional Officer as the case may be for further scrutiny and issue of permission letter to the group to sign MoU with the Board. Recommending Officer will arrange signing of MoU and collection of documents proving purchase and physically verify the installation of the equipment/device and recommend Eligible case for sanction of assistance.\n3.Other assistance on IT support, establishment of GAP plot and support for technical manpower under the component will be extended based on the terms and conditions stipulated in the MoU. Number of members in a group will be a deciding factor for selection of the group and quantum of assistance. The subcomponents (1 to 4) will be implemented together in exemplary groups with good track record and singly or clubbing 2 components as decided by the Board.\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Assistance subjected to a maximum of ",
+                  "underline": true
+                },
+                {
+                  "text": "₹"
+                },
+                {
+                  "bold": true,
+                  "text": " 25 Lakhs per Spice Producer's Groups for the following activities-",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "1. Post-harvest machine /equipment bank:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Setting up of post-harvest machine/equipment bank availing the assistance under the Post-harvest improvement programme of the Board during next five years at a maximum of 90 % of the cost, limited to the cost ceiling of each programme/ programmes fixed for Spice Producer's Groups in this working procedure. Assistance for Spice Producer's Groups will be for only two machine/equipment under each component of the PHI programme for use among the members of the Spice Producer's Groups. The custodian of the machines/equipments availed under the Board’s programme will be the designated office bearer of the Spice Producer's Groups (₹ 15 Lakh / Spice Producer’s Groups)"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2. IT support for joining online platform on traceability and improving quantum of sale by the Spice Producer's Groups (hardware +other required accessories and subscriptions) (₹ 1.28 lakhs/ Spice Producer’s Groups)"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "3. Establishment of plot for GAP ( ₹ 1.50 lakhs/ Spice Producer's Groups )- Area 0.4ha. Assistance proposal based and on standard cost of cultivation, at maximum of ₹ 0.50 lakh/plot/year for 3 consecutive years."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "4. Support for technical manpower for maintenance of online platforms, GAP plot and office of Spice Producer's Groups ( ₹ 0.20 lakh/person/month for 3 consecutive years) The above assistance will be provided to Spices Producers Group based on MoU with Spices Board."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Group need to be a legal entity such as registered FPO, FPC, SHG, SPS and other such entities which can enter into a legally binding agreement. Those entities which are restricted from receiving assistance other than promoting/sponsoring agencies are not eligible under the component. Assistance will be released based on terms and conditions by NITI Aayog."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "**Assistance subjected to a maximum of** ₹ **25 Lakhs per Spice Producer&#39;s Groups for the following activities-**\n**1. Post-harvest machine /equipment bank:**\nSetting up of post-harvest machine/equipment bank availing the assistance under the Post-harvest improvement programme of the Board during next five years at a maximum of 90 % of the cost, limited to the cost ceiling of each programme/ programmes fixed for Spice Producer&#39;s Groups in this working procedure. Assistance for Spice Producer&#39;s Groups will be for only two machine/equipment under each component of the PHI programme for use among the members of the Spice Producer&#39;s Groups. The custodian of the machines/equipments availed under the Board’s programme will be the designated office bearer of the Spice Producer&#39;s Groups (₹ 15 Lakh / Spice Producer’s Groups)\n2. IT support for joining online platform on traceability and improving quantum of sale by the Spice Producer&#39;s Groups (hardware +other required accessories and subscriptions) (₹ 1.28 lakhs/ Spice Producer’s Groups)\n3. Establishment of plot for GAP ( ₹ 1.50 lakhs/ Spice Producer&#39;s Groups )- Area 0.4ha. Assistance proposal based and on standard cost of cultivation, at maximum of ₹ 0.50 lakh/plot/year for 3 consecutive years.\n4. Support for technical manpower for maintenance of online platforms, GAP plot and office of Spice Producer&#39;s Groups ( ₹ 0.20 lakh/person/month for 3 consecutive years) The above assistance will be provided to Spices Producers Group based on MoU with Spices Board.\nGroup need to be a legal entity such as registered FPO, FPC, SHG, SPS and other such entities which can enter into a legally binding agreement. Those entities which are restricted from receiving assistance other than promoting/sponsoring agencies are not eligible under the component. Assistance will be released based on terms and conditions by NITI Aayog.\n<br>\n\n",
+          "briefDescription": "The objective of the scheme is to strengthen the capacity of Spice Producer Groups (SPGs) to produce spices that meet quality, safety, and traceability standards by providing support to identified groups.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement – QGBG (Quality Gap Bridging Group) – Spice Producer’s Groups in Identified Clusters is implemented by the Spices Board, India under the Ministry of Commerce and Industry."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The objective of the scheme is to strengthen the capacity of Spice Producer Groups (SPGs) to produce spices that meet quality, safety, and traceability standards by providing support to identified groups."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement – QGBG (Quality Gap Bridging Group) – Spice Producer’s Groups in Identified Clusters is implemented by the Spices Board, India under the Ministry of Commerce and Industry.\nThe objective of the scheme is to strengthen the capacity of Spice Producer Groups (SPGs) to produce spices that meet quality, safety, and traceability standards by providing support to identified groups.\nThe scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26).\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://www.indianspices.com/export_oriented_prod.html"
+            },
+            {
+              "title": "Application Portal",
+              "url": "https://serviceonline.gov.in/dbt/login.do"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "isfepqisaradocphiqspgiic"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a475f9ed14513fc59e0092e",
+      "en": {
+        "documentsRequired_md": "a) Documents to prove legal entity\nb) List of Office bearers.\nc) Document on the registered office and location of its function\nd) List of active members with their area under spices and estimated production of each spice for the season.\ne) Details on existing buy back arrange with aggregator/exporter if any\nf) Details of any earlier assistance received from any source for the assistance applied for from Spices Board.\ng) Invoice and payment documents towards purchase from valid manufacturer of the equipment/device empaneled by Spices Board\n<br>\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "a) Documents to prove legal entity"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "b) List of Office bearers."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "c) Document on the registered office and location of its function"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "d) List of active members with their area under spices and estimated production of each spice for the season."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "e) Details on existing buy back arrange with aggregator/exporter if any"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "f) Details of any earlier assistance received from any source for the assistance applied for from Spices Board."
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "g) Invoice and payment documents towards purchase from valid manufacturer of the equipment/device empaneled by Spices Board"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a475f7fd14513fc59e00778"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a4760e788cbab874f205cda",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to strengthen Spice Producer Groups (SPGs) to produce spices with better quality, safety, and traceability by providing financial and technical support."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to strengthen Spice Producer Groups (SPGs) to produce spices with better quality, safety, and traceability by providing financial and technical support.\n<br>\n\n",
+            "question": "What is the objective of the QGBG scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Only legally registered Spice Producer Groups (SPGs), such as Farmer Producer Organizations (FPOs), Farmer Producer Companies (FPCs), Self-Help Groups (SHGs), Spice Producer Societies (SPSs), and other legally recognized entities that can enter into a binding agreement with the Spices Board are eligible."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Only legally registered Spice Producer Groups (SPGs), such as Farmer Producer Organizations (FPOs), Farmer Producer Companies (FPCs), Self-Help Groups (SHGs), Spice Producer Societies (SPSs), and other legally recognized entities that can enter into a binding agreement with the Spices Board are eligible.\n<br>\n\n",
+            "question": "Who is eligible to apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is available in all spice-growing States and Union Territories of India, with preference given to ODOP (One District One Product) districts, Agri Export Policy (AEP) clusters, and operational areas of collaborative national and international projects of the Spices Board."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is available in all spice-growing States and Union Territories of India, with preference given to ODOP (One District One Product) districts, Agri Export Policy (AEP) clusters, and operational areas of collaborative national and international projects of the Spices Board.\n<br>\n\n",
+            "question": "Which areas are covered under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A maximum assistance of ₹25 lakh per Spice Producer Group is available under the scheme for eligible activities."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A maximum assistance of ₹25 lakh per Spice Producer Group is available under the scheme for eligible activities.\n<br>\n\n",
+            "question": "What is the maximum financial assistance available?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme provides up to 90% of the cost, subject to the approved cost ceiling, with a maximum allocation of ₹15 lakh per Spice Producer Group. Assistance is limited to two machines/equipment under each PHI component."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme provides up to 90% of the cost, subject to the approved cost ceiling, with a maximum allocation of ₹15 lakh per Spice Producer Group. Assistance is limited to two machines/equipment under each PHI component.\n<br>\n\n",
+            "question": "What assistance is available for setting up a Post-Harvest Machine/Equipment Bank?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Each eligible Spice Producer Group can receive up to ₹1.28 lakh for hardware, accessories, subscriptions, and other IT support required for traceability and online marketing."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Each eligible Spice Producer Group can receive up to ₹1.28 lakh for hardware, accessories, subscriptions, and other IT support required for traceability and online marketing.\n<br>\n\n",
+            "question": "What assistance is available for IT support?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Financial assistance of up to ₹1.50 lakh is available for establishing a 0.40-hectare GAP plot, with support of up to ₹50,000 per plot per year for three consecutive years."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Financial assistance of up to ₹1.50 lakh is available for establishing a 0.40-hectare GAP plot, with support of up to ₹50,000 per plot per year for three consecutive years.\n<br>\n\n",
+            "question": "What assistance is available for GAP demonstration plots?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme provides ₹20,000 per person per month for technical manpower for three consecutive years, subject to the terms of the Memorandum of Understanding (MoU) signed with the Spices Board."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme provides ₹20,000 per person per month for technical manpower for three consecutive years, subject to the terms of the Memorandum of Understanding (MoU) signed with the Spices Board.\n<br>\n\n",
+            "question": "What support is available for technical manpower?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Eligible Spice Producer Groups must sign a Memorandum of Understanding (MoU) with the Spices Board before receiving assistance under applicable components."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Eligible Spice Producer Groups must sign a Memorandum of Understanding (MoU) with the Spices Board before receiving assistance under applicable components.\n<br>\n\n",
+            "question": "Is signing an MoU with the Spices Board mandatory?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The number of active members, the group's performance, infrastructure, and capacity to successfully implement the project are important factors in selecting eligible groups and determining the amount of assistance."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The number of active members, the group&#39;s performance, infrastructure, and capacity to successfully implement the project are important factors in selecting eligible groups and determining the amount of assistance.\n<br>\n\n",
+            "question": "How is the selection of Spice Producer Groups made?"
+          }
+        ]
+      },
+      "schemeId": "6a475f7fd14513fc59e00778"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

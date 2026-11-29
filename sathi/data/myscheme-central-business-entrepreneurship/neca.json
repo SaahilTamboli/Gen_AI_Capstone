@@ -1,0 +1,731 @@
+{
+  "slug": "neca",
+  "source_url": "https://www.myscheme.gov.in/schemes/neca",
+  "listing_card": "National Energy Conservation Award\nMinistry Of Power\nThe scheme aims to recognize and reward organizations for their exemplary efforts in energy conservation and energy efficiency.\nBuilding\nElectricity\nIndustries\nNational Award\nTransport",
+  "detail": {
+    "data": {
+      "_id": "69c2278953937261838e0983",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "Visit the o"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "fficial website"
+                      }
+                    ],
+                    "link": "https://awards.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " and click on the"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": " Registration button."
+                      }
+                    ],
+                    "link": "https://awards.gov.in/Registration/SignUp",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Select your category: Individual or Organization."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Fill in the required details:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Individual: Name, Date of Birth, Nominator Type, Mobile, Email, Aadhaar Number."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Organization: Type, Authorized Person Name, Date of Birth, Organization Description, Designation, Mobile, Email, Aadhaar Number."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4: "
+                  },
+                  {
+                    "text": "Click Submit to complete registration."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Apply:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Log in"
+                      }
+                    ],
+                    "link": "https://awards.gov.in/Login",
+                    "type": "link"
+                  },
+                  {
+                    "text": " to the portal using your registered credentials."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "Select the scheme from the list of awards and click \""
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Nominate / Apply Now\"."
+                      }
+                    ],
+                    "link": "https://awards.gov.in/Home/AwardLibrary",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3: "
+                  },
+                  {
+                    "text": "Fill in all mandatory fields in the online application form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:"
+                  },
+                  {
+                    "text": " Click Submit to complete your application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration:**\n**Step 1:** Visit the o[fficial website](https://awards.gov.in/) and click on the[ Registration button.](https://awards.gov.in/Registration/SignUp)\n**Step 2:** Select your category: Individual or Organization.\n**Step 3:** Fill in the required details:\nIndividual: Name, Date of Birth, Nominator Type, Mobile, Email, Aadhaar Number.\nOrganization: Type, Authorized Person Name, Date of Birth, Organization Description, Designation, Mobile, Email, Aadhaar Number.\n**Step 4:** Click Submit to complete registration.\n**Apply:**\n**Step 1:** [Log in](https://awards.gov.in/Login) to the portal using your registered credentials.\n**Step 2:** Select the scheme from the list of awards and click &quot;[Nominate / Apply Now&quot;.](https://awards.gov.in/Home/AwardLibrary)\n**Step 3:** Fill in all mandatory fields in the online application form.\n**Step 4:** Click Submit to complete your application.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Power",
+            "value": 492
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Transport & Infrastructure",
+              "value": "628ce924d6d1a3bde4685354"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "National Energy Conservation Award",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "NECA",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Public transport and private vehicles",
+              "value": "Public transport and private vehicles"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "National Award",
+            "Industries",
+            "Building",
+            "Transport",
+            "Electricity"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "All organizations are eligible to apply free of cost for the National Energy Conservation Award subject to the condition that their sector should be eligible for Award for a particular year."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "All organizations are eligible to apply free of cost for the National Energy Conservation Award subject to the condition that their sector should be eligible for Award for a particular year.\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 2,
+            "label": "In Kind",
+            "value": "in-kind"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Certificate & Trophy"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "> **Certificate &amp; Trophy**\n\n<br>\n\n",
+          "briefDescription": "The scheme aims to recognize and reward organizations for their exemplary efforts in energy conservation and energy efficiency.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The National Energy Conservation Award under the Ministry of Power, Government of India, recognizes organizations for their outstanding efforts in energy conservation and energy efficiency.A total of 65 awards are given under different categories, including Tier-I and Tier-II. The award ceremony is held every year on 14th December on the occasion of National Energy Conservation Day."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Objective",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "a) Scope: The scope of the Awards is to cover sectors(Industries, Building, Transport, Institutions, Equipments) which have a share of around 56% of India’s total Electricity consumption(Energy Statistics 2022, MOSPI)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "b) Purpose: The purpose of the awardis to recognize/reward organizations for the exemplary efforts on Energy Conservation and Energy Efficiency. It can be categorized into National Award(Tier-I/Tier-II) category."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The National Energy Conservation Award under the Ministry of Power, Government of India, recognizes organizations for their outstanding efforts in energy conservation and energy efficiency.A total of 65 awards are given under different categories, including Tier-I and Tier-II. The award ceremony is held every year on 14th December on the occasion of National Energy Conservation Day.\n**Objective**\na) Scope: The scope of the Awards is to cover sectors(Industries, Building, Transport, Institutions, Equipments) which have a share of around 56% of India’s total Electricity consumption(Energy Statistics 2022, MOSPI).\nb) Purpose: The purpose of the awardis to recognize/reward organizations for the exemplary efforts on Energy Conservation and Energy Efficiency. It can be categorized into National Award(Tier-I/Tier-II) category.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "However, the following organizations cannot apply for the Award:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "a. Organizations having legal issues, blacklisted, or defaulters in any of the government schemes."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "b. Defaulters/repeated defaulters under the Perform Achieve and Trade scheme of the Bureau of Energy Efficiency, Ministry of Power."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "**However, the following organizations cannot apply for the Award:**\na. Organizations having legal issues, blacklisted, or defaulters in any of the government schemes.\nb. Defaulters/repeated defaulters under the Perform Achieve and Trade scheme of the Bureau of Energy Efficiency, Ministry of Power.\n<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines/Website",
+              "url": "https://awards.gov.in/Home/AwardLibrary"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "neca"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69c2281653937261838e0ca1",
+      "en": {
+        "documentsRequired_md": "\n1. Organization registration certificate\n1. Energy consumption data/report\n1. Proof of energy-saving initiatives\n1. Supporting documents or reports\n1. Any other papers asked by the Awards team.\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Organization registration certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Energy consumption data/report"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Proof of energy-saving initiatives"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Supporting documents or reports"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Any other papers asked by the Awards team."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69c2278953937261838e0983"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69c2297d31e57cf3f03de681",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The National Energy Conservation Award recognizes organizations for their outstanding efforts in energy conservation and energy efficiency."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The National Energy Conservation Award recognizes organizations for their outstanding efforts in energy conservation and energy efficiency.\n<br>\n\n",
+            "question": "What is the National Energy Conservation Award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The award is administered by the Ministry of Power, Government of India through the Bureau of Energy Efficiency (BEE)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The award is administered by the Ministry of Power, Government of India through the Bureau of Energy Efficiency (BEE).\n<br>\n\n",
+            "question": "Which ministry is responsible for this award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The award covers industries, buildings, transport, institutions, and equipment sectors contributing significantly to electricity consumption."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The award covers industries, buildings, transport, institutions, and equipment sectors contributing significantly to electricity consumption.\n<br>\n\n",
+            "question": "Which sectors are covered under this award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "All organizations can apply free of cost, provided their sector is eligible for the award in that particular year."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "All organizations can apply free of cost, provided their sector is eligible for the award in that particular year.\n<br>\n\n",
+            "question": "Who is eligible to apply for the award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, organizations with legal issues, blacklisted entities, or defaulters under government schemes are not eligible."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, organizations with legal issues, blacklisted entities, or defaulters under government schemes are not eligible.\n<br>\n\n",
+            "question": "Are there any organizations that are not eligible to apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, repeated defaulters under the Perform Achieve and Trade (PAT) scheme are not allowed to apply."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, repeated defaulters under the Perform Achieve and Trade (PAT) scheme are not allowed to apply.\n<br>\n\n",
+            "question": "Can defaulters under the PAT scheme apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A total of 65 awards are given across various sectors and categories."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A total of 65 awards are given across various sectors and categories.\n<br>\n\n",
+            "question": "How many awards are given under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Any eligible organization can nominate itself for the award."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Any eligible organization can nominate itself for the award.\n<br>\n\n",
+            "question": "Who can nominate for the award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Selection Committee evaluates the data and recommends candidates to the Award Committee for final approval."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Selection Committee evaluates the data and recommends candidates to the Award Committee for final approval.\n<br>\n\n",
+            "question": "How is the final selection made?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Competent Authority/Award Committee chaired by the Secretary, Power, approves the final list."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Competent Authority/Award Committee chaired by the Secretary, Power, approves the final list.\n<br>\n\n",
+            "question": "Who approves the final list of awardees?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It encourages organizations to adopt energy-efficient practices and contributes to reducing overall energy consumption in India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It encourages organizations to adopt energy-efficient practices and contributes to reducing overall energy consumption in India.\n<br>\n\n",
+            "question": "Why is this award important for organizations?"
+          }
+        ]
+      },
+      "schemeId": "69c2278953937261838e0983"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

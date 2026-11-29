@@ -1,0 +1,650 @@
+{
+  "slug": "isfepqiisaradocofcovu",
+  "source_url": "https://www.myscheme.gov.in/schemes/isfepqiisaradocofcovu",
+  "listing_card": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Organic Farming: Construction of vermicompost unit (nos)\nMinistry Of Commerce And Industry\nTo promote the growers for on-farm production of vermicompost by constructing vermicompost units in the farm itself to produce quality vermicompost for maintaining soil fertility to promote organic production of spices\nAgriculture\nFarm\nFarming\nSpices",
+  "detail": {
+    "data": {
+      "_id": "6a2f8924da5ba83f4bbc8bf6",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "ServicesPlus"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " website."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Click on the “"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Register” "
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/citizenRegistration.html",
+                    "type": "link"
+                  },
+                  {
+                    "text": "option on the homepage."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Review all details carefully and submit the registration form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Login",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the ServicesPlus website and click on "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "“Login.”"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/loginWindow.do",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Enter your Email ID, Password, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Select the relevant service/scheme name."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Fill in the required details in the application form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: Submit the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration**\nStep 1: The applicant should visit the [ServicesPlus](https://serviceonline.gov.in/dbt/) website.\nStep 2: Click on the “[Register” ](https://serviceonline.gov.in/dbt/citizenRegistration.html)option on the homepage.\nStep 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha.\nStep 4: Review all details carefully and submit the registration form.\nStep 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”\nStep 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email.\n**Login**\nStep 1: The applicant should visit the ServicesPlus website and click on [“Login.”](https://serviceonline.gov.in/dbt/loginWindow.do)\nStep 2: Enter your Email ID, Password, and Captcha.\nStep 3: Select the relevant service/scheme name.\nStep 4: Fill in the required details in the application form.\nStep 5: Submit the application.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Commerce And Industry",
+            "value": 1565
+          },
+          "schemeCategory": [
+            {
+              "label": "Agriculture,Rural & Environment",
+              "value": "628ce6ead6d1a3bde4685252"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Organic Farming: Construction of vermicompost unit (nos)",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "ISFEPQIISARADOCOFCOVU",
+          "schemeSubCategory": [
+            {
+              "label": "Agricultural Inputs- seeds, fertilizer etc.",
+              "value": "Agricultural Inputs- seeds, fertilizer etc."
+            }
+          ],
+          "schemeType": {
+            "label": "Centrally Sponsored Scheme",
+            "value": "centrally-sponsored-scheme"
+          },
+          "tags": [
+            "Farm",
+            "Farming",
+            "Spices",
+            "Agriculture"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "1. All the spice growing States and regions/UTs of India"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2. Designated Officials will conduct final inspection and recommend the eligible cases."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "3. Preference will be given to farmers who are members of ICS and groups/FPOs"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "1. All the spice growing States and regions/UTs of India\n2. Designated Officials will conduct final inspection and recommend the eligible cases.\n3. Preference will be given to farmers who are members of ICS and groups/FPOs\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "33.33% of cost one-ton capacity of vermicompost unit @ ₹ 4500/- for Gen and 75% @ ₹ 10,000/- for SC/ST"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Spices growers having holdings from 0.10 ha to 8.00 ha. A grower having an area upto 4 ha will be eligible to avail a maximum of 1 unit and a grower having area above 4 ha and upto 8 ha will be eligible to avail a maximum of 2 units under the scheme."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The size of the vermicompost unit construction will be 2.7 m x 0.9 m x 0.9 m with a capacity to produce one ton in two cycles."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Locally available customized units with the above production capacity are also eligible for assistance with supporting bills and documents of purchase and the assistance will be limited to eligible % of assistance of actual cost."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n1. 33.33% of cost one-ton capacity of vermicompost unit @ ₹ 4500/- for Gen and 75% @ ₹ 10,000/- for SC/ST\n1. Spices growers having holdings from 0.10 ha to 8.00 ha. A grower having an area upto 4 ha will be eligible to avail a maximum of 1 unit and a grower having area above 4 ha and upto 8 ha will be eligible to avail a maximum of 2 units under the scheme.\n1. The size of the vermicompost unit construction will be 2.7 m x 0.9 m x 0.9 m with a capacity to produce one ton in two cycles.\n1. Locally available customized units with the above production capacity are also eligible for assistance with supporting bills and documents of purchase and the assistance will be limited to eligible % of assistance of actual cost.\n\n<br>\n\n",
+          "briefDescription": "To promote the growers for on-farm production of vermicompost by constructing vermicompost units in the farm itself to produce quality vermicompost for maintaining soil fertility to promote organic production of spices",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom – Organic Farming: Construction of Vermicompost Units is implemented by the Spices Board, India, under the Ministry of Commerce and Industry, Government of India. The scheme aims to encourage spice growers to produce vermicompost on their farms by establishing vermicompost units. This helps in the production of high-quality organic manure, improves soil fertility, and promotes the organic cultivation of spices. The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom – Organic Farming: Construction of Vermicompost Units is implemented by the Spices Board, India, under the Ministry of Commerce and Industry, Government of India. The scheme aims to encourage spice growers to produce vermicompost on their farms by establishing vermicompost units. This helps in the production of high-quality organic manure, improves soil fertility, and promotes the organic cultivation of spices. The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26).\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://www.indianspices.com/export_oriented_prod.html"
+            },
+            {
+              "title": "Application Portal",
+              "url": "https://serviceonline.gov.in/dbt/login.do"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "isfepqiisaradocofcovu"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a2f8947da5ba83f4bbc8d22",
+      "en": {
+        "documentsRequired_md": "a) Aadhaar Card\nb) Current year land tax receipt / parcha\nc) Bank Pass book first page\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "a) Aadhaar Card"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "b) Current year land tax receipt / parcha"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "c) Bank Pass book first page"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a2f8924da5ba83f4bbc8bf6"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a2f8cd8da5ba83f4bbcacb0",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to encourage spice growers to produce vermicompost on their own farms by establishing vermicompost units. This helps improve soil fertility, reduces dependence on chemical fertilizers, and promotes the organic cultivation of spices."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to encourage spice growers to produce vermicompost on their own farms by establishing vermicompost units. This helps improve soil fertility, reduces dependence on chemical fertilizers, and promotes the organic cultivation of spices.\n<br>\n\n",
+            "question": "What is the objective of the Construction of Vermicompost Unit scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Spice growers with land holdings ranging from 0.10 hectare to 8.00 hectares are eligible to apply for assistance under the scheme, subject to fulfillment of the prescribed conditions."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Spice growers with land holdings ranging from 0.10 hectare to 8.00 hectares are eligible to apply for assistance under the scheme, subject to fulfillment of the prescribed conditions.\n<br>\n\n",
+            "question": "Who can apply for assistance under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "General category farmers can receive financial assistance equal to 33.33% of the cost of a one-ton capacity vermicompost unit, subject to a maximum of ₹4,500 per unit. SC/ST farmers are eligible for 75% assistance, subject to a maximum of ₹10,000 per unit."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "General category farmers can receive financial assistance equal to 33.33% of the cost of a one-ton capacity vermicompost unit, subject to a maximum of ₹4,500 per unit. SC/ST farmers are eligible for 75% assistance, subject to a maximum of ₹10,000 per unit.\n<br>\n\n",
+            "question": "What financial assistance is available under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A grower having land up to 4 hectares is eligible for assistance for a maximum of one vermicompost unit. Growers with land holdings above 4 hectares and up to 8 hectares can receive assistance for a maximum of two units."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A grower having land up to 4 hectares is eligible for assistance for a maximum of one vermicompost unit. Growers with land holdings above 4 hectares and up to 8 hectares can receive assistance for a maximum of two units.\n<br>\n\n",
+            "question": "How many vermicompost units can a farmer receive assistance for?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The standard vermicompost unit should measure 2.7 metres × 0.9 metres × 0.9 metres and should have the capacity to produce one ton of vermicompost in two production cycles."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The standard vermicompost unit should measure 2.7 metres × 0.9 metres × 0.9 metres and should have the capacity to produce one ton of vermicompost in two production cycles.\n<br>\n\n",
+            "question": "What is the standard size of the vermicompost unit?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Locally available customized vermicompost units are also eligible for assistance, provided they have the prescribed production capacity and the applicant submits supporting purchase bills and related documents."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Locally available customized vermicompost units are also eligible for assistance, provided they have the prescribed production capacity and the applicant submits supporting purchase bills and related documents.\n<br>\n\n",
+            "question": "Are customized vermicompost units eligible for assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. In the case of customized units, assistance is limited to the eligible percentage of the actual cost incurred by the farmer, subject to the maximum assistance allowed under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. In the case of customized units, assistance is limited to the eligible percentage of the actual cost incurred by the farmer, subject to the maximum assistance allowed under the scheme.\n<br>\n\n",
+            "question": "Is the subsidy calculated on the actual cost of a customized unit?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applicants are required to submit an Aadhaar Card, the current year's land tax receipt or parcha, and the first page of their bank passbook along with the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applicants are required to submit an Aadhaar Card, the current year&#39;s land tax receipt or parcha, and the first page of their bank passbook along with the application.\n<br>\n\n",
+            "question": "Which documents are required to apply for the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Aadhaar is one of the mandatory documents required to establish the identity of the applicant and process the assistance claim."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Aadhaar is one of the mandatory documents required to establish the identity of the applicant and process the assistance claim.\n<br>\n\n",
+            "question": "Is Aadhaar mandatory for availing the benefit?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is available in all spice-growing States, Union Territories, and regions across India where eligible spice cultivation is undertaken."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is available in all spice-growing States, Union Territories, and regions across India where eligible spice cultivation is undertaken.\n<br>\n\n",
+            "question": "In which areas is the scheme implemented?"
+          }
+        ]
+      },
+      "schemeId": "6a2f8924da5ba83f4bbc8bf6"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

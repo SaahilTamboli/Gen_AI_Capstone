@@ -1,0 +1,799 @@
+{
+  "slug": "tdfs",
+  "source_url": "https://www.myscheme.gov.in/schemes/tdfs",
+  "listing_card": "Technology Development Fund (TDF) Scheme\nMinistry Of Defence\nTechnology Development Fund (TDF) has been established to promote self-reliance in Defence Technology as a part of the 'Make in India' initiative.\nDefence Applications\nDefence Technology\nFinancial Assistance\nMSMEs And Startups",
+  "detail": {
+    "data": {
+      "_id": "65bb36cced4030e118c13fab",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration process:"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Every interested Industry /Technology expert/Academia must first register on the TDF portal: "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://tdf.drdo.gov.in/user/custom-popup"
+                          }
+                        ],
+                        "link": "https://tdf.drdo.gov.in/user/custom-popup",
+                        "type": "link"
+                      },
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Click on \""
+                      },
+                      {
+                        "bold": true,
+                        "text": "Proceed to Login\""
+                      },
+                      {
+                        "text": " button and then click on "
+                      },
+                      {
+                        "bold": true,
+                        "text": "\"Register\""
+                      },
+                      {
+                        "text": "."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Fill Name, Contact Details, Organisation Name and choose your value in "
+                      },
+                      {
+                        "bold": true,
+                        "text": "\"Register As\" "
+                      },
+                      {
+                        "text": "and in "
+                      },
+                      {
+                        "bold": true,
+                        "text": "\"Focus Area\" "
+                      },
+                      {
+                        "text": "option."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Click on the Check Box For Self-declaration of being an Indian Company with 51% of stakes with a Resident Indian Citizen."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Agree to the Terms and Conditions by clicking the check box."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Verify the captcha then click on "
+                      },
+                      {
+                        "bold": true,
+                        "text": "\"Register\""
+                      },
+                      {
+                        "text": " button."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Post-Registration process:"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Visit: "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://tdf.drdo.gov.in/user/custom-popup"
+                          }
+                        ],
+                        "link": "https://tdf.drdo.gov.in/user/custom-popup",
+                        "type": "link"
+                      },
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Click on "
+                      },
+                      {
+                        "bold": true,
+                        "text": "\"Proceed to Login\" "
+                      },
+                      {
+                        "text": "button and enter Email, Password and verify the captcha."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Click on \""
+                      },
+                      {
+                        "bold": true,
+                        "text": "Login\" "
+                      },
+                      {
+                        "text": "button and furnish all the details as required."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              }
+            ],
+            "process_md": "> **Registration process:**\n\n\n- Every interested Industry /Technology expert/Academia must first register on the TDF portal: [https://tdf.drdo.gov.in/user/custom-popup](https://tdf.drdo.gov.in/user/custom-popup)- Click on &quot;**Proceed to Login&quot;** button and then click on **&quot;Register&quot;**.- Fill Name, Contact Details, Organisation Name and choose your value in **&quot;Register As&quot;** and in **&quot;Focus Area&quot;** option.- Click on the Check Box For Self-declaration of being an Indian Company with 51% of stakes with a Resident Indian Citizen.\n- Agree to the Terms and Conditions by clicking the check box.\n- Verify the captcha then click on **&quot;Register&quot;** button.\n<br>\n\n> **Post-Registration process:**\n\n\n- Visit: [https://tdf.drdo.gov.in/user/custom-popup](https://tdf.drdo.gov.in/user/custom-popup)- Click on **&quot;Proceed to Login&quot;** button and enter Email, Password and verify the captcha.- Click on &quot;**Login&quot;** button and furnish all the details as required.\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Defence",
+            "value": 1569
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Technology Development Fund (TDF) Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "TDFS",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Defence Technology",
+            "Financial Assistance",
+            "Defence Applications",
+            "MSMEs And Startups"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Industries",
+              "value": "industries"
+            },
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Public limited company, a private limited company, a partnership firm, a limited liability partnership, one-person company, sole proprietorship registered as per applicable Indian laws registered in India especially MSMEs and Startups."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Startup must be recognized by Department for Promotion of Industry and Internal Trade (DPIIT) as per Government of India (GOI) guidelines."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Startup incorporated for less than 3 years from date of submission of application will be considered as nascent startups."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Nascent Startup should be incubated at one of the Central/State government assisted incubators."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Startup should not have received any grants/grants-in-aid by any government scheme for a similar technology."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The startup must be owned and controlled by a Resident Indian citizen with a shareholding of at least 51%."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ul_list"
+            }
+          ],
+          "eligibilityDescription_md": "\n- Public limited company, a private limited company, a partnership firm, a limited liability partnership, one-person company, sole proprietorship registered as per applicable Indian laws registered in India especially MSMEs and Startups.\n- Startup must be recognized by Department for Promotion of Industry and Internal Trade (DPIIT) as per Government of India (GOI) guidelines.\n- Startup incorporated for less than 3 years from date of submission of application will be considered as nascent startups.\n- Nascent Startup should be incubated at one of the Central/State government assisted incubators.\n- Startup should not have received any grants/grants-in-aid by any government scheme for a similar technology.\n- The startup must be owned and controlled by a Resident Indian citizen with a shareholding of at least 51%.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Funding Support:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The project cost of up to INR 50,00,00,000/- will be considered for funding."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The funding may be up to 90% of the total project cost."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Industry may work in collaboration with academia or research institutions."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The funding will be linked to mutually agreed milestones."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Funds will be released either in advance against a bank guarantee of the same amount as collateral, or reimbursement based on the completion of milestones."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Subsequent installments will be released on successful completion of milestones."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Purpose of Funding Support:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Aims to provide financial assistance to startups for prototype development and trials."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Proposes to target nascent startups for project requirements inclusive of funding support of up to 20% to the incubators associated with the startup."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Option to create partnerships with academia, where the contribution of the academia is up to 40% of the total project effort."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "> **Funding Support:**\n\n\n- The project cost of up to INR 50,00,00,000/- will be considered for funding.\n- The funding may be up to 90% of the total project cost.\n- Industry may work in collaboration with academia or research institutions.\n- The funding will be linked to mutually agreed milestones.\n- Funds will be released either in advance against a bank guarantee of the same amount as collateral, or reimbursement based on the completion of milestones.\n- Subsequent installments will be released on successful completion of milestones.\n\n> **Purpose of Funding Support:**\n\n\n- Aims to provide financial assistance to startups for prototype development and trials.\n- Proposes to target nascent startups for project requirements inclusive of funding support of up to 20% to the incubators associated with the startup.\n- Option to create partnerships with academia, where the contribution of the academia is up to 40% of the total project effort.\n\n<br>\n\n",
+          "briefDescription": "Technology Development Fund (TDF) has been established to promote self-reliance in Defence Technology as a part of the 'Make in India' initiative.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "Technology Development Fund (TDF) has been established to promote self-reliance in Defence Technology as a part of the 'Make in India' initiative. It is a programme of the Ministry of Defence. This programme is executed by the Defence Research & Development Organisation (DRDO) to meet the requirements of the Tri-Services, Defence Production and DRDO. The Scheme encourages participation of public/private industries, especially MSMEs and startups, so as to create an ecosystem for enhancing cutting-edge technology capability in the defence sector."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Objective:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The Scheme aims to provide a major fillip to the defence manufacturing sector by encouraging the industry to innovate on defence technologies, in order to place India on the self-reliance trajectory. In addition to providing the grants-in-aid for the development of indigenous technology, the Scheme also provides the industry with various benefits."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Vision:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "Building an ecosystem for enhancing cutting-edge technology capability for defence manufacturing to meet the requirements of Tri-Services, Defence Production and DRDO."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Mission:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "Creating an ecosystem for promoting self-reliance by building indigenous state-of-the-art systems for defence applications."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Project Duration:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "text": "Maximum development period will be four (4) years."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Focus Areas:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Significant upgradation/ improvements/developments in the existing products/processes/applications."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Technology readiness level upgradation from TRL 3 onwards to realization of products as per Tri-Services requirements."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Development of futuristic technologies/innovative products which can be useful for defence applications."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Import substitution of components whose technologies do not exist in the Indian industry."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The scheme will be limited to development of technologies or prototypes of products having potential use for National Defence."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            }
+          ],
+          "detailedDescription_md": "Technology Development Fund (TDF) has been established to promote self-reliance in Defence Technology as a part of the &#39;Make in India&#39; initiative. It is a programme of the Ministry of Defence. This programme is executed by the Defence Research &amp; Development Organisation (DRDO) to meet the requirements of the Tri-Services, Defence Production and DRDO. The Scheme encourages participation of public/private industries, especially MSMEs and startups, so as to create an ecosystem for enhancing cutting-edge technology capability in the defence sector.\n> **Objective:**\n\n\n- The Scheme aims to provide a major fillip to the defence manufacturing sector by encouraging the industry to innovate on defence technologies, in order to place India on the self-reliance trajectory. In addition to providing the grants-in-aid for the development of indigenous technology, the Scheme also provides the industry with various benefits.\n\n> **Vision:**\n\nBuilding an ecosystem for enhancing cutting-edge technology capability for defence manufacturing to meet the requirements of Tri-Services, Defence Production and DRDO.\n> **Mission:**\n\nCreating an ecosystem for promoting self-reliance by building indigenous state-of-the-art systems for defence applications.\n> **Project Duration:**\n\nMaximum development period will be four (4) years.\n> **Focus Areas:**\n\n\n- Significant upgradation/ improvements/developments in the existing products/processes/applications.\n- Technology readiness level upgradation from TRL 3 onwards to realization of products as per Tri-Services requirements.\n- Development of futuristic technologies/innovative products which can be useful for defence applications.\n- Import substitution of components whose technologies do not exist in the Indian industry.\n- The scheme will be limited to development of technologies or prototypes of products having potential use for National Defence.\n\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://tdf.drdo.gov.in/sites/default/files/2022-11/Technology%20Development%20Fund%20%28TDF%29%20Scheme_v11-1.pdf"
+            },
+            {
+              "title": "Standard Operating Procedure",
+              "url": "https://tdf.drdo.gov.in/sites/default/files/2021-06/SOP%2B%20Appendix_v2.4_Final.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "tdfs"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "65bb3881ed4030e118c1428d",
+      "en": {
+        "documentsRequired_md": "**For release of subsequent installments, the DAs shall be required to submit the following documents:**\n\n1. Detailed Project Update Report\n1. Utilization Certificate &amp; Statement of Expenses (UC &amp; SE)\n1. Certificate from Chartered Accountant\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "For release of subsequent installments, the DAs shall be required to submit the following documents:"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Detailed Project Update Report"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Utilization Certificate & Statement of Expenses (UC & SE)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Certificate from Chartered Accountant"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "65bb36cced4030e118c13fab"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "65bb3888ed4030e118c142a0",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Technology Development Fund (TDF) has been established to promote self-reliance in Defence Technology as a part of the 'Make in India' initiative. It is a programme of the Ministry of Defence. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Technology Development Fund (TDF) has been established to promote self-reliance in Defence Technology as a part of the 'Make in India' initiative. It is a programme of the Ministry of Defence. \n",
+            "question": "What is Technology Development Fund (TDF) scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": " Ministry of Defence has  launched this scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": " Ministry of Defence has  launched this scheme.\n",
+            "question": "Which department has launched this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "MSME is defined as per the MSMED Act 2006 for the purpose of the Technology Development Fund Scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "MSME is defined as per the MSMED Act 2006 for the purpose of the Technology Development Fund Scheme.\n",
+            "question": "How is MSME defined for the purpose of the TDF Program ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes (Defence and Aerospace)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes (Defence and Aerospace).\n",
+            "question": "Is this Scheme specific to any sector ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes.\n",
+            "question": "Can an organisation apply in multiple TDF Projects simultaneously at the same time ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A) Significant up-gradation/improvements/ further developments in the existing products/process/application etc.\nb) Technology readiness level up-gradation from TRL3 onwards to realization of products as per Tri-Services requirements.\nc) Development of futuristic technologies/innovative products which can be useful for the defence applications.\nd) Import substitution of components whose technologies does not exist with the Indian industry."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A) Significant up-gradation/improvements/ further developments in the existing products/process/application etc.\nb) Technology readiness level up-gradation from TRL3 onwards to realization of products as per Tri-Services requirements.\nc) Development of futuristic technologies/innovative products which can be useful for the defence applications.\nd) Import substitution of components whose technologies does not exist with the Indian industry.\n",
+            "question": "What is the nature of the proposals to be supported under TDF Scheme ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, the Industry with excess of 49% foreign investment will not be eligible."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, the Industry with excess of 49% foreign investment will not be eligible.\n",
+            "question": "Is MSME/Startup firm still eligible to compete for TDF award if it forms a 50-50 joint venture with a non-profit or foreign firm ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes.\n",
+            "question": "Can I empanel a consultant to apply on my behalf?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No.\n",
+            "question": "Do I need to pay any service fee to DRDO/DTDF for applying for the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Non-profit research institution can only apply in collaboration/association with an Indian Industry. Indian Industry will be the Lead Bidder."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Non-profit research institution can only apply in collaboration/association with an Indian Industry. Indian Industry will be the Lead Bidder.\n",
+            "question": "How can non-profit research institutions qualify to participate in the TDF program ?"
+          }
+        ]
+      },
+      "schemeId": "65bb36cced4030e118c13fab"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

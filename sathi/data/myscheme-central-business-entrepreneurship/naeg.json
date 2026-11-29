@@ -1,0 +1,963 @@
+{
+  "slug": "naeg",
+  "source_url": "https://www.myscheme.gov.in/schemes/naeg",
+  "listing_card": "National Awards for e-Governance\nMinistry Of Personnel, Public Grievances And Pensions\nThe scheme aims to recognize excellence in e-governance. It provides awards and incentives up to ₹10,00,000 to outstanding initiatives.\nAcademic Institution\nAward\nFinancial Assistance\nResearch Organization\nStartup",
+  "detail": {
+    "data": {
+      "_id": "69c0cb5af84ce137a9a73682",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 01:"
+                  },
+                  {
+                    "text": " The applicant should visit the official "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "National e-Governance portal (NCEG portal)"
+                      }
+                    ],
+                    "link": "https://nceg.gov.in/index",
+                    "type": "link"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 02: "
+                  },
+                  {
+                    "text": "The applicant should "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "register"
+                      }
+                    ],
+                    "link": "https://nceg.gov.in/register_detail",
+                    "type": "link"
+                  },
+                  {
+                    "text": " the organization using valid credentials and email ID."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 03: "
+                  },
+                  {
+                    "text": "The applicant should log in using the registered username and password."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 04: "
+                  },
+                  {
+                    "text": "The applicant should select the appropriate award category."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 05: "
+                  },
+                  {
+                    "text": "The applicant should fill in the online application form with project details."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 06: "
+                  },
+                  {
+                    "text": "The applicant should upload required documents including the self-certification form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 07: "
+                  },
+                  {
+                    "text": "The application undergoes screening, evaluation, spot verification, and jury presentation stages."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 08: "
+                  },
+                  {
+                    "text": "Final awards are announced after evaluation and approval by the competent authority."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "NOTE:"
+                  },
+                  {
+                    "text": " The applicant should submit the application online before the deadline."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 01:** The applicant should visit the official [National e-Governance portal (NCEG portal)](https://nceg.gov.in/index).\n**Step 02:** The applicant should [register](https://nceg.gov.in/register_detail) the organization using valid credentials and email ID.\n**Step 03:** The applicant should log in using the registered username and password.\n**Step 04:** The applicant should select the appropriate award category.\n**Step 05:** The applicant should fill in the online application form with project details.\n**Step 06:** The applicant should upload required documents including the self-certification form.\n**Step 07:** The application undergoes screening, evaluation, spot verification, and jury presentation stages.\n**Step 08:** Final awards are announced after evaluation and approval by the competent authority.\n**NOTE:** The applicant should submit the application online before the deadline.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department of Administrative Reforms and Public Grievances",
+            "value": 15785557
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Personnel, Public Grievances And Pensions",
+            "value": 1578
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "National Awards for e-Governance",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "NAEG",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Award",
+            "Financial Assistance",
+            "Research Organization",
+            "Startup",
+            "Academic Institution"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Government Organisation",
+              "value": "government-organisation"
+            },
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            },
+            {
+              "label": "University / Institution",
+              "value": "institution"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be a central ministry or department, state or union territory government, district, or urban local body."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be an academic institution, research organization, or startup (as per the Department for Promotion of Industry and Internal Trade definition)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should have implemented an e-governance project using information and communication technology."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should ensure that the project was launched between 01.10.2023 and 30.09.2025."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should ensure that the project is fully operational as on 01.12.2025."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should submit only one project under one category."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should ensure that the project demonstrates innovation, efficiency, transparency, and citizen-centric service delivery."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant should be a central ministry or department, state or union territory government, district, or urban local body.\n1. The applicant should be an academic institution, research organization, or startup (as per the Department for Promotion of Industry and Internal Trade definition).\n1. The applicant should have implemented an e-governance project using information and communication technology.\n1. The applicant should ensure that the project was launched between 01.10.2023 and 30.09.2025.\n1. The applicant should ensure that the project is fully operational as on 01.12.2025.\n1. The applicant should submit only one project under one category.\n1. The applicant should ensure that the project demonstrates innovation, efficiency, transparency, and citizen-centric service delivery.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Award Components",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Gold Award:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Trophy and certificate"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "₹10,00,000 incentive to the organization"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Certificates for up to 4 team members"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Silver Award:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Trophy and certificate"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "₹5,00,000 incentive to the organization"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Certificates for up to 4 team members"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Additional Benefits",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "National-level recognition for innovative projects."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Promotion of best practices and replication opportunities."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Encouragement for digital transformation and innovation."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Improved visibility and credibility of institutions."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Mode of Disbursement",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The incentive amount is released to the awarded organization for project implementation or public welfare improvements."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The award is non-recurring and provided once per award cycle."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The incentive is provided after final selection and award announcement."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "**Award Components**\n**Gold Award:**\n\n- Trophy and certificate\n- ₹10,00,000 incentive to the organization\n- Certificates for up to 4 team members\n\n**Silver Award:**\n\n- Trophy and certificate\n- ₹5,00,000 incentive to the organization\n- Certificates for up to 4 team members\n\n**Additional Benefits**\n\n- National-level recognition for innovative projects.\n- Promotion of best practices and replication opportunities.\n- Encouragement for digital transformation and innovation.\n- Improved visibility and credibility of institutions.\n\n**Mode of Disbursement**\n\n- The incentive amount is released to the awarded organization for project implementation or public welfare improvements.\n- The award is non-recurring and provided once per award cycle.\n- The incentive is provided after final selection and award announcement.\n\n<br>\n\n",
+          "briefDescription": "The scheme aims to recognize excellence in e-governance. It provides awards and incentives up to ₹10,00,000 to outstanding initiatives.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The “National Awards for e-Governance (NAeG)” scheme has been implemented by the Department of Administrative Reforms and Public Grievances, Ministry of Personnel, Public Grievances and Pensions, Government of India. The scheme aims to recognize excellence in e-Governance initiatives and promote innovation, transparency, and efficiency in public service delivery. "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Objectives of the Scheme"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "To recognize achievements in e-Governance implementation."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To disseminate knowledge on effective and sustainable digital governance practices."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To encourage innovation using technology in public service delivery."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To promote exchange of best practices and problem-solving approaches in governance."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The “National Awards for e-Governance (NAeG)” scheme has been implemented by the Department of Administrative Reforms and Public Grievances, Ministry of Personnel, Public Grievances and Pensions, Government of India. The scheme aims to recognize excellence in e-Governance initiatives and promote innovation, transparency, and efficiency in public service delivery. \n> **Objectives of the Scheme**\n\n\n- To recognize achievements in e-Governance implementation.\n- To disseminate knowledge on effective and sustainable digital governance practices.\n- To encourage innovation using technology in public service delivery.\n- To promote exchange of best practices and problem-solving approaches in governance.\n\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://nceg.gov.in/assets/pdf/award_scheme_2026.pdf"
+            },
+            {
+              "title": "Official Website",
+              "url": "https://nceg.gov.in/national_awards"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "naeg"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69c0cbba234cb027cc551b6d",
+      "en": {
+        "documentsRequired_md": "\n- Project Proposal Document with Detailed Description\n- Self-certification Form (Format I For Government Organizations Or Format II For Non-Government Organizations)\n- Proof Of Project Implementation &amp; Operational Status\n- Details of Team Members (Maximum 3 Members Along with Project Head)\n- Supporting Documents Demonstrating Impact &amp; Outcomes\n- Organization Registration Details &amp; Email Id\n- Presentation Materials (If Shortlisted for Jury Stage)\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Project Proposal Document with Detailed Description"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Self-certification Form (Format I For Government Organizations Or Format II For Non-Government Organizations)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Proof Of Project Implementation & Operational Status"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Details of Team Members (Maximum 3 Members Along with Project Head)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Supporting Documents Demonstrating Impact & Outcomes"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Organization Registration Details & Email Id"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Presentation Materials (If Shortlisted for Jury Stage)"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69c0cb5af84ce137a9a73682"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69c0cc0e539372618389b815",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Department of Administrative Reforms and Public Grievances, Government of India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Department of Administrative Reforms and Public Grievances, Government of India.\n<br>\n\n",
+            "question": "Which department implements the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Government departments, states, districts, academic institutions, and eligible startups."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Government departments, states, districts, academic institutions, and eligible startups.\n<br>\n\n",
+            "question": "Who can apply for the awards?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, it is a one-time recognition."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, it is a one-time recognition.\n<br>\n\n",
+            "question": "Is the award recurring?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, individual or self-nominations are not allowed."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, individual or self-nominations are not allowed.\n<br>\n\n",
+            "question": "Can individuals apply for the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Projects launched between 01.10.2023 and 30.09.2025 are eligible."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Projects launched between 01.10.2023 and 30.09.2025 are eligible.\n<br>\n\n",
+            "question": "What is the project eligibility period?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The project must be operational by 01.12.2025."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The project must be operational by 01.12.2025.\n<br>\n\n",
+            "question": "When should the project be operational?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "There are 7 categories for the awards."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "There are 7 categories for the awards.\n<br>\n\n",
+            "question": "How many categories are there in the awards?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A total of 16 awards are given."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A total of 16 awards are given.\n<br>\n\n",
+            "question": "How many total awards are given?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Innovation, efficiency, transparency, and use of technology."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Innovation, efficiency, transparency, and use of technology.\n<br>\n\n",
+            "question": "What are the evaluation criteria?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications are submitted online only through the NCEG portal."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications are submitted online only through the NCEG portal.\n<br>\n\n",
+            "question": "What is the mode of application?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, a project can be submitted in only one category."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, a project can be submitted in only one category.\n<br>\n\n",
+            "question": "Can one project be submitted in multiple categories?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The project is evaluated through spot study and jury presentation."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The project is evaluated through spot study and jury presentation.\n<br>\n\n",
+            "question": "What happens after shortlisting?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The organization must present and validate the project before final award selection."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The organization must present and validate the project before final award selection.\n<br>\n\n",
+            "question": "What is required after project completion or selection?"
+          }
+        ]
+      },
+      "schemeId": "69c0cb5af84ce137a9a73682"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

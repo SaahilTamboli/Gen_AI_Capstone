@@ -1,0 +1,668 @@
+{
+  "slug": "pmkvy-sp",
+  "source_url": "https://www.myscheme.gov.in/schemes/pmkvy-sp",
+  "listing_card": "Pradhan Mantri Kaushal Vikas Yojana 4.0- Special Projects\nMinistry Of Skill Development And Entrepreneurship\nThe scheme aims to address the skilling needs of marginalised groups and difficult geographies. Project-based short-term skill training is provided to such candidates.\nEconomically Backward Section\nKaushal\nLWE\nMarginalized Groups\nPerson With Disabilities\nPVTG\nScheduled Caste\nScheduled Tribe\nSkill\nTransgender\nVikas\nVulnerable Groups\nWomen",
+  "detail": {
+    "data": {
+      "_id": "62a03de2eaca073ef50820bd",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "text": "A manual is available on the Skill India Portal (SIP) website (https://skillindia.nsdcindia.org) for understanding the process. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "SPIAs shall be responsible for entering details of the candidates on Skill India Portal (SIP)."
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "link": "https://www.skillindia.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "url": "https://www.skillindia.gov.in/"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": null,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Skill Development And Entrepreneurship",
+            "value": 1160
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Infra",
+          "schemeName": "Pradhan Mantri Kaushal Vikas Yojana - Special Projects",
+          "schemeOpenDate": "2015-07-15",
+          "schemeShortTitle": "PMKVY - SP",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Training and Skill Up-gradation",
+              "value": "Training and Skill Up-gradation"
+            }
+          ],
+          "tags": [
+            "Marginalized Groups",
+            "Vulnerable Groups",
+            "Kaushal",
+            "Vikas",
+            "Skill",
+            "Scheduled Caste",
+            "Scheduled Tribe",
+            "PVTG",
+            "Women",
+            "Transgender",
+            "Economically Backward Section",
+            "Person With Disabilities",
+            "LWE"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "The scheme is for marginalized or vulnerable groups (to mean hereafter such as Scheduled Castes and Tribes, transgender, persons with disabilities, women,"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "economically backward people, any other category which identifies as marginalized/vulnerable and is recognized by the Government of India and State governments) and those of difficult/remote geographies, hard to reach areas (such as LWE, aspirational districts, J&K, Ladakh, North East states, Island territories) which may not meet all the parameters as laid down in the Guidelines of Short Term Training (STT) of PMKVY 3.0 due to special circumstances."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "The scheme is for marginalized or vulnerable groups (to mean hereafter such as Scheduled Castes and Tribes, transgender, persons with disabilities, women,\neconomically backward people, any other category which identifies as marginalized/vulnerable and is recognized by the Government of India and State governments) and those of difficult/remote geographies, hard to reach areas (such as LWE, aspirational districts, J&amp;K, Ladakh, North East states, Island territories) which may not meet all the parameters as laid down in the Guidelines of Short Term Training (STT) of PMKVY 3.0 due to special circumstances.\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Counselling"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Online Information / Counselling Platform"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Through Counselling Helpline"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Through District-level skill information centre"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": " Training"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Digital Content"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Training in Soft Skills, Entrepreneurship, Financial and Digital Literacy"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Additional Support"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "children": [
+                            {
+                              "text": "Accidental Insurance"
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "One-time incentive to all certified candidates "
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Boarding and lodging cost support "
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Conveyance cost "
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Post Placement Stipend "
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Additional support to PwD candidates "
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Induction kit and participant handbook "
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Yearly incentive to Training Provider "
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "One-time placement travel cost "
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Career progression support"
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Special Incentive for foreign placements"
+                            }
+                          ],
+                          "type": "list_item"
+                        },
+                        {
+                          "children": [
+                            {
+                              "text": "Post Placement Tracking Allowance"
+                            }
+                          ],
+                          "type": "list_item"
+                        }
+                      ],
+                      "type": "ol_list"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": " Placement"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Post Training Support"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The scheme will be compatible with the international standards by provisioning  add-on bridge courses and language course"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Additional services such as conveyance, boarding & lodging and transportation may be extended by the PMKVY 3.0 Executive Committee/State Empowered Committee for a project beyond the criteria laid down under the guidelines of Short-Term Training (STT) of PMKVY 3.0"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The scheme will be compatible with the international standards by provisioning add-on bridge courses and language courses."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": "Note: "
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": "It is mandatory for the candidates to have an Aadhaar ID during the enrolment process. It is also mandatory for the students to maintain 70% attendance to be eligible to appear in the assessments"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "briefDescription": "A skill development scheme by Ministry of Skill Development and Entrepreneurship for Marginalized or vulnerable groups which may not meet all the parameters as laid down in the Guidelines of ShortTerm Training (STT) of PMKVY 3.0",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The Special Projects component of PMKVY envisages the creation of a platform that will facilitate trainings in special areas and/or premises of Government bodies, corporates or industry bodies, and training in special job roles, not defined under the available Qualification Packs (QPs)/National Occupational Standards (NOS). Special Projects require some deviation from the short-term training guidelines under PMKVY. A proposing stakeholder can be institutions of Central or State Government(s), an autonomous body/statutory body or any other equivalent body or a corporate that wants to provide training to candidates."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The objective of Special Projects under  PMKVY 3.0 (2020-21) is to undertake project-based skilling interventions, primarily to meet the skilling needs of marginalised or vulnerable groups (to mean hereafter such as Scheduled Castes and Tribes, transgender, Persons with Disabilities (PwDs), women, economically backward people, any other category which identifies as marginalised/vulnerable and is recognised by the Government of India and State Government(s) and those from difficult/remote geographies, hard to reach areas (such as Left Wing Extremist (LWE) areas, aspirational districts, J&K, Ladakh, North East states, Island territories), which may not meet all the parameters as laid down in the guidelines of Short-Term Training (STT) of PMKVY 3.0 due to special circumstances"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Special Projects also envisages to cover short- term skilling initiatives undertaken by reputed industry bodies offering captive placement opportunities; projects with innovative strategies; projects offering local livelihood through creative market linked entrepreneurship, and/or projects assuring international placements"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "By its very intent, the projects falling under the Special Projects of PMKVY 3.0 are required to be dynamic in approach and need to go beyond the routine short-term skilling to enhance the all-round competency and adeptness of the marginalised sections of the country"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The targets under Special Projects will constitute 12% in Centrally Sponsored Centrally Managed (CSCM) component of the total allocated targets under STT of PMKVY 3.0. Such projects will be approved by PMKVY 3.0 Executive CommitteeDuring PMKVY 2.0, states were also permitted to utilise 15% of their targets towards Special Projects. Similarly, in PMKVY 3.0, Ministry of Skill Development and Entrepreneurship (MSDE) permits States to implement 15% of their STT targets as per these Special Project guidelines, within the state STT budget. Such projects will be approved at the State level by State Empowered Committee"
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The Special Projects component of PMKVY envisages the creation of a platform that will facilitate trainings in special areas and/or premises of Government bodies, corporates or industry bodies, and training in special job roles, not defined under the available Qualification Packs (QPs)/National Occupational Standards (NOS). Special Projects require some deviation from the short-term training guidelines under PMKVY. A proposing stakeholder can be institutions of Central or State Government(s), an autonomous body/statutory body or any other equivalent body or a corporate that wants to provide training to candidates.\n<br>\n\nThe objective of Special Projects under  PMKVY 3.0 (2020-21) is to undertake project-based skilling interventions, primarily to meet the skilling needs of marginalised or vulnerable groups (to mean hereafter such as Scheduled Castes and Tribes, transgender, Persons with Disabilities (PwDs), women, economically backward people, any other category which identifies as marginalised/vulnerable and is recognised by the Government of India and State Government(s) and those from difficult/remote geographies, hard to reach areas (such as Left Wing Extremist (LWE) areas, aspirational districts, J&amp;K, Ladakh, North East states, Island territories), which may not meet all the parameters as laid down in the guidelines of Short-Term Training (STT) of PMKVY 3.0 due to special circumstances\n<br>\n\nSpecial Projects also envisages to cover short- term skilling initiatives undertaken by reputed industry bodies offering captive placement opportunities; projects with innovative strategies; projects offering local livelihood through creative market linked entrepreneurship, and/or projects assuring international placements\n<br>\n\nBy its very intent, the projects falling under the Special Projects of PMKVY 3.0 are required to be dynamic in approach and need to go beyond the routine short-term skilling to enhance the all-round competency and adeptness of the marginalised sections of the country\n<br>\n\nThe targets under Special Projects will constitute 12% in Centrally Sponsored Centrally Managed (CSCM) component of the total allocated targets under STT of PMKVY 3.0. Such projects will be approved by PMKVY 3.0 Executive CommitteeDuring PMKVY 2.0, states were also permitted to utilise 15% of their targets towards Special Projects. Similarly, in PMKVY 3.0, Ministry of Skill Development and Entrepreneurship (MSDE) permits States to implement 15% of their STT targets as per these Special Project guidelines, within the state STT budget. Such projects will be approved at the State level by State Empowered Committee\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "references": [
+            {
+              "title": "Scheme Guidelines",
+              "url": "https://www.pmkvyofficial.org/photos/shares/guidlines/PMKY-Guideline_report_(08-01-2021)V3.pdf "
+            },
+            {
+              "title": "Additional Information",
+              "url": "http://www.pmkvyofficial.org/App_Documents/News/Special_Project_Guidelines_Revised_22nd_July_2018_HS.pdf "
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": [
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "Scheduled Castes and Tribes, transgender, persons with disabilities, women, economically backward people, any other category which identifies as marginalized/vulnerable and is recognized by Government of India and State governments) and those of difficult/remote geographies, hard to reach areas (such as Left Wing Extremism (LWE), aspirational districts, J&K, Ladakh, North East states, Island territories."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "Marginalized or vulnerable groups",
+            "source": "Scheme guideline"
+          }
+        ]
+      },
+      "slug": "pmkvy-sp"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "62a042feeaca073ef5082222",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "As required for the job role."
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "62a03de2eaca073ef50820bd"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "62a04389eaca073ef508224f",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Very certified candidate will be provided with three-year accidental insurance (Kaushal Bima) of Rs. 2 lakhs."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Very certified candidate will be provided with three-year accidental insurance (Kaushal Bima) of Rs. 2 lakhs.\n",
+            "question": "What will be the coverage of Accidental Insurance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "There are 332 job roles from various sector under which training is offered for this scheme.\nhttps://www.pmkvyofficial.org/jobrole "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "There are 332 job roles from various sector under which training is offered for this scheme.\nhttps://www.pmkvyofficial.org/jobrole \n",
+            "question": "What are the job roles for which training are offered?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Fresh Skilling Projects which may not be conducted through STT due to the rules & regulation drafted in STT may be considered for Special Project on case to case basis.\n\nObjectives of Special Projects to encourage training\n\nTo encourage training in vulnerable and marginalised groups of society.\nTo encourage trainings in special areas and premises like Government bodies, corporates / industry bodies"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Fresh Skilling Projects which may not be conducted through STT due to the rules & regulation drafted in STT may be considered for Special Project on case to case basis.\n\nObjectives of Special Projects to encourage training\n\nTo encourage training in vulnerable and marginalised groups of society.\nTo encourage trainings in special areas and premises like Government bodies, corporates / industry bodies\n",
+            "question": "What are PMKVY Special Projects ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Any of the following criteria must be fulfilled for consideration as Special Projects:\n\nIf the job roles are outside the purview of existing PMKVY job roles.\nIf the TP is providing greater than or equal to 80% captive placement or 90% wage employment.\nTraining programs conducted in varied institutional settings such as in jail, government institutions, etc.\nProposals where training is executed via part-funding through PMKVY & remaining fund support from other organisation.\nThe rest of the criteria depends on a case to case basis and is usually decided in a Screening & Executive committee"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Any of the following criteria must be fulfilled for consideration as Special Projects:\n\nIf the job roles are outside the purview of existing PMKVY job roles.\nIf the TP is providing greater than or equal to 80% captive placement or 90% wage employment.\nTraining programs conducted in varied institutional settings such as in jail, government institutions, etc.\nProposals where training is executed via part-funding through PMKVY & remaining fund support from other organisation.\nThe rest of the criteria depends on a case to case basis and is usually decided in a Screening & Executive committee\n",
+            "question": "What qualifies as a Special Project ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "2 months post desk appraisal is the turnaround time for receiving targets post proposal submission if it passes through all the PMKVY special Projects committees."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "2 months post desk appraisal is the turnaround time for receiving targets post proposal submission if it passes through all the PMKVY special Projects committees.\n",
+            "question": "What is turn around time for receiving targets post proposal submission ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Any Training Provider, Corporate, Government Institution, Association and NGO subject to Scheme guidelines and qualification factor under Special Projects."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Any Training Provider, Corporate, Government Institution, Association and NGO subject to Scheme guidelines and qualification factor under Special Projects.\n",
+            "question": "Who can apply for PMKVY Special Projects ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Within PMKVY Job Role: https://goo.gl/SPttT7\n\nOutside PMKVY Job Role: https://goo.gl/J8AvWx"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Within PMKVY Job Role: https://goo.gl/SPttT7\n\nOutside PMKVY Job Role: https://goo.gl/J8AvWx\n",
+            "question": "What are within PMKVY and outside PMKVY Job Roles ?"
+          }
+        ]
+      },
+      "schemeId": "62a03de2eaca073ef50820bd"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

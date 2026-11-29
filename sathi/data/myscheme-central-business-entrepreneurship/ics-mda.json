@@ -1,0 +1,1041 @@
+{
+  "slug": "ics-mda",
+  "source_url": "https://www.myscheme.gov.in/schemes/ics-mda",
+  "listing_card": "International Cooperation Scheme: Market Development Assistance\nMinistry Of Micro, Small and Medium Enterprises\nThe scheme “International Cooperation Scheme” was launched by the MSME, Govt. of India with the aim to capacity build MSMEs for entering the export market by facilitating their participation in international exhibitions/fairs/conferences/seminars/buyer-seller meets abroad.\nCooperation\nDevelopment\nEnterpris\nIndustry\nInternational\nMarket\nMSME",
+  "detail": {
+    "data": {
+      "_id": "658be5a6a733b1d7326c79c3",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01:"
+                      },
+                      {
+                        "text": " The applicant organization will submit an online application for financial assistance, along with the relevant documents and the budget estimate of the expenditure on the proposed event in the proforma online giving full details of expenditure."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " To apply under the scheme, the applicant organization needs to visit the official website/portal. ("
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "https://ic.msme.gov.in/IC_APP/IC_Welcome.aspx"
+                          }
+                        ],
+                        "link": "https://ic.msme.gov.in/IC_APP/IC_Welcome.aspx",
+                        "type": "link"
+                      },
+                      {
+                        "text": ")"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " On the home page, select “Market Development Assistance” to "
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "login"
+                          }
+                        ],
+                        "link": "https://ic.msme.gov.in/IC_APP/IC_Login.aspx",
+                        "type": "link"
+                      },
+                      {
+                        "text": " who have already registered. If the applicant Organization is a new user, click on “"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "New User Register Here"
+                          }
+                        ],
+                        "link": "https://ic.msme.gov.in/IC_APP/Association_Type.aspx",
+                        "type": "link"
+                      },
+                      {
+                        "text": "” to register under the scheme by selecting the type of Organization."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 04: "
+                      },
+                      {
+                        "text": "After successful registration, the applicant organization can login with valid credentials. After login, the user will be redirected to their Dashboard where multiple action has to be done."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Note:"
+                      },
+                      {
+                        "text": "  The admissible financial assistance would be worked out on the basis of this budget estimate and in accordance with the criteria/scale and further at the discretion of the Screening Committee."
+                      }
+                    ],
+                    "type": "paragraph"
+                  }
+                ],
+                "type": "align_justify"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Procedure for Approval of Proposals Furnished by Coir Board and KVIC:",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Coir Board/KVIC will mobilize the MSME units and submit the consolidated proposal in the prescribed format on the IC Scheme Portal of the Ministry for seeking in-principle approval of the Screening Committee. As for the claim for reimbursement, Coir Board/KVIC will meet all expenditures from their own budget allocated for this purpose."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Selection of the MSME units participating in the International Fairs/ Exhibitions abroad by Industry Associations/ Government Organizations:",
+                        "underline": true
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "There shall be a \"Score Card\" for the selection of the MSME units participating in the International Fairs/ Exhibitions abroad. The Industry Associations/Organizations etc. will furnish the Score Card, duly filled up, along with the application and also give a self-undertaking to the effect that the information furnished in the Score Card is correct and nothing has been concealed. The minimum qualifying score/points should be 60% of the Score Card. The applicant organization must satisfy itself in this regard before proposing the name of the MSME unit in the delegation and any discrepancy, if noticed later, shall be the sole responsibility of the applicant organization."
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Claim will be accepted only in respect of those MSME Units whose names have been submitted by the Industry Associations/Government Institutions in the list submitted along with the application form."
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ul_list"
+                  }
+                ],
+                "type": "align_justify"
+              }
+            ],
+            "process_md": "**Step 01:** The applicant organization will submit an online application for financial assistance, along with the relevant documents and the budget estimate of the expenditure on the proposed event in the proforma online giving full details of expenditure.\n**Step 02:** To apply under the scheme, the applicant organization needs to visit the official website/portal. ([https://ic.msme.gov.in/IC_APP/IC_Welcome.aspx](https://ic.msme.gov.in/IC_APP/IC_Welcome.aspx))\n**Step 03:** On the home page, select “Market Development Assistance” to [login](https://ic.msme.gov.in/IC_APP/IC_Login.aspx) who have already registered. If the applicant Organization is a new user, click on “[New User Register Here](https://ic.msme.gov.in/IC_APP/Association_Type.aspx)” to register under the scheme by selecting the type of Organization.\n**Step 04:** After successful registration, the applicant organization can login with valid credentials. After login, the user will be redirected to their Dashboard where multiple action has to be done.\n**Note:**  The admissible financial assistance would be worked out on the basis of this budget estimate and in accordance with the criteria/scale and further at the discretion of the Screening Committee.\n**Procedure for Approval of Proposals Furnished by Coir Board and KVIC:**\nCoir Board/KVIC will mobilize the MSME units and submit the consolidated proposal in the prescribed format on the IC Scheme Portal of the Ministry for seeking in-principle approval of the Screening Committee. As for the claim for reimbursement, Coir Board/KVIC will meet all expenditures from their own budget allocated for this purpose.\n**Selection of the MSME units participating in the International Fairs/ Exhibitions abroad by Industry Associations/ Government Organizations:**\n\n  - There shall be a &amp;quot;Score Card&amp;quot; for the selection of the MSME units participating in the International Fairs/ Exhibitions abroad. The Industry Associations/Organizations etc. will furnish the Score Card, duly filled up, along with the application and also give a self-undertaking to the effect that the information furnished in the Score Card is correct and nothing has been concealed. The minimum qualifying score/points should be 60% of the Score Card. The applicant organization must satisfy itself in this regard before proposing the name of the MSME unit in the delegation and any discrepancy, if noticed later, shall be the sole responsibility of the applicant organization.\n  - Claim will be accepted only in respect of those MSME Units whose names have been submitted by the Industry Associations/Government Institutions in the list submitted along with the application form.\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Ministry Of Micro, Small And Medium Enterprises, Government Of India",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "International Cooperation Scheme- Market Development Assistance",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "ICS-MDA",
+          "schemeSubCategory": [
+            {
+              "label": "Exhibitions/Trade fairs/Buyer-seller meet, market development",
+              "value": "Exhibitions/Trade fairs/Buyer-seller meet, market development"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "International",
+            "Cooperation",
+            "Market",
+            "Development",
+            "Industry",
+            "Enterpris",
+            "MSME"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Government Organisation",
+              "value": "government-organisation"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            },
+            {
+              "label": "Registered Societies",
+              "value": "registered-societies"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Eligible Organisations:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Events under the scheme can be organized by:",
+                      "underline": true
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "a) Ministry of MSME and organizations under the Ministry;"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "b) State/Central Government Organisations/Institutions; and"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "c) Registered Industry/Enterprise Associations"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Conditions:"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant organization should be suitably registered under the relevant Act (i.e., companies under the Companies Act, Societies under the Societies Act, etc.) with the primary objective of promotion and development of MSMEs."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant organization should have regular audited accounts for the past 3 years."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Events, for which financial support under the Scheme is sought, must be from the list of approved exhibitions/ events/ buyer-seller meets finalized by the Ministry of MSME in each financial year."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Financial assistance to one applicant organization would normally be restricted to three events in a financial year. The Screening Committee may, however, recommend a relaxation of this condition for reasons to be recorded and allot more than 3 events."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The quantum of assistance shall only be supplemental in nature to the contribution of the organizer."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The Industry Associations/organizations are allowed to participate in a particular event continuously for 3 years. After participating in the particular event continuously for 3 years, they will be eligible to participate in the same event after a gap of 2 Years."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Selection of the participating units shall be based on the eligibility scorecard prescribed under the scheme (Annexure C) and in no case an MSME unit scoring less than 60 percent marks will be eligible for availing the benefits under the scheme. The applicant organization must satisfy itself in this regard before proposing the name of the MSME unit in the delegation and any discrepancy, if noticed later, shall be the sole responsibility of the applicant organization."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "While selecting entrepreneurs/participants, the applicant organization should ensure that one MSME unit must not participate in more than 2 events in a financial year under the scheme."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant organization should also ensure that the selection is done in a fair and transparent manner, taking into consideration factors like the track record, growth potential, export potential, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "In order to make representation in such events more inclusive and equitable, the following guidelines must be followed:"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Adequate representation would be given to SC/ST/Women/NER entrepreneurs in such events."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "While selecting entrepreneurs as well as representative(s) of the participating units, priority should be given to persons who have not participated in such events earlier with a Government grant."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "eligibilityDescription_md": "&gt; **Eligible Organisations:**\n\n**Events under the scheme can be organized by:**\na) Ministry of MSME and organizations under the Ministry;\nb) State/Central Government Organisations/Institutions; and\nc) Registered Industry/Enterprise Associations\n&gt; **Conditions:**\n\n\n   1. The applicant organization should be suitably registered under the relevant Act (i.e., companies under the Companies Act, Societies under the Societies Act, etc.) with the primary objective of promotion and development of MSMEs.\n   1. The applicant organization should have regular audited accounts for the past 3 years.\n   1. Events, for which financial support under the Scheme is sought, must be from the list of approved exhibitions/ events/ buyer-seller meets finalized by the Ministry of MSME in each financial year.\n   1. Financial assistance to one applicant organization would normally be restricted to three events in a financial year. The Screening Committee may, however, recommend a relaxation of this condition for reasons to be recorded and allot more than 3 events.\n   1. The quantum of assistance shall only be supplemental in nature to the contribution of the organizer.\n   1. The Industry Associations/organizations are allowed to participate in a particular event continuously for 3 years. After participating in the particular event continuously for 3 years, they will be eligible to participate in the same event after a gap of 2 Years.\n   1. Selection of the participating units shall be based on the eligibility scorecard prescribed under the scheme (Annexure C) and in no case an MSME unit scoring less than 60 percent marks will be eligible for availing the benefits under the scheme. The applicant organization must satisfy itself in this regard before proposing the name of the MSME unit in the delegation and any discrepancy, if noticed later, shall be the sole responsibility of the applicant organization.\n   1. While selecting entrepreneurs/participants, the applicant organization should ensure that one MSME unit must not participate in more than 2 events in a financial year under the scheme.\n   1. The applicant organization should also ensure that the selection is done in a fair and transparent manner, taking into consideration factors like the track record, growth potential, export potential, etc.\n   1. In order to make representation in such events more inclusive and equitable, the following guidelines must be followed:\n\n\n  - Adequate representation would be given to SC/ST/Women/NER entrepreneurs in such events.\n  - While selecting entrepreneurs as well as representative(s) of the participating units, priority should be given to persons who have not participated in such events earlier with a Government grant.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Under this scheme component, financial assistance is provided on a reimbursement basis for airfare, Space Rent (Stall Charges), Duty allowance, Freight charges, advertisement & publicity charges, entry/registration fees, holding/organizing International conferences/ summits/ workshops/ seminars, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "benefits_md": "\n   1. Under this scheme component, financial assistance is provided on a reimbursement basis for airfare, Space Rent (Stall Charges), Duty allowance, Freight charges, advertisement &amp;amp; publicity charges, entry/registration fees, holding/organizing International conferences/ summits/ workshops/ seminars, etc.\n\n",
+          "briefDescription": "The scheme “International Cooperation Scheme” was launched by the MSME, Govt. of India with the aim to capacity build MSMEs for entering the export market by facilitating their participation in international exhibitions/fairs/conferences/seminars/buyer-seller meets abroad.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The scheme “International Cooperation Scheme” was launched by the Ministry of Micro, Small and Medium Enterprises, Government of India with the aim to capacity build MSMEs for entering the export market by facilitating their participation in international exhibitions/fairs/conferences/seminars/buyer-seller meets abroad as well as providing them with actionable market-intelligence and reimbursement of various costs involved in the export of goods and services. The Scheme provides opportunities for MSMEs to continuously update themselves to meet the challenges emerging out of changes in technology, changes in demand, emergence of new markets, etc. Thus, in totality, all components of the scheme aimed at various aspects required to advance MSMEs' position as emerging export players."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "The Scheme would cover the following sub-components:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tSub-Component-I: Market Development Assistance of MSMEs (MDA)."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tSub-Component-II: Capacity Building of First Time MSE Exporters (CBFTE)."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "•\tSub-Component-III: Framework for International Market Intelligence Dissemination (IMID)."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "As on date, Sub-Component–I and Sub-Component-II are in operation. Sub-Component-III will be in operation soon."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Sub-Component I: Market Development Assistance of MSMEs (MDA):"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Under this component, the following activities are covered:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Physical Medium:",
+                      "underline": true
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Participation (as exhibitors) of MSME delegations of industry associations and government organizations, involved in the promotion of MSMEs, in international exhibitions, trade fairs and buyer-seller meets in foreign countries for exploring potential markets for exports, seeking joint ventures, awareness about latest technologies, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Organizing international conferences/summits/workshops/seminars in India on themes relevant to MSMEs by the Industry Associations and Government organizations."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Organizing Mega international exhibitions/fairs/buyer-seller meets, conferences/summits/ workshops/ seminars abroad by the Ministry of MSME, its organizations solely or in partnership with industry associations for the promotion of the MSME sector."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Organizing Mega international conferences/ summits/ workshops/ seminars, bilateral/multilateral Government to Government Events in India by the Ministry of MSME, its organizations solely or in partnership with industry associations for promotion of the MSME sector."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Participation of Ministry-led Industrial delegations to International Exhibitions/Fairs/Conferences in foreign countries."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Virtual Medium:",
+                      "underline": true
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Participation (as exhibitors) of MSME delegations of industry associations and government organizations, involved in the promotion of MSMEs, in international exhibitions, trade fairs and buyer-seller meets by foreign organizers for exploring potential markets for exports, seeking joint ventures, awareness about latest technologies, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Organizing international conferences/ summits/ workshops/ seminars on themes relevant to MSMEs by the Industry Associations and Government organizations."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Organizing Mega international exhibitions/fairs/buyer-seller meets, conferences/summits/seminars/ workshops, bilateral/multilateral Government to Government Events by Ministry of MSME, its organizations solely or in partnership with industry associations for promotion of MSME sectors."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "The scheme “International Cooperation Scheme” was launched by the Ministry of Micro, Small and Medium Enterprises, Government of India with the aim to capacity build MSMEs for entering the export market by facilitating their participation in international exhibitions/fairs/conferences/seminars/buyer-seller meets abroad as well as providing them with actionable market-intelligence and reimbursement of various costs involved in the export of goods and services. The Scheme provides opportunities for MSMEs to continuously update themselves to meet the challenges emerging out of changes in technology, changes in demand, emergence of new markets, etc. Thus, in totality, all components of the scheme aimed at various aspects required to advance MSMEs&amp;#39; position as emerging export players.\n**The Scheme would cover the following sub-components:**\n•\tSub-Component-I: Market Development Assistance of MSMEs (MDA).\n•\tSub-Component-II: Capacity Building of First Time MSE Exporters (CBFTE).\n•\tSub-Component-III: Framework for International Market Intelligence Dissemination (IMID).\nAs on date, Sub-Component–I and Sub-Component-II are in operation. Sub-Component-III will be in operation soon.\n&gt; **Sub-Component I: Market Development Assistance of MSMEs (MDA):**\n\nUnder this component, the following activities are covered:\n**Physical Medium:**\n\n   1. Participation (as exhibitors) of MSME delegations of industry associations and government organizations, involved in the promotion of MSMEs, in international exhibitions, trade fairs and buyer-seller meets in foreign countries for exploring potential markets for exports, seeking joint ventures, awareness about latest technologies, etc.\n   1. Organizing international conferences/summits/workshops/seminars in India on themes relevant to MSMEs by the Industry Associations and Government organizations.\n   1. Organizing Mega international exhibitions/fairs/buyer-seller meets, conferences/summits/ workshops/ seminars abroad by the Ministry of MSME, its organizations solely or in partnership with industry associations for the promotion of the MSME sector.\n   1. Organizing Mega international conferences/ summits/ workshops/ seminars, bilateral/multilateral Government to Government Events in India by the Ministry of MSME, its organizations solely or in partnership with industry associations for promotion of the MSME sector.\n   1. Participation of Ministry-led Industrial delegations to International Exhibitions/Fairs/Conferences in foreign countries.\n\n**Virtual Medium:**\n\n   1. Participation (as exhibitors) of MSME delegations of industry associations and government organizations, involved in the promotion of MSMEs, in international exhibitions, trade fairs and buyer-seller meets by foreign organizers for exploring potential markets for exports, seeking joint ventures, awareness about latest technologies, etc.\n   1. Organizing international conferences/ summits/ workshops/ seminars on themes relevant to MSMEs by the Industry Associations and Government organizations.\n   1. Organizing Mega international exhibitions/fairs/buyer-seller meets, conferences/summits/seminars/ workshops, bilateral/multilateral Government to Government Events by Ministry of MSME, its organizations solely or in partnership with industry associations for promotion of MSME sectors.\n\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf"
+            },
+            {
+              "title": "Official Portal",
+              "url": "https://ic.msme.gov.in/IC_APP/IC_Login.aspx"
+            },
+            {
+              "title": "MSME Website",
+              "url": "https://msme.gov.in/1-marketing-promotion-schemes"
+            },
+            {
+              "title": "MSME Website-Scheme Details",
+              "url": "https://msme.gov.in/international-cooperation"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "ics-mda"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "658be969a733b1d7326c7d77",
+      "en": {
+        "documentsRequired_md": "**Documents required at the time of submission of application on the IC scheme portal:**\n\n   1. Budget estimate\n   1. Copy of the Registration Certificate of the applicant organization (one-time requirement)\n   1. Copy of Memorandum and Articles of Association (one-time requirement)\n   1. Copies of Audited Balance Sheet, Profit &amp;amp; Loss Account or Income and expenditure Account of the applicant organization for the last 03 years\n\n**Documents required for the settlement of claims for EPCs under the Foreign Trade Policy (FTP) of the Department of Commerce and organizations under the Ministry of MSME, are to be physically submitted to the IC Section, M/o MSME, and uploaded on the IC Scheme Portal.**\n\n   1. The second and final installment would be contingent upon the submission of the outcome report (as prescribed under the IC Scheme portal), Utilisation Certificate, and Chartered Accountant (CA) certified audit account statements including inter alia sources of funding) within 60 days from the date of completion of the event/activity\n   1. A Certificate declaring that financial assistance has not been sought from another Ministry/Department is to be submitted.\n   1. Udyam Registration Certificate of all participating MSME units to be submitted.\n   1. The applicant organization must maintain with them all documents. These records as well as other documents connected with the release of the financial assistance from the Ministry must be maintained till a CAG Audit is conducted.\n   1. Any other document(s) as sought by the Ministry of MSME.\n\n**Documents required to be uploaded at the time of submission of claims on IC Scheme Portal for organisations not having EPC status:**\n\n   1. Claim Form Duly filled and a copy certified by Chartered Accountant to be uploaded.\n   1. List of participants along with score card ([Annexure-A](https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf)).   1. Mandate Form duly filled up by Applicant Organization and verified by the concerned Bank ([Annexure-B](https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf))   1. Pre-receipt ([Annexure-C](https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf)).   1. Certification from the association declaring that they have not sought financial assistance from another Ministry/Department for the claim submitted under the IC scheme. ([Annexure-D](https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf))   1. Udyam Registration Certificate of all participating MSME units\n   1. Copy of the e-ticket complete in all respects with fare information on the e-ticket for air travel (For Physical Events)\n   1. Original Boarding Pass [In case of multiple Boarding Passes, provisions of the Original Boarding pass of the destination city (host city of the event under consideration) is a must. In case of non-availability of original boarding pass for reasons to be conveyed in writing, a certificate from the airlines stating that the journey has been undertaken will be acceptable] (For Physical Event)\n   1. Original Invoice along with receipt of Payment (original) for claiming stall charges, freight charges, advertisement and publicity charges, entry/registration fees, platform charges, Interpretation charges, etc.\n   1. Any other document(s) as sought by the Ministry of MSME\n   1. All documents should be self-attested/certified with a seal by the applicant organization.\n\n(All the above documents are to be submitted in original to the IC Section physically)  \n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Documents required at the time of submission of application on the IC scheme portal:",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Budget estimate"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Copy of the Registration Certificate of the applicant organization (one-time requirement)"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Copy of Memorandum and Articles of Association (one-time requirement)"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Copies of Audited Balance Sheet, Profit & Loss Account or Income and expenditure Account of the applicant organization for the last 03 years"
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Documents required for the settlement of claims for EPCs under the Foreign Trade Policy (FTP) of the Department of Commerce and organizations under the Ministry of MSME, are to be physically submitted to the IC Section, M/o MSME, and uploaded on the IC Scheme Portal.",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "The second and final installment would be contingent upon the submission of the outcome report (as prescribed under the IC Scheme portal), Utilisation Certificate, and Chartered Accountant (CA) certified audit account statements including inter alia sources of funding) within 60 days from the date of completion of the event/activity"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "A Certificate declaring that financial assistance has not been sought from another Ministry/Department is to be submitted."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Udyam Registration Certificate of all participating MSME units to be submitted."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The applicant organization must maintain with them all documents. These records as well as other documents connected with the release of the financial assistance from the Ministry must be maintained till a CAG Audit is conducted."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Any other document(s) as sought by the Ministry of MSME."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Documents required to be uploaded at the time of submission of claims on IC Scheme Portal for organisations not having EPC status:",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Claim Form Duly filled and a copy certified by Chartered Accountant to be uploaded."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "List of participants along with score card ("
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Annexure-A"
+                          }
+                        ],
+                        "link": "https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf",
+                        "type": "link"
+                      },
+                      {
+                        "text": ")."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Mandate Form duly filled up by Applicant Organization and verified by the concerned Bank ("
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Annexure-B"
+                          }
+                        ],
+                        "link": "https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf",
+                        "type": "link"
+                      },
+                      {
+                        "text": ")"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Pre-receipt ("
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Annexure-C"
+                          }
+                        ],
+                        "link": "https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf",
+                        "type": "link"
+                      },
+                      {
+                        "text": ")."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Certification from the association declaring that they have not sought financial assistance from another Ministry/Department for the claim submitted under the IC scheme. ("
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Annexure-D"
+                          }
+                        ],
+                        "link": "https://ic.msme.gov.in/IC_APP/WriteReadData/GuideLine/Revised_IC_Scheme_2324.pdf",
+                        "type": "link"
+                      },
+                      {
+                        "text": ")"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Udyam Registration Certificate of all participating MSME units"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Copy of the e-ticket complete in all respects with fare information on the e-ticket for air travel (For Physical Events)"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Original Boarding Pass [In case of multiple Boarding Passes, provisions of the Original Boarding pass of the destination city (host city of the event under consideration) is a must. In case of non-availability of original boarding pass for reasons to be conveyed in writing, a certificate from the airlines stating that the journey has been undertaken will be acceptable] (For Physical Event)"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Original Invoice along with receipt of Payment (original) for claiming stall charges, freight charges, advertisement and publicity charges, entry/registration fees, platform charges, Interpretation charges, etc."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Any other document(s) as sought by the Ministry of MSME"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "All documents should be self-attested/certified with a seal by the applicant organization."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(All the above documents are to be submitted in original to the IC Section physically)  "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "align_justify"
+          }
+        ]
+      },
+      "schemeId": "658be5a6a733b1d7326c79c3"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "658bf1e6a733b1d7326c8620",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to build the Capacity of MSMEs for entering the export market by facilitating their participation in international exhibitions/ fairs/conferences/seminars/ buyer-seller meets abroad as well as providing them with actionable market intelligence and reimbursement of various costs involved in the export of goods and services."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to build the Capacity of MSMEs for entering the export market by facilitating their participation in international exhibitions/ fairs/conferences/seminars/ buyer-seller meets abroad as well as providing them with actionable market intelligence and reimbursement of various costs involved in the export of goods and services.\n",
+            "question": "What is \"Market Development Assistance of MSMEs (MDA)\" scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Ministry of Micro, Small and Medium Enterprises has launched this scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Ministry of Micro, Small and Medium Enterprises has launched this scheme.\n",
+            "question": "Which department has launched this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Under the Scheme, the financial assistance is provided on reimbursement basis for airfare, space rent, freight charges, advertisement & publicity charges, entry/registration fee, etc."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Under the Scheme, the financial assistance is provided on reimbursement basis for airfare, space rent, freight charges, advertisement & publicity charges, entry/registration fee, etc.\n",
+            "question": "What are the benefits provided under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "State/Central Government Organisations/Institutions, Registered Industry/Enterprise Associations, Export Promotion Councils associated with promotion and development of MSME sector."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "State/Central Government Organisations/Institutions, Registered Industry/Enterprise Associations, Export Promotion Councils associated with promotion and development of MSME sector.\n",
+            "question": "Who can apply under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "•\tThe applicant organization should be suitably registered under the relevant Act (i.e., companies under the Companies Act, Societies under the Societies Act, etc.) with the primary objective of promotion and development of MSMEs.\n•\tThe applicant organization should have regular audited accounts for the past 3 years.\n•\tEvents, for which financial support under the Scheme is sought, must be from the list of approved exhibitions/ events/ buyer-seller meets finalized by the Ministry of MSME in each financial year.\n•\tThe organization must be engaged in such activities for at least the last 3 years and have a good track record."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "*\tThe applicant organization should be suitably registered under the relevant Act (i.e., companies under the Companies Act, Societies under the Societies Act, etc.) with the primary objective of promotion and development of MSMEs.\n*\tThe applicant organization should have regular audited accounts for the past 3 years.\n*\tEvents, for which financial support under the Scheme is sought, must be from the list of approved exhibitions/ events/ buyer-seller meets finalized by the Ministry of MSME in each financial year.\n*\tThe organization must be engaged in such activities for at least the last 3 years and have a good track record.\n",
+            "question": "What are the eligibility criteria to apply under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant organization cannot participate in more than 2 events in a financial year under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant organization cannot participate in more than 2 events in a financial year under the scheme.\n",
+            "question": "How many times the applicant organization can participate in the events in a financial year under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant organization will submit an online application for financial assistance, along with the relevant documents and the budget estimate of the expenditure on the proposed event in the proforma online giving full details of expenditure. (https://ic.msme.gov.in/IC_APP/IC_Welcome.aspx)"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant organization will submit an online application for financial assistance, along with the relevant documents and the budget estimate of the expenditure on the proposed event in the proforma online giving full details of expenditure. (https://ic.msme.gov.in/IC_APP/IC_Welcome.aspx)\n",
+            "question": "How to apply under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Grants under the Scheme will be released on basis of the following two categories:\nI. Category A: Applicant Organisations having EPC Status and Organisations under the Ministry of MSME\na. All organisations having the status of Export Promotion Councils (Annexure-III) under the Foreign Trade Policy and Government Organisations of the Ministry of MSME namely- National Small Industries Corporation (NSIC), National Institute for Micro, Small and Medium Enterprises (NIMSME) and Mahatma Gandhi Institute of Rural Industrialization (MGIRI) are eligible for drawing advance\nb. 50% of the expected expenditure will be released as advances and the remaining 50% on submission of Utilisation Certificate (UC).\nc. Advance grants, if any released, have to be refunded with interest in case of default in meeting the objectives and the conditions with which the funds were released. Repeat defaults in the submission of UCs will make EPCs/Organisations ineligible to receive assistance under this Scheme and will be considered for debarring from participating in the Scheme\nII. Category B: Applicant Organisations with non-EPC Status\na. The total amount will be reimbursed after the event is over.\nb. All other applicant organizations/associations involved in the promotion and development of MSMEs will submit claim documents for reimbursement of claims in the online proforma as uploaded on the IC Scheme Portal."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Grants under the Scheme will be released on basis of the following two categories:\nI. Category A: Applicant Organisations having EPC Status and Organisations under the Ministry of MSME\na. All organisations having the status of Export Promotion Councils (Annexure-III) under the Foreign Trade Policy and Government Organisations of the Ministry of MSME namely- National Small Industries Corporation (NSIC), National Institute for Micro, Small and Medium Enterprises (NIMSME) and Mahatma Gandhi Institute of Rural Industrialization (MGIRI) are eligible for drawing advance\nb. 50% of the expected expenditure will be released as advances and the remaining 50% on submission of Utilisation Certificate (UC).\nc. Advance grants, if any released, have to be refunded with interest in case of default in meeting the objectives and the conditions with which the funds were released. Repeat defaults in the submission of UCs will make EPCs/Organisations ineligible to receive assistance under this Scheme and will be considered for debarring from participating in the Scheme\nII. Category B: Applicant Organisations with non-EPC Status\na. The total amount will be reimbursed after the event is over.\nb. All other applicant organizations/associations involved in the promotion and development of MSMEs will submit claim documents for reimbursement of claims in the online proforma as uploaded on the IC Scheme Portal.\n",
+            "question": "How will the grant be released under the scheme?"
+          }
+        ]
+      },
+      "schemeId": "658be5a6a733b1d7326c79c3"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

@@ -1,0 +1,627 @@
+{
+  "slug": "isfepqiisaradocphimd",
+  "source_url": "https://www.myscheme.gov.in/schemes/isfepqiisaradocphimd",
+  "listing_card": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement: Mint distillation (nos)\nMinistry Of Commerce And Industry\nTo motivate the Mint growers to set up modern field distillation units lined with Stainless steel in their fields to improve the efficiency of distillation unit as well as to improve the quality of oil for exports.\nAgriculture\nFarming\nMint Distillation\nSpices Board",
+  "detail": {
+    "data": {
+      "_id": "6a30eee68d2fb7dd601a4ae8",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "ServicesPlus"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " website."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Click on the “"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Register” "
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/citizenRegistration.html",
+                    "type": "link"
+                  },
+                  {
+                    "text": "option on the homepage."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Review all details carefully and submit the registration form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Login",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the ServicesPlus website and click on "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "“Login.”"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/loginWindow.do",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Enter your Email ID, Password, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Select the relevant service/scheme name."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Fill in the required details in the application form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: Submit the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration**\nStep 1: The applicant should visit the [ServicesPlus](https://serviceonline.gov.in/dbt/) website.\nStep 2: Click on the “[Register” ](https://serviceonline.gov.in/dbt/citizenRegistration.html)option on the homepage.\nStep 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha.\nStep 4: Review all details carefully and submit the registration form.\nStep 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”\nStep 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email.\n**Login**\nStep 1: The applicant should visit the ServicesPlus website and click on [“Login.”](https://serviceonline.gov.in/dbt/loginWindow.do)\nStep 2: Enter your Email ID, Password, and Captcha.\nStep 3: Select the relevant service/scheme name.\nStep 4: Fill in the required details in the application form.\nStep 5: Submit the application.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Commerce And Industry",
+            "value": 1565
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Agriculture,Rural & Environment",
+              "value": "628ce6ead6d1a3bde4685252"
+            },
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement: Mint distillation (nos)",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "ISFEPQIISARADOCPHIMD",
+          "schemeSubCategory": [
+            {
+              "label": "Agricultural Inputs- seeds, fertilizer etc.",
+              "value": "Agricultural Inputs- seeds, fertilizer etc."
+            }
+          ],
+          "schemeType": {
+            "label": "Centrally Sponsored Scheme",
+            "value": "centrally-sponsored-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Mint Distillation",
+            "Farming",
+            "Agriculture",
+            "Spices Board"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "1.Preferably mint growing States and regions in India/UT."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2. Designated Officials will conduct final inspection and recommend the eligible cases."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "1.Preferably mint growing States and regions in India/UT.\n2. Designated Officials will conduct final inspection and recommend the eligible cases.\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "50 % of cost of unit, subject to a maximum of ₹ 1,88,000 per unit for General Category and 75% subject to maximum of ₹ 2,80,000/- per unit for SC/ST & 90% for Spice Producer's Groups in Identified Clusters subject to maximum of ₹ 3,38,000/-."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Individual Growers owning a holding size of 0.4 ha to 8 ha and farmer’s groups/FPOs consisting of Mint growers as members. Assistance for groups/FPOs will be as in QGBG"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n- 50 % of cost of unit, subject to a maximum of ₹ 1,88,000 per unit for General Category and 75% subject to maximum of ₹ 2,80,000/- per unit for SC/ST &amp; 90% for Spice Producer&#39;s Groups in Identified Clusters subject to maximum of ₹ 3,38,000/-.\n- Individual Growers owning a holding size of 0.4 ha to 8 ha and farmer’s groups/FPOs consisting of Mint growers as members. Assistance for groups/FPOs will be as in QGBG\n\n<br>\n\n",
+          "briefDescription": "To motivate the Mint growers to set up modern field distillation units lined with Stainless steel in their fields to improve the efficiency of distillation unit as well as to improve the quality of oil for exports.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement – Mint Distillation (Nos.) is implemented by the Spices Board, India, under the Ministry of Commerce and Industry, Government of India. The scheme aims to encourage mint growers to establish modern field distillation units lined with stainless steel in their fields. This helps improve the efficiency of the distillation process and enhances the quality of mint oil, thereby increasing its export potential. The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement – Mint Distillation (Nos.) is implemented by the Spices Board, India, under the Ministry of Commerce and Industry, Government of India. The scheme aims to encourage mint growers to establish modern field distillation units lined with stainless steel in their fields. This helps improve the efficiency of the distillation process and enhances the quality of mint oil, thereby increasing its export potential. The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26).\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://www.indianspices.com/export_oriented_prod.html"
+            },
+            {
+              "title": "Application Portal",
+              "url": "https://serviceonline.gov.in/dbt/login.do"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "isfepqiisaradocphimd"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a30eefdda5ba83f4bc66a49",
+      "en": {
+        "documentsRequired_md": "a) Land documents of ownership / legal possession\nb) Current year land tax paid receipt / Chitta Adangal\nc) Aadhar card\nd) Bank pass book first page\ne) Invoice and payment documents towards purchase from manufacturer of the equipment/device empaneled by Spices Board\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "a) Land documents of ownership / legal possession"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "b) Current year land tax paid receipt / Chitta Adangal"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "c) Aadhar card"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "d) Bank pass book first page"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "e) Invoice and payment documents towards purchase from manufacturer of the equipment/device empaneled by Spices Board"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a30eee68d2fb7dd601a4ae8"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a30efee8d2fb7dd601a5643",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to encourage mint growers to establish modern stainless steel-lined field distillation units. These units help improve distillation efficiency, enhance the quality of mint oil, and increase its export potential."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to encourage mint growers to establish modern stainless steel-lined field distillation units. These units help improve distillation efficiency, enhance the quality of mint oil, and increase its export potential.\n<br>\n\n",
+            "question": "What is the objective of the Mint Distillation scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Individual mint growers having land holdings between 0.4 hectare and 8 hectares, as well as farmer groups and Farmer Producer Organizations (FPOs) consisting of mint growers, are eligible to apply under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Individual mint growers having land holdings between 0.4 hectare and 8 hectares, as well as farmer groups and Farmer Producer Organizations (FPOs) consisting of mint growers, are eligible to apply under the scheme.\n<br>\n\n",
+            "question": "Who is eligible to apply for assistance under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "General Category beneficiaries are eligible for financial assistance equal to 50% of the cost of the distillation unit, subject to a maximum limit of ₹1,88,000 per unit."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "General Category beneficiaries are eligible for financial assistance equal to 50% of the cost of the distillation unit, subject to a maximum limit of ₹1,88,000 per unit.\n<br>\n\n",
+            "question": "What financial assistance is available for General Category beneficiaries?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "SC/ST beneficiaries can receive financial assistance equal to 75% of the cost of the distillation unit, subject to a maximum limit of ₹2,80,000 per unit."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "SC/ST beneficiaries can receive financial assistance equal to 75% of the cost of the distillation unit, subject to a maximum limit of ₹2,80,000 per unit.\n<br>\n\n",
+            "question": "What assistance is available for SC/ST beneficiaries?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Spice Producers' Groups in identified clusters are eligible for assistance equal to 90% of the cost of the unit, subject to a maximum limit of ₹3,38,000 per unit."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Spice Producers&#39; Groups in identified clusters are eligible for assistance equal to 90% of the cost of the unit, subject to a maximum limit of ₹3,38,000 per unit.\n<br>\n\n",
+            "question": "What assistance is available for Spice Producers' Groups in identified clusters?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Stainless steel-lined distillation units help improve the quality and purity of mint oil, reduce contamination during processing, and increase the efficiency of the distillation process."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Stainless steel-lined distillation units help improve the quality and purity of mint oil, reduce contamination during processing, and increase the efficiency of the distillation process.\n<br>\n\n",
+            "question": "Why are stainless steel-lined distillation units promoted under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Aadhaar is a mandatory document required for identification and processing of the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Aadhaar is a mandatory document required for identification and processing of the application.\n<br>\n\n",
+            "question": "Is Aadhaar mandatory for availing assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Farmer groups and FPOs comprising mint growers are eligible to apply and receive assistance as per the provisions applicable to group beneficiaries under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Farmer groups and FPOs comprising mint growers are eligible to apply and receive assistance as per the provisions applicable to group beneficiaries under the scheme.\n<br>\n\n",
+            "question": "Can farmer groups and FPOs apply for assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A modern distillation unit enables farmers to produce better-quality mint oil, improve extraction efficiency, reduce processing losses, and obtain better market prices for their produce."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A modern distillation unit enables farmers to produce better-quality mint oil, improve extraction efficiency, reduce processing losses, and obtain better market prices for their produce.\n<br>\n\n",
+            "question": "How does a mint distillation unit benefit farmers?"
+          }
+        ]
+      },
+      "schemeId": "6a30eee68d2fb7dd601a4ae8"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

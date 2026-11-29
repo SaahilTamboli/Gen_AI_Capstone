@@ -1,0 +1,671 @@
+{
+  "slug": "sasscdc",
+  "source_url": "https://www.myscheme.gov.in/schemes/sasscdc",
+  "listing_card": "Scheme of Assistance to State Scheduled Castes Development Corporations\nMinistry Of Social Justice and Empowerment\nThe scheme aims to provide economic development assistance to Scheduled Castes living below the poverty line through financial support and credit facilitation. It provides share capital, margin money loans, and subsidies to Scheduled Castes families for employment-oriented schemes.\nAgriculture\nEmployment\nIndustry\nScheduled Caste\nSubsidy\nTransport",
+  "detail": {
+    "data": {
+      "_id": "68cab7144c03aa512dcbb8f8",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:",
+                    "underline": true
+                  },
+                  {
+                    "text": " The interested applicant should visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "nearest office"
+                      }
+                    ],
+                    "link": "https://socialjustice.gov.in/writereaddata/UploadFile/List%20of%2027%20SCDCs%20with%20addresses.pdf",
+                    "type": "link"
+                  },
+                  {
+                    "text": " of the SCDC of their state. SCDCs generally have their offices in each district. Obtained the prescribed format of the application form for the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:",
+                    "underline": true
+                  },
+                  {
+                    "text": " In the application form, fill in all the mandatory fields, attach copies of all the mandatory documents (self-attest, if required). Sign the application form and mention the date."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:",
+                    "underline": true
+                  },
+                  {
+                    "text": " Submit the duly filled and signed application form along with the documents to the office of the SCDC."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "italic": true,
+                    "text": "*Applicants are advised to save a copy of the submitted application form and any acknowledgment."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 1:** The interested applicant should visit the [nearest office](https://socialjustice.gov.in/writereaddata/UploadFile/List%20of%2027%20SCDCs%20with%20addresses.pdf) of the SCDC of their state. SCDCs generally have their offices in each district. Obtained the prescribed format of the application form for the scheme.\n**Step 2:** In the application form, fill in all the mandatory fields, attach copies of all the mandatory documents (self-attest, if required). Sign the application form and mention the date.\n**Step 3:** Submit the duly filled and signed application form along with the documents to the office of the SCDC.\n_*Applicants are advised to save a copy of the submitted application form and any acknowledgment._\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department of Social Justice & Empowerment",
+            "value": 11112
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Social Justice and Empowerment",
+            "value": 712
+          },
+          "schemeCategory": [
+            {
+              "label": "Social welfare & Empowerment",
+              "value": "628ce87cd6d1a3bde4685312"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Scheme of Assistance to State Scheduled Castes Development Corporations",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "SASSCDC",
+          "schemeSubCategory": [
+            {
+              "label": "Financial assistance",
+              "value": "Financial assistance"
+            },
+            {
+              "label": "Loan",
+              "value": "Loan"
+            },
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Centrally Sponsored Scheme",
+            "value": "centrally-sponsored-scheme"
+          },
+          "tags": [
+            "Scheduled Caste",
+            "Employment",
+            "Agriculture",
+            "Industry",
+            "Transport",
+            "Subsidy"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must belong to Scheduled Castes."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be living below the poverty line."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n- The applicant must belong to Scheduled Castes.\n- The applicant must be living below the poverty line.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Financial assistance in the form of margin money loans at low rate of interest."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Subsidy provision to reduce repayment liability of beneficiaries."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The quantum and ceiling of subsidy is the same as for schemes under Integrated Rural Development Programme."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Credit support facilitation through tie-ups with financial institutions, banks, National Scheduled Castes Finance and Development Corporation, and National Safai Karamcharis Finance and Development Corporation."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n- Financial assistance in the form of margin money loans at low rate of interest.\n- Subsidy provision to reduce repayment liability of beneficiaries.\n- The quantum and ceiling of subsidy is the same as for schemes under Integrated Rural Development Programme.\n- Credit support facilitation through tie-ups with financial institutions, banks, National Scheduled Castes Finance and Development Corporation, and National Safai Karamcharis Finance and Development Corporation.\n\n<br>\n\n",
+          "briefDescription": "The scheme aims to provide economic development assistance to Scheduled Castes living below the poverty line through financial support and credit facilitation. It provides share capital, margin money loans, and subsidies to Scheduled Castes families for employment-oriented schemes.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The \"Scheme of Assistance to State Scheduled Castes Development Corporations\" was launched by the Department of Social Justice and Empowerment (DoSJE), Ministry of Social Justice and Empowerment (MoSJE), Government of India. The scheme aims to provide economic development assistance to Scheduled Castes living below the poverty line through State Scheduled Castes Development Corporations functioning in 23 States and 4 Union Territories, addressing the financial mobilization challenges faced by this community. The scheme provides share capital contribution in the ratio of 49:51 between Central Government and State Governments, along with financial assistance in the form of margin money loans at low interest rates and subsidies to reduce repayment liability. The applicant must belong to Scheduled Castes and must be living below the poverty line. The scheme is implemented by State Scheduled Castes Development Corporations. The applications for this scheme are accepted through State Channelizing Agencies."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The &quot;Scheme of Assistance to State Scheduled Castes Development Corporations&quot; was launched by the Department of Social Justice and Empowerment (DoSJE), Ministry of Social Justice and Empowerment (MoSJE), Government of India. The scheme aims to provide economic development assistance to Scheduled Castes living below the poverty line through State Scheduled Castes Development Corporations functioning in 23 States and 4 Union Territories, addressing the financial mobilization challenges faced by this community. The scheme provides share capital contribution in the ratio of 49:51 between Central Government and State Governments, along with financial assistance in the form of margin money loans at low interest rates and subsidies to reduce repayment liability. The applicant must belong to Scheduled Castes and must be living below the poverty line. The scheme is implemented by State Scheduled Castes Development Corporations. The applications for this scheme are accepted through State Channelizing Agencies.\n<br>\n\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://socialjustice.gov.in/schemes/36"
+            },
+            {
+              "title": "List Of 27 SCDCs With Addresses",
+              "url": "https://socialjustice.gov.in/writereaddata/UploadFile/List%20of%2027%20SCDCs%20with%20addresses.pdf"
+            },
+            {
+              "title": "Frequently Asked Questions (FAQs)",
+              "url": "https://socialjustice.gov.in/writereaddata/UploadFile/FAQs635790415250814999.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "sasscdc"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "68cab72389d250875d3271a7",
+      "en": {
+        "documentsRequired_md": "\n- Caste Certificate\n- Income Certificate / BPL Certificate\n- Identity Proof\n- Address Proof\n- Project Proposal or Business Plan (for the intended economic activity)\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Caste Certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Income Certificate / BPL Certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Identity Proof"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Address Proof"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Project Proposal or Business Plan (for the intended economic activity)"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "68cab7144c03aa512dcbb8f8"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "68cab7e389d250875d327630",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "You must belong to the Scheduled Castes community as recognized under the Constitution of India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "You must belong to the Scheduled Castes community as recognized under the Constitution of India.\n<br>\n\n",
+            "question": "What specific community background do I need to belong to for being considered eligible under this financial assistance program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, you must be living below the poverty line to be eligible for assistance under this program."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, you must be living below the poverty line to be eligible for assistance under this program.\n<br>\n\n",
+            "question": "Can I apply for assistance if my family income is above a certain threshold level?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The program covers agriculture and allied activities including minor irrigation, small scale industry, transport, and trade and service sector activities."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The program covers agriculture and allied activities including minor irrigation, small scale industry, transport, and trade and service sector activities.\n<br>\n\n",
+            "question": "What types of business ventures or economic activities are covered under the employment-oriented assistance provided?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Central Government contributes 49% and State Governments contribute 51% of the share capital to State Scheduled Castes Development Corporations."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Central Government contributes 49% and State Governments contribute 51% of the share capital to State Scheduled Castes Development Corporations.\n<br>\n\n",
+            "question": "How is the share capital contribution divided between the Central Government and State Governments for this development program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "You will receive subsidy provision to reduce your repayment liability, with quantum and ceiling same as schemes under Integrated Rural Development Programme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "You will receive subsidy provision to reduce your repayment liability, with quantum and ceiling same as schemes under Integrated Rural Development Programme.\n<br>\n\n",
+            "question": "What kind of financial support can I expect in terms of reducing my loan repayment burden?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Credit facilities are provided through tie-ups with local banks, National Scheduled Castes Finance and Development Corporation, and National Safai Karamcharis Finance and Development Corporation."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Credit facilities are provided through tie-ups with local banks, National Scheduled Castes Finance and Development Corporation, and National Safai Karamcharis Finance and Development Corporation.\n<br>\n\n",
+            "question": "Through which organizations or institutions will I be able to access credit facilities under this assistance program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The program was introduced in the year 1978-79 as a Centrally Sponsored Scheme in States and Union Territories."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The program was introduced in the year 1978-79 as a Centrally Sponsored Scheme in States and Union Territories.\n<br>\n\n",
+            "question": "When was this particular financial assistance program for economic development first introduced by the government?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Currently, State Scheduled Castes Development Corporations are functioning in 23 States and 4 Union Territories."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Currently, State Scheduled Castes Development Corporations are functioning in 23 States and 4 Union Territories.\n<br>\n\n",
+            "question": "How many states and territories currently have these development corporations operating to provide assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The minimum recovery rate requirement is 60% of loans disbursed by State Scheduled Castes Development Corporations to beneficiaries."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The minimum recovery rate requirement is 60% of loans disbursed by State Scheduled Castes Development Corporations to beneficiaries.\n<br>\n\n",
+            "question": "What is the minimum recovery rate requirement that affects the release of central share equity capital?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, eleven high Scheduled Castes population states have relaxed recovery rates based on their performance during previous plan periods."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, eleven high Scheduled Castes population states have relaxed recovery rates based on their performance during previous plan periods.\n<br>\n\n",
+            "question": "Are there any relaxed recovery rate conditions available for states with high Scheduled Castes population?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "75% of the Share Equity Capital released by Central Government to State Scheduled Castes Development Corporations must be utilized."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "75% of the Share Equity Capital released by Central Government to State Scheduled Castes Development Corporations must be utilized.\n<br>\n\n",
+            "question": "What percentage of the Share Equity Capital released by Central Government must be utilized before further assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The cost norms of the projects and schemes are determined by the State Government and State Scheduled Castes Development Corporations."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The cost norms of the projects and schemes are determined by the State Government and State Scheduled Castes Development Corporations.\n<br>\n\n",
+            "question": "Who determines the cost norms and project guidelines for the various economic development activities covered?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Margin money loans are provided at a low rate of interest, though the specific rate is not mentioned in the guidelines."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Margin money loans are provided at a low rate of interest, though the specific rate is not mentioned in the guidelines.\n<br>\n\n",
+            "question": "What is the interest rate structure for the margin money loans provided under this financial assistance program?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Central share of equity capital is sent directly to State Scheduled Castes Development Corporations, or routed through National Scheduled Castes Finance and Development Corporation when necessary."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Central share of equity capital is sent directly to State Scheduled Castes Development Corporations, or routed through National Scheduled Castes Finance and Development Corporation when necessary.\n<br>\n\n",
+            "question": "How are the funds from Central Government typically channeled to reach the State development corporations?"
+          }
+        ]
+      },
+      "schemeId": "68cab7144c03aa512dcbb8f8"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

@@ -1,0 +1,618 @@
+{
+  "slug": "isfepqiisaradocphincd",
+  "source_url": "https://www.myscheme.gov.in/schemes/isfepqiisaradocphincd",
+  "listing_card": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement: Nutmeg /clove drier (nos )\nMinistry Of Commerce And Industry\nTo popularize the drying of nutmeg / clove hygienically using mechanical dryers among the farmers to produce quality nutmeg, mace and clove for exports\nAgriculture\nClove\nFarmer\nFarming\nNutmeg",
+  "detail": {
+    "data": {
+      "_id": "6a30f501da5ba83f4bc6aa9c",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "ServicesPlus"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " website."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Click on the “"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Register” "
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/citizenRegistration.html",
+                    "type": "link"
+                  },
+                  {
+                    "text": "option on the homepage."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Review all details carefully and submit the registration form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Login",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the ServicesPlus website and click on "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "“Login.”"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/loginWindow.do",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Enter your Email ID, Password, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Select the relevant service/scheme name."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Fill in the required details in the application form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: Submit the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration**\nStep 1: The applicant should visit the [ServicesPlus](https://serviceonline.gov.in/dbt/) website.\nStep 2: Click on the “[Register” ](https://serviceonline.gov.in/dbt/citizenRegistration.html)option on the homepage.\nStep 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha.\nStep 4: Review all details carefully and submit the registration form.\nStep 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”\nStep 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email.\n**Login**\nStep 1: The applicant should visit the ServicesPlus website and click on [“Login.”](https://serviceonline.gov.in/dbt/loginWindow.do)\nStep 2: Enter your Email ID, Password, and Captcha.\nStep 3: Select the relevant service/scheme name.\nStep 4: Fill in the required details in the application form.\nStep 5: Submit the application.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Commerce And Industry",
+            "value": 1565
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Agriculture,Rural & Environment",
+              "value": "628ce6ead6d1a3bde4685252"
+            },
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement: Nutmeg /clove drier (nos )",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "ISFEPQIISARADOCPHINCD",
+          "schemeSubCategory": [
+            {
+              "label": "Agricultural Inputs- seeds, fertilizer etc.",
+              "value": "Agricultural Inputs- seeds, fertilizer etc."
+            },
+            {
+              "label": "Mechanization- solar power, farming systems",
+              "value": "Mechanization- solar power, farming systems"
+            }
+          ],
+          "schemeType": {
+            "label": "Centrally Sponsored Scheme",
+            "value": "centrally-sponsored-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Agriculture",
+            "Clove",
+            "Nutmeg",
+            "Farmer",
+            "Farming"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "1.All spice growing states and regions in India/UT."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2. Designated Officials will conduct final inspection and recommend the eligible cases. Since it is a multipurpose drier the facility can be used for drying other suitable spices also and for availing assistance necessary approval may be taken from Director(Dev.) Spices Board with recommendation of Regional Officer."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "1.All spice growing states and regions in India/UT.\n2. Designated Officials will conduct final inspection and recommend the eligible cases. Since it is a multipurpose drier the facility can be used for drying other suitable spices also and for availing assistance necessary approval may be taken from Director(Dev.) Spices Board with recommendation of Regional Officer.\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "50 % of cost of unit, subject to a maximum of ₹ 37,500/- per unit for General Category and 75% subject to maximum of ₹ 56,000/- per unit for NE/SC/ST & 90% Spice Producer's Groups in Identified Clusters subject to maximum ₹67,500/-"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Individual growers having a minimum of 0.10 ha [20 nos. nutmeg/clove trees] and up to 8 ha [1600 nos. nutmeg/clove tress"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Assistance for groups/FPOs will be as in QGBG."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n- 50 % of cost of unit, subject to a maximum of ₹ 37,500/- per unit for General Category and 75% subject to maximum of ₹ 56,000/- per unit for NE/SC/ST &amp; 90% Spice Producer&#39;s Groups in Identified Clusters subject to maximum ₹67,500/-\n- Individual growers having a minimum of 0.10 ha [20 nos. nutmeg/clove trees] and up to 8 ha [1600 nos. nutmeg/clove tress\n- Assistance for groups/FPOs will be as in QGBG.\n\n<br>\n\n",
+          "briefDescription": "To popularize the drying of nutmeg / clove hygienically using mechanical dryers among the farmers to produce quality nutmeg, mace and clove for exports",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement – Mechanical Dryers for Nutmeg and Clove is implemented by the Spices Board, India, under the Ministry of Commerce and Industry, Government of India. The scheme aims to promote the hygienic drying of nutmeg and clove using mechanical dryers among farmers. This helps in producing high-quality nutmeg, mace, and clove, improving product quality and enhancing their export potential. The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom: Post-Harvest Improvement – Mechanical Dryers for Nutmeg and Clove is implemented by the Spices Board, India, under the Ministry of Commerce and Industry, Government of India. The scheme aims to promote the hygienic drying of nutmeg and clove using mechanical dryers among farmers. This helps in producing high-quality nutmeg, mace, and clove, improving product quality and enhancing their export potential. The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26).\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://www.indianspices.com/export_oriented_prod.html"
+            },
+            {
+              "title": "Application Portal",
+              "url": "https://serviceonline.gov.in/dbt/login.do"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "isfepqiisaradocphincd"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a30f554da5ba83f4bc6ae53",
+      "en": {
+        "documentsRequired_md": "a) Land documents of ownership / legal possession\nb) Current year land tax paid receipt / Chitta Adangal\nc) Aadhar card\nd) Bank pass book first page\ne) Invoice and payment documents towards purchase from valid manufacturer of the equipment/device empaneled by Spices Board\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "a) Land documents of ownership / legal possession"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "b) Current year land tax paid receipt / Chitta Adangal"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "c) Aadhar card"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "d) Bank pass book first page"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "e) Invoice and payment documents towards purchase from valid manufacturer of the equipment/device empaneled by Spices Board"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a30f501da5ba83f4bc6aa9c"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a30f6068d2fb7dd601a97b7",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to promote the hygienic drying of nutmeg and clove using mechanical dryers. This helps farmers produce high-quality nutmeg, mace, and clove, thereby improving their market value and export potential."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to promote the hygienic drying of nutmeg and clove using mechanical dryers. This helps farmers produce high-quality nutmeg, mace, and clove, thereby improving their market value and export potential.\n<br>\n\n",
+            "question": "What is the objective of the Nutmeg/Clove Drier scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Individual nutmeg and clove growers having a minimum holding of 0.10 hectare with at least 20 nutmeg or clove trees and up to 8 hectares with a maximum of 1,600 trees are eligible to apply. Farmer groups and Farmer Producer Organizations (FPOs) may also avail assistance under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Individual nutmeg and clove growers having a minimum holding of 0.10 hectare with at least 20 nutmeg or clove trees and up to 8 hectares with a maximum of 1,600 trees are eligible to apply. Farmer groups and Farmer Producer Organizations (FPOs) may also avail assistance under the scheme.\n<br>\n\n",
+            "question": "Who is eligible to apply for assistance under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "General Category beneficiaries are eligible for assistance equal to 50% of the cost of the drier unit, subject to a maximum of ₹37,500 per unit."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "General Category beneficiaries are eligible for assistance equal to 50% of the cost of the drier unit, subject to a maximum of ₹37,500 per unit.\n<br>\n\n",
+            "question": "What financial assistance is available for General Category beneficiaries?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Beneficiaries belonging to the North-Eastern Region, Scheduled Castes, and Scheduled Tribes are eligible for assistance equal to 75% of the cost of the unit, subject to a maximum of ₹56,000 per unit."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Beneficiaries belonging to the North-Eastern Region, Scheduled Castes, and Scheduled Tribes are eligible for assistance equal to 75% of the cost of the unit, subject to a maximum of ₹56,000 per unit.\n<br>\n\n",
+            "question": "What financial assistance is available for NE, SC, and ST beneficiaries?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Spice Producers' Groups operating in identified clusters can receive assistance equal to 90% of the cost of the drier unit, subject to a maximum of ₹67,500 per unit."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Spice Producers&#39; Groups operating in identified clusters can receive assistance equal to 90% of the cost of the drier unit, subject to a maximum of ₹67,500 per unit.\n<br>\n\n",
+            "question": "What assistance is available for Spice Producers' Groups in identified clusters?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Aadhaar is a mandatory document required for identity verification and processing of the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Aadhaar is a mandatory document required for identity verification and processing of the application.\n<br>\n\n",
+            "question": "Is Aadhaar mandatory for availing the benefit?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Farmer groups and FPOs are eligible to receive assistance under the provisions applicable to group beneficiaries as prescribed in the scheme guidelines."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Farmer groups and FPOs are eligible to receive assistance under the provisions applicable to group beneficiaries as prescribed in the scheme guidelines.\n<br>\n\n",
+            "question": "Can farmer groups and FPOs apply under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No. The equipment must be purchased from a valid manufacturer empanelled by the Spices Board, and supporting invoices and payment documents must be submitted."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No. The equipment must be purchased from a valid manufacturer empanelled by the Spices Board, and supporting invoices and payment documents must be submitted.\n<br>\n\n",
+            "question": "Can assistance be claimed for equipment purchased from any manufacturer?"
+          }
+        ]
+      },
+      "schemeId": "6a30f501da5ba83f4bc6aa9c"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

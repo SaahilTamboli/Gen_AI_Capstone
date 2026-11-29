@@ -1,0 +1,891 @@
+{
+  "slug": "aogeusy",
+  "source_url": "https://www.myscheme.gov.in/schemes/aogeusy",
+  "listing_card": "Ayush Oushadhi Gunvatta Evam Uttpadan Samvardhan Yojana\nMinistry Of Ayush\nThe scheme aims to enhance India's manufacturing capabilities and exports of traditional medicines and health promotion products under the initiative of Atmanirbhar Bharat.\nAyush Drugs\nFinancial Assistance\nManufacturing Capabilities\nPharmacovigilance\nResearch And Development",
+  "detail": {
+    "data": {
+      "_id": "698b2970cb1b04954c302dd1",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Invitation of Proposals:"
+                      },
+                      {
+                        "text": " The Ministry of Ayush shall invite proposals from GMP-compliant ASU&H manufacturing units and licensed ASU&H Drug Testing Laboratories in the public and private sector through open advertisements published in national daily newspapers."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Advertisement Schedule:"
+                      },
+                      {
+                        "text": " The advertisements shall be issued twice a year, first in the month of January and second in the month of July."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Submission of Hard Copy:"
+                      },
+                      {
+                        "text": " The applicant should submit the duly filled application form and supporting documents in hard copy to the Ministry of Ayush as per the instructions mentioned in the advertisement."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Submission of Application: "
+                      },
+                      {
+                        "text": "Application shall be submitted both in hard and soft versions (in PDF/Word files). The soft copy should be emailed at the designated Email ID of Drug Policy Section, Ministry of Ayush on the following address: "
+                      },
+                      {
+                        "bold": true,
+                        "text": "dcc-Ayush@nic.in"
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "\n- **Invitation of Proposals:** The Ministry of Ayush shall invite proposals from GMP-compliant ASU&amp;H manufacturing units and licensed ASU&amp;H Drug Testing Laboratories in the public and private sector through open advertisements published in national daily newspapers.\n\n- **Advertisement Schedule:** The advertisements shall be issued twice a year, first in the month of January and second in the month of July.\n\n- **Submission of Hard Copy:** The applicant should submit the duly filled application form and supporting documents in hard copy to the Ministry of Ayush as per the instructions mentioned in the advertisement.\n\n- **Submission of Application:** Application shall be submitted both in hard and soft versions (in PDF/Word files). The soft copy should be emailed at the designated Email ID of Drug Policy Section, Ministry of Ayush on the following address: **dcc-Ayush@nic.in**\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Ayush",
+            "value": 1561
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Science, IT & Communications",
+              "value": "628ce9ced6d1a3bde46853a4"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Ayush Oushadhi Gunvatta Evam Uttpadan Samvardhan Yojana",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "AOGEUSY",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Research & Development",
+              "value": "Research & Development"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Ayush Drugs",
+            "Pharmacovigilance",
+            "Manufacturing Capabilities",
+            "Financial Assistance",
+            "Research And Development"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Government Organisation",
+              "value": "government-organisation"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Component A (Pharmacies/Labs):"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant should be a State Government ASU&H (Ayurveda, Siddha, Unani, and Homoeopathy) Pharmacy, Cooperative, or Public Sector Undertaking."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant should be a private ASU&H manufacturing unit that is GMP compliant and has been functional for at least 3 years. "
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant should be a licensed Drug Testing Laboratory in the Government or Research Council sector. "
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant must have a functional ASU&H Pharmacy in their State/UT to be eligible for Drug Testing Laboratory funding. "
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Component B (Pharmacovigilance):"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant should be a National Institute, University, or Hospital under the Ministry of Ayush or State Government. "
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Component C (Regulatory):"
+                    }
+                  ],
+                  "type": "block_quote"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant should be a State Drug Regulatory Authority or State Licensing Authority. "
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Component D (Standards):"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The applicant should be a medical, scientific, or standards development institution in the Government or Private Sector."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "&gt; **Component A (Pharmacies/Labs):**\n\n\n  - The applicant should be a State Government ASU&amp;amp;H (Ayurveda, Siddha, Unani, and Homoeopathy) Pharmacy, Cooperative, or Public Sector Undertaking.\n  - The applicant should be a private ASU&amp;amp;H manufacturing unit that is GMP compliant and has been functional for at least 3 years. \n  - The applicant should be a licensed Drug Testing Laboratory in the Government or Research Council sector. \n  - The applicant must have a functional ASU&amp;amp;H Pharmacy in their State/UT to be eligible for Drug Testing Laboratory funding. \n\n&gt; **Component B (Pharmacovigilance):**\n\n\n  - The applicant should be a National Institute, University, or Hospital under the Ministry of Ayush or State Government. \n\n&gt; **Component C (Regulatory):**\n\n\n  - The applicant should be a State Drug Regulatory Authority or State Licensing Authority. \n  - Component D (Standards):\n  - The applicant should be a medical, scientific, or standards development institution in the Government or Private Sector.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Financial Assistance for Infrastructure and Technology:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "1. State Government / UT Government ASU&H Pharmacies and ASU&H Public Sector Units (PSUs):"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Funding Support: Up to ₹6,00,00,000/- per unit."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "2. State Government / UT Government ASU&H Drug Testing Laboratories and Government Research Council Laboratories:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Funding Support: Up to ₹3,00,00,000/- per laboratory."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "3. Private ASU&H Pharmacies:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Funding Support: 50% of the project cost, limited to ₹3,00,00,000/-."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "4. Private ASU&H Drug Testing Laboratories / In-house Quality Control Laboratories of GMP-Certified Manufacturing Units:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Funding Support: 50% of the project cost, limited to ₹1,50,00,000/-."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Pharmacovigilance Support: "
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Support for pharmacovigilance activities and surveillance of misleading advertisements."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Regulatory Strengthening:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Ayush vertical in CDSCO: "
+                    },
+                    {
+                      "text": "Professional charges, Capacity building and training programs (₹5.00 lakh per program, maximum 3 programs), Documentation, publication, and dissemination of quality control materials, Upgradation of drug regulatory portal/website."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "State Ayush Directorate/State Drug Controller of Ayush Drugs: "
+                    },
+                    {
+                      "text": "Maximum funding: ₹15.00 lakh per State/UT per year. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Reimbursable expenditure includes:"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Online portal maintenance and development, Collection and testing of statutory/survey drug samples, Training of technical staff at PCIM&H/NABL, Awareness and IEC activities."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Standards Development:"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Organizations engaged in developing standards for Ayush materials are eligible for funding up to ₹20,00,000/- per year."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "> **Financial Assistance for Infrastructure and Technology:**\n\n**1. State Government / UT Government ASU&amp;H Pharmacies and ASU&amp;H Public Sector Units (PSUs):**\nFunding Support: Up to ₹6,00,00,000/- per unit.\n**2. State Government / UT Government ASU&amp;H Drug Testing Laboratories and Government Research Council Laboratories:**\nFunding Support: Up to ₹3,00,00,000/- per laboratory.\n**3. Private ASU&amp;H Pharmacies:**\nFunding Support: 50% of the project cost, limited to ₹3,00,00,000/-.\n**4. Private ASU&amp;H Drug Testing Laboratories / In-house Quality Control Laboratories of GMP-Certified Manufacturing Units:**\nFunding Support: 50% of the project cost, limited to ₹1,50,00,000/-.\n> **Pharmacovigilance Support:** \n\n\n- Support for pharmacovigilance activities and surveillance of misleading advertisements.\n\n> **Regulatory Strengthening:**\n\n\n- **Ayush vertical in CDSCO:** Professional charges, Capacity building and training programs (₹5.00 lakh per program, maximum 3 programs), Documentation, publication, and dissemination of quality control materials, Upgradation of drug regulatory portal/website.- **State Ayush Directorate/State Drug Controller of Ayush Drugs:** Maximum funding: ₹15.00 lakh per State/UT per year. - Reimbursable expenditure includes:\n- Online portal maintenance and development, Collection and testing of statutory/survey drug samples, Training of technical staff at PCIM&amp;H/NABL, Awareness and IEC activities.\n\n> **Standards Development:**\n\n\n- Organizations engaged in developing standards for Ayush materials are eligible for funding up to ₹20,00,000/- per year.\n\n<br>\n\n",
+          "briefDescription": "The scheme aims to enhance India's manufacturing capabilities and exports of traditional medicines and health promotion products under the initiative of Atmanirbhar Bharat.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The scheme \"Ayush Oushadhi Gunvatta Evam Uttpadan Samvardhan Yojana\" by the Ministry of Ayush, Government of India aims to ensure the safety, efficacy, and quality of Ayush medicines through providing financial assistance for upgrading pharmacies, laboratories, and regulatory frameworks to the intended beneficiaries, including government and private Ayush drug manufacturers and testing units."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The scheme &quot;Ayush Oushadhi Gunvatta Evam Uttpadan Samvardhan Yojana&quot; by the Ministry of Ayush, Government of India aims to ensure the safety, efficacy, and quality of Ayush medicines through providing financial assistance for upgrading pharmacies, laboratories, and regulatory frameworks to the intended beneficiaries, including government and private Ayush drug manufacturers and testing units.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://ayush.gov.in/resources/pdf/schemes/aoushdhi.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "aogeusy"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "698b29bfb3c2d7b0a51d4ead",
+      "en": {
+        "documentsRequired_md": "\n1. Project Proposal\n1. Application Form\n1. Recommendation Letter from Controlling Authority\n1. Certificate of No Financial Assistance from Other Sources\n1. Annual Progress Report\n1. Statement of Expenditure and Utilization Certificate\n1. Audited Statement of Accounts\n1. Registration and Compliance Certificates under Drugs and Cosmetics Act\n1. Bank Account Details for PFMS\n1. Authorization Letter from Head of Institution\n1. Technical and Financial Proposal Documents\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Project Proposal"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Application Form"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Recommendation Letter from Controlling Authority"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Certificate of No Financial Assistance from Other Sources"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Annual Progress Report"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Statement of Expenditure and Utilization Certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Audited Statement of Accounts"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Registration and Compliance Certificates under Drugs and Cosmetics Act"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Bank Account Details for PFMS"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Authorization Letter from Head of Institution"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Technical and Financial Proposal Documents"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "698b2970cb1b04954c302dd1"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "698b2ac8cb1b04954c30381e",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The objective of the scheme is to improve the quality, safety, and manufacturing standards of Ayush drugs and strengthen regulatory systems in India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The objective of the scheme is to improve the quality, safety, and manufacturing standards of Ayush drugs and strengthen regulatory systems in India.\n<br>\n\n",
+            "question": "What is the objective of the Ayush \"Oushadhi Gunvatta Evam Uttpadan Samvardhan Yojana\"?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is implemented by the Ministry Of Ayush, Government Of India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is implemented by the Ministry Of Ayush, Government Of India.\n<br>\n\n",
+            "question": "Who implements this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Government institutions, private organizations, Ayush drug manufacturers, and drug testing laboratories can apply under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Government institutions, private organizations, Ayush drug manufacturers, and drug testing laboratories can apply under the scheme.\n<br>\n\n",
+            "question": "Who can apply for this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Financial assistance is provided for infrastructure upgradation, testing facilities, quality certification, regulatory strengthening, and research activities."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Financial assistance is provided for infrastructure upgradation, testing facilities, quality certification, regulatory strengthening, and research activities.\n<br>\n\n",
+            "question": "What type of financial assistance is provided?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Funds are released in yearly installments through PFMS based on approval and progress reports."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Funds are released in yearly installments through PFMS based on approval and progress reports.\n<br>\n\n",
+            "question": "How are funds released under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, compliance with Good Manufacturing Practices is mandatory for obtaining manufacturing licenses and support under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, compliance with Good Manufacturing Practices is mandatory for obtaining manufacturing licenses and support under the scheme.\n<br>\n\n",
+            "question": "Is compliance with GMP mandatory for applicants?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, private Ayush drug manufacturers and laboratories are eligible subject to scheme guidelines."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, private Ayush drug manufacturers and laboratories are eligible subject to scheme guidelines.\n<br>\n\n",
+            "question": "Are private institutions eligible for the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is currently valid up to 31.03.2026 and may be extended."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is currently valid up to 31.03.2026 and may be extended.\n<br>\n\n",
+            "question": "What is the duration of the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Pharmacovigilance involves monitoring the safety of Ayush drugs and surveillance of misleading advertisements."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Pharmacovigilance involves monitoring the safety of Ayush drugs and surveillance of misleading advertisements.\n<br>\n\n",
+            "question": "What is pharmacovigilance under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, travel grants are allowed only for domestic travel related to the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, travel grants are allowed only for domestic travel related to the scheme.\n<br>\n\n",
+            "question": "Are foreign travel expenses allowed?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, research and development activities related to Ayush drugs are supported."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, research and development activities related to Ayush drugs are supported.\n<br>\n\n",
+            "question": "Is research and development supported under this scheme?"
+          }
+        ]
+      },
+      "schemeId": "698b2970cb1b04954c302dd1"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

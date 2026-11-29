@@ -1,0 +1,831 @@
+{
+  "slug": "jros",
+  "source_url": "https://www.myscheme.gov.in/schemes/jros",
+  "listing_card": "Jute Retail Outlets Scheme\nMinistry Of Textiles\nThe scheme is set up in different economic/business locations of the country by bonafide agencies who have adequate experience in sales and marketing of similar products and have the required storage, display, and selling infrastructure.\nBusiness & Entrepreneurship\nJute Artisans\nOutlets\nWSHGs",
+  "detail": {
+    "data": {
+      "_id": "69d2512ed737cafde0e369d1",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Application Process for Proposal Submission"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "The interested applicant downloads the application form annexure from the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "official website"
+                      }
+                    ],
+                    "link": "https://jute.com/jute/home",
+                    "type": "link"
+                  },
+                  {
+                    "text": ". "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:"
+                  },
+                  {
+                    "text": " In the application form, fill in all the mandatory fields, and attach copies of all the mandatory documents (self-attest, if required)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " Submit the duly filled and signed application form along with the documents to the respective Head Office/Regional Offices of NJB (National Jute Board). "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Application Process for Claim Submission"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "The interested applicant downloads the claim application form from the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "official website"
+                      }
+                    ],
+                    "link": "https://jute.com/jute/home",
+                    "type": "link"
+                  },
+                  {
+                    "text": ". "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2:"
+                  },
+                  {
+                    "text": " In the application form, fill in all the mandatory fields, and attach copies of all the mandatory documents (self-attest, if required)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " Submit the duly filled and signed application form along with the documents to the respective Head Office/Regional Offices of NJB. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "> **Application Process for Proposal Submission**\n\n**Step 1:** The interested applicant downloads the application form annexure from the [official website](https://jute.com/jute/home). \n**Step 2:** In the application form, fill in all the mandatory fields, and attach copies of all the mandatory documents (self-attest, if required).\n**Step 3:** Submit the duly filled and signed application form along with the documents to the respective Head Office/Regional Offices of NJB (National Jute Board). \n> **Application Process for Claim Submission**\n\n**Step 1:** The interested applicant downloads the claim application form from the [official website](https://jute.com/jute/home). \n**Step 2:** In the application form, fill in all the mandatory fields, and attach copies of all the mandatory documents (self-attest, if required).\n**Step 3:** Submit the duly filled and signed application form along with the documents to the respective Head Office/Regional Offices of NJB. \n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Textiles",
+            "value": 504
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Jute Retail Outlets Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "JROS",
+          "schemeSubCategory": [
+            {
+              "label": "Sales of goods, services & data protection",
+              "value": "Sales of goods, services & data protection"
+            },
+            {
+              "label": "Exhibitions/Trade fairs/Buyer-seller meet, market development",
+              "value": "Exhibitions/Trade fairs/Buyer-seller meet, market development"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Business & Entrepreneurship",
+            "Jute Artisans",
+            "WSHGs",
+            "Outlets"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            },
+            {
+              "label": "Self Help Groups (SHGS)",
+              "value": "self-help-groups"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be a reputed and registered Jute Entrepreneur/Manufacturer, Exporter, Merchant Trader, NGO, Cooperative Society, Federation, PSU/Organization of the Central/State Government, or any other firm/agency engaged in the product identification and marketing of Jute Diversified Products (JDPs) for at least the last three years."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should establish a Jute Retail Outlet (JRO) in metro cities, State/UT capitals, tourist destinations, or religious places with high footfall, or any other location with maximum footfall, with a minimum space of 150 sq. ft."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should ensure that at least 50% of the JDPs sold through the JRO are procured from Jute Artisans, WSHGs, Micro & Small Jute Manufacturers, and JRCPC beneficiaries."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant should be a reputed and registered Jute Entrepreneur/Manufacturer, Exporter, Merchant Trader, NGO, Cooperative Society, Federation, PSU/Organization of the Central/State Government, or any other firm/agency engaged in the product identification and marketing of Jute Diversified Products (JDPs) for at least the last three years.\n1. The applicant should establish a Jute Retail Outlet (JRO) in metro cities, State/UT capitals, tourist destinations, or religious places with high footfall, or any other location with maximum footfall, with a minimum space of 150 sq. ft.\n1. The applicant should ensure that at least 50% of the JDPs sold through the JRO are procured from Jute Artisans, WSHGs, Micro &amp; Small Jute Manufacturers, and JRCPC beneficiaries.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Support of 25% on the sale value of Jute Diversified Products (JDPs) is provided."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The assistance is capped at a maximum of ₹2,25,000 per quarter, with an overall annual limit of ₹9,00,000."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Claims are settled on a quarterly basis."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n- Support of 25% on the sale value of Jute Diversified Products (JDPs) is provided.\n- The assistance is capped at a maximum of ₹2,25,000 per quarter, with an overall annual limit of ₹9,00,000.\n- Claims are settled on a quarterly basis.\n\n<br>\n\n",
+          "briefDescription": "The scheme is set up in different economic/business locations of the country by bonafide agencies who have adequate experience in sales and marketing of similar products and have the required storage, display, and selling infrastructure.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The \"Jute Retail Outlets (JRO)\" scheme has been launched by the Ministry of Textiles, Government of India. The objective of the scheme will be set up in different economic/business locations of the country in collaboration with bonafide Agencies who have adequate experience in sales and marketing of similar products and have required storage, display and selling infrastructure. The JRO will source the JDPs from jute artisans, WSHGs, jute micro & small units, beneficiaries of JRCPC (mostly women) etc. These JRMBs will provide forward linkages to the jute artisans, WSHGs, JDPs, Micro & small Units and beneficiaries of JRCPC to help them sell and market the JDPs manufactured by them."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The &quot;Jute Retail Outlets (JRO)&quot; scheme has been launched by the Ministry of Textiles, Government of India. The objective of the scheme will be set up in different economic/business locations of the country in collaboration with bonafide Agencies who have adequate experience in sales and marketing of similar products and have required storage, display and selling infrastructure. The JRO will source the JDPs from jute artisans, WSHGs, jute micro &amp; small units, beneficiaries of JRCPC (mostly women) etc. These JRMBs will provide forward linkages to the jute artisans, WSHGs, JDPs, Micro &amp; small Units and beneficiaries of JRCPC to help them sell and market the JDPs manufactured by them.\n<br>\n\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://jute.com/jute/njb/38"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "jros"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69d2542cc0f4120d8a4b6bc0",
+      "en": {
+        "documentsRequired_md": "**Proposals Documents**\n\n- Ownership document (Registered Deed of Partnership/ Registration of Societies, Trade License, etc. Adhaar Card / Address Proof of the authorized representative of the agency). \n- Income Tax Return for last 3 financial year along with PAN number\n- Details of PAN, GST returns for the last 3 financial years \n- Copy of Trade License.(wherever Applicable) \n- Location map showing the venue of the retail outlet\n- Photographs of the proposed retail outlet. (both inside &amp; outside view)\n- Copy of Tax receipt for own premise/ Rent agreement of the proposed retail outlet.\n- Annual Reports for the last three years \n- Audited financial statements for last three years \n- Details of experience in Sales, Trading and Marketing of JDP sector in the past in connection to the scope of the work suggested. \n- Other supporting documents (Experience certificates etc.)\n- An Undertaking from the Agency, that the JRO, if allotted, will be operated for atleast one year until and unless terminated by NJB earlier. \n\n**Claim Documents**\n\n- Copy of the IPA conveyed by the NJB.\n\n\n- Audited GST Return.&amp; purchases made. Please ensure that payments/ expenditure towards purchases are to be made in the form of RTGS/NEFT/ONLINE. Cash transaction/s are not allowed.\n- Audited Expenditure Statement.\n- Copy of GST Return.\n- Recent photographs of the outlet, both inside view &amp; outside view.\n- Bank Statements certified by Bank, highlighting the purchase and sales.\n- Hard copy of online claim must be submitted within 60 days from the end of the quarter\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "Proposals Documents",
+                "underline": true
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Ownership document (Registered Deed of Partnership/ Registration of Societies, Trade License, etc. Adhaar Card / Address Proof of the authorized representative of the agency). "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Income Tax Return for last 3 financial year along with PAN number"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Details of PAN, GST returns for the last 3 financial years "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Copy of Trade License.(wherever Applicable) "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Location map showing the venue of the retail outlet"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Photographs of the proposed retail outlet. (both inside & outside view)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Copy of Tax receipt for own premise/ Rent agreement of the proposed retail outlet."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Annual Reports for the last three years "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Audited financial statements for last three years "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Details of experience in Sales, Trading and Marketing of JDP sector in the past in connection to the scope of the work suggested. "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Other supporting documents (Experience certificates etc.)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "An Undertaking from the Agency, that the JRO, if allotted, will be operated for atleast one year until and unless terminated by NJB earlier. "
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "Claim Documents",
+                "underline": true
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Copy of the IPA conveyed by the NJB."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Audited GST Return.& purchases made. Please ensure that payments/ expenditure towards purchases are to be made in the form of RTGS/NEFT/ONLINE. Cash transaction/s are not allowed."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Audited Expenditure Statement."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Copy of GST Return."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Recent photographs of the outlet, both inside view & outside view."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Bank Statements certified by Bank, highlighting the purchase and sales."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Hard copy of online claim must be submitted within 60 days from the end of the quarter"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69d2512ed737cafde0e369d1"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69d34c8eb209e15feba51e44",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is implemented by the National Jute Board (NJB) under its Annual Action Plan."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is implemented by the National Jute Board (NJB) under its Annual Action Plan.\n<br>\n\n",
+            "question": "Who implements the JRO Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "JROs can be set up in metro cities, state/UT capitals, tourist destinations, religious places, and other high footfall locations."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "JROs can be set up in metro cities, state/UT capitals, tourist destinations, religious places, and other high footfall locations.\n<br>\n\n",
+            "question": "Where can JROs be established?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A minimum space of 150 sq. ft. is required for establishing a JRO."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A minimum space of 150 sq. ft. is required for establishing a JRO.\n<br>\n\n",
+            "question": "What is the minimum space requirement for setting up a JRO?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Support of 25% on actual sales is provided, subject to a maximum of ₹75,000 per month."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Support of 25% on actual sales is provided, subject to a maximum of ₹75,000 per month.\n<br>\n\n",
+            "question": "What financial support is provided under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Claims are settled on a quarterly basis after verification of documents."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Claims are settled on a quarterly basis after verification of documents.\n<br>\n\n",
+            "question": "How are claims settled under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "At least 50% of the JDPs sold must be procured from jute artisans, WSHGs, micro & small manufacturers, and JRCPC beneficiaries."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "At least 50% of the JDPs sold must be procured from jute artisans, WSHGs, micro &amp; small manufacturers, and JRCPC beneficiaries.\n<br>\n\n",
+            "question": "What are the procurement requirements for JDPs?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Reputed and registered entities such as jute entrepreneurs, manufacturers, exporters, NGOs, cooperative societies, PSUs, and other agencies with at least three years of experience in marketing JDPs are eligible."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Reputed and registered entities such as jute entrepreneurs, manufacturers, exporters, NGOs, cooperative societies, PSUs, and other agencies with at least three years of experience in marketing JDPs are eligible.\n<br>\n\n",
+            "question": "Who is eligible to apply under the JRO Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Failure to achieve the target for consecutive quarters may lead to termination of the agreement."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Failure to achieve the target for consecutive quarters may lead to termination of the agreement.\n<br>\n\n",
+            "question": "What happens if the sales target is not achieved?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, applicants should have at least three years of experience in sales, trading, or marketing of JDPs or similar sectors like handloom, handicrafts, or textiles."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, applicants should have at least three years of experience in sales, trading, or marketing of JDPs or similar sectors like handloom, handicrafts, or textiles.\n<br>\n\n",
+            "question": "Is prior experience mandatory for applicants?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Selection is done through a competitive evaluation process, and agencies must score at least 50 marks to be considered."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Selection is done through a competitive evaluation process, and agencies must score at least 50 marks to be considered.\n<br>\n\n",
+            "question": "How are agencies selected for operating JROs?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applicants must submit documents such as registration proof, PAN, GST returns, income tax returns (last 3 years), financial statements, location details, photographs, and experience certificates."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applicants must submit documents such as registration proof, PAN, GST returns, income tax returns (last 3 years), financial statements, location details, photographs, and experience certificates.\n<br>\n\n",
+            "question": "What documents are required for application?"
+          }
+        ]
+      },
+      "schemeId": "69d2512ed737cafde0e369d1"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

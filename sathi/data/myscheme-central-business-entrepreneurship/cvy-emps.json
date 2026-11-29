@@ -1,0 +1,1080 @@
+{
+  "slug": "cvy-emps",
+  "source_url": "https://www.myscheme.gov.in/schemes/cvy-emps",
+  "listing_card": "Coir Vikas Yojana- Export Market Promotion Scheme\nMinistry Of Micro, Small and Medium Enterprises\nCoir Board is implementing the Central Sector Scheme “Export Market Promotion Scheme” with a view to improve the export performance of Indian Coir Sector through various export market promotion activities.\nCoir\nCoir Board\nEntrepreneur\nExport\nExporter\nMSME\nPromotion",
+  "detail": {
+    "data": {
+      "_id": "6547b568ae050a9d8fc90fb7",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Export Market Promotion Scheme has Two Parts:"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "1. Exporter & RCMC Registration"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "2. Export Market Development Assistance (EMDA) "
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "The applicant may fill up the Online Application through the Board "
+                          },
+                          {
+                            "children": [
+                              {
+                                "text": "online"
+                              }
+                            ],
+                            "link": "https://www.coirservices.gov.in/frm_login.aspx",
+                            "type": "link"
+                          },
+                          {
+                            "text": "."
+                          }
+                        ],
+                        "type": "paragraph"
+                      }
+                    ],
+                    "type": "align_justify"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Exporter & RCMC Registration:",
+                        "underline": true
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Stage 1 - New Login Registration:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01:"
+                      },
+                      {
+                        "text": " Click on the link \""
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "New Login Registration"
+                          }
+                        ],
+                        "link": "https://www.coirservices.gov.in/Forgetpassword.aspx",
+                        "type": "link"
+                      },
+                      {
+                        "text": "\" in the Login."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " Enter Name, PAN Number, email, and Mobile Phone Number as per the format given on the screen"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03: "
+                      },
+                      {
+                        "text": "PAN number, email, and Mobile Phone Number once entered cannot be changed later in the application form."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 04:"
+                      },
+                      {
+                        "text": " Now, the applicant should select a secret question from the drop-down menu and then type the answer in the next Column."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 05:"
+                      },
+                      {
+                        "text": " Applicant should now choose your User Name (Please refer to the User Name Policy provided)."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 06:"
+                      },
+                      {
+                        "text": " Enter the Given Security PIN displayed on the screen."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 07:"
+                      },
+                      {
+                        "text": " Applicant can now finalize the above details by clicking the CONFIRM Button. Please note that the email ID, as well as the Mobile Number provided, should be that of your own as all correspondences in the future will be through email and SMS."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 08:"
+                      },
+                      {
+                        "text": " Applicant will receive your username and password by email as well as by SMS."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Stage-2 Login to the Portal:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01:"
+                      },
+                      {
+                        "text": " In the login section of the login page, type your username and password received through email/SMS and click \"Sign In\""
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02"
+                      },
+                      {
+                        "text": ": Immediately applicant will be asked to change your password. Here applicant should set a new password as per the password policy of the site and confirm. Applicants will be automatically asked to re-login with new credentials."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " After successful login, Applicant will be redirected to your Home Page."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Stage -3 Submit Online Application"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01:"
+                      },
+                      {
+                        "text": " From The Left side Menu, Expand the Menu item +Registration"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " Further Expand the Menu item + Exporter and Select the Link - Registration"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " Give All the Details and Submit the Form"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 04:"
+                      },
+                      {
+                        "text": " For RCMC Registration Repeat the same steps by selecting the + RCMC Menu Item and -Registration Link"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 05: "
+                      },
+                      {
+                        "text": "Give all the details and submit the Application for RCMC."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 06:"
+                      },
+                      {
+                        "text": " Take the Print Out of Exporter Registration and RCMC Registration submitted application form from the Portal, and send it to Coir Board along with the Demand draft."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Application status:"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "Applicants can check and verify the status of the application on the website by login to your Home Page with their Username and Password."
+                          }
+                        ],
+                        "type": "list_item"
+                      },
+                      {
+                        "children": [
+                          {
+                            "text": "Beneficiary/Applicant should visit respective home pages of "
+                          },
+                          {
+                            "children": [
+                              {
+                                "text": "www.coirservices.gov.in"
+                              }
+                            ],
+                            "link": "https://www.coirservices.gov.in/frm_login.aspx",
+                            "type": "link"
+                          },
+                          {
+                            "text": " for the latest developments against your application."
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ul_list"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Export Market Development Assistance (EMDA):",
+                        "underline": true
+                      },
+                      {
+                        "text": " "
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Stage 1 - New Login Registration"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "The applicant may follow the same steps as for Exporter & RCMC Registration."
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ul_list"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Stage-2 Login to the Portal"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "children": [
+                          {
+                            "text": "The applicant may follow the same steps as for Exporter & RCMC Registration."
+                          }
+                        ],
+                        "type": "list_item"
+                      }
+                    ],
+                    "type": "ul_list"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Stage-3 Submit Beneficiary Registration (Part - A)"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01:"
+                      },
+                      {
+                        "text": " An Application for EMDA contains two Parts. Part -A consists of common details related to the beneficiary and is called the Beneficiary Registration form. PART-A is common to All Coir Beneficiary schemes."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " Expand the link +Beneficiary Registration by clicking on the + symbol, the applicant will get the link Registration Part-A"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " After completing Beneficiary registration (Part-A), the beneficiary will get a beneficiary registration Number."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Stage-3: Submit EMDA Application"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01"
+                      },
+                      {
+                        "text": ": Expand the Link +Export Market Development Assistance by clicking the mouse on the + symbol,"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " Applicant will get the Link - Online application"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 03:"
+                      },
+                      {
+                        "text": " Fill up the Details and submit the Form."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 04:"
+                      },
+                      {
+                        "text": " Applicant can check Application status at any time by Login to your Home Page and Select the Application Status Link under the + Export Market Development Assistance Menu Item"
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Stage -4: Submit Claim"
+                      }
+                    ],
+                    "type": "block_quote"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 01:"
+                      },
+                      {
+                        "text": " If the Application is approved by the Coir Board, the applicant can submit the Claim details as soon as the applicant comes back from the Exhibition."
+                      }
+                    ],
+                    "type": "paragraph"
+                  },
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Step 02:"
+                      },
+                      {
+                        "text": " Under the EMDA Menu Select the Submit Claim link and fill in the details and submit the claim."
+                      }
+                    ],
+                    "type": "paragraph"
+                  }
+                ],
+                "type": "align_justify"
+              }
+            ],
+            "process_md": "**Export Market Promotion Scheme has Two Parts:**\n1. Exporter &amp;amp; RCMC Registration\n2. Export Market Development Assistance (EMDA) \nThe applicant may fill up the Online Application through the Board [online](https://www.coirservices.gov.in/frm_login.aspx).\n**Exporter &amp;amp; RCMC Registration:**\n&gt; **Stage 1 - New Login Registration:**\n\n**Step 01:** Click on the link &amp;quot;[New Login Registration](https://www.coirservices.gov.in/Forgetpassword.aspx)&amp;quot; in the Login.\n**Step 02:** Enter Name, PAN Number, email, and Mobile Phone Number as per the format given on the screen\n**Step 03:** PAN number, email, and Mobile Phone Number once entered cannot be changed later in the application form.\n**Step 04:** Now, the applicant should select a secret question from the drop-down menu and then type the answer in the next Column.\n**Step 05:** Applicant should now choose your User Name (Please refer to the User Name Policy provided).\n**Step 06:** Enter the Given Security PIN displayed on the screen.\n**Step 07:** Applicant can now finalize the above details by clicking the CONFIRM Button. Please note that the email ID, as well as the Mobile Number provided, should be that of your own as all correspondences in the future will be through email and SMS.\n**Step 08:** Applicant will receive your username and password by email as well as by SMS.\n&gt; **Stage-2 Login to the Portal:**\n\n**Step 01:** In the login section of the login page, type your username and password received through email/SMS and click &amp;quot;Sign In&amp;quot;\n**Step 02**: Immediately applicant will be asked to change your password. Here applicant should set a new password as per the password policy of the site and confirm. Applicants will be automatically asked to re-login with new credentials.\n**Step 03:** After successful login, Applicant will be redirected to your Home Page.\n&gt; **Stage -3 Submit Online Application**\n\n**Step 01:** From The Left side Menu, Expand the Menu item +Registration\n**Step 02:** Further Expand the Menu item + Exporter and Select the Link - Registration\n**Step 03:** Give All the Details and Submit the Form\n**Step 04:** For RCMC Registration Repeat the same steps by selecting the + RCMC Menu Item and -Registration Link\n**Step 05:** Give all the details and submit the Application for RCMC.\n**Step 06:** Take the Print Out of Exporter Registration and RCMC Registration submitted application form from the Portal, and send it to Coir Board along with the Demand draft.\n&gt; **Application status:**\n\n\n  - Applicants can check and verify the status of the application on the website by login to your Home Page with their Username and Password.\n  - Beneficiary/Applicant should visit respective home pages of [www.coirservices.gov.in](https://www.coirservices.gov.in/frm_login.aspx) for the latest developments against your application.\n**Export Market Development Assistance (EMDA):** \n&gt; **Stage 1 - New Login Registration**\n\n\n  - The applicant may follow the same steps as for Exporter &amp;amp; RCMC Registration.\n\n&gt; **Stage-2 Login to the Portal**\n\n\n  - The applicant may follow the same steps as for Exporter &amp;amp; RCMC Registration.\n\n&gt; **Stage-3 Submit Beneficiary Registration (Part - A)**\n\n**Step 01:** An Application for EMDA contains two Parts. Part -A consists of common details related to the beneficiary and is called the Beneficiary Registration form. PART-A is common to All Coir Beneficiary schemes.\n**Step 02:** Expand the link +Beneficiary Registration by clicking on the + symbol, the applicant will get the link Registration Part-A\n**Step 03:** After completing Beneficiary registration (Part-A), the beneficiary will get a beneficiary registration Number.\n&gt; **Stage-3: Submit EMDA Application**\n\n**Step 01**: Expand the Link +Export Market Development Assistance by clicking the mouse on the + symbol,\n**Step 02:** Applicant will get the Link - Online application\n**Step 03:** Fill up the Details and submit the Form.\n**Step 04:** Applicant can check Application status at any time by Login to your Home Page and Select the Application Status Link under the + Export Market Development Assistance Menu Item\n&gt; **Stage -4: Submit Claim**\n\n**Step 01:** If the Application is approved by the Coir Board, the applicant can submit the Claim details as soon as the applicant comes back from the Exhibition.\n**Step 02:** Under the EMDA Menu Select the Submit Claim link and fill in the details and submit the claim.\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Coir Board, Ministry Of Micro, Small & Medium Enterprises, Government Of India",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Infra",
+          "schemeName": "Coir Vikas Yojana- Export Market Promotion Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "CVY-EMPS",
+          "schemeSubCategory": [
+            {
+              "label": "Exhibitions/Trade fairs/Buyer-seller meet, market development",
+              "value": "Exhibitions/Trade fairs/Buyer-seller meet, market development"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Coir Board",
+            "Coir",
+            "Export",
+            "Promotion",
+            "MSME",
+            "Entrepreneur",
+            "Exporter"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Manufacturers, Entrepreneurs, and Exporters of Coir are eligible to apply under the scheme."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Exporters and micro, small & medium enterprises of coir and coir products should be registered with the Coir Board, and would be eligible for assistance under the scheme, provided they have not availed the facility from any other source for the same purpose."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "The Enterprise/exporter shall not have been charged/debarred/ prosecuted/ blacklisted under the Foreign Trade Policy of the Government of India or by the Coir Board."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Note:"
+                    },
+                    {
+                      "text": " If any other financial assistance has been received from the Coir Board for the same purpose, the assistance already received will be deducted from the eligible amount of assistance and the balance alone shall be paid."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "eligibilityDescription_md": "\n   1. Manufacturers, Entrepreneurs, and Exporters of Coir are eligible to apply under the scheme.\n   1. Exporters and micro, small &amp;amp; medium enterprises of coir and coir products should be registered with the Coir Board, and would be eligible for assistance under the scheme, provided they have not availed the facility from any other source for the same purpose.\n   1. The Enterprise/exporter shall not have been charged/debarred/ prosecuted/ blacklisted under the Foreign Trade Policy of the Government of India or by the Coir Board.\n\n**Note:** If any other financial assistance has been received from the Coir Board for the same purpose, the assistance already received will be deducted from the eligible amount of assistance and the balance alone shall be paid.\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Delegation, Consultancy & Information Sourcing"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Participation in International seminars and conferences and organizing capacity-building programmes in export-related areas "
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Participation in international fairs/product promotion programmes, catalogue shows and organizing exclusive international fairs and buyer-seller meets for coir"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Publicity abroad"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "External Market Development Assistance"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Coir Industry Awards"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Financial assistance includes assistance for participation in International Exhibitions/Trade Fairs/Buyer seller Meets held in foreign countries:"
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "100% of the space rent subject to a maximum of ₹1.00 lakh or actual rent paid in the case of foreign countries, whichever is lower per exporter/enterprise."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "100% of the economy class airfare subject to a maximum of ₹1.50 lakh/ and ₹1 Lakh in India or actual fare paid, whichever is lower to one representative of the exporter."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Freight charges- Actual subject to a maximum of ₹25,000/- in foreign countries and ₹20,000/- in India- per exporter/enterprise."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "benefits_md": "\n   1. Delegation, Consultancy &amp;amp; Information Sourcing\n   1. Participation in International seminars and conferences and organizing capacity-building programmes in export-related areas \n   1. Participation in international fairs/product promotion programmes, catalogue shows and organizing exclusive international fairs and buyer-seller meets for coir\n   1. Publicity abroad\n   1. External Market Development Assistance\n   1. Coir Industry Awards\n   1. Financial assistance includes assistance for participation in International Exhibitions/Trade Fairs/Buyer seller Meets held in foreign countries:\n\n\n  - 100% of the space rent subject to a maximum of ₹1.00 lakh or actual rent paid in the case of foreign countries, whichever is lower per exporter/enterprise.\n  - 100% of the economy class airfare subject to a maximum of ₹1.50 lakh/ and ₹1 Lakh in India or actual fare paid, whichever is lower to one representative of the exporter.\n  - Freight charges- Actual subject to a maximum of ₹25,000/- in foreign countries and ₹20,000/- in India- per exporter/enterprise.\n\n",
+          "briefDescription": "Coir Board is implementing the Central Sector Scheme “Export Market Promotion Scheme” with a view to improve the export performance of Indian Coir Sector through various export market promotion activities.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Coir Board is implementing the Central Sector Scheme “Export Market Promotion Scheme” with a view to improving the export performance of the Indian Coir Sector through various export market promotion activities such as sponsoring delegations, participation in seminars and conferences, organizing participation in international fairs, undertaking generic publicity abroad, extending financial assistance to Micro, Small and Medium Enterprises and Exporters, presenting Coir Industry Awards on an annual basis to recognize the outstanding performance in the areas of export, domestic trade, R&D, functioning of units & societies etc. The programmes are implemented in accordance with the approved Export Market Promotion Guidelines. "
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "Coir Board is implementing the Central Sector Scheme “Export Market Promotion Scheme” with a view to improving the export performance of the Indian Coir Sector through various export market promotion activities such as sponsoring delegations, participation in seminars and conferences, organizing participation in international fairs, undertaking generic publicity abroad, extending financial assistance to Micro, Small and Medium Enterprises and Exporters, presenting Coir Industry Awards on an annual basis to recognize the outstanding performance in the areas of export, domestic trade, R&amp;amp;D, functioning of units &amp;amp; societies etc. The programmes are implemented in accordance with the approved Export Market Promotion Guidelines. \n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Official Website",
+              "url": "http://coirboard.gov.in/?page_id=221"
+            },
+            {
+              "title": "Guidelines",
+              "url": "http://coirboard.gov.in/wp-content/uploads/2018/03/emp.pdf"
+            },
+            {
+              "title": "Application Portal",
+              "url": "https://www.coirservices.gov.in/frm_login.aspx"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "cvy-emps"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6547b5acca66628dc29fd989",
+      "en": {
+        "documentsRequired_md": "\n   1. MSME Registration Certificate \n   1. Details of Registration under Coir Board \n   1. A copy of IE Code\n   1. A copy of the Signed Purchase Order, if applicable\n   1. A bank Certificate showing the financial status of your account\n   1. A copy of PAN Card - Both Side\n   1. A copy of the SSI Certificate/ Coir Board Industrial Establishment Certificate\n   1. A copy of the Partnership deed - Self Attested\n   1. A Limited Company (Memorandum Article of Association)\n   1. An Affidavit/Declaration in your Company letterhead for submitting the export details to the Coir Board every month without fail\n   1. Any other document, as required\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "MSME Registration Certificate "
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Details of Registration under Coir Board "
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "A copy of IE Code"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "A copy of the Signed Purchase Order, if applicable"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "A bank Certificate showing the financial status of your account"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "A copy of PAN Card - Both Side"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "A copy of the SSI Certificate/ Coir Board Industrial Establishment Certificate"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "A copy of the Partnership deed - Self Attested"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "A Limited Company (Memorandum Article of Association)"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "An Affidavit/Declaration in your Company letterhead for submitting the export details to the Coir Board every month without fail"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Any other document, as required"
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "type": "align_justify"
+          }
+        ]
+      },
+      "schemeId": "6547b568ae050a9d8fc90fb7"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6547bae4ae050a9d8fc9132f",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Coir Board is implementing the Central Sector Scheme “Export Market Promotion Scheme” with a view to improving the export performance of the Indian Coir Sector through various export market promotion activities such as sponsoring delegations, participation in seminars and conferences, organizing participation in international fairs, undertaking generic publicity abroad, extending financial assistance to Micro, Small and Medium Enterprises and Exporters, presenting Coir Industry Awards on an annual basis to recognize the outstanding performance in the areas of export, domestic trade, R&D, functioning of units & societies etc."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Coir Board is implementing the Central Sector Scheme \"Export Market Promotion Scheme\" with a view to improving the export performance of the Indian Coir Sector through various export market promotion activities such as sponsoring delegations, participation in seminars and conferences, organizing participation in international fairs, undertaking generic publicity abroad, extending financial assistance to Micro, Small and Medium Enterprises and Exporters, presenting Coir Industry Awards on an annual basis to recognize the outstanding performance in the areas of export, domestic trade, R&D, functioning of units & societies etc.\n",
+            "question": "What is “Export Market Promotion Scheme”?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Coir Board, Ministry of Micro, Small & Medium Enterprises, Government of India"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Coir Board, Ministry of Micro, Small & Medium Enterprises, Government of India\n",
+            "question": "Which is the implementing agency of this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Manufacturers, Entrepreneurs, and Exporters of Coir are eligible to apply under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Manufacturers, Entrepreneurs, and Exporters of Coir are eligible to apply under the scheme.\n",
+            "question": "Who are eligible for the assistance under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, Exporters and micro, small & medium enterprises of coir and coir products should be registered with the Coir Board, and would be eligible for assistance under the scheme, provided they have not availed the facility from any other source for the same purpose."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, Exporters and micro, small & medium enterprises of coir and coir products should be registered with the Coir Board, and would be eligible for assistance under the scheme, provided they have not availed the facility from any other source for the same purpose.\n",
+            "question": "Is it necessary for MSME Unit to register with the Coir Board?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Delegation, Consultancy & Information Sourcing, Participation in International seminars and conferences and organizing capacity-building programmes in export-related areas, Participation in international fairs/product promotion programmes, catalogue shows and organizing exclusive international fairs and buyer-seller meets for coir, Publicity abroad, External Market Development Assistance & Coir Industry Awards."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Delegation, Consultancy & Information Sourcing, Participation in International seminars and conferences and organizing capacity-building programmes in export-related areas, Participation in international fairs/product promotion programmes, catalogue shows and organizing exclusive international fairs and buyer-seller meets for coir, Publicity abroad, External Market Development Assistance & Coir Industry Awards.\n",
+            "question": "What is the nature of assistance which is provided under scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "100% of the space rent subject to a maximum of ₹1.00 lakh or actual rent paid in the case of foreign countries, whichever is lower per exporter/enterprise."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "100% of the space rent subject to a maximum of [?]1.00 lakh or actual rent paid in the case of foreign countries, whichever is lower per exporter/enterprise.\n",
+            "question": "What is the amount of space rent which is paid to the applicant unit?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "100% of the economy class airfare subject to a maximum of ₹1.50 lakh/ and ₹1 Lakh in India or actual fare paid, whichever is lower to one representative of the exporter."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "100% of the economy class airfare subject to a maximum of [?]1.50 lakh/ and [?]1 Lakh in India or actual fare paid, whichever is lower to one representative of the exporter.\n",
+            "question": "What is the amount of airfare which is paid to the applicant unit?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Freight charges- Actual subject to a maximum of ₹25,000/- in foreign countries and ₹20,000/- in India- per exporter/enterprise."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Freight charges- Actual subject to a maximum of [?]25,000/- in foreign countries and [?]20,000/- in India- per exporter/enterprise.\n",
+            "question": "What is the amount of Freight charges which is paid to the applicant unit?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Enterprise/exporter charged/debarred/ prosecuted/ blacklisted under the Foreign Trade Policy of the Government of India or by the Coir Board will not be eligible to apply under the scheme. \n\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Enterprise/exporter charged/debarred/ prosecuted/ blacklisted under the Foreign Trade Policy of the Government of India or by the Coir Board will not be eligible to apply under the scheme. \n\n\n",
+            "question": "Which types of entrepreneurs are not eligible for assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The applicant may fill up the Online Application through the Board online. https://www.coirservices.gov.in/Forgetpassword.aspx"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The applicant may fill up the Online Application through the Board online. https://www.coirservices.gov.in/Forgetpassword.aspx\n",
+            "question": "How to apply for the scheme?"
+          }
+        ]
+      },
+      "schemeId": "6547b568ae050a9d8fc90fb7"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

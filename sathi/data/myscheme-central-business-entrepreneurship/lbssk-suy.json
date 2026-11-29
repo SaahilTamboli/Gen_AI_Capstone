@@ -1,0 +1,841 @@
+{
+  "slug": "lbssk-suy",
+  "source_url": "https://www.myscheme.gov.in/schemes/lbssk-suy",
+  "listing_card": "Loan Based Schemes For Safai Karamchari - Swachhta Udyami Yojana – Swachhta Se Sampannta Ki Aur\nMinistry Of Social Justice and Empowerment\nThe scheme aims to ensure mechanised cleaning and provide related safe and sustainable livelihood opportunities to Safai Karamcharis and liberated Manual Scavengers. The Financial assistance is provided for the procurement and operation of sanitation-related equipment and vehicles for the target.\nCredit\nEntrepreneurship\nFinancial Assistance\nLoan\nManual Scavengers\nSafai Karamcharis\nSanitation\nWaste Pickers",
+  "detail": {
+    "data": {
+      "_id": "62a30cbbf038bd8499a5f2cc",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Loan applications are submitted by the applicants to the district offices of SCAs of NSKFDC of RRBs and Nationalised Banks."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "These applications are then sent to the head offices where the project proposal is appraised by SCA/RRBs/Nationalised Banks and the projects are sent back to NSKFDC along with recommendations."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "The Project Appraisal Committee of NSKFDC then appraises the proposals and after finding them in order places it in front of their board of directors for their approval."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Once the board of directors approves the project, the letter of sanction is issued by SCAs/ RRBs/Nationalised Banks."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Once all the terms and conditions have been accepted, the necessary documents and funds are then released to the concerned beneficiaries."
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": " NSKFDC released the funds with the receipt of demand being made from the SCAs/ RRBs/Nationalised Banks after taking into consideration all the parameters of release as per the Lending Policies & Guidelines (LPG) of NSKFDC"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": ""
+                      }
+                    ],
+                    "type": "paragraph"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "url": "https://nskfdc.nic.in/en/content/suy-loan-proposal"
+          },
+          {
+            "mode": "Offline",
+            "process": [
+              {
+                "children": [
+                  {
+                    "text": "Interested eligible person shall contact nearest Channeling Agency "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "(https://nskfdc.nic.in/en/content/home/list-channelizing-agencies)"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "url": "https://nskfdc.nic.in/en/content/home/list-channelizing-agencies"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "National Safai Karamcharis Finance & Development Corporation (NSKFDC)",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Social Justice and Empowerment",
+            "value": 712
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Utility & Sanitation",
+              "value": "628ce97ad6d1a3bde468537d"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Social welfare & Empowerment",
+              "value": "628ce87cd6d1a3bde4685312"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Infra",
+          "schemeName": "Loan Based Schemes For Safai Karamchari - Swachhta Udyami Yojana – Swachhta Se Sampannta Ki Aur",
+          "schemeOpenDate": "2014-10-02",
+          "schemeShortTitle": "LBSSK-SUY",
+          "schemeSubCategory": [
+            {
+              "label": "Sanitation / Sewage",
+              "value": "Sanitation / Sewage"
+            },
+            {
+              "label": "Solid waste management",
+              "value": "Solid waste management"
+            },
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Citizen empowerment",
+              "value": "Citizen empowerment"
+            }
+          ],
+          "tags": [
+            "Entrepreneurship",
+            "Loan",
+            "Financial Assistance",
+            "Credit",
+            "Sanitation",
+            "Manual Scavengers",
+            "Waste Pickers",
+            "Safai Karamcharis"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            },
+            {
+              "label": "Self Help Groups (SHGS)",
+              "value": "self-help-groups"
+            },
+            {
+              "label": "Joint Liability Groups (JLGS)",
+              "value": "joint-liability-groups"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "The following person(s)/entities shall be considered eligible for availing of financial assistance under the various schemes of NSKFDC:- • Safai Karamcharis (including Wastepickers), identified Manual Scavengers and their dependents. "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Registered co-operative societies of the target group. "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": " Legally constituted association/firm promoted by the target group, and"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": " Persons, who produce a certificate from local Revenue Officer/local Municipal Officer/Cantonment Executive Officer/ Railway Officer, Head of the Govt. Departments (i.e. Schools, Colleges, Forest, Health, Education, Animal Husbandry) having rank not less than Gazetted Officer, Elected Members of Municipal Body, Pradhan of Gram Panchayats, and Regional Managers of Regional Rural Banks (RRBs)/Public Sector Banks (PSBs). However, under the MS Act, 2013, a person identified as a Manual Scavenger in a survey, need not provide any certificate once his/her name appeared in the final list of Manual Scavengers prepared by State Governments/Union Territory Administration (https://nskfdc.nic.in/en/content/home/ms-survey-2018, https://nskfdc.nic.in/en/node/79798  ). "
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Mukhia/ Sarpanch/ President or any other authority equivalent to Pradhan of Gram Panchayat for the issue of Occupation Certificate to Safai Karamcharis/ dependants; and In case of Municipal Bodies without Gazetted Officers, the head of such Municipal Bodies, maybe the Competent Authority.   "
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "eligibilityDescription_md": "The following person(s)/entities shall be considered eligible for availing of financial assistance under the various schemes of NSKFDC:- • Safai Karamcharis (including Wastepickers), identified Manual Scavengers and their dependents. \n\n1. Registered co-operative societies of the target group. \n1.  Legally constituted association/firm promoted by the target group, and\n1.  Persons, who produce a certificate from local Revenue Officer/local Municipal Officer/Cantonment Executive Officer/ Railway Officer, Head of the Govt. Departments (i.e. Schools, Colleges, Forest, Health, Education, Animal Husbandry) having rank not less than Gazetted Officer, Elected Members of Municipal Body, Pradhan of Gram Panchayats, and Regional Managers of Regional Rural Banks (RRBs)/Public Sector Banks (PSBs). However, under the MS Act, 2013, a person identified as a Manual Scavenger in a survey, need not provide any certificate once his/her name appeared in the final list of Manual Scavengers prepared by State Governments/Union Territory Administration (https://nskfdc.nic.in/en/content/home/ms-survey-2018, https://nskfdc.nic.in/en/node/79798  ). \n1. Mukhia/ Sarpanch/ President or any other authority equivalent to Pradhan of Gram Panchayat for the issue of Occupation Certificate to Safai Karamcharis/ dependants; and In case of Municipal Bodies without Gazetted Officers, the head of such Municipal Bodies, maybe the Competent Authority.   \n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "label": "Cash",
+            "value": "Cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Term loan with a maximum unit cost of "
+                    },
+                    {
+                      "bold": true,
+                      "text": "Rs.50.00 lacs"
+                    },
+                    {
+                      "text": " at an interest rate of"
+                    },
+                    {
+                      "bold": true,
+                      "text": " 4%"
+                    },
+                    {
+                      "text": ", for any viable income-generating schemes "
+                    },
+                    {
+                      "bold": true,
+                      "text": "including sanitation-related activities."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "A "
+                    },
+                    {
+                      "bold": true,
+                      "text": "rebate of"
+                    },
+                    {
+                      "text": " "
+                    },
+                    {
+                      "bold": true,
+                      "text": "1%"
+                    },
+                    {
+                      "text": " per annum on interest will be admissible to "
+                    },
+                    {
+                      "bold": true,
+                      "text": "women beneficiaries."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": " A "
+                    },
+                    {
+                      "bold": true,
+                      "text": "rebate of 0.5%"
+                    },
+                    {
+                      "text": " per annum will be extended for the beneficiaries for "
+                    },
+                    {
+                      "bold": true,
+                      "text": "timely repayment. "
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Repayment period: "
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Up to 10 years"
+                },
+                {
+                  "text": " after an implementation period of "
+                },
+                {
+                  "bold": true,
+                  "text": "4 months"
+                },
+                {
+                  "text": " and a moratorium of "
+                },
+                {
+                  "bold": true,
+                  "text": "6 months"
+                },
+                {
+                  "text": " and from the date of disbursement of the loan depending on the viability/profitability and repaying capacity of the unit."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Note:"
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": "Loans are extended through Channelizing Agencies (CAs) i.e. State Channelizing Agencies (SCAs), Regional Rural Banks (RRBs), and Public Sector Banks (PSBs) to the target group."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "briefDescription": "A general term loan scheme by the Ministry of Social justice and Empowerment for Safai Karamchari, Manual Scavengers and their dependants aged 18 years and above for procurement of sanitation-related vehicles.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "A general term loan scheme by the Ministry of Social justice and Empowerment for Safai Karamchari, Manual Scavengers, and their dependants aged 18 years and above for procurement of sanitation-related vehicles."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Under this scheme, term loans are extended through State Channelising Agencies (SCA), Regional Rural Banks(RRBs), and Nationalised Banks to the target group.  "
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": "Unit Cost"
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": "Upto 5 Lacs"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Capital Subsidy: "
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": "50 % of the unit Cost"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Unit Cost "
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": " 5 to 10 Lacs"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Capital Subsidy: "
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": "2 Lacs + 25 % of the unit Cost between Rs 5 -10 lac maximum upto 3.25 Lacs"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Unit Cost "
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": " 10 - 15 Lacs"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Capital Subsidy"
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": " 3.25 Lacs"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Note"
+                }
+              ],
+              "type": "heading_four"
+            },
+            {
+              "children": [
+                {
+                  "text": "There will be no beneficiary contribution and the balance amount other than the capital subsidy will be provided as loan under SUY."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "A general term loan scheme by the Ministry of Social justice and Empowerment for Safai Karamchari, Manual Scavengers, and their dependants aged 18 years and above for procurement of sanitation-related vehicles.\n<br>\n\nUnder this scheme, term loans are extended through State Channelising Agencies (SCA), Regional Rural Banks(RRBs), and Nationalised Banks to the target group.  \n#### Unit Cost\nUpto 5 Lacs\n#### Capital Subsidy: \n50 % of the unit Cost\n<br>\n\n#### Unit Cost \n 5 to 10 Lacs\n#### Capital Subsidy: \n2 Lacs + 25 % of the unit Cost between Rs 5 -10 lac maximum upto 3.25 Lacs\n<br>\n\n#### Unit Cost \n 10 - 15 Lacs\n#### Capital Subsidy\n 3.25 Lacs\n<br>\n\n#### Note\nThere will be no beneficiary contribution and the balance amount other than the capital subsidy will be provided as loan under SUY.\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": "Domestic Workers are not eligible for the scheme."
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "references": [
+            {
+              "title": "Scheme Guidelines",
+              "url": "https://nskfdc.nic.in/writereaddata/files/LPGBROCHURE.pdf "
+            },
+            {
+              "title": "Additional Guidelines",
+              "url": "https://nskfdc.nic.in/writereaddata/files/SUYBrochure.pdf"
+            },
+            {
+              "title": "Additional Guidelines",
+              "url": "https://nskfdc.nic.in/en/content/home/swachhta-udyami-yojana-suy "
+            }
+          ],
+          "schemeImageUrl": "https://uttara-s3-bucket.s3.ap-south-1.amazonaws.com/schemes/lbssk-suy/lbssk-suy.svg"
+        },
+        "schemeDefinitions": [
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "Safai Karamcharis (including Wastepickers), Manual Scavengers and their dependants constitute the target group. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "Target group",
+            "source": "Scheme guideline"
+          },
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "“Safai Karamchari” means a person, including his/her dependants, engaged in or employed for any sanitation work and includes waste pickers, but excludes domestic worker and manual scavengers. "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "Safai Karamchari",
+            "source": "Scheme Guideline"
+          },
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "A person engaged or employed by an individual or a local authority or an agency or a contractor for manually cleaning, carrying, disposing of, or otherwise handling in any manner, human excreta in an insanitary latrine or in an open drain or pit into which the human excreta from the insanitary latrines is disposed of, or on railway track or in such other spaces or premises, as the Central Government or a State Government may notify, before the excreta fully decomposes in such a manner as may be prescribed, and the expression ‘’Manual Scavenging” shall be construed accordingly and a) “engaged or employed’’ means being engaged or employed on a regular or contract basis; b) a person engaged or employed to clean excreta with the help of such devices and using such protective gear, as the Central Government may notify in this behalf, shall not be deemed to be a ‘manual scavenger’.  "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "Manual Scavengers",
+            "source": "Scheme Guideline"
+          },
+          {
+            "definition": [
+              {
+                "children": [
+                  {
+                    "text": "“Dependant” in relation to a Safai Karamcharis (including Wastepickers), Manual Scavengers includes a member of his family, who is dependent on him/her and has attained the age of 18 years & above for the purpose of financial assistance and for Skill Development Training Programme the age limit is 18 years to 45 years.  "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "name": "Dependent",
+            "source": "Scheme Guideline"
+          }
+        ]
+      },
+      "slug": "lbssk-suy"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "62a30deff038bd8499a5f312",
+      "en": {
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "Indicative Documents"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Pan Card"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Work Assurance Letter"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Work report "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Address Proof"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "3 Quotation of Equipments"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Occupation Certificate"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "ol_list"
+          }
+        ]
+      },
+      "schemeId": "62a30cbbf038bd8499a5f2cc"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "62a30e66f038bd8499a5f324",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "A moratorium period refers to a particular period of a loan tenure during which the borrower does not have repay anything. It can be described as a waiting period before the borrower will have to start paying the equated monthly installments (EMIs) for his or her loan"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "A moratorium period refers to a particular period of a loan tenure during which the borrower does not have repay anything. It can be described as a waiting period before the borrower will have to start paying the equated monthly installments (EMIs) for his or her loan\n",
+            "question": "What is moratorium period?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, the scheme  provides loans only to Safai Karamchari, Manual Scavengers and their dependants "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, the scheme  provides loans only to Safai Karamchari, Manual Scavengers and their dependants \n",
+            "question": "Does the scheme provide loans to all Unorganized Workers persons?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Under this scheme, term loans are extended through State Channelising Agencies (SCA), Regional Rural Banks(RRBs) and Nationalised Banks to the target group."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Under this scheme, term loans are extended through State Channelising Agencies (SCA), Regional Rural Banks(RRBs) and Nationalised Banks to the target group.\n",
+            "question": "How does the scheme provide assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Scheme Guidelines do not mention any income limit. However, other things being equal, NSKFDC accords priority to economic development and rehabilitation of:- i) Manual Scavengers and amongst scavengers those scavengers whose income is below double the poverty line; ii) Women from among the target group and iii) Disabled persons among the target group. • Financial viability, income generating capacity of the project etc. are considered while evaluating the projects for financing."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Scheme Guidelines do not mention any income limit. However, other things being equal, NSKFDC accords priority to economic development and rehabilitation of:- i) Manual Scavengers and amongst scavengers those scavengers whose income is below double the poverty line; ii) Women from among the target group and iii) Disabled persons among the target group. * Financial viability, income generating capacity of the project etc. are considered while evaluating the projects for financing.\n",
+            "question": "Is there any income limit for the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No, You are not eligible."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No, You are not eligible.\n",
+            "question": "I am a Domestic Worker, am I eligible for the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, You are eligible."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, You are eligible.\n",
+            "question": "I am a Waste Picker, am I eligible for the scheme?"
+          }
+        ]
+      },
+      "schemeId": "62a30cbbf038bd8499a5f2cc"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

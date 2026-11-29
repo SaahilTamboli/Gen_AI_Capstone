@@ -1,0 +1,746 @@
+{
+  "slug": "ttdf",
+  "source_url": "https://www.myscheme.gov.in/schemes/ttdf",
+  "listing_card": "Telecom Technology Development Fund\nMinistry Of Communication\nThe Telecom Technology Development Fund Scheme (hereinafter referred to as ‘Scheme’) has been notified for domestic companies and institutions involved in technology design, development, commercialization of telecommunication products and solutions to enable affordable broadband and mobile services.\nAcademic Institutions\nAtmanirbhar Bharat\nChipset\nDomestic Companies\nGrants\nIPR Creation Mentoring\nMSMEs\nPilot\nStartups\nTelecom In Remote Areas\nTelecom In Rural",
+  "detail": {
+    "data": {
+      "_id": "65cf37f0cd96dc5e075558ea",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "bold": true,
+                        "text": "Application Process: (Stepwise):",
+                        "underline": true
+                      }
+                    ],
+                    "type": "block_quote"
+                  }
+                ],
+                "type": "align_left"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 01:"
+                  },
+                  {
+                    "text": " Online submission of Proposal ("
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "https://usof.gov.in/en/home"
+                      }
+                    ],
+                    "link": "https://usof.gov.in/en/home",
+                    "type": "link"
+                  },
+                  {
+                    "text": ")"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 02:"
+                  },
+                  {
+                    "text": " Screening of the applicant"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 03:"
+                  },
+                  {
+                    "text": " Review and due diligence by the Technical Evaluation Committee"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 04:"
+                  },
+                  {
+                    "text": " Review and examination by the Administrative Committee"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 05:"
+                  },
+                  {
+                    "text": " Final approval from Competent Authority"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 06:"
+                  },
+                  {
+                    "text": " Assignment to Implementation Agency"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 07:"
+                  },
+                  {
+                    "text": " Continuous monitoring by IA and fund disbursement"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "&gt; **Application Process: (Stepwise):**\n\n**Step 01:** Online submission of Proposal ([https://usof.gov.in/en/home](https://usof.gov.in/en/home))\n**Step 02:** Screening of the applicant\n**Step 03:** Review and due diligence by the Technical Evaluation Committee\n**Step 04:** Review and examination by the Administrative Committee\n**Step 05:** Final approval from Competent Authority\n**Step 06:** Assignment to Implementation Agency\n**Step 07:** Continuous monitoring by IA and fund disbursement\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "implementingAgency": "Universal Service Obligation Fund (USOF)",
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department of Telecommunication",
+            "value": 1066
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Communication",
+            "value": 1065
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": [
+            {
+              "label": "Ministry Of Communication and IT",
+              "value": 494
+            }
+          ],
+          "schemeCategory": [
+            {
+              "label": "Science, IT & Communications",
+              "value": "628ce9ced6d1a3bde46853a4"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Telecom Technology Development Fund",
+          "schemeOpenDate": "2022-10-01",
+          "schemeShortTitle": "TTDF",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Intellectual property rights and patents",
+              "value": "Intellectual property rights and patents"
+            },
+            {
+              "label": "Imports and exports",
+              "value": "Imports and exports"
+            },
+            {
+              "label": "Technology upgradation",
+              "value": "Technology upgradation"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Domestic Companies",
+            "Startups",
+            "Telecom In Rural",
+            "IPR Creation Mentoring",
+            "Pilot",
+            "Chipset",
+            "Grants",
+            "Atmanirbhar Bharat",
+            "Telecom In Remote Areas",
+            "MSMEs",
+            "Academic Institutions"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            },
+            {
+              "label": "Industries",
+              "value": "industries"
+            },
+            {
+              "label": "University / Institution",
+              "value": "institution"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The following Indian entities are only eligible for support from this fund."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Domestic Company(ies) with focus on telecom R&D, Use case development"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Startups / MSMEs"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Academic institutions"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "R&D institutions, Section 8 companies / Societies, Central & State government entities / PSUs /Autonomous Bodies/SPVs / Limited liability partnerships- with a focus on telecom research and development"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Collaborative consortium of the above entities"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "For Pilots: The above entities may partner, inter alia, with PSUs, TSPs, Central/State Government entities, government autonomous bodies, SPVs, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "For Pilot application: Minimum TRL 7 is required."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "eligibilityDescription_md": "The following Indian entities are only eligible for support from this fund.\n\n   1. Domestic Company(ies) with focus on telecom R&amp;amp;D, Use case development\n   1. Startups / MSMEs\n   1. Academic institutions\n   1. R&amp;amp;D institutions, Section 8 companies / Societies, Central &amp;amp; State government entities / PSUs /Autonomous Bodies/SPVs / Limited liability partnerships- with a focus on telecom research and development\n   1. Collaborative consortium of the above entities\n   1. For Pilots: The above entities may partner, inter alia, with PSUs, TSPs, Central/State Government entities, government autonomous bodies, SPVs, etc.\n   1. For Pilot application: Minimum TRL 7 is required.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The scheme is envisaged to bridge the digital divide by developing and manufacturing the state-of-the-art technologies for rural and remote areas. The objectives are, inter alia, to promote:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Technology Ownership and indigenous Manufacturing (Atmanirbhar Bharat) & reduce import and open up export opportunities;"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Proliferation of next-generation Telecom technologies in Rural and Remote areas;"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Creating a culture of Technology co-creation and co-innovation;"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Promote the ecosystem for research, design, prototyping, development, proof of concept testing, IPR creation, field testing, security, certification, and manufacturing of telecom products, end-to-end Solutions, Usecases, Pilots, inter alia; develop and establish relevant standards to meet national requirements and enable their standardization in international standardization bodies;"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Promote rural-specific communication technology application/use case development that caters to the needs of rural masses and adds value to their day-to-day activities both economic and social;"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Create synergies among the Academia, Research Institutes, Start-ups, and Industry for capacity building and development of the telecom ecosystem through outreach to build rural/remote areas relevant technologies and solutions;"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Bridge the gap between R&D and commercialization of products and solutions;"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Enable proliferation of affordable broadband and mobile services;"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Enable technology demonstration, product integration, pilots, and field trials of the products and solutions;"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Enable Technological/business model innovation in solutions and services by utilizing existing infrastructure of USOF/DoT/GoI funded projects; or"
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Commercialize developed technologies under the scheme. USOF schemes shall incorporate necessary provisions to ensure to enable the rollout of these indigenously developed and piloted technologies developed in all its models."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "benefits_md": "The scheme is envisaged to bridge the digital divide by developing and manufacturing the state-of-the-art technologies for rural and remote areas. The objectives are, inter alia, to promote:\n\n   1. Technology Ownership and indigenous Manufacturing (Atmanirbhar Bharat) &amp;amp; reduce import and open up export opportunities;\n   1. Proliferation of next-generation Telecom technologies in Rural and Remote areas;\n   1. Creating a culture of Technology co-creation and co-innovation;\n   1. Promote the ecosystem for research, design, prototyping, development, proof of concept testing, IPR creation, field testing, security, certification, and manufacturing of telecom products, end-to-end Solutions, Usecases, Pilots, inter alia; develop and establish relevant standards to meet national requirements and enable their standardization in international standardization bodies;\n   1. Promote rural-specific communication technology application/use case development that caters to the needs of rural masses and adds value to their day-to-day activities both economic and social;\n   1. Create synergies among the Academia, Research Institutes, Start-ups, and Industry for capacity building and development of the telecom ecosystem through outreach to build rural/remote areas relevant technologies and solutions;\n   1. Bridge the gap between R&amp;amp;D and commercialization of products and solutions;\n   1. Enable proliferation of affordable broadband and mobile services;\n   1. Enable technology demonstration, product integration, pilots, and field trials of the products and solutions;\n   1. Enable Technological/business model innovation in solutions and services by utilizing existing infrastructure of USOF/DoT/GoI funded projects; or\n   1. Commercialize developed technologies under the scheme. USOF schemes shall incorporate necessary provisions to ensure to enable the rollout of these indigenously developed and piloted technologies developed in all its models.\n\n",
+          "briefDescription": "The Telecom Technology Development Fund Scheme (hereinafter referred to as ‘Scheme’) has been\nnotified for domestic companies and institutions involved in technology design, development,\ncommercialization of telecommunication products and solutions to enable affordable broadband and mobile services.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Telecommunication technology products require significantly large funding and long gestation periods for R&D and commercialization including the additional efforts and resources for the products to move from prototype to commercial grade. In the cases of high-impact deep-tech projects, elaborated in later sections, there is a need for higher funding to build such products at an affordable cost to enable state of the art services for rural areas in the country. Taking note of this strategic need in the telecom sector and to create a large pool of capital available for R&D in the country, different financing instruments are offered under various schemes of the Government of India to develop indigenous technologies and solutions. "
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Apart from the existing R&D funding mechanisms, annual collections under the Universal Service Obligation Fund (USOF) will also be utilized by the Department of Telecommunications (DoT) for funding research and development of technologies, products, and services for the purpose of providing telecom services in rural and remote areas. An allocation of 5% of annual collections from USOF will be available for funding R&D in the Telecom sector, starting with the funds collected in the financial year 2021-22. Commercialization and adoption of these telecom technologies and solutions developed shall be given priority including through USOF schemes. Induction of new technology developments in the telecom sector in rural and remote areas through pilots and trials."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Deliverables are in line with the objectives, scope, and activities envisaged above. The impact of the Scheme would be measured in terms of:"
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Number of products, solutions, Use cases developed, commercialized and its market value;"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Number of entities received educational order, culminating in getting full-fledged orders; and"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Number of IPs generated and commercialized."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "detailedDescription_md": "Telecommunication technology products require significantly large funding and long gestation periods for R&amp;amp;D and commercialization including the additional efforts and resources for the products to move from prototype to commercial grade. In the cases of high-impact deep-tech projects, elaborated in later sections, there is a need for higher funding to build such products at an affordable cost to enable state of the art services for rural areas in the country. Taking note of this strategic need in the telecom sector and to create a large pool of capital available for R&amp;amp;D in the country, different financing instruments are offered under various schemes of the Government of India to develop indigenous technologies and solutions. \nApart from the existing R&amp;amp;D funding mechanisms, annual collections under the Universal Service Obligation Fund (USOF) will also be utilized by the Department of Telecommunications (DoT) for funding research and development of technologies, products, and services for the purpose of providing telecom services in rural and remote areas. An allocation of 5% of annual collections from USOF will be available for funding R&amp;amp;D in the Telecom sector, starting with the funds collected in the financial year 2021-22. Commercialization and adoption of these telecom technologies and solutions developed shall be given priority including through USOF schemes. Induction of new technology developments in the telecom sector in rural and remote areas through pilots and trials.\nDeliverables are in line with the objectives, scope, and activities envisaged above. The impact of the Scheme would be measured in terms of:\n\n1. Number of products, solutions, Use cases developed, commercialized and its market value;\n1. Number of entities received educational order, culminating in getting full-fledged orders; and\n1. Number of IPs generated and commercialized.\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": "Exclusions (if any):"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "When an Indian Company receives a grant under the scheme, it is envisaged to retain its status as a ‘Domestic Company’ for a minimum period of two (2) years after completion of the project to enable the percolation of public funded R&D benefits into the ecosystem."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "If a foreign investor1 or foreign Successor-in-Interest wishes to acquire a majority stake, within the above two-year period, the company can do so, by paying twice the grant principal amount received directly or through a partnership with academia/research institution under the scheme."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ol_list"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "exclusions_md": "Exclusions (if any):\n\n   1. When an Indian Company receives a grant under the scheme, it is envisaged to retain its status as a ‘Domestic Company’ for a minimum period of two (2) years after completion of the project to enable the percolation of public funded R&amp;amp;D benefits into the ecosystem.\n   1. If a foreign investor1 or foreign Successor-in-Interest wishes to acquire a majority stake, within the above two-year period, the company can do so, by paying twice the grant principal amount received directly or through a partnership with academia/research institution under the scheme.\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://usof.gov.in/web_assets/img/ttdf_guidelines.pdf"
+            },
+            {
+              "title": "Official Website",
+              "url": "https://usof.gov.in/en/home"
+            }
+          ],
+          "schemeImageUrl": "https://usof.gov.in/img/1664461345_539754f7a33474bbc94e.png"
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "ttdf"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "65cf3844ed4030e118dbc872",
+      "en": {
+        "documentsRequired_md": "\n   1. Applicant and collaborator Resume\n   1. Registration certificate of the organization/Institute\n   1. Approval Certificate from your organisation/Institute on their letterhead for submission of Open/Pilot/Chipset Proposal\n   1. Annual report of last 3 years\n   1. TAN/ PAN/ CIN of primary applicant/organization\n   1. Applicant team resume\n   1. GANTT/ PERT chart\n   1. Detailed Technical Architecture diagram\n   1. Presentation of proposal\n   1. Declaration document\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Applicant and collaborator Resume"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Registration certificate of the organization/Institute"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Approval Certificate from your organisation/Institute on their letterhead for submission of Open/Pilot/Chipset Proposal"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Annual report of last 3 years"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "TAN/ PAN/ CIN of primary applicant/organization"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Applicant team resume"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "GANTT/ PERT chart"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Detailed Technical Architecture diagram"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Presentation of proposal"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Declaration document"
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "type": "align_justify"
+          }
+        ]
+      },
+      "schemeId": "65cf37f0cd96dc5e075558ea"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "65cf38bded4030e118dbc91b",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "In the application, the applicant should mention the details of Investors. In the case of a consortium, the primary applicant should be mentioned."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "In the application, the applicant should mention the details of Investors. In the case of a consortium, the primary applicant should be mentioned.\n",
+            "question": "In the application form there is a section for lead investors. Does it stand for founder/ head of the organisation? If there is a consortium, who should be put as lead investor?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The land building etc. shall not be a part of eligible expenditure for the funding. Kindly refer to clause 5 of TTDF guidelines available on the USOF website."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The land building etc. shall not be a part of eligible expenditure for the funding. Kindly refer to clause 5 of TTDF guidelines available on the USOF website.\n",
+            "question": "Is renting of workspaces an eligible activity for funding?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No.\n",
+            "question": "Is there any preference for proposal from applicant type like startup, MSME, Government Institute, PSU, Academia or other registered organisation?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, there is a option to add additional document."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, there is a option to add additional document.\n",
+            "question": "Is it allowed to have any executive summary document or any additional supporting document along with the application form?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Please refer to clause-6 of TTDF guidelines available on USOF website."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Please refer to clause-6 of TTDF guidelines available on USOF website.\n",
+            "question": "Is any domestic telecom R&D company eligible or only MSME and start-up?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Kindly refer to clause 8 of TTDF guidelines available on USOF website."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Kindly refer to clause 8 of TTDF guidelines available on USOF website.\n",
+            "question": "The IP developed through this program, will it be shared with the IA?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Kindly refer to the addendum for TTDF guidelines dated 14.08.2023."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Kindly refer to the addendum for TTDF guidelines dated 14.08.2023.\n",
+            "question": "Is it mandatory for Start up or MSME to contribute in the proposal?"
+          }
+        ]
+      },
+      "schemeId": "65cf37f0cd96dc5e075558ea"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

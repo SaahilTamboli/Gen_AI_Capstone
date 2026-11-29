@@ -1,0 +1,644 @@
+{
+  "slug": "npaayasias",
+  "source_url": "https://www.myscheme.gov.in/schemes/npaayasias",
+  "listing_card": "NIDHI – Promoting and Accelerating Young and Aspiring Innovators and Startups (PRAYAS)\nMinistry Of Science And Technology\nThe scheme provides early-stage funding to support idea validation and proof of concept for technology-based and deep-tech innovations through PRAYAS Centres (PCs) and Advance PRAYAS Centres (APCs).\nBusiness\nNew Technology\nStartups\nYoung Innovators",
+  "detail": {
+    "data": {
+      "_id": "6a587d32f9baeba57b567850",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Application For Startup Incubation Centres",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Startup Incubation Centres / TBIs looking to implement the NIDHI-PRAYAS programme may apply for the same through open call-for-proposals published on the NIDHI-PRAYAS "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "PMU Website."
+                      }
+                    ],
+                    "link": "https://www.nidhi-prayas.org/",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Application For Startups and Innovators",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Interested Students and Innovators may apply for support under NIDHI – PRAYAS through "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "NIDHI – PRAYAS Centres "
+                      }
+                    ],
+                    "link": "https://www.nidhi-prayas.org/prayascenters.html",
+                    "type": "link"
+                  },
+                  {
+                    "text": "(at selected TBIs)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Application For Startup Incubation Centres**\nStartup Incubation Centres / TBIs looking to implement the NIDHI-PRAYAS programme may apply for the same through open call-for-proposals published on the NIDHI-PRAYAS [PMU Website.](https://www.nidhi-prayas.org/)\n**Application For Startups and Innovators**\nInterested Students and Innovators may apply for support under NIDHI – PRAYAS through [NIDHI – PRAYAS Centres ](https://www.nidhi-prayas.org/prayascenters.html)(at selected TBIs).\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Science And Technology",
+            "value": 1579
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Science, IT & Communications",
+              "value": "628ce9ced6d1a3bde46853a4"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "NIDHI – Promoting and Accelerating Young and Aspiring Innovators and Startups (PRAYAS)",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "NPAAYASIAS",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            },
+            {
+              "label": "Financial regulation",
+              "value": "Financial regulation"
+            }
+          ],
+          "schemeType": {
+            "label": "Centrally Sponsored Scheme",
+            "value": "centrally-sponsored-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Startups",
+            "Young Innovators",
+            "Business",
+            "New Technology"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "A DPIIT recognised startup or an individual innovator are eligible to apply under the program."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "In case of a recognised startup, it has to be incorporated in India, not more than 5 years of existence and its annual turnover for any financial year should not have exceeded ₹1 crore."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n- A DPIIT recognised startup or an individual innovator are eligible to apply under the program.\n\n\n- In case of a recognised startup, it has to be incorporated in India, not more than 5 years of existence and its annual turnover for any financial year should not have exceeded ₹1 crore.\n\n<br>\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "text": "• Level 1 – PCs: Each innovator/startup supported by a Level 1 Centre PC may receive up to ₹20 Lakhs grant for prototyping. DST provides up to ₹2 crore per annum to each PC."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "• Level 2 – APCs: Provides prototyping grants of up to ₹40 lakh per innovator/ startup. DST provides up to ₹4 crore per annum to each APC."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "• Level 1 – PCs: Each innovator/startup supported by a Level 1 Centre PC may receive up to ₹20 Lakhs grant for prototyping. DST provides up to ₹2 crore per annum to each PC.\n• Level 2 – APCs: Provides prototyping grants of up to ₹40 lakh per innovator/ startup. DST provides up to ₹4 crore per annum to each APC.\n<br>\n\n",
+          "briefDescription": "The scheme provides early-stage funding to support idea validation and proof of concept for technology-based and deep-tech innovations through PRAYAS Centres (PCs) and Advance PRAYAS Centres (APCs).",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "NIDHI – Promoting and Accelerating Young and Aspiring Innovators and Startups (PRAYAS) is a scheme of the Department of Science and Technology (DST), Ministry of Science and Technology, Government of India. The scheme supports young innovators and startups in transforming innovative ideas into prototypes or proof of concept (PoC) by providing financial assistance of up to ₹10 lakh. It also offers access to incubation infrastructure, mentorship, technical and financial guidance, and industry linkages through Technology Business Incubators (TBIs) and PRAYAS Shalas (Fab Labs). The scheme aims to promote indigenous innovation, technology-based entrepreneurship, and the development of commercially viable products in line with the Atmanirbhar Bharat Mission."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Objectives",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "The objectives of NIDHI – PRAYAS are :-",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "To enable translation of an innovative idea to a prototype."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To provide a platform for faster experimentation and modify approaches in the idea to market journey."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To indigenously generate innovative solutions relevant to the local and global problems."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To attract a large number of youth who demonstrate problem solving zeal and abilities to work on their new technology/knowledge/innovation-based startups."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "To enhance the pipeline in terms of quality and quantity of innovative start ups to the incubators. To build a vibrant innovation ecosystem, by establishing a network between innovators, academia, mentors and incubators."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "NIDHI – Promoting and Accelerating Young and Aspiring Innovators and Startups (PRAYAS) is a scheme of the Department of Science and Technology (DST), Ministry of Science and Technology, Government of India. The scheme supports young innovators and startups in transforming innovative ideas into prototypes or proof of concept (PoC) by providing financial assistance of up to ₹10 lakh. It also offers access to incubation infrastructure, mentorship, technical and financial guidance, and industry linkages through Technology Business Incubators (TBIs) and PRAYAS Shalas (Fab Labs). The scheme aims to promote indigenous innovation, technology-based entrepreneurship, and the development of commercially viable products in line with the Atmanirbhar Bharat Mission.\n**Objectives**\n**The objectives of NIDHI – PRAYAS are :-**\n\n- To enable translation of an innovative idea to a prototype.\n- To provide a platform for faster experimentation and modify approaches in the idea to market journey.\n- To indigenously generate innovative solutions relevant to the local and global problems.\n- To attract a large number of youth who demonstrate problem solving zeal and abilities to work on their new technology/knowledge/innovation-based startups.\n- To enhance the pipeline in terms of quality and quantity of innovative start ups to the incubators. To build a vibrant innovation ecosystem, by establishing a network between innovators, academia, mentors and incubators.\n\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://nidhi.dst.gov.in/schemes-programmes/nidhiprayas/"
+            },
+            {
+              "title": "Scheme Details Page No.39",
+              "url": "file:///C:/Users/ruchi/Downloads/1782664511911.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "npaayasias"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a587d6c0e140d1161c41fc9",
+      "en": {
+        "documentsRequired_md": "\n1. Aadhaar Card (Identity Proof)\n1. PAN Card (Applicant/Startup)\n1. Detailed Project Proposal \n1. Bank Account Details (Cancelled Cheque or Bank Passbook)\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Aadhaar Card (Identity Proof)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "PAN Card (Applicant/Startup)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Detailed Project Proposal "
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Bank Account Details (Cancelled Cheque or Bank Passbook)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a587d32f9baeba57b567850"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a587f1cf9baeba57b5682b8",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "NIDHI–PRAYAS 2.0 is an initiative of the Department of Science and Technology (DST) that provides early-stage funding and prototyping support to help innovators convert technology ideas into prototypes and viable startups."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "NIDHI–PRAYAS 2.0 is an initiative of the Department of Science and Technology (DST) that provides early-stage funding and prototyping support to help innovators convert technology ideas into prototypes and viable startups.\n<br>\n\n",
+            "question": "What is the NIDHI–PRAYAS 2.0 scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Individual innovators and DPIIT-recognised startups can apply through a PRAYAS Centre (PC) or Advance PRAYAS Centre (APC)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Individual innovators and DPIIT-recognised startups can apply through a PRAYAS Centre (PC) or Advance PRAYAS Centre (APC).\n<br>\n\n",
+            "question": "Who can apply for the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme supports technology-based and deep-tech innovations across all sectors that have the potential for commercialization."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme supports technology-based and deep-tech innovations across all sectors that have the potential for commercialization.\n<br>\n\n",
+            "question": "What types of innovations are supported?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "No. NIDHI–PRAYAS 2.0 is a sector-agnostic scheme and supports innovations from any technology domain."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "No. NIDHI–PRAYAS 2.0 is a sector-agnostic scheme and supports innovations from any technology domain.\n<br>\n\n",
+            "question": "Is the scheme limited to any specific sector?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The grant can be used for prototype development, proof of concept (PoC), product validation, testing, and other approved project-related expenses."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The grant can be used for prototype development, proof of concept (PoC), product validation, testing, and other approved project-related expenses.\n<br>\n\n",
+            "question": "What can the grant be used for?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Selected innovators receive access to incubation facilities, technical infrastructure, mentorship, business guidance, and industry networking through the PRAYAS Centres."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Selected innovators receive access to incubation facilities, technical infrastructure, mentorship, business guidance, and industry networking through the PRAYAS Centres.\n<br>\n\n",
+            "question": "Are incubator facilities provided?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. Individual innovators can apply. If selected, they may be required to register a startup as per the scheme guidelines before receiving support."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. Individual innovators can apply. If selected, they may be required to register a startup as per the scheme guidelines before receiving support.\n<br>\n\n",
+            "question": "Can an individual without a registered startup apply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications are submitted online through the designated PRAYAS Centre or Advance PRAYAS Centre via the NIDHI–PRAYAS portal."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications are submitted online through the designated PRAYAS Centre or Advance PRAYAS Centre via the NIDHI–PRAYAS portal.\n<br>\n\n",
+            "question": "How can I apply for the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications are evaluated by the respective PRAYAS Centre or Advance PRAYAS Centre based on innovation, technical feasibility, commercialization potential, and overall impact."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications are evaluated by the respective PRAYAS Centre or Advance PRAYAS Centre based on innovation, technical feasibility, commercialization potential, and overall impact.\n<br>\n\n",
+            "question": "How are applications selected?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applicants can visit the official NIDHI–PRAYAS portal or the DST website to access the operational guidelines and submit applications through the designated incubators."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applicants can visit the official NIDHI–PRAYAS portal or the DST website to access the operational guidelines and submit applications through the designated incubators.\n<br>\n\n",
+            "question": "Where can I find the official guidelines and apply?"
+          }
+        ]
+      },
+      "schemeId": "6a587d32f9baeba57b567850"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

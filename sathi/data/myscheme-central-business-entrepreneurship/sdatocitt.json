@@ -1,0 +1,784 @@
+{
+  "slug": "sdatocitt",
+  "source_url": "https://www.myscheme.gov.in/schemes/sdatocitt",
+  "listing_card": "Skill Development and Training of Candidates in Technical Textiles\nMinistry Of Textiles\nThe scheme aims to train skilled professionals for the technical textiles industry, develop transferable skills, create a strong knowledge ecosystem, integrate trained individuals into various roles, and promote continuous learning and innovation.\nSkill Development\nTechnical\nTextiles\nTraining",
+  "detail": {
+    "data": {
+      "_id": "698b00f7cb1b04954c2efbcd",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "text": "Step 1 – Empanelment: Interested agencies submit Application (Annexure-III) and Letter of Empanelment (Annexure-II) via email to dmd.nttm-textiles@nic.in"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2 – Shortlisting: The Skill Development Committee (SDC) reviews applications and shortlists eligible agencies. Empanelment is communicated via an official Ministry order (OM)."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3 – Proposal Submission: Empaneled agencies submit detailed proposals including training program overview, location, curriculum, batch size, target beneficiaries, trainee contributions, and funding requested."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4 – Proposal Review: SDC evaluates proposals for market-aligned, standardized curriculum. Certification from at least 5 industry partners is required for course development."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5 – Final Approval: The Empowered Programme Committee (EPC) chaired by Secretary, Textiles, gives final approval. Funds are released only to the primary implementing agency; subcontracting is not allowed."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "Step 1 – Empanelment: Interested agencies submit Application (Annexure-III) and Letter of Empanelment (Annexure-II) via email to dmd.nttm-textiles@nic.in\nStep 2 – Shortlisting: The Skill Development Committee (SDC) reviews applications and shortlists eligible agencies. Empanelment is communicated via an official Ministry order (OM).\nStep 3 – Proposal Submission: Empaneled agencies submit detailed proposals including training program overview, location, curriculum, batch size, target beneficiaries, trainee contributions, and funding requested.\nStep 4 – Proposal Review: SDC evaluates proposals for market-aligned, standardized curriculum. Certification from at least 5 industry partners is required for course development.\nStep 5 – Final Approval: The Empowered Programme Committee (EPC) chaired by Secretary, Textiles, gives final approval. Funds are released only to the primary implementing agency; subcontracting is not allowed.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Textiles",
+            "value": 504
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Education & Learning",
+              "value": "628ce76cd6d1a3bde4685292"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Skill Development and Training of Candidates in Technical Textiles",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "SDATOCITT",
+          "schemeSubCategory": null,
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Technical",
+            "Skill Development",
+            "Training",
+            "Textiles"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant must be an Indian citizen and at least 17 years of age."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant can be an unskilled worker or a professional seeking upskilling or reskilling."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant can be an undergraduate student or a personnel working in technical textile fields."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "(Exact age and qualification requirements for the applicant may vary depending on the specific training program.)"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Eligibility for Implementing Agencies:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The agency can be a Training and Research Agency (TRA), Center of Excellence, Ministry of Textiles body, or public academic institution."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The agency can also be an industry association, textile company, export council, or other related eligible organization."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant must be an Indian citizen and at least 17 years of age.\n1. The applicant can be an unskilled worker or a professional seeking upskilling or reskilling.\n1. The applicant can be an undergraduate student or a personnel working in technical textile fields.\n1. (Exact age and qualification requirements for the applicant may vary depending on the specific training program.)\n\n**Eligibility for Implementing Agencies:**\n\n1. The agency can be a Training and Research Agency (TRA), Center of Excellence, Ministry of Textiles body, or public academic institution.\n1. The agency can also be an industry association, textile company, export council, or other related eligible organization.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Joint Funding:"
+                    },
+                    {
+                      "text": " Training cost is shared between the Ministry of Textiles and the trainee."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Financial Support: "
+                    },
+                    {
+                      "text": "Reduces the training cost burden for trainees."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Standardised Programs: "
+                    },
+                    {
+                      "text": "Ensures quality training following the Common Norms for Skill Development Schemes."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Ministry Contribution: Covers expenses like:"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Mobilisation of candidates"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Curriculum development"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Trainers’ training"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Equipment and teaching aids"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Raw materials"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Assessment costs"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Salary of trainers"
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Other components as per standard skill development norms"
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n1. **Joint Funding:** Training cost is shared between the Ministry of Textiles and the trainee.1. **Financial Support:** Reduces the training cost burden for trainees.1. **Standardised Programs:** Ensures quality training following the Common Norms for Skill Development Schemes.1. Ministry Contribution: Covers expenses like:\n\n\n- Mobilisation of candidates\n- Curriculum development\n- Trainers’ training\n- Equipment and teaching aids\n- Raw materials\n- Assessment costs\n- Salary of trainers\n- Other components as per standard skill development norms\n\n<br>\n\n",
+          "briefDescription": "The scheme aims to train skilled professionals for the technical textiles industry, develop transferable skills, create a strong knowledge ecosystem, integrate trained individuals into various roles, and promote continuous learning and innovation.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The \"Skill Development and Training of Candidates in Technical Textiles\" scheme under the National Technical Textile Mission by the Ministry of Textiles, Government of India. This scheme shall be referred to as the “General Guidelines for Skill Development and Training of Candidates in Technical Textiles.”"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Objectives",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The main objectives of the scheme are:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Establish a reservoir of skilled individuals for recruitment in the technical textiles industry."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Develop transferable skills that can be adapted across different companies."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Create a robust knowledge and skill ecosystem within the sector."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Ensure seamless integration of qualified professionals into diverse roles, promoting a dynamic and agile workforce."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "Foster a culture of continuous learning, innovation, and adaptability within organizations."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Scheme Phases",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The implementation will be carried out in two phases, targeting strategically important segments of technical textiles:"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Phase I:",
+                  "underline": true
+                },
+                {
+                  "text": " Agrotech, Buildtech, Geotech, Indutech, Meditech, Mobiltech, and Protech"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Phase II:",
+                  "underline": true
+                },
+                {
+                  "text": " Clothtech, Hometech, Oekotech, Sportech, and Packtech"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The &quot;Skill Development and Training of Candidates in Technical Textiles&quot; scheme under the National Technical Textile Mission by the Ministry of Textiles, Government of India. This scheme shall be referred to as the “General Guidelines for Skill Development and Training of Candidates in Technical Textiles.”\n**Objectives**\nThe main objectives of the scheme are:\nEstablish a reservoir of skilled individuals for recruitment in the technical textiles industry.\nDevelop transferable skills that can be adapted across different companies.\nCreate a robust knowledge and skill ecosystem within the sector.\nEnsure seamless integration of qualified professionals into diverse roles, promoting a dynamic and agile workforce.\nFoster a culture of continuous learning, innovation, and adaptability within organizations.\n**Scheme Phases**\nThe implementation will be carried out in two phases, targeting strategically important segments of technical textiles:\n**Phase I:** Agrotech, Buildtech, Geotech, Indutech, Meditech, Mobiltech, and Protech\n**Phase II:** Clothtech, Hometech, Oekotech, Sportech, and Packtech\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://nttm.texmin.gov.in/pdf/WhatsNew/General%20Guidelines%20for%20Skill%20Development%20&%20Training%20of%20Candidates%20in%20Technical%20Textiles.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "sdatocitt"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "698b011fb3c2d7b0a51c1b1c",
+      "en": {
+        "documentsRequired_md": "\n1. Proof of Identity (Aadhaar/Pan)\n1. Educational Certificates &amp; mark sheets\n1. Age proof (Birth Certificate/School Certificate)\n1. Category certificate (if applicable)\n1. Experience proof (for professionals)\n1. Income certificate (if eligibility depends on family income)\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Proof of Identity (Aadhaar/Pan)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Educational Certificates & mark sheets"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Age proof (Birth Certificate/School Certificate)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Category certificate (if applicable)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Experience proof (for professionals)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Income certificate (if eligibility depends on family income)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "698b00f7cb1b04954c2efbcd"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "698b02228da282bbf4ba21b9",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It is a skill development and training program under the National Technical Textiles Mission (NTTM) by the Ministry of Textiles to train 50,000 candidates for the technical textiles industry."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It is a skill development and training program under the National Technical Textiles Mission (NTTM) by the Ministry of Textiles to train 50,000 candidates for the technical textiles industry.\n<br>\n\n",
+            "question": "What is this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is designed for unskilled workers seeking employment in technical textiles, professionals looking to upskill or reskill, and personnel already engaged in various technical textile applications. It ensures opportunities for a wide range of candidates to enhance their employability."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is designed for unskilled workers seeking employment in technical textiles, professionals looking to upskill or reskill, and personnel already engaged in various technical textile applications. It ensures opportunities for a wide range of candidates to enhance their employability.\n<br>\n\n",
+            "question": "Who can benefit from this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Training programs can be conducted by recognized training institutes, textile companies, export councils, Centers of Excellence, and public academic institutions under the Ministry of Textiles. Only empaneled implementing agencies approved by the Ministry can execute the programs."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Training programs can be conducted by recognized training institutes, textile companies, export councils, Centers of Excellence, and public academic institutions under the Ministry of Textiles. Only empaneled implementing agencies approved by the Ministry can execute the programs.\n<br>\n\n",
+            "question": "Who can implement the training programs?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is implemented in two phases. Phase I includes Agrotech, Buildtech, Geotech, Indutech, Meditech, Mobiltech, and Protech, while Phase II covers Clothtech, Hometech, Oekotech, Sportech, and Packtech. These sectors represent strategically important areas of the technical textiles industry."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is implemented in two phases. Phase I includes Agrotech, Buildtech, Geotech, Indutech, Meditech, Mobiltech, and Protech, while Phase II covers Clothtech, Hometech, Oekotech, Sportech, and Packtech. These sectors represent strategically important areas of the technical textiles industry.\n<br>\n\n",
+            "question": "What sectors are covered under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Trainees gain industry-aligned skill training, certification, better employment opportunities, exposure to diverse technical textile applications, and the development of transferable skills. The scheme also enhances adaptability and prepares candidates to meet industry requirements."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Trainees gain industry-aligned skill training, certification, better employment opportunities, exposure to diverse technical textile applications, and the development of transferable skills. The scheme also enhances adaptability and prepares candidates to meet industry requirements.\n<br>\n\n",
+            "question": "What are the benefits for trainees?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, the Ministry of Textiles shares the training cost with the trainees. The Ministry’s contribution covers candidate mobilization, curriculum development, trainer salaries, teaching aids, equipment, raw materials, assessment costs, and other components as per the Common Norms for Skill Development Schemes."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, the Ministry of Textiles shares the training cost with the trainees. The Ministry’s contribution covers candidate mobilization, curriculum development, trainer salaries, teaching aids, equipment, raw materials, assessment costs, and other components as per the Common Norms for Skill Development Schemes.\n<br>\n\n",
+            "question": "Is financial support provided?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Eligible applicants include Indian citizens of working age, unskilled workers, undergraduates, professionals seeking upskilling or reskilling, and personnel already engaged in technical textile sectors. Specific eligibility may vary based on the type of training program."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Eligible applicants include Indian citizens of working age, unskilled workers, undergraduates, professionals seeking upskilling or reskilling, and personnel already engaged in technical textile sectors. Specific eligibility may vary based on the type of training program.\n<br>\n\n",
+            "question": "What is the eligibility for applicants?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Skill Development Committee (SDC) under NTTM reviews applications from agencies and shortlists eligible candidates. Empanelment is communicated via an official Ministry order, and only empaneled agencies can conduct the training programs."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Skill Development Committee (SDC) under NTTM reviews applications from agencies and shortlists eligible candidates. Empanelment is communicated via an official Ministry order, and only empaneled agencies can conduct the training programs.\n<br>\n\n",
+            "question": "How are agencies selected?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, upon successful completion of the training, candidates receive industry-recognized certification, which is aligned with market requirements and international curriculum standards. Certification is endorsed by at least five industry partners to ensure credibility."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, upon successful completion of the training, candidates receive industry-recognized certification, which is aligned with market requirements and international curriculum standards. Certification is endorsed by at least five industry partners to ensure credibility.\n<br>\n\n",
+            "question": "Is certification provided after training?"
+          }
+        ]
+      },
+      "schemeId": "698b00f7cb1b04954c2efbcd"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

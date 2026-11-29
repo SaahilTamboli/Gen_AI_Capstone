@@ -1,0 +1,736 @@
+{
+  "slug": "irdpp-rihrdu",
+  "source_url": "https://www.myscheme.gov.in/schemes/irdpp-rihrdu",
+  "listing_card": "Industrial R&D Promotion Programme: Recognition Of In-House R&D Units\nMinistry Of Science And Technology\nDSIR is operating a scheme called \"Recognition of In-House R&D Units\" with the objective of granting recognition & registration to in-house R&D units established by the corporate industry. The In-house R&D units are expected to be engaged in innovative research & development activities.\nBusiness\nDevelopment\nIndustry\nRegistration\nResearch",
+  "detail": {
+    "data": {
+      "_id": "6476fc38481f59106a667f4c",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1: "
+                  },
+                  {
+                    "text": "The companies desirous of seeking recognition for their in-house R&D units should apply to DSIR online through the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "DSIR website"
+                      }
+                    ],
+                    "link": "www.dsir.gov.inwww.dsir.gov.in",
+                    "type": "link"
+                  },
+                  {
+                    "text": " or through the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Portal"
+                      }
+                    ],
+                    "link": "http://dsir.csir.res.in/DSIRPrograms/Login/Default.aspx",
+                    "type": "link"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "After successful submission of the online application, the companies are required to submit a cover letter, a completely filled-in application form (signed by Managing Director / any Director on Board) along with requisite Annexures in pdf format (in a single attachment less than 20 MB) to the email of Dr. P.K. Dutta, Scientist ‘G’ and Head RDI, DSIR (pkdutta@nic.in)"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "NOTE 1: "
+                  },
+                  {
+                    "text": "It is informed that the companies interested to apply for DSIR in-house R&D recognition for their in-house R&D unit(s) need not submit the hard copy of the application to DSIR. "
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "NOTE 2: "
+                  },
+                  {
+                    "text": "For any software-related problems please write to: dsirsupport@tekmindz.com or by clicking on the customer support on the right-hand top corner."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 1:** The companies desirous of seeking recognition for their in-house R&amp;D units should apply to DSIR online through the [DSIR website](www.dsir.gov.inwww.dsir.gov.in) or through the [Portal](http://dsir.csir.res.in/DSIRPrograms/Login/Default.aspx).\n**Step 2:** After successful submission of the online application, the companies are required to submit a cover letter, a completely filled-in application form (signed by Managing Director / any Director on Board) along with requisite Annexures in pdf format (in a single attachment less than 20 MB) to the email of Dr. P.K. Dutta, Scientist ‘G’ and Head RDI, DSIR (pkdutta@nic.in)\n<br>\n\n**NOTE 1:** It is informed that the companies interested to apply for DSIR in-house R&amp;D recognition for their in-house R&amp;D unit(s) need not submit the hard copy of the application to DSIR. \n**NOTE 2:** For any software-related problems please write to: dsirsupport@tekmindz.com or by clicking on the customer support on the right-hand top corner.\n",
+            "url": "http://dsir.csir.res.in/DSIRPrograms/Login/Default.aspx"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": null,
+          "implementingAgency": null,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department of Scientific and Industrial Research",
+            "value": 1616
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Science And Technology",
+            "value": 1579
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Science, IT & Communications",
+              "value": "628ce9ced6d1a3bde46853a4"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeCloseDate": null,
+          "schemeFor": "Infra",
+          "schemeName": "Industrial R&D Promotion Programme: Recognition Of In-House R&D Units",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "IRDPP-RIHRDU",
+          "schemeSubCategory": [
+            {
+              "label": "Licenses, trademarks and copyright",
+              "value": "Licenses, trademarks and copyright"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Registration",
+            "Research",
+            "Development",
+            "Industry",
+            "Business"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Industries",
+              "value": "industries"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For Corporate Industries"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be a company registered under the Companies Act, 1956 or 2013."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The company shall be eligible for consideration only after the completion of three financial years after formation."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should have a regular source of income for at least the last two years to sustain the business and this needs to be elaborated in the application."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The companies seeking recognition for their in-house R&D units should be engaged in manufacturing or production or in rendering technical services."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Companies fully engaged in contract research are also eligible for consideration provided independent infrastructure is available for research activities. Those engaged in research only at present but have plans to start manufacture at a later date may also be considered for the recognition, if there is a potential."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The R&D unit(s) should not be located in residential areas but should be operating on-premises authorized by the relevant Central/State Government. (Proof for such authorization needs to be furnished)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Independent infrastructure for research activities and adequate technically qualified manpower should be available (Minimum area for the R&D activities should be at least 1000 sq. ft.)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "At the time of application, the R&D unit(s) should be functional and should have well-defined, time-bound R&D programmes leading to the development of innovative products and/or technology(ies)."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "For Biotech Start-Ups"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be a Biotech start-up company conducting high-end research with a scope for generating IPs and revenues out of it."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The start-up should have qualified R&D manpower and a basic minimum R&D infrastructure."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The Company should have focused research objectives based on innovative and recent advanced technologies, a clear business model and sources of funds for sustainability."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The Company should furnish documents/details of collaborations, agreements, MOUs etc. with the Incubator Centre or Technology Parks."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The Company should furnish a list of Biotechnology-based project proposals submitted/approved for Government of India funding."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Other Criteria for Recognition"
+                }
+              ],
+              "type": "block_quote"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The company must spell out a long-term R&D policy which should be displayed prominently in the in-house R&D unit(s)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "R&D activities should be separate from routine activities of the firm, such as, production and quality control. The units should have separate & identifiable infrastructure for carrying out R&D work."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "It is preferable that the in-house R&D unit(s) be located outside the factory premises, or it may be located in a separate building within the factory premises or it may be located on a separate floor. In the case of small companies, the R&D unit may be located in a separate room or area. The R&D activities should be clearly demarcated from the manufacturing/quality control activities."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The R&D units should have well-defined, time-bound R&D programmes. The unit should maintain a proper record of its R&D activities in the form of documentation."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The units should have qualified staff exclusively engaged in R&D and should be headed by a full-time qualified & experienced R&D person who has direct access to the Chief Executive or to the Board of Directors, depending on the size of the company. The number of R&D manpower should be commensurate with the S&T manpower size of the company. The R&D units should maintain separate books of accounts for all the R&D expenditures."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Expenditure should be booked when incurred and not allocated. The company should reflect the R&D expenditure (both capital & revenue) in the Annual Report and Statement of Accounts of the company in separate schedules. The R&D expenditure incurred should be commensurate with the financial size of the company."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "eligibilityDescription_md": "> **For Corporate Industries**\n\n\n1. The applicant should be a company registered under the Companies Act, 1956 or 2013.\n1. The company shall be eligible for consideration only after the completion of three financial years after formation.\n1. The applicant should have a regular source of income for at least the last two years to sustain the business and this needs to be elaborated in the application.\n1. The companies seeking recognition for their in-house R&amp;D units should be engaged in manufacturing or production or in rendering technical services.\n1. Companies fully engaged in contract research are also eligible for consideration provided independent infrastructure is available for research activities. Those engaged in research only at present but have plans to start manufacture at a later date may also be considered for the recognition, if there is a potential.\n1. The R&amp;D unit(s) should not be located in residential areas but should be operating on-premises authorized by the relevant Central/State Government. (Proof for such authorization needs to be furnished).\n1. Independent infrastructure for research activities and adequate technically qualified manpower should be available (Minimum area for the R&amp;D activities should be at least 1000 sq. ft.).\n1. At the time of application, the R&amp;D unit(s) should be functional and should have well-defined, time-bound R&amp;D programmes leading to the development of innovative products and/or technology(ies).\n\n<br>\n\n> **For Biotech Start-Ups**\n\n\n1. The applicant should be a Biotech start-up company conducting high-end research with a scope for generating IPs and revenues out of it.\n1. The start-up should have qualified R&amp;D manpower and a basic minimum R&amp;D infrastructure.\n1. The Company should have focused research objectives based on innovative and recent advanced technologies, a clear business model and sources of funds for sustainability.\n1. The Company should furnish documents/details of collaborations, agreements, MOUs etc. with the Incubator Centre or Technology Parks.\n1. The Company should furnish a list of Biotechnology-based project proposals submitted/approved for Government of India funding.\n\n<br>\n\n> **Other Criteria for Recognition**\n\n\n1. The company must spell out a long-term R&amp;D policy which should be displayed prominently in the in-house R&amp;D unit(s).\n1. R&amp;D activities should be separate from routine activities of the firm, such as, production and quality control. The units should have separate &amp; identifiable infrastructure for carrying out R&amp;D work.\n1. It is preferable that the in-house R&amp;D unit(s) be located outside the factory premises, or it may be located in a separate building within the factory premises or it may be located on a separate floor. In the case of small companies, the R&amp;D unit may be located in a separate room or area. The R&amp;D activities should be clearly demarcated from the manufacturing/quality control activities.\n1. The R&amp;D units should have well-defined, time-bound R&amp;D programmes. The unit should maintain a proper record of its R&amp;D activities in the form of documentation.\n1. The units should have qualified staff exclusively engaged in R&amp;D and should be headed by a full-time qualified &amp; experienced R&amp;D person who has direct access to the Chief Executive or to the Board of Directors, depending on the size of the company. The number of R&amp;D manpower should be commensurate with the S&amp;T manpower size of the company. The R&amp;D units should maintain separate books of accounts for all the R&amp;D expenditures.\n1. Expenditure should be booked when incurred and not allocated. The company should reflect the R&amp;D expenditure (both capital &amp; revenue) in the Annual Report and Statement of Accounts of the company in separate schedules. The R&amp;D expenditure incurred should be commensurate with the financial size of the company.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 2,
+            "label": "In Kind",
+            "value": "in-kind"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The Government of India has announced a number of fiscal incentives for research and development by industry from time to time and many of these incentives are implemented through DSIR. The In-house R&D units recognised by DSIR are not only eligible for these incentives (wherever applicable) but also for receiving funds for R&D from other government departments and agencies such as DST, DBT, Deity, MoEF, MNRE, MoFPI, CSIR, ICMR, ICAR, TDB where recognition to the in-house R&D centre by DSIR is a requirement."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "benefits_md": "The Government of India has announced a number of fiscal incentives for research and development by industry from time to time and many of these incentives are implemented through DSIR. The In-house R&amp;amp;D units recognised by DSIR are not only eligible for these incentives (wherever applicable) but also for receiving funds for R&amp;amp;D from other government departments and agencies such as DST, DBT, Deity, MoEF, MNRE, MoFPI, CSIR, ICMR, ICAR, TDB where recognition to the in-house R&amp;amp;D centre by DSIR is a requirement.\n",
+          "briefDescription": "DSIR is operating a scheme called \"Recognition of In-House R&D Units\" with the objective of granting recognition & registration to in-house R&D units established by the corporate industry. The In-house R&D units are expected to be engaged in innovative research & development activities.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The Department of Scientific & Industrial Research (DSIR) is operating a scheme called \"Recognition of In-House R&D Units\" with the objective of granting recognition & registration to in-house R&D units established by the corporate industry. The In-house R&D units are expected to be engaged in innovative research & development activities related to the line of business of the firm, such as the development of new technologies, design & engineering, process/product/design improvements, development new methods of analysis & testing; research for increased efficiency in the use of resources, such as capital equipment, materials & energy; pollution control, effluent treatment & recycling of waste products or any other areas of research. This is the only scheme in the entire government set-up for benchmarking industrial R&D."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "DSIR is the nodal department for granting recognition to in-house R&D units established by corporate companies, Scientific and Industrial Research Organizations (SIROs) and registration to publicly funded research Institutions like universities, IITs, IISc, and Regional Engineering College (RECs) other than hospitals."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "The Department of Scientific &amp;amp; Industrial Research (DSIR) is operating a scheme called &amp;quot;Recognition of In-House R&amp;amp;D Units&amp;quot; with the objective of granting recognition &amp;amp; registration to in-house R&amp;amp;D units established by the corporate industry. The In-house R&amp;amp;D units are expected to be engaged in innovative research &amp;amp; development activities related to the line of business of the firm, such as the development of new technologies, design &amp;amp; engineering, process/product/design improvements, development new methods of analysis &amp;amp; testing; research for increased efficiency in the use of resources, such as capital equipment, materials &amp;amp; energy; pollution control, effluent treatment &amp;amp; recycling of waste products or any other areas of research. This is the only scheme in the entire government set-up for benchmarking industrial R&amp;amp;D.\n&lt;br&gt;\n\nDSIR is the nodal department for granting recognition to in-house R&amp;amp;D units established by corporate companies, Scientific and Industrial Research Organizations (SIROs) and registration to publicly funded research Institutions like universities, IITs, IISc, and Regional Engineering College (RECs) other than hospitals.\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://dsir.gov.in/sites/default/files/2022-01/rdi_guidelines_201511.pdf"
+            },
+            {
+              "title": "Contact Us",
+              "url": "https://dsir.gov.in/industrial-rd-promotion-programme-irdpp"
+            },
+            {
+              "title": "Directory Of Recognized In-House R&D Units",
+              "url": "https://dsir.gov.in/sites/default/files/2022-01/dir_rdi_2021e.pdf"
+            },
+            {
+              "title": "Call Letter For Renewal Of Recognition",
+              "url": "https://dsir.gov.in/sites/default/files/2022-11/rdiren23le.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "irdpp-rihrdu"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6476fdfb481f59106a667f8c",
+      "en": {
+        "documentsRequired_md": "\n1. Complete one e-application (.pdf, generated by the system) signed by the MD/whole-time Director of the company.\n1. A walk-in CD containing a corporate presentation, a presentation covering the R&amp;D unit &amp; its activities.\n1. Latest annual report of the company.\n1. A note on the R&amp;D activities of the R&amp;D unit(s), highlighting the ongoing &amp; proposed research activities, and details of past achievements/ completed research projects.\n1. A brief write-up on some of the major past achievements, and ongoing and future projects.\n1. Details of scientific personnel working in the R&amp;D unit(s) along with qualifications &amp; designation.\n1. Details of infrastructure available for research giving the date of installation &amp; value of all major facilities.\n1. Layout drawing of the R&amp;D unit vis-à-vis the plant/production unit.\n1. A copy of the memorandum &amp; Articles of Association of the company (in case of newly formed companies).\n\n<br>\n\n**NOTE:** All attachments to the online applications must be in the .pdf file format only.\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Complete one e-application (.pdf, generated by the system) signed by the MD/whole-time Director of the company."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "A walk-in CD containing a corporate presentation, a presentation covering the R&D unit & its activities."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Latest annual report of the company."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "A note on the R&D activities of the R&D unit(s), highlighting the ongoing & proposed research activities, and details of past achievements/ completed research projects."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "A brief write-up on some of the major past achievements, and ongoing and future projects."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Details of scientific personnel working in the R&D unit(s) along with qualifications & designation."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Details of infrastructure available for research giving the date of installation & value of all major facilities."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Layout drawing of the R&D unit vis-à-vis the plant/production unit."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "A copy of the memorandum & Articles of Association of the company (in case of newly formed companies)."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "bold": true,
+                "text": "NOTE: "
+              },
+              {
+                "text": "All attachments to the online applications must be in the .pdf file format only."
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6476fc38481f59106a667f4c"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "64770b38481f59106a668133",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The objective of the \"Recognition of In-House R&D Units\" Scheme is to grant recognition & registration to in-house R&D units established by the corporate industry."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The objective of the \"Recognition of In-House R&D Units\" Scheme is to grant recognition & registration to in-house R&D units established by the corporate industry.\n",
+            "question": "What Is The Objective Of The \"Recognition Of In-House R&D Units\" Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The In-house R&D units are expected to be engaged in innovative research & development activities related to the line of business of the firm."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The In-house R&D units are expected to be engaged in innovative research & development activities related to the line of business of the firm.\n",
+            "question": "What Shall Be The Engagements Of The In-House R&D Units?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Some examples of engagements in the research for increased efficiency in the use of resources are: capital equipment, materials & energy; pollution control, effluent treatment & recycling of waste products or any other areas of research. This is the only scheme in the entire government set-up for benchmarking industrial R&D."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Some examples of engagements in the research for increased efficiency in the use of resources are: capital equipment, materials & energy; pollution control, effluent treatment & recycling of waste products or any other areas of research. This is the only scheme in the entire government set-up for benchmarking industrial R&D.\n",
+            "question": "What Are Some Examples Of Engagements In The Research For Increased Efficiency In The Use Of Resources?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The full name of SIRO is \"Scientific and Industrial Research Organization\"."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The full name of SIRO is \"Scientific and Industrial Research Organization\".\n",
+            "question": "What Is The Full Name Of SIRO?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The following publicly funded research Institutions are covered: universities, IITs, IISc, and Regional Engineering College (RECs) other than hospitals."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The following publicly funded research Institutions are covered: universities, IITs, IISc, and Regional Engineering College (RECs) other than hospitals.\n",
+            "question": "Which Publicly Funded Research Institutions Are Covered In This Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The In-house R&D units recognised by DSIR are eligible for these incentives (wherever applicable).\nAlso, for receiving funds for R&D from other government departments and agencies such as DST, DBT, Deity, MoEF, MNRE, MoFPI, CSIR, ICMR, ICAR, and TDB where recognition to the in-house R&D centre by DSIR is a requirement."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The In-house R&D units recognised by DSIR are eligible for these incentives (wherever applicable).\nAlso, for receiving funds for R&D from other government departments and agencies such as DST, DBT, Deity, MoEF, MNRE, MoFPI, CSIR, ICMR, ICAR, and TDB where recognition to the in-house R&D centre by DSIR is a requirement.\n",
+            "question": "Other Than The Fiscal Incentives, What Other Benefits Are Provided Through This Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The URL of the Call Letter For Renewal Of Recognition is: https://dsir.gov.in/sites/default/files/2022-11/rdiren23le.pdf"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The URL of the Call Letter For Renewal Of Recognition is: https://dsir.gov.in/sites/default/files/2022-11/rdiren23le.pdf\n",
+            "question": "What Is The URL Of The Call Letter For Renewal Of Recognition?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The companies seeking recognition for their in-house R&D units should be engaged in manufacturing or production or in rendering technical services."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The companies seeking recognition for their in-house R&D units should be engaged in manufacturing or production or in rendering technical services.\n",
+            "question": "In What Domains Should The Companies Seeking Recognition For Their In-House R&D Units Be Engaged In?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Independent infrastructure for research activities and adequate technically qualified manpower should be available (Minimum area for the R&D activities should be at least 1000 sq. ft.)."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Independent infrastructure for research activities and adequate technically qualified manpower should be available (Minimum area for the R&D activities should be at least 1000 sq. ft.).\n",
+            "question": "What Is The Infrastructure-Related Eligibility Criteria For Corporate Industries?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "It is informed that the companies interested to apply for DSIR in-house R&D recognition for their in-house R&D unit(s) need not submit the hard copy of the application to DSIR."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "It is informed that the companies interested to apply for DSIR in-house R&D recognition for their in-house R&D unit(s) need not submit the hard copy of the application to DSIR.\n",
+            "question": "Is A Hard Copy Of The Application Required To Be Sent To DSIR?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The companies are required to submit a cover letter, a completely filled-in application form (signed by Managing Director / any Director on Board) along with requisite Annexures in pdf format (in a single attachment less than 20 MB) to the email of Dr. P.K. Dutta, Scientist ‘G’ and Head RDI, DSIR (pkdutta@nic.in)"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The companies are required to submit a cover letter, a completely filled-in application form (signed by Managing Director / any Director on Board) along with requisite Annexures in pdf format (in a single attachment less than 20 MB) to the email of Dr. P.K. Dutta, Scientist 'G' and Head RDI, DSIR (pkdutta@nic.in)\n",
+            "question": "To Whom Should The Application Be Sent?"
+          }
+        ]
+      },
+      "schemeId": "6476fc38481f59106a667f4c"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

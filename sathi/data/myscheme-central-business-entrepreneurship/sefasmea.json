@@ -1,0 +1,867 @@
+{
+  "slug": "sefasmea",
+  "source_url": "https://www.myscheme.gov.in/schemes/sefasmea",
+  "listing_card": "Scheme for Extending Financial Assistance to Sugar Mills for Enhancement and Augmentation of Ethanol Production Capacity\nMinistry Of Consumer Affairs, Food And Public Distribution\nThe scheme aims to increase ethanol production capacity and improve liquidity of sugar mills through interest subvention on loans for setting up or expanding ethanol distilleries under the Ethanol Blended with Petrol Programme.\nDistilleries\nDual Feed Distilleries\nEthanol Production\nGrain Based Distilleries\nInterest Subvention\nSugar Mills\nSugarcane",
+  "detail": {
+    "data": {
+      "_id": "6a0ffb8b4cb84145df9309a7",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 1:"
+                  },
+                  {
+                    "text": " The applicant must prepare the application cum proposal in the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "prescribed format (Annexure-I)"
+                      }
+                    ],
+                    "link": "https://dfpd.gov.in/WriteReadData/Other/Scheme-for-extending-sug-5.pdf",
+                    "type": "link"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 2: "
+                  },
+                  {
+                    "text": "The applicant must submit the application online through the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "DFPD portal"
+                      }
+                    ],
+                    "link": "http://sugarethanol.nic.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 3:"
+                  },
+                  {
+                    "text": " The applicant must submit the application within the notified application window announced by DFPD."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 4:"
+                  },
+                  {
+                    "text": " The Screening Committee and Approval Committee scrutinize the applications."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 5: "
+                  },
+                  {
+                    "text": "Eligible applicants receive in-principle approval from DFPD."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 6:"
+                  },
+                  {
+                    "text": " The approved proposal is forwarded to banks or financial institutions for loan sanction."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 7: "
+                  },
+                  {
+                    "text": "The applicant must obtain loan disbursement within 1 year from the date of approval."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 8: "
+                  },
+                  {
+                    "text": "The applicant must complete the project within the prescribed timeline and submit the required certificates."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 1:** The applicant must prepare the application cum proposal in the [prescribed format (Annexure-I)](https://dfpd.gov.in/WriteReadData/Other/Scheme-for-extending-sug-5.pdf).\n**Step 2:** The applicant must submit the application online through the [DFPD portal](http://sugarethanol.nic.in/).\n**Step 3:** The applicant must submit the application within the notified application window announced by DFPD.\n**Step 4:** The Screening Committee and Approval Committee scrutinize the applications.\n**Step 5:** Eligible applicants receive in-principle approval from DFPD.\n**Step 6:** The approved proposal is forwarded to banks or financial institutions for loan sanction.\n**Step 7:** The applicant must obtain loan disbursement within 1 year from the date of approval.\n**Step 8:** The applicant must complete the project within the prescribed timeline and submit the required certificates.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department Of Food And Public Distribution",
+            "value": 1590
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Consumer Affairs, Food And Public Distribution",
+            "value": 1566
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Scheme for Extending Financial Assistance to Sugar Mills for Enhancement and Augmentation of Ethanol Production Capacity",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "SEFASMEA",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Ethanol Production",
+            "Sugar Mills",
+            "Distilleries",
+            "Interest Subvention",
+            "Grain Based Distilleries",
+            "Dual Feed Distilleries",
+            "Sugarcane"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Assistance under the scheme shall be available to the entrepreneurs for:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "text": "Setting up grain-based distilleries/expansion of existing grain-based distilleries to produce ethanol. However, the benefits of the interest subvention scheme is to be extended to only those distilleries which are using or will be using dry milling technique to produce Dry Distillers Grain Soluble (DDGS)."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "Setting up new molasses-based distilleries/expansion of existing distilleries (whether attached to sugar mills or standalone distilleries) to produce ethanol, and for installing any method approved by Central Pollution Control Board for achieving Zero Liquid Discharge (ZLD)."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To set up new dual feed distilleries or to expand existing capacities of dual feed distilleries."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To convert existing molasses based distilleries (whether attached to sugar mills or standalone distilleries) to dual feed (molasses and grain/ or any other feed stock producing 1G Ethanol); and also to convert grain based distilleries to dual feed."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To set up new distilleries/expansion of existing distilleries to produce ethanol from other feed stocks producing 1G ethanol such as sugar beet, sorghum, cereals, etc."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "text": "To install the Molecular Sieve Dehydration (MSDH) column to convert rectified spirit to ethanol in the existing distilleries."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "Assistance under the scheme shall be available to the entrepreneurs for:\n\n  - Setting up grain-based distilleries/expansion of existing grain-based distilleries to produce ethanol. However, the benefits of the interest subvention scheme is to be extended to only those distilleries which are using or will be using dry milling technique to produce Dry Distillers Grain Soluble (DDGS).\n  - Setting up new molasses-based distilleries/expansion of existing distilleries (whether attached to sugar mills or standalone distilleries) to produce ethanol, and for installing any method approved by Central Pollution Control Board for achieving Zero Liquid Discharge (ZLD).\n  - To set up new dual feed distilleries or to expand existing capacities of dual feed distilleries.\n  - To convert existing molasses based distilleries (whether attached to sugar mills or standalone distilleries) to dual feed (molasses and grain/ or any other feed stock producing 1G Ethanol); and also to convert grain based distilleries to dual feed.\n  - To set up new distilleries/expansion of existing distilleries to produce ethanol from other feed stocks producing 1G ethanol such as sugar beet, sorghum, cereals, etc.\n  - To install the Molecular Sieve Dehydration (MSDH) column to convert rectified spirit to ethanol in the existing distilleries.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 2,
+            "label": "In Kind",
+            "value": "in-kind"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Interest Subvention:"
+                        },
+                        {
+                          "text": " Interest subvention of 6% per annum or 50% of the interest rate charged by the lending institution, whichever is lower."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Loan Coverage: "
+                        },
+                        {
+                          "text": "Assistance is provided on the sanctioned and disbursed loan amount based on the approved project capacity."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Duration of Assistance:"
+                        },
+                        {
+                          "text": " Interest subvention is available for 5 years, including 1 year moratorium period."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Support for New Distilleries: "
+                        },
+                        {
+                          "text": "Financial assistance is available for setting up new grain-based, molasses-based, and dual-feed distilleries."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Support for Expansion: "
+                        },
+                        {
+                          "text": "Assistance is available for the expansion of existing ethanol production capacities."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Support for Conversion:"
+                        },
+                        {
+                          "text": " Assistance is available for the conversion of existing molasses-based or grain-based distilleries into dual-feed distilleries."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Support for MSDH Installation:"
+                        },
+                        {
+                          "text": " Assistance is available for the installation of Molecular Sieve Dehydration (MSDH) columns for ethanol production."
+                        }
+                      ],
+                      "type": "list_item"
+                    },
+                    {
+                      "children": [
+                        {
+                          "bold": true,
+                          "text": "Support for Zero Liquid Discharge: "
+                        },
+                        {
+                          "text": "Assistance is available for the installation of approved Zero Liquid Discharge (ZLD) systems."
+                        }
+                      ],
+                      "type": "list_item"
+                    }
+                  ],
+                  "type": "ul_list"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n  - **Interest Subvention:** Interest subvention of 6% per annum or 50% of the interest rate charged by the lending institution, whichever is lower.  - **Loan Coverage:** Assistance is provided on the sanctioned and disbursed loan amount based on the approved project capacity.  - **Duration of Assistance:** Interest subvention is available for 5 years, including 1 year moratorium period.  - **Support for New Distilleries:** Financial assistance is available for setting up new grain-based, molasses-based, and dual-feed distilleries.  - **Support for Expansion:** Assistance is available for the expansion of existing ethanol production capacities.  - **Support for Conversion:** Assistance is available for the conversion of existing molasses-based or grain-based distilleries into dual-feed distilleries.  - **Support for MSDH Installation:** Assistance is available for the installation of Molecular Sieve Dehydration (MSDH) columns for ethanol production.  - **Support for Zero Liquid Discharge:** Assistance is available for the installation of approved Zero Liquid Discharge (ZLD) systems.\n<br>\n\n",
+          "briefDescription": "The scheme aims to increase ethanol production capacity and improve liquidity of sugar mills through interest subvention on loans for setting up or expanding ethanol distilleries under the Ethanol Blended with Petrol Programme.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The scheme “Scheme for Extending Financial Assistance to Sugar Mills for Enhancement and Augmentation of Ethanol Production Capacity” implemented by the Department of Food and Public Distribution (DFPD), Government of India, aims to increase ethanol production and supply under the Ethanol Blended with Petrol Programme through providing interest subvention on loans to sugar mills, distilleries, and entrepreneurs. The scheme supports setting up new distilleries, expansion of existing distilleries, conversion to dual feed distilleries, and installation of Molecular Sieve Dehydration (MSDH) columns. Assistance is provided for the production of 1st Generation (1G) ethanol from feedstocks such as cereals, molasses, sugarcane, sugar beet, sorghum, and other approved feedstocks. The scheme also promotes Zero Liquid Discharge (ZLD) systems approved by the Central Pollution Control Board. The scheme helps improve liquidity of sugar mills and enables timely clearance of cane price arrears to farmers."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The scheme “Scheme for Extending Financial Assistance to Sugar Mills for Enhancement and Augmentation of Ethanol Production Capacity” implemented by the Department of Food and Public Distribution (DFPD), Government of India, aims to increase ethanol production and supply under the Ethanol Blended with Petrol Programme through providing interest subvention on loans to sugar mills, distilleries, and entrepreneurs. The scheme supports setting up new distilleries, expansion of existing distilleries, conversion to dual feed distilleries, and installation of Molecular Sieve Dehydration (MSDH) columns. Assistance is provided for the production of 1st Generation (1G) ethanol from feedstocks such as cereals, molasses, sugarcane, sugar beet, sorghum, and other approved feedstocks. The scheme also promotes Zero Liquid Discharge (ZLD) systems approved by the Central Pollution Control Board. The scheme helps improve liquidity of sugar mills and enables timely clearance of cane price arrears to farmers.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://dfpd.gov.in/WriteReadData/Other/Scheme-for-extending-sug-5.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "sefasmea"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a0ffbacb1d28b0e439d90f3",
+      "en": {
+        "documentsRequired_md": "\n   1. Application Cum Proposal Form\n   1. Detailed Project Report\n   1. Loan Sanction Letter\n   1. Loan Disbursement Documents\n   1. Land Documents For Project Site\n   1. Environmental Clearance Application Documents\n   1. Zero Liquid Discharge Compliance Certificate\n   1. Certificate Verified By Central Pollution Control Board\n   1. Certificate Verified By Excise Commissioner\n   1. Chartered Engineer Certificate\n   1. Utilization Certificate\n   1. Progress Reports Uploaded On DFPD Portal\n   1. Ethanol Supply Agreement With Oil Marketing Companies (if applicable)\n   1. Proof Of Clearance Of Sugar Development Fund Dues (if applicable)\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "Application Cum Proposal Form"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Detailed Project Report"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Loan Sanction Letter"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Loan Disbursement Documents"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Land Documents For Project Site"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Environmental Clearance Application Documents"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Zero Liquid Discharge Compliance Certificate"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Certificate Verified By Central Pollution Control Board"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Certificate Verified By Excise Commissioner"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Chartered Engineer Certificate"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Utilization Certificate"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Progress Reports Uploaded On DFPD Portal"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Ethanol Supply Agreement With Oil Marketing Companies (if applicable)"
+                      }
+                    ],
+                    "type": "list_item"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Proof Of Clearance Of Sugar Development Fund Dues (if applicable)"
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ol_list"
+              }
+            ],
+            "type": "align_justify"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a0ffb8b4cb84145df9309a7"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a0ffdfbd61c1ad04c5416e6",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to increase ethanol production capacity and improve liquidity of sugar mills through financial assistance in the form of interest subvention on loans."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to increase ethanol production capacity and improve liquidity of sugar mills through financial assistance in the form of interest subvention on loans.\n<br>\n\n",
+            "question": "What is the objective of this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is implemented by the Department of Food and Public Distribution, Government of India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is implemented by the Department of Food and Public Distribution, Government of India.\n<br>\n\n",
+            "question": "Who implements this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Sugar mills, distilleries, and eligible entrepreneurs can apply under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Sugar mills, distilleries, and eligible entrepreneurs can apply under the scheme.\n<br>\n\n",
+            "question": "Who can apply under this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme supports setting up new distilleries, expansion of existing distilleries, conversion into dual feed distilleries, and installation of MSDH columns."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme supports setting up new distilleries, expansion of existing distilleries, conversion into dual feed distilleries, and installation of MSDH columns.\n<br>\n\n",
+            "question": "What type of projects are supported under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Interest subvention of 6% per annum or 50% of the applicable interest rate, whichever is lower, is provided."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Interest subvention of 6% per annum or 50% of the applicable interest rate, whichever is lower, is provided.\n<br>\n\n",
+            "question": "What is the rate of interest subvention provided?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The interest subvention is available for 5 years including 1 year moratorium period."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The interest subvention is available for 5 years including 1 year moratorium period.\n<br>\n\n",
+            "question": "For how long is the interest subvention available?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Feedstocks such as cereals, molasses, sugarcane, sugar beet, sorghum, and other approved materials are eligible."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Feedstocks such as cereals, molasses, sugarcane, sugar beet, sorghum, and other approved materials are eligible.\n<br>\n\n",
+            "question": "Which feedstocks are eligible for ethanol production under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The beneficiary must supply at least 75% of ethanol produced from the additional capacity to Oil Marketing Companies for blending with petrol."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The beneficiary must supply at least 75% of ethanol produced from the additional capacity to Oil Marketing Companies for blending with petrol.\n<br>\n\n",
+            "question": "Is there any condition regarding ethanol supply?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, grain-based distilleries are eligible if they use or propose to use dry milling technique for DDGS production."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, grain-based distilleries are eligible if they use or propose to use dry milling technique for DDGS production.\n<br>\n\n",
+            "question": "Are grain based distilleries eligible for assistance?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes, molasses based distilleries must install an approved Zero Liquid Discharge system."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes, molasses based distilleries must install an approved Zero Liquid Discharge system.\n<br>\n\n",
+            "question": "Is Zero Liquid Discharge mandatory for molasses based distilleries?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applicants can submit the application online through the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "DFPD portal"
+                      }
+                    ],
+                    "link": "http://sugarethanol.nic.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " notified under the scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applicants can submit the application online through the [DFPD portal](http://sugarethanol.nic.in/) notified under the scheme.\n<br>\n\n",
+            "question": "Where can applicants submit the application?"
+          }
+        ]
+      },
+      "schemeId": "6a0ffb8b4cb84145df9309a7"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

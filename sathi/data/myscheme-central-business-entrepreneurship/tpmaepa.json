@@ -1,0 +1,839 @@
+{
+  "slug": "tpmaepa",
+  "source_url": "https://www.myscheme.gov.in/schemes/tpmaepa",
+  "listing_card": "The Prime Minister’s Awards for Excellence in Public Administration\nMinistry Of Personnel, Public Grievances And Pensions\nThe scheme aims to reward innovation and governance excellence, this scheme provides recognition and a ₹20,00,000 incentive to districts and organizations.\nCivil Servants\nFinancial Assistance\nGovernment Organization\nInnovation",
+  "detail": {
+    "data": {
+      "_id": "69c1335931e57cf3f03b4e94",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 01:"
+                  },
+                  {
+                    "text": " The applicant should submit the application online in the prescribed format."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 02: "
+                  },
+                  {
+                    "text": "The applicant should upload all required documents and supporting evidence."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 03: "
+                  },
+                  {
+                    "text": "The screening committee conducts first-stage shortlisting."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 04: "
+                  },
+                  {
+                    "text": "The applicant may present the project and feedback is collected from beneficiaries."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 05: "
+                  },
+                  {
+                    "text": "A second-stage screening is conducted based on presentation and feedback."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 06: "
+                  },
+                  {
+                    "text": "Spot study is conducted by a Central Government team."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 07: "
+                  },
+                  {
+                    "text": "The Expert Committee evaluates applications and recommends shortlisted candidates."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Step 08: "
+                  },
+                  {
+                    "text": "The Empowered Committee reviews and finalizes recommendations."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "NOTE:"
+                  }
+                ],
+                "type": "block_quote"
+              },
+              {
+                "children": [
+                  {
+                    "children": [
+                      {
+                        "text": "The applicant should submit applications for schemes related to water, health, education, aspirational districts, or innovation."
+                      }
+                    ],
+                    "type": "list_item"
+                  }
+                ],
+                "type": "ul_list"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Step 01:** The applicant should submit the application online in the prescribed format.\n**Step 02:** The applicant should upload all required documents and supporting evidence.\n**Step 03:** The screening committee conducts first-stage shortlisting.\n**Step 04:** The applicant may present the project and feedback is collected from beneficiaries.\n**Step 05:** A second-stage screening is conducted based on presentation and feedback.\n**Step 06:** Spot study is conducted by a Central Government team.\n**Step 07:** The Expert Committee evaluates applications and recommends shortlisted candidates.\n**Step 08:** The Empowered Committee reviews and finalizes recommendations.\n> **NOTE:**\n\n\n- The applicant should submit applications for schemes related to water, health, education, aspirational districts, or innovation.\n\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": {
+            "label": "Department of Administrative Reforms and Public Grievances",
+            "value": 15785557
+          },
+          "nodalMinistryName": {
+            "label": "Ministry Of Personnel, Public Grievances And Pensions",
+            "value": 1578
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            },
+            {
+              "label": "Skills & Employment",
+              "value": "628ce85cd6d1a3bde4685304"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "The Prime Minister’s Awards for Excellence in Public Administration",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "TPMAEPA",
+          "schemeSubCategory": null,
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Government Organization",
+            "Financial Assistance",
+            "Innovation",
+            "Civil Servants"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            },
+            {
+              "label": "Government Organisation",
+              "value": "government-organisation"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be a District, Central Government Organization, State Government Organization, or Implementing Unit."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should have implemented the project between 1 April 2020 and 30 September 2022."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should demonstrate measurable outcomes across governance, qualitative, and quantitative parameters."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should provide evidence of innovation, sustainability, and replicability."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should ensure citizen participation (Jan Bhagidari) in the implementation."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The applicant should be represented by an incumbent officer."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The applicant should be a District, Central Government Organization, State Government Organization, or Implementing Unit.\n1. The applicant should have implemented the project between 1 April 2020 and 30 September 2022.\n1. The applicant should demonstrate measurable outcomes across governance, qualitative, and quantitative parameters.\n1. The applicant should provide evidence of innovation, sustainability, and replicability.\n1. The applicant should ensure citizen participation (Jan Bhagidari) in the implementation.\n1. The applicant should be represented by an incumbent officer.\n\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Benefits:",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "A trophy is awarded to the selected district/organization once annually."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Scroll (certificate of recognition)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Financial incentive of ₹20,00,000 per awardee."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The incentive amount is to be used for project implementation or bridging resource gaps in public welfare."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "A letter of appreciation was issued to contributing officers; included in the Performance Appraisal Dossier."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "bold": true,
+                  "text": "Mode of Disbursement",
+                  "underline": true
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The trophy and scroll are physically presented."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Financial incentives are transferred to the awarded district/organization."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "On the occasion of Civil Services Day (around 21 April)."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "One-time award; funds must be utilized for public welfare purposes."
+                    }
+                  ],
+                  "type": "list_item"
+                }
+              ],
+              "type": "ul_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "**Benefits:**\n\n- A trophy is awarded to the selected district/organization once annually.\n- Scroll (certificate of recognition).\n- Financial incentive of ₹20,00,000 per awardee.\n- The incentive amount is to be used for project implementation or bridging resource gaps in public welfare.\n- A letter of appreciation was issued to contributing officers; included in the Performance Appraisal Dossier.\n\n**Mode of Disbursement**\n\n- The trophy and scroll are physically presented.\n- Financial incentives are transferred to the awarded district/organization.\n- On the occasion of Civil Services Day (around 21 April).\n- One-time award; funds must be utilized for public welfare purposes.\n\n<br>\n\n",
+          "briefDescription": "The scheme aims to reward innovation and governance excellence, this scheme provides recognition and a ₹20,00,000 incentive to districts and organizations.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "The \"Prime Minister’s Awards for Excellence in Public Administration\" scheme has been launched by the Department of Administrative Reforms and Public Grievances, Ministry Of Personnel, Public Grievances And Pensions, Government of India. The scheme aims to recognize, acknowledge and reward extraordinary, innovative, and impactful work done by districts, organizations, and civil servants in public administration, with a focus on good governance, qualitative outcomes, and last-mile service delivery."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "The &quot;Prime Minister’s Awards for Excellence in Public Administration&quot; scheme has been launched by the Department of Administrative Reforms and Public Grievances, Ministry Of Personnel, Public Grievances And Pensions, Government of India. The scheme aims to recognize, acknowledge and reward extraordinary, innovative, and impactful work done by districts, organizations, and civil servants in public administration, with a focus on good governance, qualitative outcomes, and last-mile service delivery.\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://awards.gov.in/Home/AwardLibrary"
+            },
+            {
+              "title": "Official Website",
+              "url": "https://awards.gov.in/Home/AwardLibrary"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "tpmaepa"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "69c1335f31e57cf3f03b4eb6",
+      "en": {
+        "documentsRequired_md": "\n- Executive Summary Of Project\n- Detailed Project Report (Including Governance, Qualitative And Quantitative Aspects)\n- Supporting Documents And Evidence\n- Field Photographs (Maximum 10)\n- Flow Charts And Process Documents\n- Short Film (3–5 Minutes Duration)\n- Beneficiary Feedback Details\n- Sustainability Plan And Replication Toolkit (For Innovation Category)\n- Authorization Letter Of Incumbent Officer\n- Index Of Abbreviations And Acronyms\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Executive Summary Of Project"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Detailed Project Report (Including Governance, Qualitative And Quantitative Aspects)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Supporting Documents And Evidence"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Field Photographs (Maximum 10)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Flow Charts And Process Documents"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Short Film (3–5 Minutes Duration)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Beneficiary Feedback Details"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Sustainability Plan And Replication Toolkit (For Innovation Category)"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Authorization Letter Of Incumbent Officer"
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Index Of Abbreviations And Acronyms"
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ul_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "69c1335931e57cf3f03b4e94"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "69c21f26f84ce137a9ab609f",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme was launched in 2006 and has been restructured periodically to enhance governance outcomes."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme was launched in 2006 and has been restructured periodically to enhance governance outcomes.\n<br>\n\n",
+            "question": "When was the scheme launched?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Districts, central government organizations, state government organizations, and implementing units are eligible to apply."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Districts, central government organizations, state government organizations, and implementing units are eligible to apply.\n<br>\n\n",
+            "question": "Who is eligible to apply for these awards?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications are evaluated based on governance, qualitative, and quantitative parameters."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications are evaluated based on governance, qualitative, and quantitative parameters.\n<br>\n\n",
+            "question": "What are the key evaluation parameters for the awards?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The award includes a financial incentive of ₹20,00,000 along with a trophy and a scroll."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The award includes a financial incentive of ₹20,00,000 along with a trophy and a scroll.\n<br>\n\n",
+            "question": "What is the financial incentive provided under the award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The incentive amount must be used for project implementation or bridging resource gaps in public welfare."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The incentive amount must be used for project implementation or bridging resource gaps in public welfare.\n<br>\n\n",
+            "question": "How should the incentive amount be utilized?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications must be submitted online in the prescribed format with all required documents."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications must be submitted online in the prescribed format with all required documents.\n<br>\n\n",
+            "question": "How can applications be submitted for the award?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Only an incumbent officer or an authorized representative can submit and represent the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Only an incumbent officer or an authorized representative can submit and represent the application.\n<br>\n\n",
+            "question": "Who can represent the applicant organization or district?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The project should have been implemented between 1 April 2020 and 30 September 2022."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The project should have been implemented between 1 April 2020 and 30 September 2022.\n<br>\n\n",
+            "question": "What is the eligible time period for project implementation?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme covers categories like water, health, education, aspirational districts, and innovation."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme covers categories like water, health, education, aspirational districts, and innovation.\n<br>\n\n",
+            "question": "What categories are covered under this scheme? "
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The innovation category requires evidence of impact, sustainability, and a replication toolkit."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The innovation category requires evidence of impact, sustainability, and a replication toolkit.\n<br>\n\n",
+            "question": "What is required for the innovation category?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Applications go through multi-stage evaluation including screening, presentations, and field verification."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Applications go through multi-stage evaluation including screening, presentations, and field verification.\n<br>\n\n",
+            "question": "What is the process of evaluation for the applications?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Jan Bhagidari is important as it reflects citizen participation and strengthens governance outcomes."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Jan Bhagidari is important as it reflects citizen participation and strengthens governance outcomes.\n<br>\n\n",
+            "question": "Why is Jan Bhagidari important in this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The final approval for the awards is given by the Prime Minister of India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The final approval for the awards is given by the Prime Minister of India.\n<br>\n\n",
+            "question": "Who gives the final approval for the awards?"
+          }
+        ]
+      },
+      "schemeId": "69c1335931e57cf3f03b4e94"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

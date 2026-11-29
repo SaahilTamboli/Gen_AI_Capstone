@@ -1,0 +1,671 @@
+{
+  "slug": "isfepqisaradochfiotpeset",
+  "source_url": "https://www.myscheme.gov.in/schemes/isfepqisaradochfiotpeset",
+  "listing_card": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: HRD for implementation of the proposed program: Engaging Spice Extension Trainees\nMinistry Of Commerce And Industry\nThe objective of the scheme is to assist the Spices Board in implementing its programmes while improving the employability of technically qualified unemployed youth belonging to SC/ST and other eligible categories by engaging them as Spice Extension Trainees.\nEngaging Spice\nExtension Trainees\nUnemployed\nYouth",
+  "detail": {
+    "data": {
+      "_id": "6a4cdd14cbdbcd92d5d65285",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "ServicesPlus"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " website."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Click on the “"
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "Register” "
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/citizenRegistration.html",
+                    "type": "link"
+                  },
+                  {
+                    "text": "option on the homepage."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Review all details carefully and submit the registration form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Login",
+                    "underline": true
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 1: The applicant should visit the ServicesPlus website and click on "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "“Login.”"
+                      }
+                    ],
+                    "link": "https://serviceonline.gov.in/dbt/loginWindow.do",
+                    "type": "link"
+                  },
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 2: Enter your Email ID, Password, and Captcha."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 3: Select the relevant service/scheme name."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 4: Fill in the required details in the application form."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 5: Submit the application."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration**\nStep 1: The applicant should visit the [ServicesPlus](https://serviceonline.gov.in/dbt/) website.\nStep 2: Click on the “[Register” ](https://serviceonline.gov.in/dbt/citizenRegistration.html)option on the homepage.\nStep 3: Fill out the registration form by entering Full Name, Email ID, Mobile Number, Password, selecting State, and Captcha.\nStep 4: Review all details carefully and submit the registration form.\nStep 5: An OTP will be sent to your registered mobile number or email; enter the OTP and click “Verify.”\nStep 6: Registration will be completed successfully, and a confirmation message will be displayed or sent via email.\n**Login**\nStep 1: The applicant should visit the ServicesPlus website and click on [“Login.”](https://serviceonline.gov.in/dbt/loginWindow.do)\nStep 2: Enter your Email ID, Password, and Captcha.\nStep 3: Select the relevant service/scheme name.\nStep 4: Fill in the required details in the application form.\nStep 5: Submit the application.\n<br>\n\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Commerce And Industry",
+            "value": 1565
+          },
+          "otherDepartmentNames": null,
+          "otherMinistryName": null,
+          "schemeCategory": [
+            {
+              "label": "Banking,Financial Services and Insurance",
+              "value": "628ce7f6d6d1a3bde46852d0"
+            },
+            {
+              "label": "Agriculture,Rural & Environment",
+              "value": "628ce6ead6d1a3bde4685252"
+            },
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Individual",
+          "schemeName": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: HRD for implementation of the proposed program: Engaging Spice Extension Trainees",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "ISFEPQISARADOCHFIOTPESET",
+          "schemeSubCategory": [
+            {
+              "label": "Financial assistance",
+              "value": "Financial assistance"
+            },
+            {
+              "label": "Agricultural Inputs- seeds, fertilizer etc.",
+              "value": "Agricultural Inputs- seeds, fertilizer etc."
+            }
+          ],
+          "schemeType": {
+            "label": "Centrally Sponsored Scheme",
+            "value": "centrally-sponsored-scheme"
+          },
+          "state": null,
+          "tags": [
+            "Engaging Spice",
+            "Extension Trainees",
+            "Unemployed",
+            "Youth"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "Individual",
+              "value": "individual"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "text": "1.All spice growing States and regions in India/UT"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "2. Selection process depends on COVID protocols and sourcing of candidates through media and Board’s website. Selection will be through walk-in-test."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "3.Selected candidates will undergo training as Spice Extension Trainee for assisting Board’s regular Officers on technical aspects and simultaneously getting trained on various aspects of spice cultivation, post-harvest improvement, export etc."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "4.Selected candidates have to enter into an agreement with Spices Board"
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "5.Training will be temporary, for a period of one year, likely to be extended for one more year depending on performance and getting automatically terminated on completion of two years or before as agreed in the prescribed MoU."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "eligibilityDescription_md": "1.All spice growing States and regions in India/UT\n2. Selection process depends on COVID protocols and sourcing of candidates through media and Board’s website. Selection will be through walk-in-test.\n3.Selected candidates will undergo training as Spice Extension Trainee for assisting Board’s regular Officers on technical aspects and simultaneously getting trained on various aspects of spice cultivation, post-harvest improvement, export etc.\n4.Selected candidates have to enter into an agreement with Spices Board\n5.Training will be temporary, for a period of one year, likely to be extended for one more year depending on performance and getting automatically terminated on completion of two years or before as agreed in the prescribed MoU.\n<br>\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 1,
+            "label": "Cash",
+            "value": "cash"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "₹20,000/- per personnel per month for training period of two years, as Spice Extension Trainees."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Selection will be minimum 70% from SC/ST category and remaining from General category."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Stipend as above and TA/DA will be provided as per norms."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ol_list"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "benefits_md": "\n1. ₹20,000/- per personnel per month for training period of two years, as Spice Extension Trainees.\n1. Selection will be minimum 70% from SC/ST category and remaining from General category.\n1. Stipend as above and TA/DA will be provided as per norms.\n\n<br>\n\n",
+          "briefDescription": "The objective of the scheme is to assist the Spices Board in implementing its programmes while improving the employability of technically qualified unemployed youth belonging to SC/ST and other eligible categories by engaging them as Spice Extension Trainees.",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "text": "Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom: HRD for Implementation of the Proposed Programme – Engaging Spice Extension Trainees is implemented by the Spices Board, India under the Ministry of Commerce and Industry."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The objective of the scheme is to assist the Spices Board in implementing its programmes while improving the employability of technically qualified unemployed youth belonging to SC/ST and other eligible categories by engaging them as Spice Extension Trainees."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": "The scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion & Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26)."
+                }
+              ],
+              "type": "paragraph"
+            },
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "detailedDescription_md": "Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom: HRD for Implementation of the Proposed Programme – Engaging Spice Extension Trainees is implemented by the Spices Board, India under the Ministry of Commerce and Industry.\nThe objective of the scheme is to assist the Spices Board in implementing its programmes while improving the employability of technically qualified unemployed youth belonging to SC/ST and other eligible categories by engaging them as Spice Extension Trainees.\nThe scheme is being implemented in accordance with the modalities and guidelines approved by the Competent Authority under the Integrated Scheme for Export Promotion &amp; Quality Improvement in Spices and Research and Development of Cardamom during the 15th Finance Commission period (2021–22 to 2025–26).\n<br>\n\n",
+          "exclusions": [
+            {
+              "children": [
+                {
+                  "text": ""
+                }
+              ],
+              "type": "paragraph"
+            }
+          ],
+          "exclusions_md": "<br>\n\n",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://www.indianspices.com/export_oriented_prod.html"
+            },
+            {
+              "title": "Application Portal",
+              "url": "https://serviceonline.gov.in/dbt/login.do"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "isfepqisaradochfiotpeset"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "6a4cdd2ce0e5d9b1772789f7",
+      "en": {
+        "documentsRequired_md": "a) Degree certificate to prove basic qualification, experience certificate and certificates of other qualifications if any\nb) Adhar card\nc)Certificate to prove SC/ST category\nd) Passport size photograph\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "text": "a) Degree certificate to prove basic qualification, experience certificate and certificates of other qualifications if any"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "b) Adhar card"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "c)Certificate to prove SC/ST category"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": "d) Passport size photograph"
+              }
+            ],
+            "type": "paragraph"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "6a4cdd14cbdbcd92d5d65285"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "6a4cde9ce0e5d9b1772792d4",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme aims to assist the Spices Board in implementing its programmes while improving the employability of technically qualified unemployed youth, especially those belonging to SC/ST and other eligible categories."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme aims to assist the Spices Board in implementing its programmes while improving the employability of technically qualified unemployed youth, especially those belonging to SC/ST and other eligible categories.\n<br>\n\n",
+            "question": "What is the objective of the Engaging Spice Extension Trainees scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The scheme is implemented by the Spices Board, India under the Ministry of Commerce and Industry, Government of India."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The scheme is implemented by the Spices Board, India under the Ministry of Commerce and Industry, Government of India.\n<br>\n\n",
+            "question": "Who implements this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Technically qualified unemployed youth who meet the educational and other eligibility criteria prescribed by the Spices Board can apply."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Technically qualified unemployed youth who meet the educational and other eligibility criteria prescribed by the Spices Board can apply.\n<br>\n\n",
+            "question": "Who can apply for this scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Yes. At least 70% of the trainees are selected from the SC/ST category, and the remaining positions are filled from the General category."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Yes. At least 70% of the trainees are selected from the SC/ST category, and the remaining positions are filled from the General category.\n<br>\n\n",
+            "question": "Is there any reservation under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Selected trainees receive a stipend of ₹20,000 per month during the training period."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Selected trainees receive a stipend of ₹20,000 per month during the training period.\n<br>\n\n",
+            "question": "What financial assistance is provided?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The initial training period is one year, which may be extended by one additional year based on the trainee's performance, subject to a maximum of two years."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The initial training period is one year, which may be extended by one additional year based on the trainee&#39;s performance, subject to a maximum of two years.\n<br>\n\n",
+            "question": "What is the duration of the training?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The training is conducted in all spice-growing States, Union Territories, and regions of India, depending on the requirements of the Spices Board."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The training is conducted in all spice-growing States, Union Territories, and regions of India, depending on the requirements of the Spices Board.\n<br>\n\n",
+            "question": "Where can the training be undertaken?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Vacancies and selection details are publicized through the Spices Board's website and other media, as applicable."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Vacancies and selection details are publicized through the Spices Board&#39;s website and other media, as applicable.\n<br>\n\n",
+            "question": "How will candidates be informed about the selection process?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Selected trainees receive practical training in spice cultivation, post-harvest management, export procedures, and other technical aspects, while assisting the Board's regular officers."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": ""
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Selected trainees receive practical training in spice cultivation, post-harvest management, export procedures, and other technical aspects, while assisting the Board&#39;s regular officers.\n<br>\n\n",
+            "question": "What training will the selected candidates receive?"
+          }
+        ]
+      },
+      "schemeId": "6a4cdd14cbdbcd92d5d65285"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}

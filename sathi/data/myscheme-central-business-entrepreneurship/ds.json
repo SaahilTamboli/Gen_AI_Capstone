@@ -1,0 +1,490 @@
+{
+  "slug": "ds",
+  "source_url": "https://www.myscheme.gov.in/schemes/ds",
+  "listing_card": "Design Scheme Under MSME Innovative Scheme\nMinistry Of Micro, Small and Medium Enterprises\nDesign scheme will help MSMEs to avail advice on all aspects of design. It helps MSMEs realize and achieve their design-related objectives. This specialist advice will be provided by experienced designers for new product development as well as enhancing existing product portfolio.\nBusiness & Entrepreneurship\nFinancial Support\nProduct Design\nProduct Development",
+  "detail": {
+    "data": {
+      "_id": "65a266546093f0fa331e7eb0",
+      "en": {
+        "applicationProcess": [
+          {
+            "mode": "Online",
+            "process": [
+              {
+                "children": [
+                  {
+                    "bold": true,
+                    "text": "Registration Process:"
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 01: After opening the website "
+                  },
+                  {
+                    "children": [
+                      {
+                        "text": "https://innovative.msme.gov.in/"
+                      }
+                    ],
+                    "link": "https://innovative.msme.gov.in/",
+                    "type": "link"
+                  },
+                  {
+                    "text": " , click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Design"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 02: On the next window, click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Join Design Scheme."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 03: Put the "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Udyam Registration Number"
+                  },
+                  {
+                    "text": " along with the "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Registered Moblile Number"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              },
+              {
+                "children": [
+                  {
+                    "text": "Step 04: Click on "
+                  },
+                  {
+                    "bold": true,
+                    "text": "Validate"
+                  },
+                  {
+                    "text": "."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "process_md": "**Registration Process:**\nStep 01: After opening the website [https://innovative.msme.gov.in/](https://innovative.msme.gov.in/) , click on **Design**.\nStep 02: On the next window, click on **Join Design Scheme.**\nStep 03: Put the **Udyam Registration Number** along with the **Registered Moblile Number**.\nStep 04: Click on **Validate**.\n"
+          }
+        ],
+        "basicDetails": {
+          "dbtScheme": false,
+          "level": {
+            "label": "Central",
+            "value": "central"
+          },
+          "nodalDepartmentName": null,
+          "nodalMinistryName": {
+            "label": "Ministry Of Micro, Small and Medium Enterprises",
+            "value": 497
+          },
+          "schemeCategory": [
+            {
+              "label": "Business & Entrepreneurship",
+              "value": "628ce733d6d1a3bde4685278"
+            }
+          ],
+          "schemeFor": "Infra",
+          "schemeName": "Design Scheme Under MSME Innovative Scheme",
+          "schemeOpenDate": null,
+          "schemeShortTitle": "DS",
+          "schemeSubCategory": [
+            {
+              "label": "Setting up / start-up / entrepreneurship",
+              "value": "Setting up / start-up / entrepreneurship"
+            }
+          ],
+          "schemeType": {
+            "label": "Central Sector Scheme",
+            "value": "central-sector-scheme"
+          },
+          "tags": [
+            "Product Design",
+            "Product Development",
+            "Financial Support",
+            "Business & Entrepreneurship"
+          ],
+          "targetBeneficiaries": [
+            {
+              "label": "University / Institution",
+              "value": "institution"
+            },
+            {
+              "label": "Business Entity",
+              "value": "business-entity"
+            }
+          ]
+        },
+        "eligibilityCriteria": {
+          "eligibilityDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "The beneficiary unit(s) must typically be a registered micro, small or medium enterprises."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Should have a valid Udyog Aadhaar Memorandum (UAM) or Udyam Registration certificate."
+                    }
+                  ],
+                  "type": "list_item"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "ol_list"
+            }
+          ],
+          "eligibilityDescription_md": "\n1. The beneficiary unit(s) must typically be a registered micro, small or medium enterprises.\n1. Should have a valid Udyog Aadhaar Memorandum (UAM) or Udyam Registration certificate.\n\n"
+        },
+        "schemeContent": {
+          "benefitTypes": {
+            "id": 3,
+            "label": "Composite",
+            "value": "composite"
+          },
+          "benefits": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Design Project:"
+                    },
+                    {
+                      "text": " Financial assistance under this activity will be utilised for engagement of design consultants for design interventions and expenses pertaining to development of prototype/product. For the design projects approved for any MSME, 75% (Micro) and 60% (Small & Medium) of the total project cost will be contributed by Government of India, up to a maximum of ₹ 40,000,00/- and the remaining project cost will be borne by MSMEs and deposited to the IA."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The total project cost will be provided as a grant in 3 stages:"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Stage 1: Strategy & Concept- 40%"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Stage 2: Detail Design - 30%"
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "Stage 3: Successful Completion of the prototype/product and Final Report submission - 30%."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": ""
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Student Project:"
+                    },
+                    {
+                      "text": " This component supports design work of bona-fide students by providing financial assistance up to ₹ 2,50,000/-. For the student design projects approved for any MSME,75% of the total project cost will be contributed by Government of India, up to a maximum of ₹ 2,50,000/- and the remaining project cost will be borne by MSME and deposited to the IA."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "benefits_md": "**Design Project:** Financial assistance under this activity will be utilised for engagement of design consultants for design interventions and expenses pertaining to development of prototype/product. For the design projects approved for any MSME, 75% (Micro) and 60% (Small &amp;amp; Medium) of the total project cost will be contributed by Government of India, up to a maximum of ₹ 40,000,00/- and the remaining project cost will be borne by MSMEs and deposited to the IA.\nThe total project cost will be provided as a grant in 3 stages:\nStage 1: Strategy &amp;amp; Concept- 40%\nStage 2: Detail Design - 30%\nStage 3: Successful Completion of the prototype/product and Final Report submission - 30%.\n&lt;br&gt;\n\n**Student Project:** This component supports design work of bona-fide students by providing financial assistance up to ₹ 2,50,000/-. For the student design projects approved for any MSME,75% of the total project cost will be contributed by Government of India, up to a maximum of ₹ 2,50,000/- and the remaining project cost will be borne by MSME and deposited to the IA.\n",
+          "briefDescription": "Design scheme will help MSMEs to avail advice on all aspects of design. It helps MSMEs realize and achieve their design-related objectives. This specialist advice will be provided by experienced designers for new product development as well as enhancing existing product portfolio.\n",
+          "detailedDescription": [
+            {
+              "children": [
+                {
+                  "children": [
+                    {
+                      "text": "Launched by the Ministry of Micro, Small & Medium Enterprises ,Design scheme will help MSMEs to avail advice on all aspects of design. It helps MSMEs realize and achieve their design-related objectives. This specialist advice will be provided by experienced designers for new product development as well as enhancing existing product portfolio."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "text": "The Design scheme is divided in two major parts, viz., Design Projects and Design Awareness Programme."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Design Project:"
+                    },
+                    {
+                      "text": " To facilitate MSMEs to develop new design strategies and or design-related products through interventions and consultancy."
+                    }
+                  ],
+                  "type": "paragraph"
+                },
+                {
+                  "children": [
+                    {
+                      "bold": true,
+                      "text": "Design Awareness Programme:"
+                    },
+                    {
+                      "text": " The objective is to create general awareness and sensitization about the value and power of design for businesses through seminars, talks, workshops etc. The purpose of these activities is to sensitize MSMEs about the usage of design/innovation in various facets of their industry."
+                    }
+                  ],
+                  "type": "paragraph"
+                }
+              ],
+              "type": "align_justify"
+            }
+          ],
+          "detailedDescription_md": "Launched by the Ministry of Micro, Small &amp;amp; Medium Enterprises ,Design scheme will help MSMEs to avail advice on all aspects of design. It helps MSMEs realize and achieve their design-related objectives. This specialist advice will be provided by experienced designers for new product development as well as enhancing existing product portfolio.\nThe Design scheme is divided in two major parts, viz., Design Projects and Design Awareness Programme.\n**Design Project:** To facilitate MSMEs to develop new design strategies and or design-related products through interventions and consultancy.\n**Design Awareness Programme:** The objective is to create general awareness and sensitization about the value and power of design for businesses through seminars, talks, workshops etc. The purpose of these activities is to sensitize MSMEs about the usage of design/innovation in various facets of their industry.\n",
+          "exclusions_md": "",
+          "references": [
+            {
+              "title": "Guidelines",
+              "url": "https://innovative.msme.gov.in/Home/AboutUs"
+            },
+            {
+              "title": "FAQs",
+              "url": "https://innovative.msme.gov.in/Documents/MSME_InnovativeFAQ.pdf"
+            }
+          ],
+          "schemeImageUrl": ""
+        },
+        "schemeDefinitions": []
+      },
+      "slug": "ds"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "required_documents": {
+    "data": {
+      "_id": "65a2666c6093f0fa331e7ec8",
+      "en": {
+        "documentsRequired_md": "\n1. Udyog Aadhaar Memorandum (UAM) or Udyam Registration (UR) certificate.\n1. UAM Registered mobile number.\n\n<br>\n\n",
+        "documents_required": [
+          {
+            "children": [
+              {
+                "children": [
+                  {
+                    "text": "Udyog Aadhaar Memorandum (UAM) or Udyam Registration (UR) certificate."
+                  }
+                ],
+                "type": "list_item"
+              },
+              {
+                "children": [
+                  {
+                    "text": "UAM Registered mobile number."
+                  }
+                ],
+                "type": "list_item"
+              }
+            ],
+            "type": "ol_list"
+          },
+          {
+            "children": [
+              {
+                "text": ""
+              }
+            ],
+            "type": "paragraph"
+          }
+        ]
+      },
+      "schemeId": "65a266546093f0fa331e7eb0"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "faqs": {
+    "data": {
+      "_id": "65a268326093f0fa331e802c",
+      "en": {
+        "faqs": [
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The objective of this component is to bring Indian manufacturing sector and Design expertise/ Design fraternity on to a common platform. It aims to provide expert advice and cost-effective solution on real time design problems for new product development, its continuous improvement and value addition in existing/new products."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The objective of this component is to bring Indian manufacturing sector and Design expertise/ Design fraternity on to a common platform. It aims to provide expert advice and cost-effective solution on real time design problems for new product development, its continuous improvement and value addition in existing/new products.\n",
+            "question": "What is the objectives of Design Scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The Design scheme is divided in two major parts, viz., Design Projects and Design Awareness Programme.\na. Design Project - To facilitate MSMEs to develop new design strategies and or design related products through interventions and consultancy. \nb. Design Awareness Programme: The objective is to create general awareness and sensitization about the value and power of design for businesses through seminars, talks, workshops etc. The purpose of these activities is to sensitize MSMEs about the usage of design/innovation in various facets of their industry. \n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The Design scheme is divided in two major parts, viz., Design Projects and Design Awareness Programme.\na. Design Project - To facilitate MSMEs to develop new design strategies and or design related products through interventions and consultancy. \nb. Design Awareness Programme: The objective is to create general awareness and sensitization about the value and power of design for businesses through seminars, talks, workshops etc. The purpose of these activities is to sensitize MSMEs about the usage of design/innovation in various facets of their industry. \n\n",
+            "question": "What are the broad activities of MSME Innovative scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Two types of financial assistance provided under the scheme: Design Project and Student Project."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Two types of financial assistance provided under the scheme: Design Project and Student Project.\n",
+            "question": "What type of  financial assistance provided under the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The beneficiary unit(s) must typically be a registered micro, small or medium enterprises as per the\ndefinition in MSMED and should have a valid UAM or Udyam Registration. The manufacturing MSMEs may be a profitable entity preferably in the last 1 year of its operations.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The beneficiary unit(s) must typically be a registered micro, small or medium enterprises as per the\ndefinition in MSMED and should have a valid UAM or Udyam Registration. The manufacturing MSMEs may be a profitable entity preferably in the last 1 year of its operations.\n\n",
+            "question": "Who can take the benefit of the scheme?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "The implementing agencies for the Scheme, presently, are: Indian Institute of Science (IISc), Bengaluru, IITs (Kanpur, Indore, BHU, Roorkee, Ropar, Bhubaneshwar), NITs (Tiruchirappalli, Warangal, Silchar, Arunachal Pradesh, Jaipur, Allahabad, J&K, Bhopal, Nagpur, Calicut, Kurukshetra, Surathkal, Raipur). "
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "The implementing agencies for the Scheme, presently, are: Indian Institute of Science (IISc), Bengaluru, IITs (Kanpur, Indore, BHU, Roorkee, Ropar, Bhubaneshwar), NITs (Tiruchirappalli, Warangal, Silchar, Arunachal Pradesh, Jaipur, Allahabad, J&K, Bhopal, Nagpur, Calicut, Kurukshetra, Surathkal, Raipur). \n",
+            "question": "Who will implement the scheme throughout the country?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Under MSME Innovative scheme, a MSME Innovative portal has been developed. Now all the proposals/ application will uploaded on the Innovative portal i.e ( https://innovative.msme.gov.in ) under the respective scheme component of MSME Innovative scheme.\n"
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Under MSME Innovative scheme, a MSME Innovative portal has been developed. Now all the proposals/ application will uploaded on the Innovative portal i.e ( https://innovative.msme.gov.in ) under the respective scheme component of MSME Innovative scheme.\n\n",
+            "question": "How the proposals may be submitted ?"
+          },
+          {
+            "answer": [
+              {
+                "children": [
+                  {
+                    "text": "Project Monitoring and Advisory Committee (PMAC) is set-up at the office of AS&DC (MSME), who looks after the Planning, Screening, identification and such other function as deemed fit."
+                  }
+                ],
+                "type": "paragraph"
+              }
+            ],
+            "answer_md": "Project Monitoring and Advisory Committee (PMAC) is set-up at the office of AS&DC (MSME), who looks after the Planning, Screening, identification and such other function as deemed fit.\n",
+            "question": "Who is the Apex Body of the scheme?"
+          }
+        ]
+      },
+      "schemeId": "65a266546093f0fa331e7eb0"
+    },
+    "error": "{}",
+    "errorDescription": "",
+    "status": "Success",
+    "statusCode": 200
+  },
+  "retrieval_errors": []
+}
