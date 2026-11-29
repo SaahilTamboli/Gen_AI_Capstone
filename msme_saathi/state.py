@@ -100,6 +100,8 @@ class MSMEState(TypedDict, total=False):
 
     # Draft, approval gate & submission
     draft_application: dict[str, Any] | None
+    approval_review: str
+    draft_revision: int
     approval_decision: dict[str, Any] | None
     submission_result: dict[str, Any] | None
     final_response: str

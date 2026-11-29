@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "msme-incentive-saathi"
-version = "0.2.0"
-description = "MSME-Incentive Saathi: Industrial capital grant & subsidy navigator (LangGraph + Hybrid RAG + FastMCP + Memory)"
+version = "0.3.0"
+description = "MSME-Incentive Saathi: Industrial capital grant & subsidy navigator (LangGraph + Hybrid RAG + FastMCP + Memory + FastAPI/Security)"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
@@ -18,9 +18,12 @@ dependencies = [
     "rank-bm25>=0.2.2",
     "chromadb>=0.5.0",
     "fastapi>=0.115.0",
+    "starlette>=0.40.0,<2",
     "uvicorn>=0.30.0",
     "httpx>=0.27.0",
     "python-dotenv>=1.0.0",
+    "opentelemetry-sdk>=1.27,<2",
+    "opentelemetry-exporter-otlp-proto-http>=1.27,<2",
 ]
 
 [project.optional-dependencies]
@@ -30,6 +33,9 @@ dev = [
 
 [tool.setuptools.packages.find]
 include = ["msme_saathi*"]
+
+[tool.setuptools.package-data]
+msme_saathi = ["web/*"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

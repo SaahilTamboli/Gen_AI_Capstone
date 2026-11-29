@@ -1,21 +1,25 @@
-"""Production tool bindings wired to Team Member 2's 4 FastMCP server implementations.
+"""Production tool bindings wired to Team Member 2's 4 FastMCP engines and Role 4's approval boundary.
 
-Supports two execution modes seamlessly while keeping 100% identical dict signatures for
-LangGraph nodes (`msme_saathi/agents/*.py`) and pytest suites:
-  - Default fast in-process mode calling the exact FastMCP server engines:
+Supports both execution modes while keeping identical dict signatures for LangGraph nodes:
+  - Default in-process mode calling the 4 FastMCP server engines:
       1. `msme-policies-kb` [READ]  -> Hybrid BM25 + ChromaDB vectors + RRF + Reranker + EN/HI/MR query rewrite
       2. `rule-engine`      [READ]  -> Deterministic Python evaluation over 42 clause-linked JSON rules
       3. `doc-check`        [READ]  -> Structured field extraction + cross-document mismatch detection
-      4. `mock-portal`      [WRITE] -> SQLite-backed draft + SHA-256 payload-verified submission
+      4. `mock-portal`      [WRITE] -> SQLite-backed draft + HMAC/SHA-256 verified submission
   - Live MCP wire-transport mode (`MSME_MCP_TRANSPORT=stdio` or `MSME_MCP_TRANSPORT=http`)
     routing calls over `langchain-mcp-adapters` (`MultiServerMCPClient`).
 """
 
 from __future__ import annotations
 
+from contextlib import closing
+import json
 import os
+import sqlite3
+from threading import Lock
 from typing import Any
 
+from msme_saathi.approval import audit, current, matches, signature
 from msme_saathi.knowledge.doc_checker import (
     compare_document_fields as _compare_docs_impl,
     extract_document_fields as _extract_docs_impl,
@@ -23,7 +27,13 @@ from msme_saathi.knowledge.doc_checker import (
 from msme_saathi.knowledge.hybrid_retriever import get_default_retriever
 from msme_saathi.knowledge.rule_engine import get_default_rule_engine
 from msme_saathi.mcp_servers.portal_db import get_default_portal_db
+from msme_saathi.tool_boundary import scope
 from msme_saathi.tools.mcp_client import call_mcp_tool_sync
+
+# Local lock-protected store for standalone HMAC-signed submissions (outside DemoRunner DB scope)
+_PORTAL_SUBMISSIONS: dict[str, dict[str, Any]] = {}
+_USED_APPROVALS: dict[str, str] = {}
+_PORTAL_LOCK = Lock()
 
 
 def _wire_mode() -> str | None:
@@ -32,8 +42,11 @@ def _wire_mode() -> str | None:
 
 
 def reset_portal_state() -> None:
-    """Clear mock portal drafts and submissions between test runs."""
+    """Clear both SQLite Portal DB and local signed-submission caches between test runs."""
     get_default_portal_db().reset()
+    with _PORTAL_LOCK:
+        _PORTAL_SUBMISSIONS.clear()
+        _USED_APPROVALS.clear()
 
 
 # ---------------------------------------------------------------------------
@@ -228,8 +241,74 @@ def submit_application(
     draft_id: str,
     payload: dict[str, Any],
     approval_token: str | None = None,
+    *,
+    review: str | None = None,
+    thread_id: str | None = None,
 ) -> dict[str, Any]:
-    """[WRITE — behind approval gate only] Submit approved draft to SQLite Portal DB."""
+    """[WRITE — behind approval gate only] Verify signed approval and persist mock submission.
+
+    - Graph / Runtime flow (`review` / `thread_id` / active `ToolScope`): enforces Role 4's
+      HMAC-signed approval grant (`approval.py`) bound to `(review, thread_id, draft_id, payload)`,
+      emits audit logs, guarantees idempotency, and persists to thread-scoped `demo_submissions`
+      when running under `DemoRunner`.
+    - Direct MCP / Portal DB flow (no `review`/`thread_id`/`ToolScope`): delegates to Role 2's
+      SQLite `MockPortalDB` (or live FastMCP transport) which enforces SHA-256 payload-hash tokens.
+    """
+    active = scope.get()
+    if review is not None or thread_id is not None or active is not None:
+        valid = False
+        if current(review) and isinstance(thread_id, str) and thread_id and (
+            active is None or active.thread_id == thread_id
+        ):
+            try:
+                valid = matches(approval_token, signature("grant", review, thread_id, draft_id, payload))
+            except (TypeError, ValueError):
+                pass
+        if not valid:
+            audit("denied")
+            return {"ok": False, "draft_id": draft_id, "status": "rejected_invalid_approval"}
+
+        tracking_id = f"TRK-{draft_id}"
+        record = {
+            "ok": True,
+            "tracking_id": tracking_id,
+            "draft_id": draft_id,
+            "policy_id": payload.get("policy_id"),
+            "status": "submitted",
+        }
+        if active is not None:
+            with closing(sqlite3.connect(active.database)) as conn, conn:
+                conn.execute("BEGIN IMMEDIATE")
+                stored = conn.execute(
+                    "SELECT grant, record FROM demo_submissions WHERE thread_id = ? AND draft_id = ?",
+                    (thread_id, draft_id),
+                ).fetchone()
+                if stored and matches(approval_token, stored[0]):
+                    audit("duplicate")
+                    return json.loads(stored[1])
+                if stored:
+                    audit("conflict")
+                    return {"ok": False, "draft_id": draft_id, "status": "draft_already_submitted"}
+                conn.execute(
+                    "INSERT INTO demo_submissions VALUES (?, ?, ?, ?)",
+                    (thread_id, draft_id, approval_token, json.dumps(record)),
+                )
+            audit("submitted")
+            return record
+
+        with _PORTAL_LOCK:
+            if tracking_id in _PORTAL_SUBMISSIONS:
+                if _USED_APPROVALS.get(tracking_id) == approval_token:
+                    audit("duplicate")
+                    return _PORTAL_SUBMISSIONS[tracking_id].copy()
+                audit("conflict")
+                return {"ok": False, "draft_id": draft_id, "status": "draft_already_submitted"}
+            _PORTAL_SUBMISSIONS[tracking_id] = record
+            _USED_APPROVALS[tracking_id] = approval_token
+        audit("submitted")
+        return record.copy()
+
+    # Direct FastMCP / Portal DB path (enforces SHA-256 payload-bound token verification)
     mode = _wire_mode()
     if mode:
         return call_mcp_tool_sync(
@@ -247,7 +326,25 @@ def submit_application(
 
 
 def get_application_status(tracking_id: str) -> dict[str, Any]:
-    """Query submitted application status from SQLite Portal DB."""
+    """Query submitted application status from scoped demo DB, local cache, or SQLite Portal DB."""
+    active = scope.get()
+    if active is not None:
+        with closing(sqlite3.connect(active.database)) as conn:
+            row = (
+                conn.execute(
+                    "SELECT record FROM demo_submissions WHERE thread_id = ? AND draft_id = ?",
+                    (active.thread_id, tracking_id.removeprefix("TRK-")),
+                ).fetchone()
+                if tracking_id.startswith("TRK-")
+                else None
+            )
+        return json.loads(row[0]) if row else {"ok": False, "tracking_id": tracking_id, "status": "not_found"}
+
+    with _PORTAL_LOCK:
+        cached = _PORTAL_SUBMISSIONS.get(tracking_id)
+        if cached is not None:
+            return cached.copy()
+
     mode = _wire_mode()
     if mode:
         return call_mcp_tool_sync(
