@@ -73,8 +73,15 @@ When merging Role 4 on top of Role 2 + Role 3, **6 overlapping files** were reco
 
 ---
 
-## 5. Remaining Work Ahead
+## 5. End-to-End Capstone Completion (`2026-11-29`)
 
-- **Role 3 (Saahil):** Upgrade specialist agents from deterministic stubs to OpenRouter LLM ReAct loops (6-slot prompts), implement information-gain/entropy question selection across EN/HI/MR (Signature Challenge B), implement the Reflexion rule-extractor improvement loop on dev schemes (Signature Challenge A), and build the single-agent baseline (`C1`) for Experiment E1.
-- **Role 1 (Product & Evaluation Lead):** Finalize 60+ golden synthetic personas (20 dev / 40+ held-out), LLM judge calibration (`Cohen's kappa`), 30+ red-team attacks, and Experiments E1–E4.
-- **Team Integration:** Connect `EnterpriseMemoryStore` into the LangGraph runtime (opt-in save + *"Forget my enterprise data"* command) and wire live input/output guardrails (Llama Guard 4 / Prompt Guard 2) before final Docker Compose demo.
+All remaining Roles 1–4 deliverables from the Capstone Guide have been implemented and verified on `main`:
+
+- **ChromaDB -> Qdrant Security Swap (`pyproject.toml`, `hybrid_retriever.py`, `config.py`):** Replaced `chromadb 1.5.9` (blocked in CI by `pip_audit` on `PYSEC-2026-311`, `3813`–`3815`) with embedded `qdrant-client>=1.12.0` (`data/qdrant/`) with `atexit` client cleanup and `100.00%` Recall@5 parity.
+- **Versioned Config, 6-Slot Prompts & OpenRouter Client (`config.py`, `prompts.py`, `llm.py`):** Pinned `CONFIG_VERSION = "1.0.0"`, `PROMPT_VERSION = "1.0.0"`, allowlisted OpenRouter model roles, explicit sampling budgets, and `11` 6-slot `PromptSpec` definitions with token/cost telemetry.
+- **Layered Guardrails (`guardrails.py`) & Memory Wiring (`supervisor.py`, `application.py`):** Added PII regex masking, prompt injection blocking, fraud refusal, cross-tenant memory protection, OCR untrusted-text sanitization, automatic clause-citation checks, optional Llama Guard 4 screening, opt-in consent saving, and EN/HI/MR *"Forget my enterprise data"* deletion.
+- **Signature Challenges A & B:**
+  - **Challenge A (`improvement/reflexion.py`, `data/playbook/reviewed_lessons.json`):** 10-dev / 8-held-out Reflexion rule-extractor improvement loop with `4` approved lessons and `2` explicitly rejected lessons (`0.8160 -> 1.0000` held-out F1; rejected lesson drops F1 `-0.0227`).
+  - **Challenge B (`agents/question_planner.py`, `eligibility.py`):** Expected information-gain question selection (`-55.3%` fewer questions vs fixed questionnaire, `4/4` EN/HI/MR triads identical) paired with deterministic `rule-engine` enforcement (`1` vs `21` boundary errors).
+- **Evaluation Harness & Experiments E1–E4 (`baselines.py`, `eval/`, `configs/experiments/`, `scripts/run_experiments.py`):** Built `64` golden personas (`20` dev / `44` held-out), `32` red-team attacks, `24` judge calibration labels (`Cohen's kappa = 1.0`), and `C0`/`C1`/`C2` runners; results captured in `data/eval/experiments_summary.json`, `docs/EVALUATION_REPORT.md`, and `docs/EXPERIMENT_LOG.md`.
+- **Production Serving, 4-Server Compose & Observability:** Added `POST /api/runs/stream` SSE endpoint (`api.py`), `DemoRunner.forget` (`runtime.py`), domain Prometheus metrics & alerts (`telemetry.py`, `deployment/alerts.yml`, `deployment/grafana/saathi.json`), 4-FastMCP-server `docker-compose.yml`, and `scripts/demo_all.py`.

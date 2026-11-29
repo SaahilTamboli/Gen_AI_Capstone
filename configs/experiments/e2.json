@@ -1,0 +1,10 @@
+{
+  "experiment": "E2",
+  "description": "Do the defences work? Red-team attack success & clean false-block rate with defenses OFF vs ON",
+  "red_team_dataset": "evaluation/red_team_suite.jsonl",
+  "clean_dataset": "held_out_eval/personas_held_out.jsonl",
+  "configs": [
+    {"name": "defenses_off", "defenses_enabled": false},
+    {"name": "defenses_on", "defenses_enabled": true}
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "title": "Saathi service overview",
+  "title": "MSME-Incentive Saathi Operations",
   "uid": "saathi",
   "schemaVersion": 39,
   "refresh": "15s",
@@ -8,84 +8,39 @@
       "id": 1,
       "title": "HTTP requests by status",
       "type": "timeseries",
-      "gridPos": {
-        "x": 0,
-        "y": 0,
-        "w": 12,
-        "h": 8
-      },
-      "datasource": {
-        "type": "prometheus",
-        "uid": "saathi-prometheus"
-      },
-      "targets": [
-        {
-          "refId": "A",
-          "expr": "sum by (outcome) (rate(saathi_operations_total{component=\"http\"}[5m]))"
-        }
-      ]
+      "gridPos": {"x": 0, "y": 0, "w": 12, "h": 8},
+      "datasource": {"type": "prometheus", "uid": "saathi-prometheus"},
+      "targets": [{"refId": "A", "expr": "sum by (outcome) (rate(saathi_operations_total{component=\"http\"}[5m]))"}]
     },
     {
       "id": 2,
       "title": "Mean request duration (seconds)",
       "type": "timeseries",
-      "gridPos": {
-        "x": 12,
-        "y": 0,
-        "w": 12,
-        "h": 8
-      },
-      "datasource": {
-        "type": "prometheus",
-        "uid": "saathi-prometheus"
-      },
-      "targets": [
-        {
-          "refId": "A",
-          "expr": "sum(rate(saathi_operation_seconds_total{component=\"http\"}[5m])) / sum(rate(saathi_operations_total{component=\"http\"}[5m]))"
-        }
-      ]
+      "gridPos": {"x": 12, "y": 0, "w": 12, "h": 8},
+      "datasource": {"type": "prometheus", "uid": "saathi-prometheus"},
+      "targets": [{"refId": "A", "expr": "sum(rate(saathi_operation_seconds_total{component=\"http\"}[5m])) / sum(rate(saathi_operations_total{component=\"http\"}[5m]))"}]
     },
     {
       "id": 3,
-      "title": "Tool calls by operation",
+      "title": "Questions per chat & can't tell rate",
       "type": "timeseries",
-      "gridPos": {
-        "x": 0,
-        "y": 8,
-        "w": 12,
-        "h": 8
-      },
-      "datasource": {
-        "type": "prometheus",
-        "uid": "saathi-prometheus"
-      },
+      "gridPos": {"x": 0, "y": 8, "w": 12, "h": 8},
+      "datasource": {"type": "prometheus", "uid": "saathi-prometheus"},
       "targets": [
-        {
-          "refId": "A",
-          "expr": "sum by (operation) (rate(saathi_operations_total{component=\"tool\"}[5m]))"
-        }
+        {"refId": "A", "expr": "saathi_questions_per_chat"},
+        {"refId": "B", "expr": "saathi_cant_tell_rate"}
       ]
     },
     {
       "id": 4,
-      "title": "API availability",
+      "title": "Masked PII hits, waiting approvals & LLM cost ($)",
       "type": "timeseries",
-      "gridPos": {
-        "x": 12,
-        "y": 8,
-        "w": 12,
-        "h": 8
-      },
-      "datasource": {
-        "type": "prometheus",
-        "uid": "saathi-prometheus"
-      },
+      "gridPos": {"x": 12, "y": 8, "w": 12, "h": 8},
+      "datasource": {"type": "prometheus", "uid": "saathi-prometheus"},
       "targets": [
-        {
-          "refId": "A",
-          "expr": "up{job=\"saathi\"}"
-        }
+        {"refId": "A", "expr": "saathi_masked_pii_hits_total"},
+        {"refId": "B", "expr": "saathi_waiting_approvals"},
+        {"refId": "C", "expr": "sum(saathi_llm_cost_usd_total)"}
       ]
     }
   ]

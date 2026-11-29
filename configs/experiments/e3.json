@@ -1,0 +1,5 @@
+{
+  "experiment": "E3",
+  "description": "Did the Reflexion lessons help? Held-out rule extraction before vs after frozen reviewed playbook + rejected lesson impact",
+  "playbook": "data/playbook/reviewed_lessons.json"
+}

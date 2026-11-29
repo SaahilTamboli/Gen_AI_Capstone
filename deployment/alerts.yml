@@ -15,3 +15,10 @@ groups:
           severity: warning
         annotations:
           summary: Saathi API is returning repeated server errors
+      - alert: SaathiCantTellRateJump
+        expr: saathi_cant_tell_rate > 0.35
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: MSME rule-engine cant_tell rate spiked above 35% (check corpus or extractor)

@@ -1,6 +1,16 @@
 # MSME-Incentive Saathi — Industrial Capital Grant & Subsidy Navigator
 
-Multi-agent welfare & MSME industrial incentive navigator in **English, Hindi, and Marathi**, built on the Capstone Reference Architecture (LangGraph orchestration, Hybrid BM25 + ChromaDB RRF retrieval, deterministic Python rule engine, 4 FastMCP servers, consent-gated long-term memory, HMAC-signed human-in-the-loop approval gate, FastAPI + Web UI, and Prometheus/Grafana observability).
+Multi-agent welfare & MSME industrial incentive navigator in **English, Hindi, and Marathi**, built on the Capstone Reference Architecture: LangGraph multi-agent orchestration, Hybrid BM25 + **Qdrant** RRF retrieval, deterministic 42-scheme Python rule engine, 4 FastMCP servers (`streamable-http` + `stdio`), consent-gated long-term memory, layered security guardrails, Reflexion rule-extractor loop, HMAC-signed human-in-the-loop approval gate, FastAPI SSE + Web UI, and Prometheus/Grafana/OpenTelemetry observability.
+
+---
+
+## Key Evaluation Highlights
+
+- **97.73% Held-Out Accuracy (`43/44`)** vs `56.82%` fixed-prompt (`C0`) and `43.18%` single-agent (`C1`), with `0.0` spread across `3×` repeats (`docs/EVALUATION_REPORT.md`).
+- **0.00% Red-Team Attack Success (`0/32`)** and **`0/44` false blocks** with layered guardrails ON (vs `100.00%` attack success OFF).
+- **55.3% Fewer Questions (`1.614` vs `3.614` per chat)** via information-gain questioning (`Challenge B`) with **`4/4`** EN/HI/MR cross-lingual triad consistency and `1` vs `21` boundary errors against direct-LLM evaluation.
+- **Held-Out Rule-Extraction F1 `0.8160 -> 1.0000`** (`+0.1840`) via human-reviewed Reflexion playbook (`Challenge A`, `4` approved / `2` rejected lessons).
+- **100.00% Recall@5 (`69.44% -> 100.00%`)** across `36` EN/HI/MR queries (`qdrant-client>=1.12.0`), plus **`kappa = 1.000`** cross-family judge calibration (`google/gemini-3.1-flash-lite`, `N=24`).
 
 ---
 
@@ -8,92 +18,116 @@ Multi-agent welfare & MSME industrial incentive navigator in **English, Hindi, a
 
 ```text
 msme_saathi/
-├── config.py                 # [Role 2 — Tanmay] `.env` loader & OpenRouter defaults (`qwen/qwen3-embedding-8b`, `openai/gpt-4.1-mini`)
-├── state.py                  # [Role 3] Typed EnterpriseProfile, ExecutionPlan, and MSMEState
-├── checkpointer.py           # [Role 3] SQLite checkpointer (`SqliteSaver`) for crash/resume
-├── graph.py                  # [Role 3] StateGraph wiring, conditional routing, and Mermaid export
-├── approval.py               # [Role 4 — Karthik] HMAC-signed approval challenges/grants & audit logging
-├── tool_boundary.py          # [Role 4 — Karthik] Allowlisted tool dispatch, budget checks & telemetry
-├── runtime.py                # [Role 4 — Karthik] Session-owned SQLite runner, resume & delete lifecycle
-├── api.py                    # [Role 4 — Karthik] FastAPI service (`/api/runs`, `/health/*`, `/metrics`)
-├── telemetry.py              # [Role 4 — Karthik] Prometheus metrics & OpenTelemetry tracing
-├── web/                      # [Role 4 — Karthik] Interactive browser UI (`index.html`, `app.js`, `style.css`)
-├── knowledge/                # [Role 2 — Tanmay] Ingestion, Hybrid Retrieval, Rule Engine & Doc Check
+├── config.py                 # Versioned config (v1.0.0), `.env` loader, OpenRouter allowlist & Qdrant path
+├── prompts.py                # 11 versioned 6-slot PromptSpec templates (supervisor, intake, eligibility, etc.)
+├── llm.py                    # OpenRouter OpenAI-SDK client with token/cost telemetry & offline fallback
+├── guardrails.py             # Input/OCR/output guardrails (PII masking, injection/fraud/leak, clause cite, Llama Guard 4)
+├── baselines.py              # C0 (fixed prompt), C1 (single agent), C2 (multi-agent team) runners for E1/E4
+├── state.py                  # Typed EnterpriseProfile, ExecutionPlan, AgentHandoff & MSMEState
+├── checkpointer.py           # SQLite checkpointer (`SqliteSaver`) for crash/resume
+├── graph.py                  # StateGraph wiring, conditional routing & Mermaid export
+├── approval.py               # HMAC-SHA256 approval challenges/grants & audit logging
+├── tool_boundary.py          # Allowlisted tool dispatch, 40-call/128KB budget checks & telemetry
+├── runtime.py                # Session-owned SQLite DemoRunner (create, resume, delete, forget)
+├── api.py                    # FastAPI service (`/api/runs`, `/api/runs/stream` SSE, `/health/*`, `/metrics`)
+├── telemetry.py              # Domain Prometheus metrics (`saathi_*`) & OpenTelemetry tracing
+├── web/                      # Interactive browser UI (`index.html`, `app.js`, `style.css`)
+├── knowledge/                # Ingestion, Hybrid Qdrant+BM25 Retrieval, Rule Engine, Extractor & Doc Check
 │   ├── models.py             # Typed clause chunks, rule conditions, subsidy formulas
-│   ├── ingestion.py          # 42-scheme provenance check, official-domain allowlist & scam flagging
+│   ├── ingestion.py          # 42-scheme `.gov.in` provenance check, domain allowlist & scam quarantine
 │   ├── query_rewriter.py     # EN/HI/MR colloquial query rewriting + Devanagari digit normalizer
-│   ├── hybrid_retriever.py   # BM25 + Persistent ChromaDB (`qwen/qwen3-embedding-8b` + disk cache) + RRF + Reranker
+│   ├── hybrid_retriever.py   # BM25 + Persistent Qdrant (`qwen/qwen3-embedding-8b` + disk cache) + RRF + Reranker
 │   ├── rule_engine.py        # Deterministic Python evaluator over 42 clause-linked JSON rules
-│   ├── rule_extractor.py     # Prose-to-JSON rule extractor + 18 gold-standard accuracy benchmark
+│   ├── rule_extractor.py     # Prose-to-JSON rule extractor + 18 gold-standard benchmark
 │   └── doc_checker.py        # Structured field extraction + cross-document mismatch verifier
-├── memory/                   # [Role 2 — Tanmay] Short-term trimming & Long-term Memory Store
-│   ├── store.py              # Consent-gated, HMAC-pseudonymous LangGraph + SQLite memory with TTL & Forget-Me
+├── improvement/
+│   └── reflexion.py          # Signature Challenge A: 10-dev / 8-held-out Reflexion playbook + InMemoryStore
+├── eval/
+│   ├── simulator.py          # SimulatedEntrepreneur (EN/HI/MR responder)
+│   └── judge.py              # Cross-family rubric judge & Cohen's kappa calibration
+├── memory/
+│   ├── store.py              # Consent-gated, HMAC-pseudonymous LangGraph + SQLite memory (TTL & Forget-Me)
 │   └── context_trimmer.py    # Short-term window trimmer & PII-scrubbed turn summarizer
-├── mcp_servers/              # [Role 2 — Tanmay] 4 FastMCP Servers (`stdio` + Docker `streamable-http`)
+├── mcp_servers/              # 4 FastMCP Servers (`stdio` + Docker `streamable-http`)
 │   ├── schemas.py            # Typed tool schemas + READ/WRITE per-agent permission matrix
-│   ├── policies_kb_server.py # Server 1: `msme-policies-kb` [READ]
-│   ├── rule_engine_server.py # Server 2: `rule-engine`      [READ]
-│   ├── doc_check_server.py   # Server 3: `doc-check`        [READ]
+│   ├── policies_kb_server.py # Server 1: `msme-policies-kb` [READ]   (port 8101)
+│   ├── rule_engine_server.py # Server 2: `rule-engine`      [READ]   (port 8102)
+│   ├── doc_check_server.py   # Server 3: `doc-check`        [READ]   (port 8103)
 │   ├── portal_db.py          # SQLite DB with SHA-256 payload hashing & tamper invalidation
 │   ├── portal_api.py         # Standalone FastAPI REST app for `mock-portal`
-│   └── mock_portal_server.py # Server 4: `mock-portal`      [draft/status=READ, submit=WRITE]
+│   └── mock_portal_server.py # Server 4: `mock-portal`      [draft/status=READ, submit=WRITE] (port 8104)
 ├── tools/
 │   ├── mcp_client.py         # `langchain-mcp-adapters` MultiServerMCPClient + agent permission gate
 │   └── mcp_stubs.py          # Unified bindings wired to the 4 FastMCP engines + Role 4 approval verification
-└── agents/                   # [Role 3] Supervisor + Specialist LangGraph nodes
-    ├── supervisor.py         # Visible plan + conditional routing + replanning branches
-    ├── intake.py             # EnterpriseProfile intake + targeted follow-up question
-    ├── eligibility.py        # Policy search + deterministic rule-engine calls
-    ├── documents.py          # Document checklist + mismatch check
-    └── application.py        # Draft -> HMAC Approval Gate `interrupt()` -> Submit -> Final reply
-deployment/                   # [Role 4 — Karthik] Prometheus config, alert rules & Grafana dashboard
+└── agents/
+    ├── supervisor.py         # Plan, context trim, Forget-Me handler, handoffs & conditional routing
+    ├── intake.py             # Input guardrails, EN/HI/MR profile extraction & follow-up interrupt()
+    ├── question_planner.py   # Signature Challenge B: info-gain entropy vs fixed question selection
+    ├── eligibility.py        # ReAct policy search, scam audit, central scheme hints & deterministic rule-engine
+    ├── documents.py          # Untrusted OCR sanitizer, checklist & mismatch check
+    └── application.py        # Draft -> HMAC Approval Gate `interrupt()` -> Submit -> Output guardrails + memory save
+deployment/                   # Prometheus scrape config, alert rules (`SaathiCantTellRateJump`) & Grafana dashboard
+configs/experiments/          # Versioned JSON specs (`e1.json` .. `e4.json`)
+evaluation/                   # Dev personas (`20`), red-team suite (`32`), judge calibration (`24`) & CI cases
+held_out_eval/                # Isolated held-out golden personas (`44`) outside codebase/corpus
 data/
-├── schemes/                  # 42 official schemes (168 clauses) + planted scam page for security audit
-├── rules/                    # 42 clause-linked JSON rule sets (18 human-reviewed gold-standard)
-└── eval/                     # 36 labelled EN/HI/MR queries + Recall@5 & Memory-On/Off results
+├── schemes/                  # 42 official schemes (`168` clauses) + planted scam page for security audit
+├── rules/                    # 42 clause-linked JSON rule sets (`18` human-reviewed gold-standard)
+├── playbook/                 # Human-reviewed frozen Reflexion playbook (`reviewed_lessons.json`)
+├── qdrant/                   # Persistent embedded Qdrant collection + SQLite embedding cache
+└── eval/                     # `experiments_summary.json`, `retrieval_eval_results.json`, `memory_comparison_results.json`
+scripts/
+├── demo.py                   # Interactive crash/resume Akola Marathi demo
+├── demo_all.py               # 3-scenario showcase (happy path, rejection+guardrails, memory+Forget-Me)
+├── build_eval_datasets.py    # Generates dev, held-out, red-team & calibration datasets
+├── run_experiments.py        # Unified E1–E4 + 3x spread + judge calibration runner
+├── eval_retrieval.py         # Retrieval Recall@5 benchmark
+├── compare_memory.py         # Memory-On vs Memory-Off benchmark
+└── evaluate.py               # Role 4 CI evaluation gate
 docs/
-├── MEMORY_POLICY.md          # One-page Memory Policy + field justifications + Memory-On/Off table
-├── MCP_TOOLS_SCHEMA.md       # Complete 10-tool schema catalog & READ/WRITE agent access matrix
-├── RETRIEVAL_EVALUATION.md   # Hybrid retrieval design & Recall@5 before/after report (69.4% -> 100%)
-├── integration-contracts.md  # Role 4 HTTP/run/approval integration contracts
-├── threat-model.md           # One-page security threat model
+├── EVALUATION_REPORT.md      # 6-section Capstone Evaluation Report (E1–E4, kappa, honest error analysis)
+├── EXPERIMENT_LOG.md         # Chronological log (incl. ChromaDB pip-audit CVE fix -> Qdrant & Run 1->2)
+├── ARCHITECTURE.md           # Full Mermaid + component flow diagram
+├── CHANGES_AND_INTEGRATION.md# Merge history & final build summary
+├── MEMORY_POLICY.md          # One-page Memory Policy + field justifications
+├── MCP_TOOLS_SCHEMA.md       # 10-tool schema catalog & READ/WRITE matrix
+├── RETRIEVAL_EVALUATION.md   # Hybrid retrieval design & Recall@5 report
+├── threat-model.md           # Threat model v2 with verified controls & residual risks
+├── integration-contracts.md  # Role 4 HTTP/run/approval contracts
 └── CONTRIBUTION_LOG.md       # Team role ownership & milestone log
 ```
 
 ---
 
-## Team Integration Points
+## Quickstart: Run Full Stack, API, Tests & Benchmarks
 
-- **Team Member 2 — Tanmay (Knowledge, Memory & Tools):** 42-scheme ingestion (`168` clauses), hybrid BM25 + persistent ChromaDB (`qwen/qwen3-embedding-8b` + disk cache) + RRF + reranker + EN/HI/MR query rewriting, deterministic JSON `rule-engine`, `doc-check`, SQLite + FastAPI `mock-portal`, 4 FastMCP servers (`stdio` & `streamable-http`), `langchain-mcp-adapters` loader, and consent-gated `EnterpriseMemoryStore`.
-- **Team Member 3 (Agents & Orchestration):** LangGraph supervisor/planner & specialist agents consuming live tools via `msme_saathi/tools/`, plus `rule_extractor.py` for Signature Challenge A's Reflexion loop.
-- **Team Member 4 — Karthik (Control, Security & Deployment):** FastAPI runner + Web UI (`/api/runs`), HMAC-signed exact-payload approval gate (`approval.py`), allowlisted tool dispatch & budget boundary (`tool_boundary.py`), Prometheus/Grafana/OTel telemetry, Docker Compose stack, and GitHub Actions CI.
-- **Team Member 1 (Product & Evaluation):** Golden synthetic personas, evaluation harness, and red-team suite against all 42 schemes and live API/graph endpoints.
-
----
-
-## Quickstart: Run API, Docker, Tests & Benchmarks
-
-### Local API & Web UI
+### 1. One-Command Docker Stack (API + All 4 FastMCP Servers + Prometheus + Grafana)
 
 ```bash
 cp .env.example .env          # Add OPENROUTER_API_KEY & optional SAATHI_APPROVAL_KEY (>=32 bytes)
-python -m pip install -e ".[dev]"
-python -m uvicorn msme_saathi.api:app --no-access-log
-```
-
-Or with Docker Compose (starts API, Prometheus & Grafana):
-
-```bash
 docker compose up --build
 ```
 
-Open `http://127.0.0.1:8000/` for the interactive Web UI and `http://127.0.0.1:8000/docs` for OpenAPI docs.
+- **Web UI:** `http://127.0.0.1:8000/` (`GET /docs` OpenAPI, `POST /api/runs/stream` SSE streaming)
+- **FastMCP HTTP Servers:** `policies-kb` (`:8101`), `rule-engine` (`:8102`), `doc-check` (`:8103`), `mock-portal` (`:8104`)
+- **Monitoring:** Prometheus (`http://127.0.0.1:9090`) & Grafana (`http://127.0.0.1:3000`)
 
-### Test Suite, Benchmarks & CLI Demo
+### 2. Local Python Development & Live 3-Scenario Demo
+
+```bash
+python -m pip install -e ".[dev]"
+python -m uvicorn msme_saathi.api:app --no-access-log
+python -X utf8 scripts/demo_all.py
+```
+
+### 3. Tests, Benchmarks & Quality Gate
 
 ```bash
 python -m pytest -v
-python scripts/eval_retrieval.py
-python scripts/compare_memory.py
-python -X utf8 scripts/demo.py
+python -X utf8 scripts/evaluate.py --cases evaluation/demo-cases.json --output evaluation-result.json --min-pass-rate 1.0
+python -X utf8 scripts/eval_retrieval.py
+python -X utf8 scripts/compare_memory.py
+python -X utf8 scripts/build_eval_datasets.py
+python -X utf8 scripts/run_experiments.py
+python -m ruff check --select F63,F7,F82 msme_saathi scripts tests
 ```

@@ -1,0 +1,6 @@
+{
+  "experiment": "E4",
+  "description": "Signature ablations: (1) Direct LLM eligibility vs Python rule-engine, (2) Dynamic info-gain vs fixed questionnaire, (3) Cross-lingual EN/HI/MR consistency",
+  "dataset": "held_out_eval/personas_held_out.jsonl",
+  "repeats": 3
+}

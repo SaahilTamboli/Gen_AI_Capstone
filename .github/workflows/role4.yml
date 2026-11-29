@@ -1,4 +1,4 @@
-name: Role 4 quality gate
+name: MSME-Incentive Saathi Quality & Eval Gate
 on: [push, pull_request]
 permissions:
   contents: read
@@ -15,11 +15,15 @@ jobs:
       - run: python -m ruff check --select F63,F7,F82 msme_saathi scripts tests
       - run: python -m compileall -q msme_saathi scripts
       - run: python -m pytest -q
-      - run: python -m scripts.evaluate --cases evaluation/demo-cases.json --output evaluation-result.json
+      - run: python -m scripts.evaluate --cases evaluation/demo-cases.json --output evaluation-result.json --min-pass-rate 1.0
+      - run: python -m scripts.build_eval_datasets
+      - run: python -m scripts.run_experiments
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: role4-evaluation
-          path: evaluation-result.json
+          name: evaluation-artifacts
+          path: |
+            evaluation-result.json
+            data/eval/experiments_summary.json
       - run: python -m pip_audit
       - run: docker compose config -q

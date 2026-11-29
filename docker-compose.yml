@@ -1,16 +1,42 @@
 services:
+  policies-kb:
+    build: .
+    command: ["python", "-m", "msme_saathi.mcp_servers.policies_kb_server", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8101"]
+    environment:
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      MSME_QDRANT_PERSIST_DIR: /app/data/qdrant
+    volumes:
+      - saathi-data:/app/data
+  rule-engine:
+    build: .
+    command: ["python", "-m", "msme_saathi.mcp_servers.rule_engine_server", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8102"]
+  doc-check:
+    build: .
+    command: ["python", "-m", "msme_saathi.mcp_servers.doc_check_server", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8103"]
+  mock-portal:
+    build: .
+    command: ["python", "-m", "msme_saathi.mcp_servers.mock_portal_server", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8104"]
+    volumes:
+      - saathi-data:/app/data
   api:
     build: .
+    depends_on: [policies-kb, rule-engine, doc-check, mock-portal]
     ports:
       - "127.0.0.1:${API_PORT:-8000}:8000"
     environment:
       SAATHI_APPROVAL_KEY: ${SAATHI_APPROVAL_KEY:-}
+      OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
+      MSME_USE_LLM: ${MSME_USE_LLM:-0}
+      MSME_QDRANT_PERSIST_DIR: /app/data/qdrant
+      MSME_POLICIES_KB_URL: http://policies-kb:8101/mcp
+      MSME_RULE_ENGINE_URL: http://rule-engine:8102/mcp
+      MSME_DOC_CHECK_URL: http://doc-check:8103/mcp
+      MSME_MOCK_PORTAL_URL: http://mock-portal:8104/mcp
       OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: ${OTEL_EXPORTER_OTLP_TRACES_ENDPOINT:-}
     volumes:
       - saathi-data:/app/data
   prometheus:
     image: prom/prometheus:v3.5.0
-    profiles: [observability]
     ports:
       - "127.0.0.1:9090:9090"
     volumes:
@@ -18,7 +44,6 @@ services:
       - ./deployment/alerts.yml:/etc/prometheus/alerts.yml:ro
   grafana:
     image: grafana/grafana:12.1.1
-    profiles: [observability]
     environment:
       GF_AUTH_ANONYMOUS_ENABLED: "true"
       GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer

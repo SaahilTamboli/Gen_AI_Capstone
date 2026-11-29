@@ -128,16 +128,16 @@ def test_prose_rule_extractor_and_gold_standard_benchmark():
     assert bench["condition_accuracy"] >= 0.85
 
 
-def test_persistent_chroma_collection_and_embedding_disk_cache_reuse(tmp_path: Path):
+def test_persistent_qdrant_collection_and_embedding_disk_cache_reuse(tmp_path: Path):
     from msme_saathi.knowledge.hybrid_retriever import EmbeddingDiskCache, MultilingualDenseEmbedder
 
-    # 1. Persistent Chroma collection builds once and reloads from disk on second init
-    chroma_dir = tmp_path / "chroma_store"
-    r1 = HybridPolicyRetriever(persist_directory=chroma_dir, use_openrouter=False)
+    # 1. Persistent Qdrant collection builds once and reloads from disk on second init
+    qdrant_dir = tmp_path / "qdrant_store"
+    r1 = HybridPolicyRetriever(persist_directory=qdrant_dir, use_openrouter=False)
     assert r1.index_loaded_from_cache is False
     assert r1.embedding_model_id == "offline-hash-256"
 
-    r2 = HybridPolicyRetriever(persist_directory=chroma_dir, use_openrouter=False)
+    r2 = HybridPolicyRetriever(persist_directory=qdrant_dir, use_openrouter=False)
     assert r2.index_loaded_from_cache is True
 
     # 2. SQLite EmbeddingDiskCache avoids repeat OpenRouter calls for identical texts

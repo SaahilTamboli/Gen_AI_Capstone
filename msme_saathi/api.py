@@ -9,7 +9,7 @@ from uuid import uuid4
 
 from fastapi import FastAPI, Request
 from fastapi.exceptions import RequestValidationError
-from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse
+from fastapi.responses import FileResponse, JSONResponse, PlainTextResponse, StreamingResponse
 from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, ConfigDict, Field, StringConstraints, ValidationError
 from starlette.exceptions import HTTPException
@@ -135,6 +135,24 @@ async def read_json(request, model):
 async def start_run(request: Request):
     payload = await read_json(request, ChatRequest)
     return await run_in_threadpool(app.state.runner.start, payload.message, payload.locale)
+
+
+@app.post("/api/runs/stream")
+async def stream_run(request: Request):
+    """Stream Server-Sent Events (plan -> node -> result) over FastAPI."""
+    payload = await read_json(request, ChatRequest)
+    outcome = await run_in_threadpool(app.state.runner.start, payload.message, payload.locale)
+
+    def _event_stream():
+        yield f"event: plan\ndata: {json.dumps({'stages': ['profile', 'candidate_schemes', 'rules', 'documents', 'draft']})}\n\n"
+        yield f"event: node\ndata: {json.dumps({'status': outcome.get('status'), 'run_id': outcome.get('run_id')})}\n\n"
+        yield f"event: result\ndata: {json.dumps(outcome)}\n\n"
+
+    return StreamingResponse(
+        _event_stream(),
+        media_type="text/event-stream",
+        headers={"Cache-Control": "no-store", "X-Request-ID": request.state.request_id},
+    )
 
 
 @app.get("/api/runs/{run_id}")

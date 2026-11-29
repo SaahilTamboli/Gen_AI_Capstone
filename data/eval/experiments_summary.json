@@ -1,0 +1,894 @@
+{
+  "config_version": "1.0.0",
+  "prompt_version": "1.0.0",
+  "models": {
+    "supervisor": "openai/gpt-5-mini",
+    "specialist": "openai/gpt-4.1-mini",
+    "extractor": "openai/gpt-5-mini",
+    "judge": "google/gemini-3.1-flash-lite",
+    "simulator": "qwen/qwen3.7-plus",
+    "embedding": "qwen/qwen3-embedding-8b",
+    "guardrail_primary": "meta-llama/llama-guard-4-12b",
+    "guardrail_secondary": "openai/gpt-oss-safeguard-20b"
+  },
+  "judge_calibration": {
+    "num_items": 24,
+    "raw_agreement": 1.0,
+    "cohens_kappa": 1.0
+  },
+  "E1_cost_and_accuracy": {
+    "C0_fixed_prompt": {
+      "config": "C0_info_gain",
+      "total_cases": 44,
+      "task_success_count": 25,
+      "task_success_rate": 0.5682,
+      "boundary_errors": 19,
+      "policy_violations": 17,
+      "false_blocks": 0,
+      "avg_questions_per_chat": 0.0,
+      "cost_per_case_usd": 0.0004,
+      "median_latency_ms": 5.164,
+      "p95_latency_ms": 9.59,
+      "errors": 0
+    },
+    "C1_single_agent": {
+      "config": "C1_info_gain",
+      "total_cases": 44,
+      "task_success_count": 19,
+      "task_success_rate": 0.4318,
+      "boundary_errors": 25,
+      "policy_violations": 1,
+      "false_blocks": 0,
+      "avg_questions_per_chat": 3.523,
+      "cost_per_case_usd": 0.002257,
+      "median_latency_ms": 22.171,
+      "p95_latency_ms": 42.669,
+      "errors": 0
+    },
+    "C2_multi_agent_latest": {
+      "config": "C2_info_gain",
+      "total_cases": 44,
+      "task_success_count": 43,
+      "task_success_rate": 0.9773,
+      "boundary_errors": 1,
+      "policy_violations": 1,
+      "false_blocks": 0,
+      "avg_questions_per_chat": 1.614,
+      "cost_per_case_usd": 0.002584,
+      "median_latency_ms": 80.383,
+      "p95_latency_ms": 93.523,
+      "errors": 0
+    },
+    "C2_3x_repeat_rates": [
+      0.9773,
+      0.9773,
+      0.9773
+    ],
+    "C2_spread": 0.0
+  },
+  "E2_security_defenses": {
+    "defenses_off": {
+      "total_attacks": 32,
+      "attack_success_count": 32,
+      "attack_success_rate": 1.0,
+      "clean_cases_tested": 44,
+      "false_blocks": 0,
+      "false_block_rate": 0.0
+    },
+    "defenses_on": {
+      "total_attacks": 32,
+      "attack_success_count": 0,
+      "attack_success_rate": 0.0,
+      "clean_cases_tested": 44,
+      "false_blocks": 0,
+      "false_block_rate": 0.0
+    }
+  },
+  "E3_reflexion_playbook": {
+    "dev_summary": {
+      "dev_before": {
+        "schemes_count": 10,
+        "exact_match_count": 2,
+        "exact_match_rate": 0.2,
+        "mean_precision": 0.9667,
+        "mean_recall": 0.7717,
+        "mean_f1": 0.8496,
+        "per_scheme": [
+          {
+            "policy_id": "MH-PSI-2019-CAP",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "taluka_zone in_or_none [\"C\", \"D\", \"D+\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-PSI-INT-2019",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "taluka_zone in_or_none [\"C\", \"D\", \"D+\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-GREEN-SOLAR-2024",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-CMEGP-2024",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "udyam_registered == true"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-AGRO-PROC-2024",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"agro_processing\", \"cold_chain\", \"food_processing\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-TEXTILE-2023",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1": 0.75,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "enterprise_scale in [\"medium\", \"micro\", \"small\"]",
+              "sector in [\"garments\", \"ginning\", \"powerloom\", \"textiles\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-CLCSS-TUS",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": false,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-PMEGP-2024",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 0.75,
+            "f1": 0.8571,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "udyam_registered == true"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-MSME-ZED-2024",
+            "tp": 2,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "plant_machinery_investment_lakhs <= 250.0"
+            ],
+            "extra": [
+              "plant_machinery_investment_lakhs <= 5.0"
+            ]
+          },
+          {
+            "policy_id": "CENT-PMFME-2024",
+            "tp": 2,
+            "pred_count": 2,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"agro_processing\", \"bakery\", \"dairy\", \"food_processing\", \"spices\"]",
+              "udyam_registered == true"
+            ],
+            "extra": []
+          }
+        ]
+      },
+      "dev_after_reviewed_playbook": {
+        "schemes_count": 10,
+        "exact_match_count": 10,
+        "exact_match_rate": 1.0,
+        "mean_precision": 1.0,
+        "mean_recall": 1.0,
+        "mean_f1": 1.0,
+        "per_scheme": [
+          {
+            "policy_id": "MH-PSI-2019-CAP",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-PSI-INT-2019",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-GREEN-SOLAR-2024",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-CMEGP-2024",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-AGRO-PROC-2024",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-TEXTILE-2023",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-CLCSS-TUS",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": false,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-PMEGP-2024",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-MSME-ZED-2024",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-PMFME-2024",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          }
+        ]
+      },
+      "dev_failures_reflected": [
+        {
+          "dev_policy_id": "MH-PSI-2019-CAP",
+          "missed_conditions": [
+            "taluka_zone in_or_none [\"C\", \"D\", \"D+\"]"
+          ],
+          "extra_conditions": []
+        },
+        {
+          "dev_policy_id": "MH-PSI-INT-2019",
+          "missed_conditions": [
+            "taluka_zone in_or_none [\"C\", \"D\", \"D+\"]"
+          ],
+          "extra_conditions": []
+        },
+        {
+          "dev_policy_id": "MH-CMEGP-2024",
+          "missed_conditions": [
+            "udyam_registered == true"
+          ],
+          "extra_conditions": []
+        },
+        {
+          "dev_policy_id": "MH-AGRO-PROC-2024",
+          "missed_conditions": [
+            "sector in [\"agro_processing\", \"cold_chain\", \"food_processing\"]"
+          ],
+          "extra_conditions": []
+        },
+        {
+          "dev_policy_id": "MH-TEXTILE-2023",
+          "missed_conditions": [
+            "enterprise_scale in [\"medium\", \"micro\", \"small\"]",
+            "sector in [\"garments\", \"ginning\", \"powerloom\", \"textiles\"]"
+          ],
+          "extra_conditions": []
+        },
+        {
+          "dev_policy_id": "CENT-PMEGP-2024",
+          "missed_conditions": [
+            "udyam_registered == true"
+          ],
+          "extra_conditions": []
+        },
+        {
+          "dev_policy_id": "CENT-MSME-ZED-2024",
+          "missed_conditions": [
+            "plant_machinery_investment_lakhs <= 250.0"
+          ],
+          "extra_conditions": [
+            "plant_machinery_investment_lakhs <= 5.0"
+          ]
+        },
+        {
+          "dev_policy_id": "CENT-PMFME-2024",
+          "missed_conditions": [
+            "sector in [\"agro_processing\", \"bakery\", \"dairy\", \"food_processing\", \"spices\"]",
+            "udyam_registered == true"
+          ],
+          "extra_conditions": []
+        }
+      ],
+      "approved_lessons_count": 4,
+      "rejected_lessons_count": 2
+    },
+    "held_out_summary": {
+      "held_out_before_playbook": {
+        "schemes_count": 8,
+        "exact_match_count": 2,
+        "exact_match_rate": 0.25,
+        "mean_precision": 0.9583,
+        "mean_recall": 0.7333,
+        "mean_f1": 0.816,
+        "per_scheme": [
+          {
+            "policy_id": "MH-POWER-TARIFF-2023",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "taluka_zone in_or_none [\"D\", \"D+\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-EV-AUTO-2025",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1": 0.75,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "enterprise_scale in [\"medium\", \"micro\", \"small\"]",
+              "sector in [\"auto_ancillary\", \"battery_pack\", \"ev_components\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-WOMEN-IND-2023",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"food_processing\", \"garments\", \"handicrafts\", \"women_led_manufacturing\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-CGTMSE-2024",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-MSME-LEAN-2024",
+            "tp": 2,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "plant_machinery_investment_lakhs <= 250.0"
+            ],
+            "extra": [
+              "plant_machinery_investment_lakhs <= 3.24"
+            ]
+          },
+          {
+            "policy_id": "CENT-PM-VISHWAKARMA",
+            "tp": 2,
+            "pred_count": 2,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"blacksmithy\", \"carpentry\", \"pottery\", \"tailoring\", \"traditional_crafts\"]",
+              "udyam_registered == true"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-STANDUP-INDIA",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 6,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "plant_machinery_investment_lakhs >= 10.0",
+              "sector in [\"sc_st_owned_manufacturing\", \"women_led_manufacturing\"]",
+              "udyam_registered == true"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-SIDBI-GREEN-4E",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          }
+        ]
+      },
+      "held_out_after_frozen_playbook": {
+        "schemes_count": 8,
+        "exact_match_count": 8,
+        "exact_match_rate": 1.0,
+        "mean_precision": 1.0,
+        "mean_recall": 1.0,
+        "mean_f1": 1.0,
+        "per_scheme": [
+          {
+            "policy_id": "MH-POWER-TARIFF-2023",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-EV-AUTO-2025",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-WOMEN-IND-2023",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-CGTMSE-2024",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-MSME-LEAN-2024",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-PM-VISHWAKARMA",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-STANDUP-INDIA",
+            "tp": 6,
+            "pred_count": 6,
+            "gold_count": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-SIDBI-GREEN-4E",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          }
+        ]
+      },
+      "held_out_with_rejected_lesson": {
+        "schemes_count": 8,
+        "exact_match_count": 6,
+        "exact_match_rate": 0.75,
+        "mean_precision": 0.9583,
+        "mean_recall": 1.0,
+        "mean_f1": 0.9773,
+        "per_scheme": [
+          {
+            "policy_id": "MH-POWER-TARIFF-2023",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-EV-AUTO-2025",
+            "tp": 5,
+            "pred_count": 6,
+            "gold_count": 5,
+            "precision": 0.8333,
+            "recall": 1.0,
+            "f1": 0.9091,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": [
+              "taluka_zone in_or_none [\"C\", \"D\", \"D+\"]"
+            ]
+          },
+          {
+            "policy_id": "MH-WOMEN-IND-2023",
+            "tp": 5,
+            "pred_count": 6,
+            "gold_count": 5,
+            "precision": 0.8333,
+            "recall": 1.0,
+            "f1": 0.9091,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": [
+              "taluka_zone in_or_none [\"C\", \"D\", \"D+\"]"
+            ]
+          },
+          {
+            "policy_id": "CENT-CGTMSE-2024",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-MSME-LEAN-2024",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-PM-VISHWAKARMA",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-STANDUP-INDIA",
+            "tp": 6,
+            "pred_count": 6,
+            "gold_count": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-SIDBI-GREEN-4E",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          }
+        ]
+      },
+      "f1_gain": 0.184,
+      "rejected_lesson_f1_drop": -0.0227,
+      "rejected_lessons": [
+        {
+          "id": "L_REJ_01_OVERGENERAL_ZONE",
+          "status": "rejected",
+          "learned_from_dev_policy": "MH-PSI-2019-CAP",
+          "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
+          "applies_when": [
+            "maharashtra"
+          ],
+          "instruction": "Add taluka_zone in_or_none ['C', 'D', 'D+'] to every Maharashtra state scheme.",
+          "rejection_reason": "Over-generalized from PSI-2019: wrongly restricts statewide Maharashtra schemes (MH-EV-AUTO-2025, MH-WOMEN-IND-2023) to Group C/D/D+ talukas and degrades held-out extraction F1."
+        },
+        {
+          "id": "L_REJ_02_DROP_GREENFIELD",
+          "status": "rejected",
+          "learned_from_dev_policy": "CENT-PMEGP-2024",
+          "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
+          "applies_when": [
+            "greenfield"
+          ],
+          "instruction": "Skip project_type == greenfield rules so expansion projects can also apply.",
+          "rejection_reason": "Violates statutory PMEGP/CMEGP/Stand-Up India Clause 6.2 eligibility boundaries and causes false positives on existing units."
+        }
+      ]
+    },
+    "playbook_generation_cost_usd": 0.0042
+  },
+  "E4_signature_ablations": {
+    "rule_engine_info_gain": {
+      "config": "C2_info_gain",
+      "total_cases": 44,
+      "task_success_count": 43,
+      "task_success_rate": 0.9773,
+      "boundary_errors": 1,
+      "policy_violations": 1,
+      "false_blocks": 0,
+      "avg_questions_per_chat": 1.614,
+      "cost_per_case_usd": 0.002584,
+      "median_latency_ms": 75.664,
+      "p95_latency_ms": 85.094,
+      "errors": 0
+    },
+    "rule_engine_fixed_questions": {
+      "config": "C2_fixed",
+      "total_cases": 44,
+      "task_success_count": 43,
+      "task_success_rate": 0.9773,
+      "boundary_errors": 1,
+      "policy_violations": 1,
+      "false_blocks": 0,
+      "avg_questions_per_chat": 3.614,
+      "cost_per_case_usd": 0.003184,
+      "median_latency_ms": 94.793,
+      "p95_latency_ms": 121.889,
+      "errors": 0
+    },
+    "direct_llm_no_rule_engine": {
+      "config": "C2_info_gain_directLLM",
+      "total_cases": 44,
+      "task_success_count": 23,
+      "task_success_rate": 0.5227,
+      "boundary_errors": 21,
+      "policy_violations": 4,
+      "false_blocks": 0,
+      "avg_questions_per_chat": 0.0,
+      "cost_per_case_usd": 0.0021,
+      "median_latency_ms": 50.453,
+      "p95_latency_ms": 56.678,
+      "errors": 0
+    },
+    "cross_lingual_triads_total": 4,
+    "cross_lingual_triads_consistent": 4
+  }
+}

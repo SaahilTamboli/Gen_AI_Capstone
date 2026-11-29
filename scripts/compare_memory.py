@@ -49,7 +49,8 @@ def run_comparison() -> dict[str, object]:
             config=cfg1,
         )
         assert r_gate["__interrupt__"][0].value["type"] == "approval_gate"
-        r_done = graph.invoke(Command(resume={"decision": "approve"}), config=cfg1)
+        challenge = r_gate["__interrupt__"][0].value["challenge"]
+        r_done = graph.invoke(Command(resume={"decision": "approve", "challenge": challenge}), config=cfg1)
         tracking_id = r_done["submission_result"]["tracking_id"]
         policy_id = r_done["submission_result"]["policy_id"]
 

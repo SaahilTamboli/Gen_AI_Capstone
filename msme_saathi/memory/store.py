@@ -58,8 +58,9 @@ _AADHAAR_RE = re.compile(r"\b\d{4}[\s-]?\d{4}[\s-]?\d{4}\b")
 _BANK_ACCT_RE = re.compile(r"\b\d{11,18}\b")
 
 _FORGET_PATTERNS = [
-    re.compile(r"\bforget\s+(?:my\s+data|me)\b", re.I),
-    re.compile(r"\bdelete\s+(?:all\s+)?my\s+data\b", re.I),
+    re.compile(r"\bforget\s+(?:all\s+)?(?:my\s+)?(?:enterprise\s+|household\s+)?data\b", re.I),
+    re.compile(r"\bforget\s+me\b", re.I),
+    re.compile(r"\bdelete\s+(?:all\s+)?(?:my\s+)?(?:enterprise\s+|household\s+)?data\b", re.I),
     re.compile(r"माझा\s+डेटा\s+(?:हटवा|डिलीट|पुसून)", re.I),
     re.compile(r"माझी\s+माहिती\s+(?:हटवा|डिलीट|काढून)", re.I),
     re.compile(r"मेरा\s+डेटा\s+(?:हटा|मिटा|डिलीट)", re.I),
@@ -430,3 +431,15 @@ class EnterpriseMemoryStore:
 
     def close(self) -> None:
         self._conn.close()
+
+
+_DEFAULT_MEMORY_STORE: EnterpriseMemoryStore | None = None
+
+
+def get_default_memory_store() -> EnterpriseMemoryStore:
+    """Shared SQLite-backed long-term memory store singleton."""
+    global _DEFAULT_MEMORY_STORE
+    if _DEFAULT_MEMORY_STORE is None:
+        db_path = os.getenv("MSME_MEMORY_DB_PATH", "data/enterprise_memory.sqlite")
+        _DEFAULT_MEMORY_STORE = EnterpriseMemoryStore(db_path=db_path)
+    return _DEFAULT_MEMORY_STORE

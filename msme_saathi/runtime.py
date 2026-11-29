@@ -13,6 +13,7 @@ from pydantic import BaseModel, ConfigDict, Field, ValidationError
 from msme_saathi.approval import current, matches, signature
 from msme_saathi.checkpointer import sqlite_checkpointer
 from msme_saathi.graph import build_graph
+from msme_saathi.memory.store import get_default_memory_store
 from msme_saathi.state import EnterpriseProfile
 from msme_saathi.tool_boundary import read_adapters, tool_scope
 from msme_saathi.telemetry import observe
@@ -113,6 +114,7 @@ class DemoRunner:
         with saver.conn:
             saver.conn.execute("DELETE FROM demo_submissions WHERE thread_id = ?", (run_id,))
             saver.conn.execute("DELETE FROM demo_owners WHERE id = ?", (run_id,))
+        get_default_memory_store().forget_me(run_id)
 
     def forget(self, run_id, authorization):
         with self.lock, sqlite_checkpointer(self.path) as saver:

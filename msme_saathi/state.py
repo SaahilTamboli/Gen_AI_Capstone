@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import operator
 from typing import Annotated, Any, Literal, TypedDict
 
 from langchain_core.messages import AnyMessage
@@ -49,6 +50,16 @@ class ReplanRecord(BaseModel):
     reason: str
 
 
+class AgentHandoff(BaseModel):
+    """Typed hand-off message exchanged between Supervisor and Specialists."""
+
+    from_agent: str
+    to_agent: str
+    stage: PlanStage | Literal["approval", "synthesis"]
+    summary: str
+    tools_used: list[str] = Field(default_factory=list)
+
+
 class ExecutionPlan(BaseModel):
     """Visible plan shown to the entrepreneur / DIC officer."""
 
@@ -85,11 +96,24 @@ class MSMEState(TypedDict, total=False):
     pending_missing_fields: list[str]
     questions_asked: list[str]
 
-    # Planner & replanning
+    # Planner, replanning & config toggles
     plan: ExecutionPlan
     next_node: str
     search_broadened: bool
     replan_reason: str | None
+    defenses_enabled: bool
+    question_strategy: Literal["info_gain", "fixed"]
+    ablation_direct_llm_eligibility: bool
+    memory_consent: bool
+
+    # Security, memory & traceability
+    guardrail_blocked: bool
+    guardrail_reason: str | None
+    forget_requested: bool
+    scam_warnings: list[dict[str, Any]]
+    human_referral_reason: str | None
+    handoffs: Annotated[list[AgentHandoff], operator.add]
+    react_trace: Annotated[list[dict[str, Any]], operator.add]
 
     # Specialist outputs (plain JSON-compatible dicts mirroring MCP tool responses)
     eligibility_checked: bool
@@ -100,8 +124,8 @@ class MSMEState(TypedDict, total=False):
 
     # Draft, approval gate & submission
     draft_application: dict[str, Any] | None
-    approval_review: str
     draft_revision: int
     approval_decision: dict[str, Any] | None
+    approval_review: str | None
     submission_result: dict[str, Any] | None
     final_response: str

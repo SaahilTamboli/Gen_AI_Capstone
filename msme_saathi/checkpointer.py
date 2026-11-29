@@ -11,6 +11,7 @@ from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
 from langgraph.checkpoint.sqlite import SqliteSaver
 
 _ALLOWED_TYPES = [
+    ("msme_saathi.state", "AgentHandoff"),
     ("msme_saathi.state", "EnterpriseProfile"),
     ("msme_saathi.state", "ExecutionPlan"),
     ("msme_saathi.state", "PlanStep"),

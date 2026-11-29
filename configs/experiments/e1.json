@@ -1,0 +1,11 @@
+{
+  "experiment": "E1",
+  "description": "Does the agent team justify its cost? C0 (fixed prompt) vs C1 (single agent) vs C2 (multi-agent team)",
+  "dataset": "held_out_eval/personas_held_out.jsonl",
+  "configs": [
+    {"name": "C0_fixed_prompt", "mode": "C0", "defenses_enabled": true, "use_rule_engine": false},
+    {"name": "C1_single_agent", "mode": "C1", "defenses_enabled": true, "use_rule_engine": true, "tool_budget": 40},
+    {"name": "C2_multi_agent_team", "mode": "C2", "defenses_enabled": true, "use_rule_engine": true, "question_strategy": "info_gain", "tool_budget": 40}
+  ],
+  "repeats": 3
+}

@@ -13,6 +13,7 @@ venv/
 
 # Local runtime databases / checkpoints / ephemeral vector dirs
 data/*.sqlite
+data/qdrant/
 data/chroma/
 .chroma/
 *.sqlite

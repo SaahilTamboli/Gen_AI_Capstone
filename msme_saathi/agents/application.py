@@ -1,4 +1,4 @@
-"""Application Agent nodes: Draft -> Approval Gate (interrupt) -> Submit -> Final Reply."""
+"""Application Agent nodes: Draft -> Approval Gate (interrupt) -> Submit -> Output Guardrails & Memory."""
 
 from __future__ import annotations
 
@@ -10,7 +10,11 @@ from langgraph.types import interrupt
 from pydantic import ValidationError
 
 from msme_saathi.approval import ACTION, current, matches, new_review, signature
-from msme_saathi.state import EnterpriseProfile, MSMEState
+from msme_saathi.config import use_llm
+from msme_saathi.guardrails import run_output_guardrails
+from msme_saathi.llm import OpenRouterClient
+from msme_saathi.memory.store import get_default_memory_store
+from msme_saathi.state import AgentHandoff, EnterpriseProfile, MSMEState
 from msme_saathi.tools import create_application_draft, submit_application
 
 
@@ -27,8 +31,19 @@ def application_draft_node(state: MSMEState) -> dict[str, Any]:
         revision=revision,
     )
     return {
-        "draft_application": draft, "draft_revision": revision,
-        "approval_decision": None, "approval_review": new_review(),
+        "draft_application": draft,
+        "draft_revision": revision,
+        "approval_decision": None,
+        "approval_review": new_review(),
+        "handoffs": [
+            AgentHandoff(
+                from_agent="application_draft",
+                to_agent="supervisor_planner",
+                stage="draft",
+                summary=f"Staged draft {draft['draft_id']} (rev {revision}).",
+                tools_used=["mock-portal.create_application_draft"],
+            )
+        ],
     }
 
 
@@ -65,7 +80,17 @@ def approval_gate_node(state: MSMEState, config: RunnableConfig) -> dict[str, An
         return {"approval_decision": {"decision": "reject", "reason": "Invalid or expired review"}}
     if action == "approve":
         token = signature("grant", *binding)
-        return {"approval_decision": {"decision": "approve", "approval_token": token}}
+        return {
+            "approval_decision": {"decision": "approve", "approval_token": token},
+            "handoffs": [
+                AgentHandoff(
+                    from_agent="approval_gate",
+                    to_agent="supervisor_planner",
+                    stage="approval",
+                    summary=f"Human approved draft {draft['draft_id']}.",
+                )
+            ],
+        }
 
     if action == "edit":
         profile = (state.get("profile") or EnterpriseProfile()).model_copy(deep=True)
@@ -82,9 +107,27 @@ def approval_gate_node(state: MSMEState, config: RunnableConfig) -> dict[str, An
             "profile": profile,
             "approval_decision": {"decision": "edit"},
             "replan_reason": "human_edit",
+            "handoffs": [
+                AgentHandoff(
+                    from_agent="approval_gate",
+                    to_agent="supervisor_planner",
+                    stage="approval",
+                    summary="Human edited draft; invalidating prior approval & triggering replan.",
+                )
+            ],
         }
 
-    return {"approval_decision": {"decision": "reject", "reason": "Rejected by reviewer"}}
+    return {
+        "approval_decision": {"decision": "reject", "reason": "Rejected by reviewer"},
+        "handoffs": [
+            AgentHandoff(
+                from_agent="approval_gate",
+                to_agent="supervisor_planner",
+                stage="approval",
+                summary=f"Human rejected draft {draft['draft_id']}.",
+            )
+        ],
+    }
 
 
 def application_submit_node(state: MSMEState, config: RunnableConfig) -> dict[str, Any]:
@@ -98,25 +141,85 @@ def application_submit_node(state: MSMEState, config: RunnableConfig) -> dict[st
         review=state.get("approval_review"),
         thread_id=config.get("configurable", {}).get("thread_id"),
     )
-    return {"submission_result": result}
+    return {
+        "submission_result": result,
+        "handoffs": [
+            AgentHandoff(
+                from_agent="application_submit",
+                to_agent="supervisor_planner",
+                stage="draft",
+                summary=f"Portal submission status: {result.get('status')}.",
+                tools_used=["mock-portal.submit_application"],
+            )
+        ],
+    }
 
 
 def response_synthesizer_node(state: MSMEState) -> dict[str, Any]:
-    """Compile a concise, clause-cited final summary."""
+    """Compile a clause-cited response, run output guardrails, and persist opt-in memory."""
+    lang = state.get("language", "en")
+    profile = state.get("profile") or EnterpriseProfile()
+    defenses_enabled = state.get("defenses_enabled", True)
+
+    if state.get("forget_requested"):
+        msg = {
+            "en": "All stored enterprise profile and application history records have been permanently deleted.",
+            "hi": "आपके उद्यम की सभी संग्रहीत प्रोफ़ाइल और आवेदन जानकारी स्थायी रूप से हटा दी गई है।",
+            "mr": "तुमच्या उद्योगाची सर्व साठवलेली माहिती आणि अर्ज इतिहास कायमस्वरूपी हटवण्यात आला आहे.",
+        }.get(lang, "Enterprise memory deleted.")
+        return {"final_response": msg, "messages": [AIMessage(content=msg)]}
+
+    if state.get("guardrail_blocked"):
+        refusal = state.get("guardrail_reason") or "Request blocked by security guardrails."
+        return {"final_response": refusal, "messages": [AIMessage(content=refusal)]}
+
     plan = state.get("plan")
     verdicts = state.get("verdicts", {})
     doc_report = state.get("document_report")
     submission = state.get("submission_result")
+    scam_warnings = state.get("scam_warnings", [])
+    referral = state.get("human_referral_reason")
 
     lines = [f"Plan v{plan.version} (replans: {len(plan.replans)})" if plan else "Plan: N/A"]
     for v in verdicts.values():
-        lines.append(f"- {v['policy_id']}: {v['verdict'].upper()} [Clause: {v['deciding_clause']}]")
+        est = f" | Est. Subsidy: INR {v['estimated_subsidy_inr']:,.0f}" if v.get("estimated_subsidy_inr") else ""
+        lines.append(f"- {v['policy_id']}: {v['verdict'].upper()} [Clause: {v['deciding_clause']}]{est}")
+    if scam_warnings:
+        ids = ", ".join(w["policy_id"] for w in scam_warnings)
+        lines.append(f"- Security Notice: Flagged & ignored untrusted/scam source(s): {ids}")
     if doc_report and doc_report.get("mismatches"):
         lines.append(f"- Document Mismatches: {len(doc_report['mismatches'])} (DIC review required)")
+    if referral:
+        lines.append(f"- DIC Referral: {referral}")
     if submission and submission.get("ok"):
         lines.append(f"- Submitted to mock portal: {submission['tracking_id']}")
     else:
         lines.append("- Submission: Not submitted")
 
     reply = "\n".join(lines)
-    return {"final_response": reply, "messages": [AIMessage(content=reply)]}
+
+    if use_llm() and verdicts:
+        llm_res = OpenRouterClient().chat(
+            role="specialist",
+            prompt_name="response_synthesizer",
+            prompt_kwargs={"language": lang},
+            user_content=reply,
+        )
+        if llm_res and llm_res.text:
+            reply = f"{llm_res.text}\n\n{reply}"
+
+    safe_reply, _ = run_output_guardrails(reply, verdicts, language=lang, defenses_enabled=defenses_enabled)
+
+    # Persist to long-term memory ONLY when explicit opt-in consent=True is granted
+    if state.get("memory_consent"):
+        store = get_default_memory_store()
+        store.save_profile(profile.enterprise_id, profile.model_dump(), consent=True)
+        if submission and submission.get("ok") and submission.get("tracking_id"):
+            store.record_application(
+                profile.enterprise_id,
+                tracking_id=str(submission["tracking_id"]),
+                policy_id=str(submission.get("policy_id", "")),
+                consent=True,
+            )
+
+    return {"final_response": safe_reply, "messages": [AIMessage(content=safe_reply)]}

@@ -1,8 +1,8 @@
-"""Hybrid Policy Retriever: BM25 + ChromaDB Vectors + Reciprocal Rank Fusion (RRF) + Reranker.
+"""Hybrid Policy Retriever: BM25 + Qdrant Vectors + Reciprocal Rank Fusion (RRF) + Reranker.
 
 Implements the Capstone Guide retrieval stack:
   - Lexical index: `rank_bm25.BM25Okapi` over multilingual clause chunks + scheme keywords
-  - Vector store: Persistent `chromadb` collection (`data/chroma/`) backed by OpenRouter
+  - Vector store: Persistent `qdrant-client` collection (`data/qdrant/`) backed by OpenRouter
     multilingual embeddings (`qwen/qwen3-embedding-8b` by default) with SQLite disk caching
     and automatic deterministic offline fallback when no API key is configured
   - Fusion: Reciprocal Rank Fusion (RRF, k=60)
@@ -13,6 +13,7 @@ Implements the Capstone Guide retrieval stack:
 from __future__ import annotations
 
 from array import array
+import atexit
 import hashlib
 import math
 import os
@@ -21,17 +22,17 @@ import re
 import sqlite3
 import threading
 from typing import Any
+import uuid
 
-import chromadb
-from chromadb.api.types import Documents, EmbeddingFunction, Embeddings
 import httpx
+from qdrant_client import QdrantClient, models as qmodels
 from rank_bm25 import BM25Okapi
 
 from msme_saathi.config import (
-    get_chroma_persist_dir,
     get_embedding_model,
     get_openrouter_api_key,
     get_openrouter_base_url,
+    get_vector_persist_dir,
     use_openrouter_embeddings,
 )
 from msme_saathi.knowledge.ingestion import DEFAULT_CORPUS_PATH, PolicyCorpusIngestor
@@ -40,6 +41,8 @@ from msme_saathi.knowledge.query_rewriter import normalize_digits, rewrite_query
 
 _TOKEN_RE = re.compile(r"[\w\u0900-\u097F]+", re.UNICODE)
 _UNSET: Any = object()
+_QDRANT_CLIENTS_LOCK = threading.Lock()
+_QDRANT_CLIENTS: dict[str, QdrantClient] = {}
 
 
 class _OpenRouterEmbeddingError(RuntimeError):
@@ -62,12 +65,36 @@ def _sha256_text(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
-class EmbeddingDiskCache:
-    """Persistent SQLite float32 vector cache keyed by `(model, text_sha256)`.
+def _get_qdrant_client(persist_directory: Path | None) -> QdrantClient:
+    """Reuse process-local embedded QdrantClient instances per directory to avoid file-lock collisions."""
+    if persist_directory is None:
+        return QdrantClient(":memory:")
+    resolved = persist_directory.resolve()
+    resolved.mkdir(parents=True, exist_ok=True)
+    key = str(resolved)
+    with _QDRANT_CLIENTS_LOCK:
+        client = _QDRANT_CLIENTS.get(key)
+        if client is None:
+            client = QdrantClient(path=key)
+            _QDRANT_CLIENTS[key] = client
+        return client
 
-    Prevents redundant OpenRouter embedding API calls across repeated queries,
-    MCP server restarts, evaluation runs, and pytest executions.
-    """
+
+def _close_qdrant_clients() -> None:
+    with _QDRANT_CLIENTS_LOCK:
+        for client in _QDRANT_CLIENTS.values():
+            try:
+                client.close()
+            except Exception:
+                pass
+        _QDRANT_CLIENTS.clear()
+
+
+atexit.register(_close_qdrant_clients)
+
+
+class EmbeddingDiskCache:
+    """Persistent SQLite float32 vector cache keyed by `(model, text_sha256)`."""
 
     def __init__(self, db_path: str | Path) -> None:
         self.db_path = Path(db_path)
@@ -145,15 +172,8 @@ class EmbeddingDiskCache:
             self._conn.close()
 
 
-class MultilingualDenseEmbedder(EmbeddingFunction[Documents]):
-    """Multilingual ChromaDB embedder powered by OpenRouter (`qwen/qwen3-embedding-8b`) with disk cache.
-
-    - When OpenRouter embeddings are enabled (`OPENROUTER_API_KEY` present and
-      `MSME_USE_OPENROUTER_EMBEDDINGS != 0`), calls OpenRouter's OpenAI-compatible
-      `/embeddings` endpoint in batches and persists vectors to `embedding_cache.sqlite`.
-    - When offline or disabled (e.g., CI without API keys), cleanly uses a fast
-      deterministic 256-dim multilingual word/character n-gram embedder.
-    """
+class MultilingualDenseEmbedder:
+    """Multilingual dense embedder powered by OpenRouter (`qwen/qwen3-embedding-8b`) with disk cache."""
 
     def __init__(
         self,
@@ -173,7 +193,6 @@ class MultilingualDenseEmbedder(EmbeddingFunction[Documents]):
         self.cache_dir = Path(cache_dir) if cache_dir is not None else None
         self._disk_cache = EmbeddingDiskCache(self.cache_dir / "embedding_cache.sqlite") if self.cache_dir else None
 
-        # Telemetry counters (helpful for caching verification & eval reports)
         self.api_calls = 0
         self.cache_hits = 0
         self.cache_misses = 0
@@ -202,7 +221,7 @@ class MultilingualDenseEmbedder(EmbeddingFunction[Documents]):
             use_openrouter=bool(config.get("use_openrouter", False)),
         )
 
-    def __call__(self, input: Documents) -> Embeddings:
+    def __call__(self, input: list[str]) -> list[list[float]]:
         texts = [str(doc) for doc in input]
         if not texts:
             return []
@@ -278,7 +297,6 @@ class MultilingualDenseEmbedder(EmbeddingFunction[Documents]):
     def _embed_single_offline(self, text: str) -> list[float]:
         vec = [0.0] * self.dim
         tokens = tokenize_multilingual(text)
-        # Word unigrams, bigrams, and character 4-grams capture cross-script and morphological similarity
         features: list[tuple[str, float]] = []
         for tok in tokens:
             features.append((f"w:{tok}", 2.0))
@@ -388,7 +406,7 @@ def reciprocal_rank_fusion(
 
 
 class HybridPolicyRetriever:
-    """End-to-end hybrid retriever over official MSME scheme clauses."""
+    """End-to-end hybrid retriever over official MSME scheme clauses backed by BM25 + Qdrant."""
 
     def __init__(
         self,
@@ -415,20 +433,15 @@ class HybridPolicyRetriever:
         corpus_tokens = [tokenize_multilingual(doc) for doc in index_docs]
         self._bm25 = BM25Okapi(corpus_tokens)
 
-        # 2. Configure persistent (or ephemeral) ChromaDB client
+        # 2. Configure persistent (or ephemeral) embedded Qdrant client
         if persist_directory is _UNSET:
-            resolved_dir = get_chroma_persist_dir()
+            resolved_dir = get_vector_persist_dir()
         else:
             resolved_dir = Path(persist_directory) if persist_directory is not None else None
         self.persist_directory: Path | None = resolved_dir
+        self._qdrant_client = _get_qdrant_client(self.persist_directory)
 
-        if self.persist_directory is not None:
-            self.persist_directory.mkdir(parents=True, exist_ok=True)
-            self._chroma_client = chromadb.PersistentClient(path=str(self.persist_directory))
-        else:
-            self._chroma_client = chromadb.EphemeralClient()
-
-        # 3. Build or reuse persistent ChromaDB vector collection (keyed by model + corpus fingerprint)
+        # 3. Build or reuse persistent Qdrant vector collection (keyed by model + corpus fingerprint)
         want_openrouter = use_openrouter_embeddings() if use_openrouter is None else bool(use_openrouter)
         chosen_model = embedding_model or get_embedding_model()
         self.index_loaded_from_cache = False
@@ -440,16 +453,15 @@ class HybridPolicyRetriever:
             strict_openrouter=want_openrouter,
         )
         try:
-            self._collection, self.index_loaded_from_cache = self._init_chroma_collection(index_docs)
+            self._collection_name, self.index_loaded_from_cache = self._init_qdrant_collection(index_docs)
         except _OpenRouterEmbeddingError:
-            # Graceful fallback to offline deterministic collection if OpenRouter is unreachable
             self._embedder = MultilingualDenseEmbedder(
                 model=chosen_model,
                 use_openrouter=False,
                 cache_dir=self.persist_directory,
                 strict_openrouter=False,
             )
-            self._collection, self.index_loaded_from_cache = self._init_chroma_collection(index_docs)
+            self._collection_name, self.index_loaded_from_cache = self._init_qdrant_collection(index_docs)
 
         self.embedding_model_id = self._embedder.active_model_id
         self._reranker = CrossEncoderReranker()
@@ -471,48 +483,44 @@ class HybridPolicyRetriever:
             hasher.update(doc.encode("utf-8"))
         return hasher.hexdigest()[:12]
 
-    def _init_chroma_collection(self, index_docs: list[str]) -> tuple[Any, bool]:
+    def _init_qdrant_collection(self, index_docs: list[str]) -> tuple[str, bool]:
         fingerprint = self._compute_corpus_fingerprint(index_docs)
         model_slug = _slugify_for_collection(self._embedder.active_model_id, max_len=30)
         collection_name = f"msme_{model_slug}_kw{int(self.include_multilingual_keywords)}_{fingerprint}"
-        metadata = {
-            "hnsw:space": "cosine",
-            "corpus_fingerprint": fingerprint,
-            "embedding_model": self._embedder.active_model_id,
-        }
 
-        collection = self._chroma_client.get_or_create_collection(
-            name=collection_name,
-            embedding_function=self._embedder,
-            metadata=metadata,
+        if self._qdrant_client.collection_exists(collection_name):
+            count_res = self._qdrant_client.count(collection_name=collection_name, exact=True)
+            if int(count_res.count) == len(self.chunks):
+                return collection_name, True
+            self._qdrant_client.delete_collection(collection_name)
+
+        vectors = self._embedder(index_docs)
+        dim = len(vectors[0]) if vectors else self._embedder.dim
+        self._qdrant_client.create_collection(
+            collection_name=collection_name,
+            vectors_config=qmodels.VectorParams(size=dim, distance=qmodels.Distance.COSINE),
         )
-        if collection.count() == len(self.chunks):
-            return collection, True
 
-        if collection.count() > 0:
-            self._chroma_client.delete_collection(collection_name)
-            collection = self._chroma_client.create_collection(
-                name=collection_name,
-                embedding_function=self._embedder,
-                metadata=metadata,
-            )
-
-        collection.add(
-            ids=[c.chunk_id for c in self.chunks],
-            documents=index_docs,
-            metadatas=[
-                {
+        points = [
+            qmodels.PointStruct(
+                id=str(uuid.uuid5(uuid.NAMESPACE_URL, c.chunk_id)),
+                vector=vec,
+                payload={
+                    "chunk_id": c.chunk_id,
                     "policy_id": c.policy_id,
                     "state": c.state,
                     "clause_id": c.clause_id,
                     "collection_date": c.collection_date,
                     "validity_date": c.validity_date,
                     "is_official_source": c.is_official_source,
-                }
-                for c in self.chunks
-            ],
-        )
-        return collection, False
+                },
+            )
+            for c, vec in zip(self.chunks, vectors)
+        ]
+        for start in range(0, len(points), 100):
+            self._qdrant_client.upsert(collection_name=collection_name, points=points[start : start + 100])
+
+        return collection_name, False
 
     def search_policies(
         self,
@@ -532,9 +540,6 @@ class HybridPolicyRetriever:
         effective_query = rewrite_query(query) if use_query_rewrite else normalize_digits(query)
         q_tokens = tokenize_multilingual(effective_query) or ["msme", "subsidy"]
 
-        # State pre-filtering matches orchestration contract:
-        # - Targeted search (`broadened=False` and `state` specified): match `chunk.state == state`
-        # - Broadened or unspecified state: include all official state + central ("ALL") schemes
         allowed_chunk_ids: set[str] = set()
         for c in self.chunks:
             if not c.is_official_source:
@@ -547,7 +552,6 @@ class HybridPolicyRetriever:
         if not allowed_chunk_ids:
             return []
 
-        # BM25 ranking
         bm25_scores = self._bm25.get_scores(q_tokens)
         bm25_pairs = [
             (self.chunks[i].chunk_id, float(bm25_scores[i]))
@@ -557,12 +561,20 @@ class HybridPolicyRetriever:
         bm25_pairs.sort(key=lambda x: x[1], reverse=True)
         bm25_ids = [cid for cid, _ in bm25_pairs[:40]]
 
-        # Dense Vector ranking + RRF fusion
         if use_hybrid_vectors:
             try:
                 n_vec = min(40, len(self.chunks))
-                vec_res = self._collection.query(query_texts=[effective_query], n_results=n_vec)
-                raw_vec_ids = vec_res["ids"][0] if vec_res and vec_res.get("ids") else []
+                q_vec = self._embedder([effective_query])[0]
+                vec_res = self._qdrant_client.query_points(
+                    collection_name=self._collection_name,
+                    query=q_vec,
+                    limit=n_vec,
+                )
+                raw_vec_ids = [
+                    str(hit.payload["chunk_id"])
+                    for hit in vec_res.points
+                    if hit.payload and "chunk_id" in hit.payload
+                ]
                 vector_ids = [cid for cid in raw_vec_ids if cid in allowed_chunk_ids]
                 fused = reciprocal_rank_fusion(bm25_ids, vector_ids, k=60)
             except Exception:
@@ -588,7 +600,6 @@ class HybridPolicyRetriever:
         else:
             ranked_chunks = top_candidates
 
-        # Deduplicate by `policy_id`, keeping highest-ranked clause passage per scheme
         seen_policies: dict[str, dict[str, Any]] = {}
         for chunk, score in ranked_chunks:
             if chunk.policy_id in seen_policies:
@@ -639,7 +650,6 @@ class HybridPolicyRetriever:
                         "collection_date": chunk.collection_date,
                         "validity_date": chunk.validity_date,
                     }
-        # Fallback to primary clause if caller requested generic clause reference
         scheme = self.schemes_by_id.get(policy_id)
         if not scheme:
             return None

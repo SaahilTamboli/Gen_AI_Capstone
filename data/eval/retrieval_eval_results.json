@@ -1,7 +1,7 @@
 {
-  "dataset": "data/eval/labelled_queries.jsonl",
+  "dataset": "data\\eval\\labelled_queries.jsonl",
   "total_labelled_queries": 36,
-  "embedding_model": "qwen/qwen3-embedding-8b",
+  "embedding_model": "offline-hash-256",
   "index_loaded_from_cache": true,
   "configurations": {
     "A_bm25_english_only_baseline": {
