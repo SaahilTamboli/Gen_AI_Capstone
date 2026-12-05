@@ -7,16 +7,33 @@ const statusEl = document.querySelector('#status');
 const sessionMetaEl = document.querySelector('#session-meta');
 const planStepsEl = document.querySelector('#plan-steps');
 const planMetaEl = document.querySelector('#plan-meta');
+const profileChipsEl = document.querySelector('#profile-chips');
+const profileMetaEl = document.querySelector('#profile-meta');
 const newChatBtn = document.querySelector('#new-chat');
 const forgetBtn = document.querySelector('#forget');
 const starterButtons = document.querySelectorAll('.starter-chip');
 
 let run = null;
 let currentView = null;
+let rememberedProfile = {};
 let busy = false;
 
 const BOOL_FIELDS = new Set(['udyam_registered', 'solar_upgrade_requested']);
 const NUM_FIELDS = new Set(['plant_machinery_investment_lakhs', 'annual_turnover_lakhs']);
+
+const FIELD_LABELS = {
+  state: 'State',
+  district: 'District',
+  taluka_zone: 'Taluka Zone',
+  sector: 'Sector',
+  enterprise_scale: 'Enterprise Scale',
+  plant_machinery_investment_lakhs: 'Machinery Investment (₹ Lakhs)',
+  annual_turnover_lakhs: 'Annual Turnover (₹ Lakhs)',
+  udyam_registered: 'Udyam Registered',
+  commercial_production_date: 'Production Date',
+  project_type: 'Project Type',
+  solar_upgrade_requested: 'Solar Upgrade',
+};
 
 const FIELD_CONFIG = {
   udyam_registered: { options: ['', 'Yes', 'No'] },
@@ -48,6 +65,36 @@ function setBusy(state, label = '') {
   newChatBtn.disabled = state;
   forgetBtn.disabled = state;
   starterButtons.forEach(btn => { btn.disabled = state; });
+}
+
+function formatFieldValue(key, val) {
+  if (typeof val === 'boolean') return val ? 'Yes' : 'No';
+  if (key === 'plant_machinery_investment_lakhs' || key === 'annual_turnover_lakhs') return `₹${val}L`;
+  return String(val).replaceAll('_', ' ');
+}
+
+function formatInr(amount) {
+  if (typeof amount !== 'number' || !Number.isFinite(amount) || amount <= 0) return '';
+  return `Est. ₹${Math.round(amount).toLocaleString('en-IN')}`;
+}
+
+function updateProfileSidebar(profile) {
+  if (profile && typeof profile === 'object' && Object.keys(profile).length) {
+    rememberedProfile = { ...rememberedProfile, ...profile };
+    sessionStorage.setItem('saathi-profile', JSON.stringify(rememberedProfile));
+  }
+  const entries = Object.entries(rememberedProfile).filter(([, v]) => v !== null && v !== undefined && v !== '');
+  profileChipsEl.replaceChildren();
+  profileMetaEl.textContent = `${entries.length} field${entries.length === 1 ? '' : 's'}`;
+  if (!entries.length) {
+    el(profileChipsEl, 'span', 'Tell me about your enterprise to build your profile.', 'plan-empty');
+    return;
+  }
+  for (const [k, v] of entries) {
+    const chip = el(profileChipsEl, 'span', '', 'profile-chip');
+    el(chip, 'strong', `${FIELD_LABELS[k] || k.replaceAll('_', ' ')}: `);
+    chip.append(document.createTextNode(formatFieldValue(k, v)));
+  }
 }
 
 function updatePlanSidebar(plan) {
@@ -87,22 +134,23 @@ function addWelcomeMessage() {
   el(
     bubble,
     'p',
-    'Describe your enterprise in English, Hindi, or Marathi (location, sector, machinery investment, solar plans). I will search 42 official schemes, evaluate statutory eligibility in deterministic Python, check your documents, and ask for your signed approval before any mock-portal submission.'
+    'Tell me about your enterprise in English, Hindi, or Marathi (location, sector, investment, Udyam status, or solar plans). I will remember your profile across messages, show every scheme you qualify for (and why others do not match), let you pick which scheme to apply for, and ask for your approval before submitting.'
   );
   el(
     bubble,
     'p',
-    'Tip: You can click any Quick Try scenario on the left, or chat directly below — including answering follow-up questions or typing "approve" / "reject" at the approval gate.'
+    'Try a Quick Try scenario on the left, or start chatting below. If your details change later (e.g. "I got Udyam registered now"), just tell me in chat and I will update your existing profile.'
   );
 }
 
 function formatError(code) {
   const messages = {
-    stale_interrupt: 'This step has already been handled. Start a new chat or use the latest prompt.',
-    review_expired: 'This approval review expired (15m TTL). Start a new chat to generate a fresh draft.',
-    review_key_changed: 'This draft was signed by an earlier server instance. Start a new chat.',
+    stale_interrupt: 'This step has already been handled. Continue with the latest prompt below.',
+    review_expired: 'This approval review expired (15m TTL). Send a message to generate a fresh draft.',
+    review_key_changed: 'This draft was signed by an earlier server instance. Send a message to refresh.',
     invalid_profile_fields: 'Please check that the requested fields have valid values.',
-    run_not_found: 'Session was not found on the server. Starting fresh.',
+    invalid_scheme_selection: 'That scheme is not currently eligible for drafting.',
+    run_not_found: 'Previous session was not found on the server.',
   };
   return messages[code] || `Request failed (${code || 'network_error'}). Please try again.`;
 }
@@ -121,14 +169,22 @@ async function apiJson(path, method, body) {
   return data;
 }
 
-async function streamStartRun(message, locale, bubble) {
+async function streamStartRun(message, locale, bubble, selectedPolicyId = null) {
   const traceBar = el(bubble, 'div', '', 'trace-bar');
-  const thinking = el(bubble, 'p', 'Running multi-agent LangGraph pipeline…');
+  const thinking = el(bubble, 'p', 'Checking schemes and rules for your enterprise…');
+
+  const reqBody = { message, locale };
+  if (Object.keys(rememberedProfile).length) {
+    reqBody.profile_context = rememberedProfile;
+  }
+  if (selectedPolicyId) {
+    reqBody.selected_policy_id = selectedPolicyId;
+  }
 
   const response = await fetch('/api/runs/stream', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ message, locale }),
+    body: JSON.stringify(reqBody),
   });
   if (!response.ok) {
     let code = 'request_failed';
@@ -182,7 +238,7 @@ async function streamStartRun(message, locale, bubble) {
 
 function buildFieldControl(form, name, initialValue) {
   const cfg = FIELD_CONFIG[name] || {};
-  const label = el(form, 'label', name.replaceAll('_', ' '));
+  const label = el(form, 'label', FIELD_LABELS[name] || name.replaceAll('_', ' '));
   const control = document.createElement(cfg.options ? 'select' : 'input');
   control.name = name;
   control.required = true;
@@ -241,16 +297,33 @@ function parseFreeTextForFields(text, fields) {
   return parsed;
 }
 
-function formatInr(amount) {
-  if (typeof amount !== 'number' || !Number.isFinite(amount) || amount <= 0) return '';
-  return `Est. ₹${Math.round(amount).toLocaleString('en-IN')}`;
+function matchEligibleSchemeFromText(text, verdicts) {
+  const low = text.toLowerCase();
+  const eligible = (verdicts || []).filter(v => v.verdict === 'eligible');
+  for (const v of eligible) {
+    const pid = (v.policy_id || '').toLowerCase();
+    const name = (v.scheme_name || '').toLowerCase();
+    if (pid && low.includes(pid)) return v;
+    const keywords = name.split(/[^a-z0-9]+/).filter(w => w.length >= 4 && !['scheme', 'msme', 'policy', 'grant', 'subsidy', 'maharashtra', 'capital'].includes(w));
+    if (keywords.some(kw => low.includes(kw))) return v;
+  }
+  return null;
 }
 
-function renderSchemeSection(parent, title, items, kind) {
+function renderSchemeSection(parent, title, items, kind, collapsed = false) {
   if (!items.length) return;
-  const section = el(parent, 'div', '', `scheme-group scheme-group-${kind}`);
-  el(section, 'h4', `${title} (${items.length})`, 'scheme-group-title');
-  const list = el(section, 'ul', '', 'verdict-list');
+  let container = parent;
+  if (collapsed) {
+    const details = el(parent, 'details', '', 'raw-summary');
+    el(details, 'summary', `${title} (${items.length}) — click to see why`);
+    container = details;
+  } else {
+    const section = el(parent, 'div', '', `scheme-group scheme-group-${kind}`);
+    el(section, 'h4', `${title} (${items.length})`, 'scheme-group-title');
+    container = section;
+  }
+
+  const list = el(container, 'ul', '', 'verdict-list');
   for (const v of items) {
     const li = el(list, 'li', '', `verdict-card verdict-card-${kind}`);
     const head = el(li, 'div', '', 'verdict-head');
@@ -275,22 +348,68 @@ function renderSchemeSection(parent, title, items, kind) {
   }
 }
 
+function renderDraftSummaryTable(parent, draft) {
+  const payload = draft.payload || {};
+  const table = el(parent, 'table', '', 'draft-table');
+  const tbody = el(table, 'tbody');
+  const rows = [
+    ['Selected Scheme', draft.scheme_name || draft.policy_id],
+    ['Scheme Code', draft.policy_id],
+    ['Draft Revision', `Revision ${draft.revision}`],
+  ];
+  for (const [k, v] of Object.entries(payload)) {
+    if (v === null || v === undefined || v === '' || k === 'enterprise_id' || k === 'policy_id' || k === 'uploaded_documents') continue;
+    rows.push([FIELD_LABELS[k] || k.replaceAll('_', ' '), formatFieldValue(k, v)]);
+  }
+  for (const [label, val] of rows) {
+    const tr = el(tbody, 'tr');
+    el(tr, 'th', label);
+    el(tr, 'td', String(val));
+  }
+
+  const rawDetails = el(parent, 'details', '', 'raw-summary');
+  el(rawDetails, 'summary', 'Inspect exact signed JSON payload');
+  el(rawDetails, 'pre', JSON.stringify(payload, null, 2), 'code-block');
+}
+
 function renderViewIntoBubble(bubble, view) {
   currentView = view;
   updatePlanSidebar(view.plan);
+  updateProfileSidebar(view.profile);
+
   if (run) {
-    sessionMetaEl.textContent = `Active session ${run.run_id.slice(0, 8)} · Status: ${view.status.replaceAll('_', ' ')}`;
+    sessionMetaEl.textContent = `Session ${run.run_id.slice(0, 8)} · ${view.status.replaceAll('_', ' ')}`;
   }
 
+  const verdicts = Array.isArray(view.verdicts) ? view.verdicts : [];
+  const eligible = verdicts.filter(v => v.verdict === 'eligible');
+  const cantTell = verdicts.filter(v => v.verdict === 'cant_tell');
+  const notEligible = verdicts.filter(v => v.verdict === 'not_eligible');
+
   if (view.status === 'needs_input') {
-    el(bubble, 'h3', 'Quick follow-up needed');
-    el(bubble, 'p', view.question || 'Please provide the missing details below:');
+    const knownEntries = Object.entries(view.profile || {});
+    if (knownEntries.length) {
+      const knownSummary = knownEntries
+        .map(([k, v]) => `${FIELD_LABELS[k] || k}: ${formatFieldValue(k, v)}`)
+        .join(' · ');
+      el(bubble, 'div', `Profile noted so far: ${knownSummary}`, 'profile-note');
+    }
+
+    el(bubble, 'h3', 'Just a quick detail before I confirm your eligible schemes');
+    el(bubble, 'p', view.question || 'Could you share the missing details below?');
+    if (verdicts.length) {
+      el(
+        bubble,
+        'p',
+        `I am checking ${verdicts.length} matching scheme${verdicts.length === 1 ? '' : 's'} — answering this will settle your eligibility.`
+      );
+    }
 
     const card = el(bubble, 'div', '', 'inline-card');
     const form = el(card, 'form', '', 'inline-form');
     const controls = view.fields.map(name => buildFieldControl(form, name));
     const actions = el(card, 'div', '', 'inline-actions');
-    const submitBtn = el(actions, 'button', 'Send Answer', 'btn-primary');
+    const submitBtn = el(actions, 'button', 'Continue', 'btn-primary');
     submitBtn.type = 'submit';
     form.append(actions);
 
@@ -308,24 +427,57 @@ function renderViewIntoBubble(bubble, view) {
         ])
       );
       const summary = Object.entries(values)
-        .map(([k, v]) => `${k.replaceAll('_', ' ')}: ${v}`)
+        .map(([k, v]) => `${FIELD_LABELS[k] || k}: ${formatFieldValue(k, v)}`)
         .join(', ');
       await handleResume(view, null, values, summary);
     });
-    messageInput.placeholder = `Reply in chat (e.g. "${view.fields.join(', ')}") or fill the card above…`;
+    messageInput.placeholder = `Reply in chat (e.g. "${view.fields.map(f => FIELD_LABELS[f] || f).join(', ')}") or use the card above…`;
   } else if (view.status === 'needs_approval') {
-    const draftTitle = view.draft.scheme_name && view.draft.scheme_name !== view.draft.policy_id
-      ? `${view.draft.scheme_name} (${view.draft.policy_id})`
-      : view.draft.policy_id;
-    el(bubble, 'h3', `Review Application Draft · ${draftTitle}`);
+    // 1. Show full eligibility breakdown FIRST so user knows all options and why others didn't qualify
+    el(
+      bubble,
+      'h3',
+      `Good news — you qualify for ${eligible.length} scheme${eligible.length === 1 ? '' : 's'}!`
+    );
     el(
       bubble,
       'p',
-      `Revision ${view.draft.revision} — Please review the exact details below before I submit to the mock portal. You can approve, edit your investment (which rechecks eligibility and invalidates prior approval), or reject.`
+      'Here is your eligibility breakdown. Review your options below, choose which scheme you prefer to apply for, and confirm the application draft.'
     );
 
+    renderSchemeSection(bubble, 'Eligible Schemes', eligible, 'eligible', false);
+    renderSchemeSection(bubble, 'Not Eligible Schemes', notEligible, 'not_eligible', true);
+
+    // 2. Interactive scheme preference picker whenever 2+ schemes are eligible
+    if (eligible.length > 1) {
+      const picker = el(bubble, 'div', '', 'scheme-picker');
+      el(picker, 'p', 'Which scheme would you like to apply for?', 'scheme-picker-title');
+      const optList = el(picker, 'div', '', 'scheme-options');
+      for (const s of eligible) {
+        const isSelected = s.policy_id === view.draft.policy_id;
+        const opt = el(optList, 'div', '', `scheme-option${isSelected ? ' selected' : ''}`);
+        const info = el(opt, 'div', '', 'scheme-option-info');
+        el(info, 'strong', s.scheme_name || s.policy_id);
+        const sub = [formatInr(s.estimated_subsidy_inr), s.policy_id].filter(Boolean).join(' · ');
+        el(info, 'span', sub, 'clause-tag');
+
+        if (isSelected) {
+          el(opt, 'span', 'Selected for Draft', 'pill pill-eligible');
+        } else {
+          const pickBtn = el(opt, 'button', 'Apply for this instead', 'btn-secondary');
+          pickBtn.type = 'button';
+          pickBtn.addEventListener('click', () =>
+            handleSelectScheme(view, s.policy_id, `Switch application draft to ${s.scheme_name || s.policy_id}`)
+          );
+        }
+      }
+    }
+
+    // 3. Clean human-readable draft review & HMAC approval gate
+    const draftTitle = view.draft.scheme_name || view.draft.policy_id;
     const card = el(bubble, 'div', '', 'inline-card');
-    el(card, 'pre', JSON.stringify(view.draft.payload, null, 2), 'code-block');
+    el(card, 'h4', `Application Draft Ready · ${draftTitle}`, 'scheme-group-title');
+    renderDraftSummaryTable(card, view.draft);
 
     if (view.missing_documents && view.missing_documents.length) {
       el(card, 'div', `Missing checklist documents: ${view.missing_documents.join(', ')}`, 'notice notice-warn');
@@ -338,13 +490,13 @@ function renderViewIntoBubble(bubble, view) {
     }
 
     const actions = el(card, 'div', '', 'inline-actions');
-    const approveBtn = el(actions, 'button', 'Approve & Submit', 'btn-primary');
+    const approveBtn = el(actions, 'button', `Approve & Submit (${draftTitle.slice(0, 32)}${draftTitle.length > 32 ? '…' : ''})`, 'btn-primary');
     approveBtn.type = 'button';
-    approveBtn.addEventListener('click', () => handleResume(view, 'approve', {}, 'Approve mock portal submission'));
+    approveBtn.addEventListener('click', () => handleResume(view, 'approve', {}, `Approve and submit application for ${draftTitle}`));
 
-    const rejectBtn = el(actions, 'button', 'Reject', 'btn-reject');
+    const rejectBtn = el(actions, 'button', 'Not now (Reject)', 'btn-reject');
     rejectBtn.type = 'button';
-    rejectBtn.addEventListener('click', () => handleResume(view, 'reject', {}, 'Reject submission'));
+    rejectBtn.addEventListener('click', () => handleResume(view, 'reject', {}, 'Do not submit right now'));
 
     const editForm = el(card, 'form', '', 'edit-row');
     const invInput = buildFieldControl(
@@ -352,7 +504,7 @@ function renderViewIntoBubble(bubble, view) {
       'plant_machinery_investment_lakhs',
       view.draft.payload.plant_machinery_investment_lakhs ?? ''
     );
-    const editBtn = el(editForm, 'button', 'Edit & Replan', 'btn-secondary');
+    const editBtn = el(editForm, 'button', 'Update Investment & Recheck', 'btn-secondary');
     editBtn.type = 'submit';
     editForm.addEventListener('submit', async event => {
       event.preventDefault();
@@ -362,11 +514,11 @@ function renderViewIntoBubble(bubble, view) {
         view,
         'edit',
         { plant_machinery_investment_lakhs: val },
-        `Edit machinery investment to Rs. ${val} lakhs and recheck`
+        `Update machinery investment to ₹${val} lakhs and recheck eligibility`
       );
     });
 
-    messageInput.placeholder = 'Type "approve", "reject", or "edit investment to 45 lakhs", or click above…';
+    messageInput.placeholder = 'Type a scheme name to switch, "approve", "reject", or "edit investment to 45 lakhs"…';
   } else if (view.status === 'completed') {
     if (view.guardrail_blocked) {
       el(bubble, 'h3', 'Request Blocked by Security Guardrail');
@@ -376,58 +528,91 @@ function renderViewIntoBubble(bubble, view) {
         view.final_response || view.guardrail_reason || 'Request blocked by security guardrails.',
         'notice notice-danger'
       );
-    } else {
-      const verdicts = Array.isArray(view.verdicts) ? view.verdicts : [];
-      const eligible = verdicts.filter(v => v.verdict === 'eligible');
-      const cantTell = verdicts.filter(v => v.verdict === 'cant_tell');
-      const notEligible = verdicts.filter(v => v.verdict === 'not_eligible');
-
-      if (!verdicts.length && view.final_response) {
-        el(bubble, 'p', view.final_response);
-      } else {
-        const headline = eligible.length
-          ? `Good news — your enterprise qualifies for ${eligible.length} scheme${eligible.length === 1 ? '' : 's'}!`
-          : 'I checked the matching schemes for your enterprise profile.';
-        el(bubble, 'h3', headline);
-
-        const summaryParts = [];
-        if (eligible.length) summaryParts.push(`${eligible.length} eligible`);
-        if (cantTell.length) summaryParts.push(`${cantTell.length} need more info`);
-        if (notEligible.length) summaryParts.push(`${notEligible.length} not eligible`);
-        if (summaryParts.length) {
-          el(bubble, 'p', `Here is the breakdown (${summaryParts.join(', ')}), with exact policy clauses and reasons:`);
-        }
-
-        renderSchemeSection(bubble, 'Eligible Schemes', eligible, 'eligible');
-        renderSchemeSection(bubble, 'Needs More Information', cantTell, 'cant_tell');
-        renderSchemeSection(bubble, 'Not Eligible — Why', notEligible, 'not_eligible');
-
-        if (view.human_referral_reason) {
-          el(bubble, 'div', `DIC Officer Referral: ${view.human_referral_reason}`, 'notice notice-warn');
-        }
-        if (view.mock_tracking_id) {
-          el(bubble, 'div', `Application Submitted · Mock Portal Tracking ID: ${view.mock_tracking_id}`, 'notice notice-ok');
-        }
-        if (view.final_response) {
-          const details = el(bubble, 'details', '', 'raw-summary');
-          el(details, 'summary', 'View full clause-cited text summary');
-          el(details, 'div', view.final_response, 'response-text');
+    } else if (!verdicts.length && view.final_response) {
+      el(bubble, 'p', view.final_response);
+    } else if (view.mock_tracking_id) {
+      const submittedScheme = eligible.find(v => v.policy_id === view.selected_policy_id) || eligible[0];
+      const submittedName = submittedScheme ? (submittedScheme.scheme_name || submittedScheme.policy_id) : 'your selected scheme';
+      el(bubble, 'h3', `Application submitted for ${submittedName}!`);
+      el(bubble, 'div', `Mock Portal Tracking ID: ${view.mock_tracking_id}`, 'notice notice-ok');
+      if (view.human_referral_reason) {
+        el(bubble, 'div', `DIC Officer Note: ${view.human_referral_reason}`, 'notice notice-warn');
+      }
+      const otherEligible = eligible.filter(v => v.policy_id !== view.selected_policy_id);
+      if (otherEligible.length) {
+        el(bubble, 'p', 'You also qualify for these other schemes — click any to start an application using your saved profile:');
+        const actions = el(bubble, 'div', '', 'inline-actions');
+        for (const s of otherEligible) {
+          const btn = el(actions, 'button', `Apply for ${s.scheme_name || s.policy_id}`, 'btn-secondary');
+          btn.type = 'button';
+          btn.addEventListener('click', () =>
+            handleNewQuery(`I want to apply for ${s.scheme_name || s.policy_id}`, localeSelect.value, s.policy_id)
+          );
         }
       }
+      if (view.final_response) {
+        const details = el(bubble, 'details', '', 'raw-summary');
+        el(details, 'summary', 'View full clause-cited summary');
+        el(details, 'div', view.final_response, 'response-text');
+      }
+    } else {
+      const headline = eligible.length
+        ? `No application was submitted — here is your eligibility summary (${eligible.length} eligible)`
+        : 'None of the checked schemes matched your current profile';
+      el(bubble, 'h3', headline);
+      renderSchemeSection(bubble, 'Eligible Schemes', eligible, 'eligible', false);
+      renderSchemeSection(bubble, 'Needs More Information', cantTell, 'cant_tell', false);
+      renderSchemeSection(bubble, 'Not Eligible — Why', notEligible, 'not_eligible', false);
+      if (view.human_referral_reason) {
+        el(bubble, 'div', `DIC Officer Referral: ${view.human_referral_reason}`, 'notice notice-warn');
+      }
+      el(
+        bubble,
+        'p',
+        'If anything changes (for example, "I got Udyam registered now" or "My unit is in Akola with 35 lakhs investment"), just tell me below — I will keep your existing profile and re-evaluate!'
+      );
+      if (view.final_response) {
+        const details = el(bubble, 'details', '', 'raw-summary');
+        el(details, 'summary', 'View full clause-cited summary');
+        el(details, 'div', view.final_response, 'response-text');
+      }
     }
-    messageInput.placeholder = 'Ask a follow-up question or describe another MSME unit…';
+    messageInput.placeholder = 'Update any detail (e.g. "I got Udyam registered now") or ask a follow-up…';
   } else {
-    el(bubble, 'p', 'The run paused unexpectedly. Start a new chat to continue.');
+    el(bubble, 'p', 'The run paused unexpectedly. Send a message or start a new chat to continue.');
   }
 
   scrollToBottom();
+}
+
+async function handleSelectScheme(view, selectedPolicyId, userEcho) {
+  if (busy || !run) return;
+  if (userEcho) addUserBubble(userEcho);
+  const bubble = addAssistantBubble();
+  const working = el(bubble, 'p', 'Regenerating HMAC-signed draft for your selected scheme…');
+  setBusy(true, 'Switching scheme…');
+  try {
+    const nextView = await apiJson(`/api/runs/${run.run_id}/resume`, 'POST', {
+      interrupt_id: view.interrupt_id,
+      decision: 'select_scheme',
+      fields: {},
+      selected_policy_id: selectedPolicyId,
+    });
+    working.remove();
+    renderViewIntoBubble(bubble, nextView);
+  } catch (error) {
+    working.remove();
+    el(bubble, 'div', formatError(error.message), 'notice notice-danger');
+  } finally {
+    setBusy(false, '');
+  }
 }
 
 async function handleResume(view, decision, fields, userEcho) {
   if (busy || !run) return;
   if (userEcho) addUserBubble(userEcho);
   const bubble = addAssistantBubble();
-  const working = el(bubble, 'p', 'Resuming LangGraph checkpoint…');
+  const working = el(bubble, 'p', 'Updating and checking rules…');
   setBusy(true, 'Resuming checkpoint…');
   try {
     const nextView = await apiJson(`/api/runs/${run.run_id}/resume`, 'POST', {
@@ -445,13 +630,13 @@ async function handleResume(view, decision, fields, userEcho) {
   }
 }
 
-async function handleNewQuery(text, locale) {
+async function handleNewQuery(text, locale, selectedPolicyId = null) {
   if (busy) return;
   addUserBubble(text);
   const bubble = addAssistantBubble();
   setBusy(true, 'Streaming agent response…');
   try {
-    const data = await streamStartRun(text, locale, bubble);
+    const data = await streamStartRun(text, locale, bubble, selectedPolicyId);
     run = { run_id: data.run_id, token: data.token };
     sessionStorage.setItem('saathi-run', JSON.stringify(run));
     forgetBtn.hidden = false;
@@ -469,7 +654,7 @@ async function handleComposerSubmit(text) {
   messageInput.value = '';
   messageInput.style.height = 'auto';
 
-  // If currently paused at an intake question, try parsing natural-language answer into fields
+  // 1. Paused at intake question: parse natural language into requested fields
   if (run && currentView && currentView.status === 'needs_input') {
     const parsed = parseFreeTextForFields(trimmed, currentView.fields || []);
     const missing = (currentView.fields || []).filter(f => parsed[f] === undefined);
@@ -482,19 +667,24 @@ async function handleComposerSubmit(text) {
     el(
       hint,
       'p',
-      `I still need: ${missing.map(f => f.replaceAll('_', ' ')).join(', ')}. You can include them in your reply or use the inline fields above.`
+      `I still need: ${missing.map(f => FIELD_LABELS[f] || f.replaceAll('_', ' ')).join(', ')}. Include them in your reply or fill the card above.`
     );
     return;
   }
 
-  // If currently paused at the HMAC approval gate, support natural-language approve / reject / edit
+  // 2. Paused at approval gate: support switching scheme, approve, reject, or edit via chat
   if (run && currentView && currentView.status === 'needs_approval') {
     const low = trimmed.toLowerCase();
+    const matchedScheme = matchEligibleSchemeFromText(trimmed, currentView.verdicts);
+    if (matchedScheme && matchedScheme.policy_id !== currentView.draft.policy_id) {
+      await handleSelectScheme(currentView, matchedScheme.policy_id, trimmed);
+      return;
+    }
     if (/\b(approve|approved|confirm|submit|yes)\b|मंजूर|हाँ|होय/.test(low)) {
       await handleResume(currentView, 'approve', {}, trimmed);
       return;
     }
-    if (/\b(reject|cancel|decline|no)\b|नाकारा|नहीं|नाही/.test(low)) {
+    if (/\b(reject|cancel|decline|no|skip)\b|नाकारा|नहीं|नाही/.test(low)) {
       await handleResume(currentView, 'reject', {}, trimmed);
       return;
     }
@@ -512,7 +702,7 @@ async function handleComposerSubmit(text) {
     }
   }
 
-  // Otherwise start a fresh streamed agent turn
+  // 3. Otherwise start a new turn carrying forward `rememberedProfile`!
   await handleNewQuery(trimmed, localeSelect.value);
 }
 
@@ -538,8 +728,10 @@ starterButtons.forEach(btn => {
     if (busy) return;
     const loc = btn.dataset.locale || 'en';
     localeSelect.value = loc;
-    // Always start a fresh turn when clicking a starter scenario
     currentView = null;
+    rememberedProfile = {};
+    sessionStorage.removeItem('saathi-profile');
+    updateProfileSidebar({});
     handleNewQuery(btn.dataset.prompt || '', loc);
   });
 });
@@ -548,11 +740,14 @@ newChatBtn.addEventListener('click', () => {
   if (busy) return;
   run = null;
   currentView = null;
+  rememberedProfile = {};
   sessionStorage.removeItem('saathi-run');
+  sessionStorage.removeItem('saathi-profile');
   forgetBtn.hidden = true;
   sessionMetaEl.textContent = 'Ready · Live LangGraph SSE streaming enabled';
   messageInput.placeholder = 'Describe your MSME unit, answer a question, or type approve / reject...';
   updatePlanSidebar(null);
+  updateProfileSidebar({});
   messagesEl.replaceChildren();
   addWelcomeMessage();
 });
@@ -565,9 +760,12 @@ forgetBtn.addEventListener('click', async () => {
     await apiJson(`/api/runs/${run.run_id}`, 'DELETE');
     run = null;
     currentView = null;
+    rememberedProfile = {};
     sessionStorage.removeItem('saathi-run');
+    sessionStorage.removeItem('saathi-profile');
     forgetBtn.hidden = true;
     updatePlanSidebar(null);
+    updateProfileSidebar({});
     sessionMetaEl.textContent = 'Session deleted · Ready';
     const bubble = addAssistantBubble();
     el(bubble, 'div', 'All session checkpoints, mock submissions, and stored enterprise memory have been permanently deleted.', 'notice notice-ok');
@@ -579,8 +777,17 @@ forgetBtn.addEventListener('click', async () => {
   }
 });
 
-// Initialize workspace & restore any active session
+// Initialize workspace & restore any active session + remembered profile
 addWelcomeMessage();
+const savedProfile = sessionStorage.getItem('saathi-profile');
+if (savedProfile) {
+  try {
+    rememberedProfile = JSON.parse(savedProfile) || {};
+    updateProfileSidebar(rememberedProfile);
+  } catch (_) {
+    sessionStorage.removeItem('saathi-profile');
+  }
+}
 const saved = sessionStorage.getItem('saathi-run');
 if (saved) {
   try {

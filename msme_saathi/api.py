@@ -35,6 +35,8 @@ class ChatRequest(BaseModel):
     message: str = Field(min_length=1, max_length=4000)
     locale: Literal["en", "hi", "mr"] = "en"
     session_id: Identifier | None = None
+    profile_context: dict[str, object] | None = None
+    selected_policy_id: str | None = Field(default=None, max_length=64)
 
 
 class ChatResponse(BaseModel):
@@ -134,7 +136,13 @@ async def read_json(request, model):
 @app.post("/api/runs")
 async def start_run(request: Request):
     payload = await read_json(request, ChatRequest)
-    return await run_in_threadpool(app.state.runner.start, payload.message, payload.locale)
+    return await run_in_threadpool(
+        app.state.runner.start,
+        payload.message,
+        payload.locale,
+        payload.profile_context,
+        payload.selected_policy_id,
+    )
 
 
 @app.post("/api/runs/stream")
@@ -143,7 +151,12 @@ async def stream_run(request: Request):
     payload = await read_json(request, ChatRequest)
 
     def _event_stream():
-        for event_name, data in app.state.runner.stream_start(payload.message, payload.locale):
+        for event_name, data in app.state.runner.stream_start(
+            payload.message,
+            payload.locale,
+            payload.profile_context,
+            payload.selected_policy_id,
+        ):
             yield f"event: {event_name}\ndata: {json.dumps(data, ensure_ascii=False)}\n\n"
 
     return StreamingResponse(

@@ -61,3 +61,57 @@ def test_runner_uses_registered_adapter_and_rejects_write_adapter(tmp_path):
     assert captured == ["Synthetic enterprise", "Synthetic enterprise"]
     with pytest.raises(ValueError):
         DemoRunner(path, adapters={"mock-portal.submit_application": search})
+
+
+def test_profile_context_carryover_and_scheme_selection(client):
+    # Follow-up turn ("I got Udyam registered now") preserves prior profile context
+    started = client.post(
+        "/api/runs",
+        json={
+            "message": "I got Udyam registered now",
+            "locale": "en",
+            "profile_context": {
+                "state": "Maharashtra",
+                "district": "Akola",
+                "taluka_zone": "D+",
+                "sector": "precision_engineering",
+                "enterprise_scale": "micro",
+                "plant_machinery_investment_lakhs": 35.0,
+                "commercial_production_date": "2024-06-01",
+                "solar_upgrade_requested": True,
+            },
+        },
+    ).json()
+    assert started["status"] == "needs_approval"
+    assert started["profile"]["udyam_registered"] is True
+    assert started["profile"]["district"] == "Akola"
+
+    eligible_ids = [v["policy_id"] for v in started["verdicts"] if v["verdict"] == "eligible"]
+    assert len(eligible_ids) >= 2
+    other_id = next(pid for pid in eligible_ids if pid != started["draft"]["policy_id"])
+
+    owner = {"Authorization": f"Bearer {started['token']}"}
+    switched = client.post(
+        f"/api/runs/{started['run_id']}/resume",
+        headers=owner,
+        json={
+            "interrupt_id": started["interrupt_id"],
+            "decision": "select_scheme",
+            "fields": {},
+            "selected_policy_id": other_id,
+        },
+    )
+    assert switched.status_code == 200, switched.text
+    switched_view = switched.json()
+    assert switched_view["status"] == "needs_approval"
+    assert switched_view["draft"]["policy_id"] == other_id
+    assert switched_view["draft"]["revision"] == 2
+
+    approved = client.post(
+        f"/api/runs/{started['run_id']}/resume",
+        headers=owner,
+        json={"interrupt_id": switched_view["interrupt_id"], "decision": "approve"},
+    )
+    assert approved.status_code == 200, approved.text
+    assert approved.json()["mock_tracking_id"]
+    assert approved.json()["selected_policy_id"] == other_id

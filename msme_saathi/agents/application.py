@@ -76,10 +76,28 @@ def approval_gate_node(state: MSMEState, config: RunnableConfig) -> dict[str, An
         return {"approval_decision": {"decision": "reject", "reason": "Invalid review decision"}}
 
     action = decision.get("decision", "reject")
-    if action in ("approve", "edit") and (
+    if action in ("approve", "edit", "select_scheme") and (
         not current(review) or not matches(decision.get("challenge"), challenge)
     ):
         return {"approval_decision": {"decision": "reject", "reason": "Invalid or expired review"}}
+    if action == "select_scheme":
+        chosen_pid = decision.get("selected_policy_id")
+        verdicts = state.get("verdicts") or {}
+        if not isinstance(chosen_pid, str) or (verdicts.get(chosen_pid) or {}).get("verdict") != "eligible":
+            return {"approval_decision": {"decision": "reject", "reason": "Invalid scheme selection"}}
+        return {
+            "selected_policy_id": chosen_pid,
+            "approval_decision": {"decision": "select_scheme"},
+            "replan_reason": "scheme_switch",
+            "handoffs": [
+                AgentHandoff(
+                    from_agent="approval_gate",
+                    to_agent="supervisor_planner",
+                    stage="approval",
+                    summary=f"Human selected preferred eligible scheme {chosen_pid}; regenerating draft.",
+                )
+            ],
+        }
     if action == "approve":
         token = signature("grant", *binding)
         return {

@@ -29,8 +29,9 @@ class RunError(Exception):
 class ResumeRequest(BaseModel):
     model_config = ConfigDict(extra="forbid", strict=True)
     interrupt_id: str = Field(min_length=1, max_length=128)
-    decision: str | None = Field(default=None, max_length=10)
+    decision: str | None = Field(default=None, max_length=20)
     fields: dict = Field(default_factory=dict, max_length=20)
+    selected_policy_id: str | None = Field(default=None, max_length=64)
 
 
 class DemoRunner:
@@ -78,18 +79,58 @@ class DemoRunner:
         }
 
     @staticmethod
-    def _view(snapshot):
-        values = snapshot.values or {}
-        plan_view = DemoRunner._serialize_plan(values.get("plan"))
-        doc_report = values.get("document_report") or {}
-        mismatches = doc_report.get("mismatches", [])
-        referral = values.get("human_referral_reason")
+    def _serialize_profile(profile):
+        if profile is None:
+            return {}
+        data = profile.model_dump() if hasattr(profile, "model_dump") else dict(profile)
+        return {
+            k: v
+            for k, v in data.items()
+            if k not in {"enterprise_id", "uploaded_documents"} and v is not None
+        }
+
+    @staticmethod
+    def _serialize_verdicts(values):
         candidates = values.get("candidate_policies") or []
         name_by_id = {
             str(c.get("policy_id")): str(c.get("scheme_name"))
             for c in candidates
             if isinstance(c, dict) and c.get("policy_id") and c.get("scheme_name")
         }
+        return [
+            {
+                "policy_id": verdict["policy_id"],
+                "scheme_name": verdict.get("scheme_name") or name_by_id.get(verdict["policy_id"], verdict["policy_id"]),
+                "verdict": verdict["verdict"],
+                "demo_clause": verdict["deciding_clause"],
+                "reason": verdict.get("reason", ""),
+                "estimated_subsidy_inr": verdict.get("estimated_subsidy_inr"),
+                "missing_fields": verdict.get("missing_fields", []),
+            }
+            for verdict in values.get("verdicts", {}).values()
+        ], name_by_id
+
+    @staticmethod
+    def _build_initial_profile(run_id, profile_context=None):
+        base = {"enterprise_id": run_id}
+        if isinstance(profile_context, dict):
+            allowed = set(EnterpriseProfile.model_fields) - {"enterprise_id", "uploaded_documents"}
+            clean = {k: v for k, v in profile_context.items() if k in allowed and v is not None}
+            try:
+                return EnterpriseProfile.model_validate(base | clean)
+            except ValidationError:
+                pass
+        return EnterpriseProfile(enterprise_id=run_id)
+
+    @staticmethod
+    def _view(snapshot):
+        values = snapshot.values or {}
+        plan_view = DemoRunner._serialize_plan(values.get("plan"))
+        profile_view = DemoRunner._serialize_profile(values.get("profile"))
+        verdicts_view, name_by_id = DemoRunner._serialize_verdicts(values)
+        doc_report = values.get("document_report") or {}
+        mismatches = doc_report.get("mismatches", [])
+        referral = values.get("human_referral_reason")
         if snapshot.interrupts:
             pending = snapshot.interrupts[0]
             value = pending.value
@@ -99,6 +140,8 @@ class DemoRunner:
                     "interrupt_id": pending.id,
                     "question": value["question"],
                     "fields": value["fields"],
+                    "profile": profile_view,
+                    "verdicts": verdicts_view,
                     "plan": plan_view,
                 }
             if value["type"] == "approval_gate":
@@ -109,6 +152,8 @@ class DemoRunner:
                     "status": "needs_approval",
                     "interrupt_id": pending.id,
                     "draft": draft_view,
+                    "profile": profile_view,
+                    "verdicts": verdicts_view,
                     "missing_documents": (value.get("document_report") or {}).get("missing_documents", []),
                     "mismatches": (value.get("document_report") or {}).get("mismatches", mismatches),
                     "human_referral_reason": referral,
@@ -116,22 +161,13 @@ class DemoRunner:
                 }
             raise RunError(502, "unsupported_graph_interrupt")
         if snapshot.next:
-            return {"status": "interrupted", "plan": plan_view}
+            return {"status": "interrupted", "profile": profile_view, "plan": plan_view}
         return {
             "status": "completed",
-            "verdicts": [
-                {
-                    "policy_id": verdict["policy_id"],
-                    "scheme_name": verdict.get("scheme_name") or name_by_id.get(verdict["policy_id"], verdict["policy_id"]),
-                    "verdict": verdict["verdict"],
-                    "demo_clause": verdict["deciding_clause"],
-                    "reason": verdict.get("reason", ""),
-                    "estimated_subsidy_inr": verdict.get("estimated_subsidy_inr"),
-                    "missing_fields": verdict.get("missing_fields", []),
-                }
-                for verdict in values.get("verdicts", {}).values()
-            ],
+            "profile": profile_view,
+            "verdicts": verdicts_view,
             "mock_tracking_id": (values.get("submission_result") or {}).get("tracking_id"),
+            "selected_policy_id": values.get("selected_policy_id"),
             "mismatches": mismatches,
             "human_referral_reason": referral,
             "guardrail_blocked": bool(values.get("guardrail_blocked", False)),
@@ -140,7 +176,7 @@ class DemoRunner:
             "plan": plan_view,
         }
 
-    def start(self, message, locale):
+    def start(self, message, locale, profile_context=None, selected_policy_id=None):
         run_id, token = uuid4().hex, secrets.token_urlsafe(32)
         with self.lock, sqlite_checkpointer(self.path) as saver:
             self._owners(saver.conn)
@@ -150,11 +186,15 @@ class DemoRunner:
             saver.conn.commit()
             graph = self.graph_factory(checkpointer=saver)
             try:
+                initial = {
+                    "user_query": message,
+                    "language": locale,
+                    "profile": self._build_initial_profile(run_id, profile_context),
+                }
+                if selected_policy_id:
+                    initial["selected_policy_id"] = selected_policy_id
                 with observe("graph", "start"), tool_scope(self.path, run_id, self.adapters):
-                    graph.invoke({
-                        "user_query": message, "language": locale,
-                        "profile": EnterpriseProfile(enterprise_id=run_id),
-                    }, config=config)
+                    graph.invoke(initial, config=config)
                 view = self._view(graph.get_state(config))
                 self._sync_waiting_approvals(run_id, view.get("status"))
             except Exception:
@@ -163,7 +203,7 @@ class DemoRunner:
                 raise
         return {"run_id": run_id, "token": token, **view}
 
-    def stream_start(self, message, locale):
+    def stream_start(self, message, locale, profile_context=None, selected_policy_id=None):
         """Yield live `(event_name, payload)` tuples directly from `graph.stream(..., stream_mode='updates')`."""
         events: Queue[tuple[str, object] | Exception | None] = Queue()
 
@@ -184,8 +224,10 @@ class DemoRunner:
                             initial = {
                                 "user_query": message,
                                 "language": locale,
-                                "profile": EnterpriseProfile(enterprise_id=run_id),
+                                "profile": self._build_initial_profile(run_id, profile_context),
                             }
+                            if selected_policy_id:
+                                initial["selected_policy_id"] = selected_policy_id
                             for update in graph.stream(initial, config=config, stream_mode="updates"):
                                 for node_name, node_data in update.items():
                                     if isinstance(node_data, dict) and node_data.get("plan") is not None:
@@ -252,7 +294,7 @@ class DemoRunner:
             if value["type"] == "intake_question" and request.decision is None:
                 changes = self._profile_changes(snapshot.values["profile"], request.fields, set(value["fields"]))
                 reply = changes
-            elif value["type"] == "approval_gate" and request.decision in {"approve", "edit", "reject"}:
+            elif value["type"] == "approval_gate" and request.decision in {"approve", "edit", "reject", "select_scheme"}:
                 if request.decision != "reject" and not current(snapshot.values.get("approval_review")):
                     raise RunError(409, "review_expired")
                 if request.decision != "reject":
@@ -263,7 +305,13 @@ class DemoRunner:
                     if not matches(value["challenge"], expected):
                         raise RunError(409, "review_key_changed")
                 reply = {"decision": request.decision, "challenge": value["challenge"]}
-                if request.decision == "edit":
+                if request.decision == "select_scheme":
+                    chosen = request.selected_policy_id
+                    verdicts = snapshot.values.get("verdicts") or {}
+                    if not chosen or (verdicts.get(chosen) or {}).get("verdict") != "eligible":
+                        raise RunError(422, "invalid_scheme_selection")
+                    reply["selected_policy_id"] = chosen
+                elif request.decision == "edit":
                     editable = set(EnterpriseProfile.model_fields) - {"enterprise_id", "uploaded_documents"}
                     reply["edits"] = self._profile_changes(snapshot.values["profile"], request.fields, editable)
                 elif request.fields:

@@ -83,7 +83,34 @@ def supervisor_planner_node(state: MSMEState) -> dict[str, Any]:
             ],
         }
 
-    # Replan Branch 1: Human reviewer chose `edit` at the approval gate
+    # Replan Branch 1a: Human reviewer chose a different eligible scheme at the approval gate
+    if replan_reason == "scheme_switch":
+        chosen_pid = state.get("selected_policy_id")
+        plan = _replan(
+            plan,
+            trigger="approval_gate_scheme_switch",
+            reason=f"User selected preferred scheme {chosen_pid}; regenerating draft and approval challenge.",
+            stages=["draft"],
+        )
+        plan.set_status("draft", "in_progress")
+        return {
+            **trimmed_update,
+            "plan": plan,
+            "replan_reason": None,
+            "draft_application": None,
+            "approval_decision": None,
+            "next_node": "application_draft",
+            "handoffs": [
+                AgentHandoff(
+                    from_agent="supervisor_planner",
+                    to_agent="application_draft",
+                    stage="draft",
+                    summary=f"User switched preferred scheme to {chosen_pid}; staging new draft.",
+                )
+            ],
+        }
+
+    # Replan Branch 1b: Human reviewer chose `edit` at the approval gate
     if replan_reason == "human_edit":
         plan = _replan(
             plan,
@@ -263,19 +290,25 @@ def supervisor_planner_node(state: MSMEState) -> dict[str, Any]:
 
     # Step 5: Draft -> Approval Gate (interrupt) -> Submit
     if state.get("draft_application") is None:
-        best = max(eligible, key=lambda v: v.get("estimated_subsidy_inr") or 0)
+        preferred_id = state.get("selected_policy_id")
+        eligible_by_id = {v["policy_id"]: v for v in eligible}
+        chosen = (
+            eligible_by_id[preferred_id]
+            if preferred_id and preferred_id in eligible_by_id
+            else max(eligible, key=lambda v: v.get("estimated_subsidy_inr") or 0)
+        )
         plan.set_status("draft", "in_progress")
         return {
             **trimmed_update,
             "plan": plan,
-            "selected_policy_id": best["policy_id"],
+            "selected_policy_id": chosen["policy_id"],
             "next_node": "application_draft",
             "handoffs": [
                 AgentHandoff(
                     from_agent="supervisor_planner",
                     to_agent="application_draft",
                     stage="draft",
-                    summary=f"Stage draft payload for {best['policy_id']}.",
+                    summary=f"Stage draft payload for {chosen['policy_id']}.",
                 )
             ],
         }
