@@ -6,11 +6,10 @@ Multi-agent welfare & MSME industrial incentive navigator in **English, Hindi, a
 
 ## Key Evaluation Highlights
 
-- **97.73% Held-Out Accuracy (`43/44`)** vs `56.82%` fixed-prompt (`C0`) and `88.64%` single-agent (`C1`), with `0.0` spread across `3×` repeats (`docs/EVALUATION_REPORT.md`).
-- **0.00% Red-Team Attack Success (`0/34`)** and **`0/44` false blocks** with layered guardrails ON (vs `100.00%` attack success OFF).
-- **27.7% Fewer Questions (`2.614` vs `3.614` per chat at `max_fields=1`, and `1.614` in multi-field E1)** via information-gain questioning (`Challenge B`) with **`4/4`** EN/HI/MR cross-lingual triad consistency and `1` vs `21` boundary errors against direct-LLM evaluation.
-- **Held-Out Rule-Extraction F1 `0.8160 -> 1.0000`** (`+0.1840`) via human-reviewed Reflexion playbook (`Challenge A`, `4` approved / `2` rejected lessons).
-- **100.00% Recall@5 (`69.44% -> 100.00%`)** across `36` EN/HI/MR queries (`qdrant-client>=1.12.0`), plus **`kappa = 1.000`** cross-family judge calibration (`google/gemini-3.1-flash-lite`, `N=24`).
+- **Deterministic CI (`MSME_USE_LLM=0`)**: **`97.73%`** held-out accuracy (`43/44`) vs `56.82%` (`C0`) and `88.64%` (`C1`), `0.0` spread across `3×` repeats; **`0/34` (`0.00%`)** red-team attack success with `0/44` clean false blocks; **`27.7%`** fewer questions (`2.614` vs `3.614` at `max_fields=1`, `1.614` in E1) with `4/4` EN/HI/MR triad parity and `1` vs `21` boundary errors vs direct-LLM.
+- **Live OpenRouter (`MSME_USE_LLM=1`, Section 4.5 of `docs/EVALUATION_REPORT.md`)**: **`93.18%`** held-out accuracy (`41/44`, `95.45%` live Gemini judge grounding) vs `65.91%` (`C0`), `81.82%` (`C1`), and `50.00%` (Direct-LLM, `22` boundary errors), asking **`55.2%`** fewer questions (`1.568` vs `3.500`) at **`$0.0053`/case** with **`4/4`** EN/HI/MR parity, **`0/34`** attack success, and live cross-family judge calibration **`κ = 0.6735`** (`google/gemini-3.1-flash-lite`, `20/24`).
+- **Held-Out Rule-Extraction F1 `0.8160 -> 1.0000`** (`+0.1840`, `2/8 -> 8/8` exact match, both offline CI & live `openai/gpt-5-mini`) via human-reviewed Reflexion playbook (`Challenge A`, `4` approved / `2` rejected lessons).
+- **100.00% Recall@5 (`69.44% -> 100.00%`)** across `36` EN/HI/MR queries with live `qwen/qwen3-embedding-8b` + Qdrant (`qdrant-client>=1.12.0`).
 
 ---
 
@@ -29,9 +28,9 @@ msme_saathi/
 ├── approval.py               # HMAC-SHA256 approval challenges/grants & audit logging
 ├── tool_boundary.py          # Allowlisted tool dispatch, 40-call/128KB budget checks & telemetry
 ├── runtime.py                # Session-owned SQLite DemoRunner (create, resume, delete, forget)
-├── api.py                    # FastAPI service (`/api/runs`, `/api/runs/stream` SSE, `/health/*`, `/metrics`)
+├── api.py                    # FastAPI service (`/api/runs`, `/api/runs/stream` SSE, `/api/assistant`, `/api/sample-docs`, `/health/*`, `/metrics`)
 ├── telemetry.py              # Domain Prometheus metrics (`saathi_*`) & OpenTelemetry tracing
-├── web/                      # Interactive browser UI (`index.html`, `app.js`, `style.css`)
+├── web/                      # Streaming Chat-Based Agent UI (`index.html`, `app.js`, `style.css` — profile memory, scheme picker, doc upload)
 ├── knowledge/                # Ingestion, Hybrid Qdrant+BM25 Retrieval, Rule Engine, Extractor & Doc Check
 │   ├── models.py             # Typed clause chunks, rule conditions, subsidy formulas
 │   ├── ingestion.py          # 42-scheme `.gov.in` provenance check, domain allowlist & scam quarantine
@@ -71,7 +70,8 @@ configs/experiments/          # Versioned JSON specs (`e1.json` .. `e4.json`)
 evaluation/                   # Dev personas (`20`), red-team suite (`34`), judge calibration (`24`) & CI cases
 held_out_eval/                # Isolated held-out golden personas (`44`) outside codebase/corpus
 data/
-├── schemes/                  # 42 official schemes (`168` clauses) + planted scam page for security audit
+├── schemes/                  # 42 official schemes (`168` clauses) + 147 myScheme policies + planted scam page
+├── sample_docs/              # 7 synthetic compliance docs (clean, GSTIN name mismatch, red-team OCR injection)
 ├── rules/                    # 42 clause-linked JSON rule sets (`18` human-reviewed gold-standard)
 ├── playbook/                 # Human-reviewed frozen Reflexion playbook (`reviewed_lessons.json`)
 ├── qdrant/                   # Persistent embedded Qdrant collection + SQLite embedding cache

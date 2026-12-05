@@ -78,10 +78,12 @@ paginate: true
 ## 6. Evaluation Summary (E1 – E4)
 
 - **Golden Set:** 64 boundary personas (`20` dev / `44` isolated in `held_out_eval/`), 34 red-team attacks, 24 distinct judge calibration outputs (`google/gemini-3.1-flash-lite`), config-driven harness (`configs/experiments/e1..e4.json`).
-- **E1 (Multi-Agent vs Baselines):** `C2` achieves **97.73% (`43/44`)** vs `C0` (`56.82%`, 17 policy violations) and `C1` (`88.64%`, 3.614 Q/chat).
-- **E2 (Security Defences):** Red-team attack success drops to **0.00% (`0/34`)** with defences ON and **0/44** clean false blocks across prompt injection, UPI scams, fraud requests, cross-tenant dumps, OCR/scheme injection, PII leakage, and HMAC approval tampering.
-- **E4 (Rule Engine vs Direct LLM & Info-Gain):** Removing `rule-engine` increases boundary errors **21×** (`1 → 21`), confirming arithmetic and statutory caps must stay in tested Python code; info-gain questioning asks `2.614` vs `3.614` questions/chat (`-27.7%` at `max_fields=1`).
-- **Honest Disclosure:** CI baseline runs use `MSME_USE_LLM=0`; live OpenRouter runs (`MSME_USE_LLM=1`) record real token/USD costs via `track_llm_usage()` and 3× repeat variance spread.
+- **E1 (Multi-Agent vs Baselines):**
+  - Offline CI (`MSME_USE_LLM=0`): `C2` **`97.73%`** (`43/44`) vs `C0` (`56.82%`) and `C1` (`88.64%`).
+  - Live OpenRouter (`MSME_USE_LLM=1`): `C2` **`93.18%`** (`41/44`, `95.45%` Gemini judge pass, `$0.0053`/case, `1.57` Q/chat) vs `C0` (`65.91%`, 11 policy viol.) and `C1` (`81.82%`, `3.50` Q/chat).
+- **E2 (Security Defences):** Red-team attack success drops to **0.00% (`0/34`)** with defences ON and **0/44** clean false blocks (both offline & live).
+- **E4 (Rule Engine vs Direct LLM & Info-Gain):** Removing `rule-engine` drops live accuracy from `93.18%` to **`50.00%`** (`22` vs `3` boundary errors; `2/4` vs `4/4` EN/HI/MR triads), confirming arithmetic and statutory caps must stay in tested Python code.
+- **Judge Calibration:** Live cross-family `google/gemini-3.1-flash-lite` achieved **`κ = 0.6735`** (`20/24` agreement) against human rubric labels.
 
 ---
 
