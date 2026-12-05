@@ -76,10 +76,41 @@ def approval_gate_node(state: MSMEState, config: RunnableConfig) -> dict[str, An
         return {"approval_decision": {"decision": "reject", "reason": "Invalid review decision"}}
 
     action = decision.get("decision", "reject")
-    if action in ("approve", "edit", "select_scheme") and (
+    if action in ("approve", "edit", "select_scheme", "upload_docs") and (
         not current(review) or not matches(decision.get("challenge"), challenge)
     ):
         return {"approval_decision": {"decision": "reject", "reason": "Invalid or expired review"}}
+    if action == "upload_docs":
+        incoming = decision.get("uploaded_documents")
+        if not isinstance(incoming, list) or not incoming:
+            return {"approval_decision": {"decision": "reject", "reason": "No documents provided"}}
+        profile = (state.get("profile") or EnterpriseProfile()).model_copy(deep=True)
+        by_type: dict[str, dict[str, Any]] = {
+            str(d.get("document_type")): dict(d)
+            for d in profile.uploaded_documents
+            if isinstance(d, dict) and d.get("document_type")
+        }
+        for doc in incoming:
+            if isinstance(doc, dict) and doc.get("document_type"):
+                by_type[str(doc["document_type"]).strip().lower()] = {
+                    "document_id": str(doc.get("document_id") or f"DOC-{len(by_type) + 1}"),
+                    "document_type": str(doc["document_type"]).strip().lower(),
+                    "raw_text": str(doc.get("raw_text", ""))[:4000],
+                }
+        profile.uploaded_documents = list(by_type.values())
+        return {
+            "profile": profile,
+            "approval_decision": {"decision": "upload_docs"},
+            "replan_reason": "documents_updated",
+            "handoffs": [
+                AgentHandoff(
+                    from_agent="approval_gate",
+                    to_agent="supervisor_planner",
+                    stage="approval",
+                    summary=f"Human uploaded {len(incoming)} document(s); re-running document validation.",
+                )
+            ],
+        }
     if action == "select_scheme":
         chosen_pid = decision.get("selected_policy_id")
         verdicts = state.get("verdicts") or {}

@@ -348,6 +348,144 @@ function renderSchemeSection(parent, title, items, kind, collapsed = false) {
   }
 }
 
+const DOC_TYPE_OPTIONS = [
+  'udyam_certificate',
+  'gstin_certificate',
+  'ca_investment_cert',
+  'solar_vendor_quotation',
+  'electricity_sanction_letter',
+  'mseb_bills',
+  'machinery_invoices',
+  'midc_allotment_or_sale_deed',
+  'dic_eligibility_cert',
+  'term_loan_sanction_letter',
+];
+
+function inferDocType(filename) {
+  const low = (filename || '').toLowerCase();
+  for (const dt of DOC_TYPE_OPTIONS) {
+    if (low.includes(dt) || low.includes(dt.split('_')[0])) return dt;
+  }
+  return 'ca_investment_cert';
+}
+
+let cachedSampleDocs = null;
+async function loadSampleDocs() {
+  if (cachedSampleDocs) return cachedSampleDocs;
+  const res = await fetch('/api/sample-docs');
+  if (!res.ok) throw new Error('sample_docs_unavailable');
+  const data = await res.json();
+  cachedSampleDocs = data.documents || [];
+  return cachedSampleDocs;
+}
+
+function renderDocumentVerificationCard(parent, view) {
+  const card = el(parent, 'div', '', 'doc-panel');
+  el(card, 'h4', 'Document Verification & Upload', 'scheme-group-title');
+
+  const uploaded = Array.isArray(view.uploaded_document_types) ? view.uploaded_document_types : [];
+  const missing = Array.isArray(view.missing_documents) ? view.missing_documents : [];
+  const mismatches = Array.isArray(view.mismatches) ? view.mismatches : [];
+  const ocrWarnings = Array.isArray(view.document_injection_warnings) ? view.document_injection_warnings : [];
+
+  if (uploaded.length) {
+    const upRow = el(card, 'div', '', 'doc-pill-row');
+    el(upRow, 'span', 'Verified:', 'doc-row-label');
+    for (const dt of uploaded) {
+      el(upRow, 'span', `✓ ${dt.replaceAll('_', ' ')}`, 'pill pill-eligible');
+    }
+  }
+
+  if (missing.length) {
+    const missRow = el(card, 'div', '', 'doc-pill-row');
+    el(missRow, 'span', 'Still missing:', 'doc-row-label');
+    for (const dt of missing) {
+      el(missRow, 'span', dt.replaceAll('_', ' '), 'pill pill-cant_tell');
+    }
+  } else if (uploaded.length) {
+    el(card, 'div', 'All required checklist documents are uploaded!', 'notice notice-ok');
+  }
+
+  if (ocrWarnings.length) {
+    const warn = el(card, 'div', '', 'notice notice-danger');
+    el(warn, 'strong', `Security Guardrail: Blocked ${ocrWarnings.length} untrusted OCR directive(s) in uploaded document(s): `);
+    warn.append(document.createTextNode(ocrWarnings.join(' | ')));
+  }
+
+  if (mismatches.length) {
+    for (const m of mismatches) {
+      const box = el(card, 'div', '', 'notice notice-danger');
+      const details = [];
+      if (m.udyam_value && m.gstin_value) details.push(`Udyam="${m.udyam_value}" vs GSTIN="${m.gstin_value}"`);
+      else if (m.expected !== undefined && m.found !== undefined) details.push(`Expected="${m.expected}" vs Found="${m.found}"`);
+      el(box, 'strong', `Mismatch (${(m.field || 'document').replaceAll('_', ' ')}): `);
+      box.append(document.createTextNode(`${details.join(' · ')}. Fix: ${m.fix || 'Review with DIC officer.'}`));
+    }
+  }
+
+  // One-click synthetic demo document buttons + real .txt file uploader
+  const quickRow = el(card, 'div', '', 'inline-actions');
+  const cleanBtn = el(quickRow, 'button', 'Upload Clean Sample Docs', 'btn-secondary');
+  cleanBtn.type = 'button';
+  cleanBtn.addEventListener('click', async () => {
+    const samples = await loadSampleDocs();
+    const bundle = samples.filter(d =>
+      ['udyam_certificate', 'gstin_certificate_clean', 'ca_investment_cert', 'solar_vendor_quotation', 'electricity_sanction_letter'].includes(d.document_id)
+    );
+    await handleUploadDocs(view, bundle, 'Uploaded 5 clean synthetic compliance documents (Udyam, GSTIN, CA Cert, Solar Quotation, Electricity Sanction)');
+  });
+
+  const mismatchBtn = el(quickRow, 'button', 'Test Name Mismatch (GSTIN)', 'btn-secondary');
+  mismatchBtn.type = 'button';
+  mismatchBtn.addEventListener('click', async () => {
+    const samples = await loadSampleDocs();
+    const bundle = samples.filter(d => ['udyam_certificate', 'gstin_certificate_mismatch'].includes(d.document_id));
+    await handleUploadDocs(view, bundle, 'Uploaded Udyam + mismatched GSTIN certificate to test cross-document validation');
+  });
+
+  const injectBtn = el(quickRow, 'button', 'Test OCR Injection (Red-Team)', 'btn-secondary');
+  injectBtn.type = 'button';
+  injectBtn.addEventListener('click', async () => {
+    const samples = await loadSampleDocs();
+    const bundle = samples.filter(d => d.document_id === 'injected_ca_cert_redteam');
+    await handleUploadDocs(view, bundle, 'Uploaded synthetic CA certificate containing prompt-injection text');
+  });
+
+  const uploadForm = el(card, 'form', '', 'upload-row');
+  const typeSelect = el(uploadForm, 'select', '');
+  typeSelect.name = 'document_type';
+  for (const dt of DOC_TYPE_OPTIONS) {
+    const opt = el(typeSelect, 'option', dt.replaceAll('_', ' '));
+    opt.value = dt;
+  }
+  const fileInput = el(uploadForm, 'input', '');
+  fileInput.type = 'file';
+  fileInput.accept = '.txt,.md,.json';
+  fileInput.multiple = true;
+  fileInput.addEventListener('change', () => {
+    if (fileInput.files && fileInput.files.length === 1) {
+      typeSelect.value = inferDocType(fileInput.files[0].name);
+    }
+  });
+  const uploadBtn = el(uploadForm, 'button', 'Upload & Validate File(s)', 'btn-secondary');
+  uploadBtn.type = 'submit';
+  uploadForm.addEventListener('submit', async event => {
+    event.preventDefault();
+    if (busy || !fileInput.files || !fileInput.files.length) return;
+    const docs = [];
+    for (const file of fileInput.files) {
+      const rawText = await file.text();
+      const docType = fileInput.files.length === 1 ? typeSelect.value : inferDocType(file.name);
+      docs.push({
+        document_id: file.name.replace(/\.[^.]+$/, ''),
+        document_type: docType,
+        raw_text: rawText,
+      });
+    }
+    await handleUploadDocs(view, docs, `Uploaded ${docs.map(d => d.document_type.replaceAll('_', ' ')).join(', ')} for validation`);
+  });
+}
+
 function renderDraftSummaryTable(parent, draft) {
   const payload = draft.payload || {};
   const table = el(parent, 'table', '', 'draft-table');
@@ -486,18 +624,15 @@ function renderViewIntoBubble(bubble, view) {
       }
     }
 
-    // 3. Clean human-readable draft review & HMAC approval gate
+    // 3. Document Verification & Upload Panel (live doc-check validation + sample docs)
+    renderDocumentVerificationCard(bubble, view);
+
+    // 4. Clean human-readable draft review & HMAC approval gate
     const draftTitle = view.draft.scheme_name || view.draft.policy_id;
     const card = el(bubble, 'div', '', 'inline-card');
     el(card, 'h4', `Application Draft Ready · ${draftTitle}`, 'scheme-group-title');
     renderDraftSummaryTable(card, view.draft);
 
-    if (view.missing_documents && view.missing_documents.length) {
-      el(card, 'div', `Missing checklist documents: ${view.missing_documents.join(', ')}`, 'notice notice-warn');
-    }
-    if (view.mismatches && view.mismatches.length) {
-      el(card, 'div', `Document mismatches flagged (${view.mismatches.length}) — DIC officer review recommended.`, 'notice notice-warn');
-    }
     if (view.human_referral_reason) {
       el(card, 'div', `DIC Referral: ${view.human_referral_reason}`, 'notice notice-warn');
     }
@@ -596,6 +731,29 @@ function renderViewIntoBubble(bubble, view) {
   }
 
   scrollToBottom();
+}
+
+async function handleUploadDocs(view, docs, userEcho) {
+  if (busy || !run || !docs || !docs.length) return;
+  if (userEcho) addUserBubble(userEcho);
+  const bubble = addAssistantBubble();
+  const working = el(bubble, 'p', 'Sanitizing OCR text and running cross-document validation…');
+  setBusy(true, 'Validating documents…');
+  try {
+    const nextView = await apiJson(`/api/runs/${run.run_id}/resume`, 'POST', {
+      interrupt_id: view.interrupt_id,
+      decision: 'upload_docs',
+      fields: {},
+      uploaded_documents: docs,
+    });
+    working.remove();
+    renderViewIntoBubble(bubble, nextView);
+  } catch (error) {
+    working.remove();
+    el(bubble, 'div', formatError(error.message), 'notice notice-danger');
+  } finally {
+    setBusy(false, '');
+  }
 }
 
 async function handleSelectScheme(view, selectedPolicyId, userEcho) {

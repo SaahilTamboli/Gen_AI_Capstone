@@ -1,0 +1,6 @@
+ELECTRICITY SANCTION LETTER & MSEB BILL (SYNTHETIC DEMO)
+Enterprise Name: Sahyadri Precision Tools
+Consumer Number: 410099887766
+Sanctioned Load: 40 kW Industrial LT
+Utility: MSEDCL (MSEB) Akola Circle, Maharashtra
+Sanction Date: 2024-05-20

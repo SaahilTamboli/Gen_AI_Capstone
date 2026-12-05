@@ -110,6 +110,34 @@ def supervisor_planner_node(state: MSMEState) -> dict[str, Any]:
             ],
         }
 
+    # Replan Branch 1b: User uploaded documents at the approval gate -> re-run document_checker & draft
+    if replan_reason == "documents_updated":
+        plan = _replan(
+            plan,
+            trigger="documents_uploaded",
+            reason="User uploaded supporting documents; re-running document validation and refreshing draft.",
+            stages=["documents", "draft"],
+        )
+        plan.set_status("documents", "in_progress")
+        return {
+            **trimmed_update,
+            "plan": plan,
+            "replan_reason": None,
+            "document_report": None,
+            "draft_application": None,
+            "approval_decision": None,
+            "human_referral_reason": None,
+            "next_node": "document_checker",
+            "handoffs": [
+                AgentHandoff(
+                    from_agent="supervisor_planner",
+                    to_agent="document_checker",
+                    stage="documents",
+                    summary="Re-validating newly uploaded compliance documents.",
+                )
+            ],
+        }
+
     # Replan Branch 1b: Human reviewer chose `edit` at the approval gate
     if replan_reason == "human_edit":
         plan = _replan(

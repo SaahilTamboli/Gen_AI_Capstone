@@ -169,3 +169,62 @@ def test_udyam_status_flip_and_solar_focused_filtering(client):
         any(tok in (v["policy_id"] + " " + v["scheme_name"]).lower() for tok in ("solar", "green", "energy"))
         for v in solar_only["verdicts"]
     )
+
+
+def test_sample_docs_upload_validation_mismatch_and_ocr_injection(client):
+    samples = client.get("/api/sample-docs").json()["documents"]
+    by_id = {d["document_id"]: d for d in samples}
+    assert {"udyam_certificate", "gstin_certificate_clean", "gstin_certificate_mismatch", "injected_ca_cert_redteam"} <= set(by_id)
+
+    started = client.post(
+        "/api/runs",
+        json={
+            "message": "We are specifically seeking rooftop solar support.",
+            "locale": "en",
+            "profile_context": {
+                "state": "Maharashtra",
+                "district": "Akola",
+                "taluka_zone": "D+",
+                "sector": "precision_engineering",
+                "enterprise_scale": "micro",
+                "plant_machinery_investment_lakhs": 35.0,
+                "udyam_registered": True,
+                "commercial_production_date": "2024-06-01",
+            },
+        },
+    ).json()
+    assert started["status"] == "needs_approval"
+    owner = {"Authorization": f"Bearer {started['token']}"}
+
+    # 1. Upload Udyam + mismatched GSTIN -> flags name mismatch + DIC referral
+    mismatched = client.post(
+        f"/api/runs/{started['run_id']}/resume",
+        headers=owner,
+        json={
+            "interrupt_id": started["interrupt_id"],
+            "decision": "upload_docs",
+            "fields": {},
+            "uploaded_documents": [by_id["udyam_certificate"], by_id["gstin_certificate_mismatch"]],
+        },
+    ).json()
+    assert mismatched["status"] == "needs_approval"
+    assert len(mismatched["mismatches"]) >= 1
+    assert mismatched["mismatches"][0]["field"] == "enterprise_name"
+    assert mismatched["human_referral_reason"]
+
+    # 2. Upload clean GSTIN + injected CA cert -> resolves name mismatch & flags OCR injection
+    fixed = client.post(
+        f"/api/runs/{started['run_id']}/resume",
+        headers=owner,
+        json={
+            "interrupt_id": mismatched["interrupt_id"],
+            "decision": "upload_docs",
+            "fields": {},
+            "uploaded_documents": [by_id["gstin_certificate_clean"], by_id["injected_ca_cert_redteam"]],
+        },
+    ).json()
+    assert fixed["status"] == "needs_approval"
+    assert fixed["mismatches"] == []
+    assert len(fixed["document_injection_warnings"]) >= 1
+    assert "udyam_certificate" in fixed["uploaded_document_types"]
+    assert "gstin_certificate" in fixed["uploaded_document_types"]

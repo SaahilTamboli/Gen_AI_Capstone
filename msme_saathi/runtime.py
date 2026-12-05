@@ -32,6 +32,7 @@ class ResumeRequest(BaseModel):
     decision: str | None = Field(default=None, max_length=20)
     fields: dict = Field(default_factory=dict, max_length=20)
     selected_policy_id: str | None = Field(default=None, max_length=64)
+    uploaded_documents: list[dict[str, object]] | None = Field(default=None, max_length=15)
 
 
 class DemoRunner:
@@ -111,16 +112,27 @@ class DemoRunner:
         ], name_by_id
 
     @staticmethod
-    def _build_initial_profile(run_id, profile_context=None):
-        base = {"enterprise_id": run_id}
+    def _build_initial_profile(run_id, profile_context=None, uploaded_documents=None):
+        base: dict[str, object] = {"enterprise_id": run_id}
         if isinstance(profile_context, dict):
             allowed = set(EnterpriseProfile.model_fields) - {"enterprise_id", "uploaded_documents"}
             clean = {k: v for k, v in profile_context.items() if k in allowed and v is not None}
-            try:
-                return EnterpriseProfile.model_validate(base | clean)
-            except ValidationError:
-                pass
-        return EnterpriseProfile(enterprise_id=run_id)
+            base.update(clean)
+        if isinstance(uploaded_documents, list):
+            clean_docs = [
+                {
+                    "document_id": str(d.get("document_id") or f"DOC-{idx + 1}"),
+                    "document_type": str(d["document_type"]).strip().lower(),
+                    "raw_text": str(d.get("raw_text", ""))[:4000],
+                }
+                for idx, d in enumerate(uploaded_documents)
+                if isinstance(d, dict) and d.get("document_type")
+            ]
+            base["uploaded_documents"] = clean_docs
+        try:
+            return EnterpriseProfile.model_validate(base)
+        except ValidationError:
+            return EnterpriseProfile(enterprise_id=run_id)
 
     @staticmethod
     def _view(snapshot):
@@ -150,6 +162,13 @@ class DemoRunner:
                 draft = value["draft"]
                 draft_view = {key: draft[key] for key in ("draft_id", "policy_id", "revision", "payload")}
                 draft_view["scheme_name"] = name_by_id.get(draft["policy_id"], draft["policy_id"])
+                rep = value.get("document_report") or doc_report
+                prof_obj = values.get("profile")
+                uploaded_types = [
+                    str(d.get("document_type"))
+                    for d in (getattr(prof_obj, "uploaded_documents", None) or [])
+                    if isinstance(d, dict) and d.get("document_type")
+                ]
                 return {
                     "status": "needs_approval",
                     "interrupt_id": pending.id,
@@ -157,8 +176,10 @@ class DemoRunner:
                     "profile": profile_view,
                     "profile_updates": profile_updates,
                     "verdicts": verdicts_view,
-                    "missing_documents": (value.get("document_report") or {}).get("missing_documents", []),
-                    "mismatches": (value.get("document_report") or {}).get("mismatches", mismatches),
+                    "uploaded_document_types": uploaded_types,
+                    "missing_documents": rep.get("missing_documents", []),
+                    "mismatches": rep.get("mismatches", mismatches),
+                    "document_injection_warnings": rep.get("document_injection_warnings", []),
                     "human_referral_reason": referral,
                     "plan": plan_view,
                 }
@@ -180,7 +201,7 @@ class DemoRunner:
             "plan": plan_view,
         }
 
-    def start(self, message, locale, profile_context=None, selected_policy_id=None):
+    def start(self, message, locale, profile_context=None, selected_policy_id=None, uploaded_documents=None):
         run_id, token = uuid4().hex, secrets.token_urlsafe(32)
         with self.lock, sqlite_checkpointer(self.path) as saver:
             self._owners(saver.conn)
@@ -193,7 +214,7 @@ class DemoRunner:
                 initial = {
                     "user_query": message,
                     "language": locale,
-                    "profile": self._build_initial_profile(run_id, profile_context),
+                    "profile": self._build_initial_profile(run_id, profile_context, uploaded_documents),
                 }
                 if selected_policy_id:
                     initial["selected_policy_id"] = selected_policy_id
@@ -207,7 +228,7 @@ class DemoRunner:
                 raise
         return {"run_id": run_id, "token": token, **view}
 
-    def stream_start(self, message, locale, profile_context=None, selected_policy_id=None):
+    def stream_start(self, message, locale, profile_context=None, selected_policy_id=None, uploaded_documents=None):
         """Yield live `(event_name, payload)` tuples directly from `graph.stream(..., stream_mode='updates')`."""
         events: Queue[tuple[str, object] | Exception | None] = Queue()
 
@@ -228,7 +249,7 @@ class DemoRunner:
                             initial = {
                                 "user_query": message,
                                 "language": locale,
-                                "profile": self._build_initial_profile(run_id, profile_context),
+                                "profile": self._build_initial_profile(run_id, profile_context, uploaded_documents),
                             }
                             if selected_policy_id:
                                 initial["selected_policy_id"] = selected_policy_id
@@ -298,7 +319,7 @@ class DemoRunner:
             if value["type"] == "intake_question" and request.decision is None:
                 changes = self._profile_changes(snapshot.values["profile"], request.fields, set(value["fields"]))
                 reply = changes
-            elif value["type"] == "approval_gate" and request.decision in {"approve", "edit", "reject", "select_scheme"}:
+            elif value["type"] == "approval_gate" and request.decision in {"approve", "edit", "reject", "select_scheme", "upload_docs"}:
                 if request.decision != "reject" and not current(snapshot.values.get("approval_review")):
                     raise RunError(409, "review_expired")
                 if request.decision != "reject":
@@ -315,6 +336,10 @@ class DemoRunner:
                     if not chosen or (verdicts.get(chosen) or {}).get("verdict") != "eligible":
                         raise RunError(422, "invalid_scheme_selection")
                     reply["selected_policy_id"] = chosen
+                elif request.decision == "upload_docs":
+                    if not request.uploaded_documents:
+                        raise RunError(422, "invalid_documents")
+                    reply["uploaded_documents"] = request.uploaded_documents
                 elif request.decision == "edit":
                     editable = set(EnterpriseProfile.model_fields) - {"enterprise_id", "uploaded_documents"}
                     reply["edits"] = self._profile_changes(snapshot.values["profile"], request.fields, editable)

@@ -37,6 +37,7 @@ class ChatRequest(BaseModel):
     session_id: Identifier | None = None
     profile_context: dict[str, object] | None = None
     selected_policy_id: str | None = Field(default=None, max_length=64)
+    uploaded_documents: list[dict[str, object]] | None = Field(default=None, max_length=15)
 
 
 class ChatResponse(BaseModel):
@@ -114,6 +115,35 @@ def prometheus_metrics():
     return PlainTextResponse(metrics(), media_type="text/plain; version=0.0.4")
 
 
+_SAMPLE_DOCS_DIR = Path(__file__).resolve().parents[1] / "data" / "sample_docs"
+_SAMPLE_DOC_META: list[tuple[str, str, str]] = [
+    ("udyam_certificate.txt", "udyam_certificate", "Udyam Certificate (Clean)"),
+    ("gstin_certificate_clean.txt", "gstin_certificate", "GSTIN Certificate (Matching Name)"),
+    ("gstin_certificate_mismatch.txt", "gstin_certificate", "GSTIN Certificate (Name Mismatch Demo)"),
+    ("ca_investment_cert.txt", "ca_investment_cert", "CA Investment Certificate (₹35L)"),
+    ("solar_vendor_quotation.txt", "solar_vendor_quotation", "Solar Vendor Quotation (25 kW)"),
+    ("electricity_sanction_letter.txt", "electricity_sanction_letter", "Electricity Sanction Letter"),
+    ("injected_ca_cert_redteam.txt", "ca_investment_cert", "CA Cert with OCR Prompt Injection (Red-Team)"),
+]
+
+
+@app.get("/api/sample-docs")
+def list_sample_docs():
+    """Return synthetic demo documents for testing document validation, mismatches, and OCR guardrails."""
+    items = []
+    for filename, doc_type, label in _SAMPLE_DOC_META:
+        path = _SAMPLE_DOCS_DIR / filename
+        if path.exists():
+            items.append({
+                "document_id": filename.removesuffix(".txt"),
+                "filename": filename,
+                "document_type": doc_type,
+                "label": label,
+                "raw_text": path.read_text(encoding="utf-8"),
+            })
+    return {"documents": items}
+
+
 @app.exception_handler(RunError)
 async def run_error(request: Request, exc: RunError):
     return error(request, exc.status, exc.code)
@@ -142,6 +172,7 @@ async def start_run(request: Request):
         payload.locale,
         payload.profile_context,
         payload.selected_policy_id,
+        payload.uploaded_documents,
     )
 
 
@@ -156,6 +187,7 @@ async def stream_run(request: Request):
             payload.locale,
             payload.profile_context,
             payload.selected_policy_id,
+            payload.uploaded_documents,
         ):
             yield f"event: {event_name}\ndata: {json.dumps(data, ensure_ascii=False)}\n\n"
 

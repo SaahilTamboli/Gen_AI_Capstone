@@ -615,6 +615,49 @@ html, body {
   margin-bottom: 0.55rem;
 }
 
+.doc-panel {
+  margin-top: 0.75rem;
+  padding: 0.8rem;
+  border: 1px solid var(--border);
+  border-radius: 0.7rem;
+  background: #f7faf9;
+}
+
+.doc-pill-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  margin-top: 0.4rem;
+}
+
+.doc-row-label {
+  font-size: 0.78rem;
+  font-weight: 650;
+  color: var(--muted);
+  margin-right: 0.2rem;
+}
+
+.upload-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  align-items: center;
+  margin-top: 0.65rem;
+  padding-top: 0.65rem;
+  border-top: 1px dashed var(--border);
+}
+
+.upload-row select,
+.upload-row input[type="file"] {
+  font: inherit;
+  font-size: 0.82rem;
+  border: 1px solid var(--border);
+  border-radius: 0.45rem;
+  padding: 0.38rem 0.5rem;
+  background: #fff;
+}
+
 .raw-summary {
   margin-top: 0.7rem;
   font-size: 0.82rem;
