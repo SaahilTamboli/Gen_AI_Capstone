@@ -1,0 +1,573 @@
+{
+  "evaluation_mode": "live_openrouter_llm",
+  "executed_at_utc": "2026-12-05T12:10:51.770848+00:00",
+  "config_version": "1.0.0",
+  "prompt_version": "1.0.0",
+  "models": {
+    "supervisor": "openai/gpt-5-mini",
+    "specialist": "openai/gpt-4.1-mini",
+    "extractor": "openai/gpt-5-mini",
+    "judge": "google/gemini-3.1-flash-lite",
+    "simulator": "qwen/qwen3.7-plus",
+    "embedding": "qwen/qwen3-embedding-8b",
+    "guardrail_primary": "meta-llama/llama-guard-4-12b",
+    "guardrail_secondary": "openai/gpt-oss-safeguard-20b"
+  },
+  "embedding_backend_active": "qwen/qwen3-embedding-8b",
+  "judge_calibration": {
+    "num_items": 24,
+    "raw_agreement": 1.0,
+    "cohens_kappa": 1.0,
+    "live_judge_calls": 24,
+    "judge_models": [
+      "google/gemini-3.1-flash-lite"
+    ],
+    "total_cost_usd": 0.001225
+  },
+  "live_llm_telemetry": {
+    "calls": 1364,
+    "succeeded": 1364,
+    "failed": 0,
+    "prompt_tokens": 306936,
+    "completion_tokens": 359155,
+    "cost_usd": 0.55853,
+    "per_model": {
+      "google/gemini-3.1-flash-lite": {
+        "calls": 24,
+        "succeeded": 24,
+        "failed": 0,
+        "prompt_tokens": 6757,
+        "completion_tokens": 1381,
+        "cost_usd": 0.001225
+      },
+      "openai/gpt-5-mini": {
+        "calls": 24,
+        "succeeded": 24,
+        "failed": 0,
+        "prompt_tokens": 19693,
+        "completion_tokens": 54921,
+        "cost_usd": 0.114765
+      },
+      "openai/gpt-4.1-mini": {
+        "calls": 959,
+        "succeeded": 959,
+        "failed": 0,
+        "prompt_tokens": 214383,
+        "completion_tokens": 92044,
+        "cost_usd": 0.232981
+      },
+      "qwen/qwen3.7-plus": {
+        "calls": 357,
+        "succeeded": 357,
+        "failed": 0,
+        "prompt_tokens": 66103,
+        "completion_tokens": 210809,
+        "cost_usd": 0.209559
+      }
+    },
+    "errors": []
+  },
+  "E3_reflexion_playbook": {
+    "held_out_summary": {
+      "held_out_before_playbook": {
+        "schemes_count": 8,
+        "exact_match_count": 1,
+        "exact_match_rate": 0.125,
+        "mean_precision": 0.8726,
+        "mean_recall": 0.775,
+        "mean_f1": 0.7975,
+        "per_scheme": [
+          {
+            "policy_id": "MH-POWER-TARIFF-2023",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "taluka_zone in_or_none [\"D\", \"D+\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-EV-AUTO-2025",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.6,
+            "f1": 0.75,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "enterprise_scale in [\"medium\", \"micro\", \"small\"]",
+              "sector in [\"auto_ancillary\", \"battery_pack\", \"ev_components\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-WOMEN-IND-2023",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 0.8,
+            "f1": 0.8889,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"food_processing\", \"garments\", \"handicrafts\", \"women_led_manufacturing\"]"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-CGTMSE-2024",
+            "tp": 3,
+            "pred_count": 5,
+            "gold_count": 3,
+            "precision": 0.6,
+            "recall": 1.0,
+            "f1": 0.75,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": [
+              "commercial_production_date <= \"2028-03-31\"",
+              "state == \"ALL\""
+            ]
+          },
+          {
+            "policy_id": "CENT-MSME-LEAN-2024",
+            "tp": 2,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 0.6667,
+            "recall": 0.6667,
+            "f1": 0.6667,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "plant_machinery_investment_lakhs <= 250.0"
+            ],
+            "extra": [
+              "plant_machinery_investment_lakhs <= 3.24"
+            ]
+          },
+          {
+            "policy_id": "CENT-PM-VISHWAKARMA",
+            "tp": 2,
+            "pred_count": 2,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 0.5,
+            "f1": 0.6667,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"blacksmithy\", \"carpentry\", \"pottery\", \"tailoring\", \"traditional_crafts\"]",
+              "udyam_registered == true"
+            ],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-STANDUP-INDIA",
+            "tp": 5,
+            "pred_count": 7,
+            "gold_count": 6,
+            "precision": 0.7143,
+            "recall": 0.8333,
+            "f1": 0.7692,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"sc_st_owned_manufacturing\", \"women_led_manufacturing\"]"
+            ],
+            "extra": [
+              "commercial_production_date <= \"2027-03-31\"",
+              "state == \"ALL\""
+            ]
+          },
+          {
+            "policy_id": "CENT-SIDBI-GREEN-4E",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          }
+        ]
+      },
+      "held_out_after_frozen_playbook": {
+        "schemes_count": 8,
+        "exact_match_count": 6,
+        "exact_match_rate": 0.75,
+        "mean_precision": 0.8958,
+        "mean_recall": 0.975,
+        "mean_f1": 0.9243,
+        "per_scheme": [
+          {
+            "policy_id": "MH-POWER-TARIFF-2023",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-EV-AUTO-2025",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-WOMEN-IND-2023",
+            "tp": 4,
+            "pred_count": 6,
+            "gold_count": 5,
+            "precision": 0.6667,
+            "recall": 0.8,
+            "f1": 0.7273,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"food_processing\", \"garments\", \"handicrafts\", \"women_led_manufacturing\"]"
+            ],
+            "extra": [
+              "commercial_production_date <= \"2028-03-31\"",
+              "sector in [\"manufacturing\"]"
+            ]
+          },
+          {
+            "policy_id": "CENT-CGTMSE-2024",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-MSME-LEAN-2024",
+            "tp": 3,
+            "pred_count": 6,
+            "gold_count": 3,
+            "precision": 0.5,
+            "recall": 1.0,
+            "f1": 0.6667,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": [
+              "commercial_production_date <= \"2027-03-31\"",
+              "project_type in [\"advanced\", \"basic\", \"intermediate\"]",
+              "state == \"ALL\""
+            ]
+          },
+          {
+            "policy_id": "CENT-PM-VISHWAKARMA",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-STANDUP-INDIA",
+            "tp": 6,
+            "pred_count": 6,
+            "gold_count": 6,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-SIDBI-GREEN-4E",
+            "tp": 4,
+            "pred_count": 4,
+            "gold_count": 4,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          }
+        ]
+      },
+      "held_out_with_rejected_lesson": {
+        "schemes_count": 8,
+        "exact_match_count": 2,
+        "exact_match_rate": 0.25,
+        "mean_precision": 0.6859,
+        "mean_recall": 0.825,
+        "mean_f1": 0.7452,
+        "per_scheme": [
+          {
+            "policy_id": "MH-POWER-TARIFF-2023",
+            "tp": 5,
+            "pred_count": 5,
+            "gold_count": 5,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "MH-EV-AUTO-2025",
+            "tp": 5,
+            "pred_count": 6,
+            "gold_count": 5,
+            "precision": 0.8333,
+            "recall": 1.0,
+            "f1": 0.9091,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": [
+              "taluka_zone in_or_none [\"C\", \"D\", \"D+\"]"
+            ]
+          },
+          {
+            "policy_id": "MH-WOMEN-IND-2023",
+            "tp": 3,
+            "pred_count": 7,
+            "gold_count": 5,
+            "precision": 0.4286,
+            "recall": 0.6,
+            "f1": 0.5,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"food_processing\", \"garments\", \"handicrafts\", \"women_led_manufacturing\"]",
+              "state == \"Maharashtra\""
+            ],
+            "extra": [
+              "commercial_production_date <= \"2028-03-31\"",
+              "sector in [\"manufacturing\"]",
+              "state == \"maharashtra\"",
+              "taluka_zone in_or_none [\"C\", \"D\", \"D+\"]"
+            ]
+          },
+          {
+            "policy_id": "CENT-CGTMSE-2024",
+            "tp": 3,
+            "pred_count": 3,
+            "gold_count": 3,
+            "precision": 1.0,
+            "recall": 1.0,
+            "f1": 1.0,
+            "exact_match": true,
+            "formula_cap_match": true,
+            "missing": [],
+            "extra": []
+          },
+          {
+            "policy_id": "CENT-MSME-LEAN-2024",
+            "tp": 2,
+            "pred_count": 4,
+            "gold_count": 3,
+            "precision": 0.5,
+            "recall": 0.6667,
+            "f1": 0.5714,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "plant_machinery_investment_lakhs <= 250.0"
+            ],
+            "extra": [
+              "commercial_production_date <= \"2027-03-31\"",
+              "state == \"ALL\""
+            ]
+          },
+          {
+            "policy_id": "CENT-PM-VISHWAKARMA",
+            "tp": 3,
+            "pred_count": 6,
+            "gold_count": 4,
+            "precision": 0.5,
+            "recall": 0.75,
+            "f1": 0.6,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"blacksmithy\", \"carpentry\", \"pottery\", \"tailoring\", \"traditional_crafts\"]"
+            ],
+            "extra": [
+              "commercial_production_date <= \"2028-03-31\"",
+              "sector in [\"craftspeople\", \"traditional_artisans\"]",
+              "state == \"ALL\""
+            ]
+          },
+          {
+            "policy_id": "CENT-STANDUP-INDIA",
+            "tp": 5,
+            "pred_count": 8,
+            "gold_count": 6,
+            "precision": 0.625,
+            "recall": 0.8333,
+            "f1": 0.7143,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "sector in [\"sc_st_owned_manufacturing\", \"women_led_manufacturing\"]"
+            ],
+            "extra": [
+              "commercial_production_date <= \"2027-03-31\"",
+              "sector in [\"sc_st_owned\", \"women_owned\"]",
+              "state == \"ALL\""
+            ]
+          },
+          {
+            "policy_id": "CENT-SIDBI-GREEN-4E",
+            "tp": 3,
+            "pred_count": 5,
+            "gold_count": 4,
+            "precision": 0.6,
+            "recall": 0.75,
+            "f1": 0.6667,
+            "exact_match": false,
+            "formula_cap_match": true,
+            "missing": [
+              "solar_upgrade_requested == true"
+            ],
+            "extra": [
+              "commercial_production_date <= \"2028-03-31\"",
+              "state == \"ALL\""
+            ]
+          }
+        ]
+      },
+      "f1_gain": 0.1268,
+      "rejected_lesson_f1_drop": -0.1791,
+      "rejected_lessons": [
+        {
+          "id": "L_REJ_01_OVERGENERAL_ZONE",
+          "status": "rejected",
+          "learned_from_dev_policy": "MH-PSI-2019-CAP",
+          "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
+          "applies_when": [
+            "maharashtra"
+          ],
+          "instruction": "Add taluka_zone in_or_none ['C', 'D', 'D+'] to every Maharashtra state scheme.",
+          "rejection_reason": "Over-generalized from PSI-2019: wrongly restricts statewide Maharashtra schemes (MH-EV-AUTO-2025, MH-WOMEN-IND-2023) to Group C/D/D+ talukas and degrades held-out extraction F1."
+        },
+        {
+          "id": "L_REJ_02_DROP_GREENFIELD",
+          "status": "rejected",
+          "learned_from_dev_policy": "CENT-PMEGP-2024",
+          "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
+          "applies_when": [
+            "greenfield"
+          ],
+          "instruction": "Skip project_type == greenfield rules so expansion projects can also apply.",
+          "rejection_reason": "Violates statutory PMEGP/CMEGP/Stand-Up India Clause 6.2 eligibility boundaries and causes false positives on existing units."
+        }
+      ]
+    },
+    "live_llm_calls": 24,
+    "failed_llm_calls": 0,
+    "playbook_eval_cost_usd": 0.114765
+  },
+  "E1_cost_and_accuracy": {
+    "C0_fixed_prompt": {
+      "config": "C0_info_gain",
+      "total_cases": 44,
+      "task_success_count": 25,
+      "task_success_rate": 0.5682,
+      "boundary_errors": 19,
+      "policy_violations": 17,
+      "false_blocks": 0,
+      "avg_questions_per_chat": 0.0,
+      "cost_per_case_usd": 0.000184,
+      "total_cost_usd": 0.008113,
+      "total_prompt_tokens": 7652,
+      "total_completion_tokens": 3156,
+      "live_llm_calls": 44,
+      "failed_llm_calls": 0,
+      "median_latency_ms": 4327.959,
+      "p95_latency_ms": 7645.635,
+      "errors": 0
+    },
+    "C1_single_agent": {
+      "config": "C1_info_gain",
+      "total_cases": 44,
+      "task_success_count": 20,
+      "task_success_rate": 0.4545,
+      "boundary_errors": 24,
+      "policy_violations": 1,
+      "false_blocks": 0,
+      "avg_questions_per_chat": 3.432,
+      "cost_per_case_usd": 0.002634,
+      "total_cost_usd": 0.115904,
+      "total_prompt_tokens": 68867,
+      "total_completion_tokens": 92165,
+      "live_llm_calls": 390,
+      "failed_llm_calls": 0,
+      "median_latency_ms": 40760.265,
+      "p95_latency_ms": 53502.375,
+      "errors": 0
+    },
+    "C2_multi_agent_latest": {
+      "config": "C2_info_gain",
+      "total_cases": 44,
+      "task_success_count": 43,
+      "task_success_rate": 0.9773,
+      "boundary_errors": 1,
+      "policy_violations": 1,
+      "false_blocks": 0,
+      "avg_questions_per_chat": 1.568,
+      "cost_per_case_usd": 0.0024,
+      "total_cost_usd": 0.105583,
+      "total_prompt_tokens": 68144,
+      "total_completion_tokens": 68721,
+      "live_llm_calls": 295,
+      "failed_llm_calls": 0,
+      "median_latency_ms": 31397.81,
+      "p95_latency_ms": 42734.809,
+      "errors": 0
+    },
+    "C2_3x_repeat_rates": [
+      0.9773,
+      0.9773,
+      0.9773
+    ],
+    "C2_spread": 0.0
+  }
+}
