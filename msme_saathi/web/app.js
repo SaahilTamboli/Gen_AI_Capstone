@@ -1,196 +1,549 @@
-const start = document.querySelector('#start');
-const result = document.querySelector('#result');
-const status = document.querySelector('#status');
-const forget = document.querySelector('#forget');
+const messagesEl = document.querySelector('#messages');
+const composer = document.querySelector('#composer');
+const messageInput = document.querySelector('#message');
+const sendBtn = document.querySelector('#send-btn');
+const localeSelect = document.querySelector('#locale');
+const statusEl = document.querySelector('#status');
+const sessionMetaEl = document.querySelector('#session-meta');
+const planStepsEl = document.querySelector('#plan-steps');
+const planMetaEl = document.querySelector('#plan-meta');
+const newChatBtn = document.querySelector('#new-chat');
+const forgetBtn = document.querySelector('#forget');
+const starterButtons = document.querySelectorAll('.starter-chip');
+
 let run = null;
+let currentView = null;
 let busy = false;
 
-function add(parent, tag, content) {
-  const element = document.createElement(tag);
-  element.textContent = content;
-  parent.append(element);
-  return element;
+const BOOL_FIELDS = new Set(['udyam_registered', 'solar_upgrade_requested']);
+const NUM_FIELDS = new Set(['plant_machinery_investment_lakhs', 'annual_turnover_lakhs']);
+
+const FIELD_CONFIG = {
+  udyam_registered: { options: ['', 'Yes', 'No'] },
+  solar_upgrade_requested: { options: ['', 'Yes', 'No'] },
+  enterprise_scale: { options: ['', 'micro', 'small', 'medium'] },
+  project_type: { options: ['', 'greenfield', 'expansion'] },
+  taluka_zone: { options: ['', 'A', 'B', 'C', 'D', 'D+'] },
+  plant_machinery_investment_lakhs: { type: 'number' },
+  annual_turnover_lakhs: { type: 'number' },
+  commercial_production_date: { type: 'date' },
+};
+
+function el(parent, tag, text = '', className = '') {
+  const node = document.createElement(tag);
+  if (className) node.className = className;
+  if (text) node.textContent = text;
+  if (parent) parent.append(node);
+  return node;
 }
 
-function button(parent, label, callback, secondary = false) {
-  const control = add(parent, 'button', label);
-  control.type = 'button';
-  if (secondary) control.className = 'secondary';
-  control.addEventListener('click', callback);
+function scrollToBottom() {
+  messagesEl.scrollTop = messagesEl.scrollHeight;
 }
 
-async function request(path, method, body) {
+function setBusy(state, label = '') {
+  busy = state;
+  statusEl.textContent = label;
+  sendBtn.disabled = state;
+  newChatBtn.disabled = state;
+  forgetBtn.disabled = state;
+  starterButtons.forEach(btn => { btn.disabled = state; });
+}
+
+function updatePlanSidebar(plan) {
+  planStepsEl.replaceChildren();
+  if (!plan || !Array.isArray(plan.steps) || !plan.steps.length) {
+    planMetaEl.textContent = 'Idle';
+    el(planStepsEl, 'li', 'Start a conversation to view the live LangGraph plan.', 'plan-empty');
+    return;
+  }
+  planMetaEl.textContent = `v${plan.version} · ${plan.replans} replan${plan.replans === 1 ? '' : 's'}`;
+  for (const step of plan.steps) {
+    const li = el(planStepsEl, 'li', '', 'plan-item');
+    el(li, 'span', step.stage.replaceAll('_', ' '), 'plan-item-name');
+    el(li, 'span', step.status.replaceAll('_', ' '), `pill pill-${step.status}`);
+  }
+}
+
+function addUserBubble(text) {
+  const row = el(messagesEl, 'div', '', 'msg-row user');
+  const bubble = el(row, 'div', '', 'bubble');
+  el(bubble, 'p', text);
+  scrollToBottom();
+  return bubble;
+}
+
+function addAssistantBubble() {
+  const row = el(messagesEl, 'div', '', 'msg-row assistant');
+  el(row, 'div', 'AI', 'avatar');
+  const bubble = el(row, 'div', '', 'bubble');
+  scrollToBottom();
+  return bubble;
+}
+
+function addWelcomeMessage() {
+  const bubble = addAssistantBubble();
+  el(bubble, 'h3', 'Namaste! I am MSME-Incentive Saathi.');
+  el(
+    bubble,
+    'p',
+    'Describe your enterprise in English, Hindi, or Marathi (location, sector, machinery investment, solar plans). I will search 42 official schemes, evaluate statutory eligibility in deterministic Python, check your documents, and ask for your signed approval before any mock-portal submission.'
+  );
+  el(
+    bubble,
+    'p',
+    'Tip: You can click any Quick Try scenario on the left, or chat directly below — including answering follow-up questions or typing "approve" / "reject" at the approval gate.'
+  );
+}
+
+function formatError(code) {
+  const messages = {
+    stale_interrupt: 'This step has already been handled. Start a new chat or use the latest prompt.',
+    review_expired: 'This approval review expired (15m TTL). Start a new chat to generate a fresh draft.',
+    review_key_changed: 'This draft was signed by an earlier server instance. Start a new chat.',
+    invalid_profile_fields: 'Please check that the requested fields have valid values.',
+    run_not_found: 'Session was not found on the server. Starting fresh.',
+  };
+  return messages[code] || `Request failed (${code || 'network_error'}). Please try again.`;
+}
+
+async function apiJson(path, method, body) {
   const headers = {};
   if (run) headers.Authorization = `Bearer ${run.token}`;
   if (body) headers['Content-Type'] = 'application/json';
-  const response = await fetch(path, { method, headers, body: body && JSON.stringify(body) });
+  const response = await fetch(path, {
+    method,
+    headers,
+    body: body ? JSON.stringify(body) : undefined,
+  });
   const data = await response.json();
   if (!response.ok) throw new Error(data.code || 'request_failed');
   return data;
 }
 
-async function perform(action) {
-  if (busy) return;
-  busy = true;
-  status.textContent = 'Working…';
-  document.querySelectorAll('button').forEach(control => control.disabled = true);
-  try {
-    await action();
-    status.textContent = '';
-  } catch (error) {
-    const messages = {
-      stale_interrupt: 'This step has already changed. Refresh the current step or start a new run.',
-      review_expired: 'This review expired. Delete the run and start again.',
-      review_key_changed: 'This review was signed by an earlier server instance. Start a new run.',
-      invalid_profile_fields: 'Check that the requested fields are filled in correctly.',
-    };
-    status.textContent = messages[error.message] || 'The request failed. Please try again.';
-  } finally {
-    busy = false;
-    document.querySelectorAll('button').forEach(control => control.disabled = false);
+async function streamStartRun(message, locale, bubble) {
+  const traceBar = el(bubble, 'div', '', 'trace-bar');
+  const thinking = el(bubble, 'p', 'Running multi-agent LangGraph pipeline…');
+
+  const response = await fetch('/api/runs/stream', {
+    method: 'POST',
+    headers: { 'Content-Type': 'application/json' },
+    body: JSON.stringify({ message, locale }),
+  });
+  if (!response.ok) {
+    let code = 'request_failed';
+    try {
+      const err = await response.json();
+      code = err.code || code;
+    } catch (_) {
+      // ignore non-JSON error
+    }
+    throw new Error(code);
   }
+
+  const reader = response.body.getReader();
+  const decoder = new TextDecoder();
+  let buffer = '';
+  let finalResult = null;
+  const seenNodes = new Set();
+
+  while (true) {
+    const { done, value } = await reader.read();
+    if (done) break;
+    buffer += decoder.decode(value, { stream: true });
+    const frames = buffer.split('\n\n');
+    buffer = frames.pop() || '';
+
+    for (const frame of frames) {
+      let eventName = 'message';
+      const dataLines = [];
+      for (const line of frame.split('\n')) {
+        if (line.startsWith('event:')) eventName = line.slice(6).trim();
+        else if (line.startsWith('data:')) dataLines.push(line.slice(5).trim());
+      }
+      if (!dataLines.length) continue;
+      const payload = JSON.parse(dataLines.join('\n'));
+      if (eventName === 'plan') {
+        updatePlanSidebar(payload);
+      } else if (eventName === 'node' && payload.node && !seenNodes.has(payload.node)) {
+        seenNodes.add(payload.node);
+        el(traceBar, 'span', payload.node.replaceAll('_', ' '), 'pill pill-node');
+        scrollToBottom();
+      } else if (eventName === 'result') {
+        finalResult = payload;
+      }
+    }
+  }
+
+  thinking.remove();
+  if (!finalResult) throw new Error('empty_stream');
+  return finalResult;
 }
 
-function field(form, name, settings = {}) {
-  const label = add(form, 'label', name.replaceAll('_', ' '));
-  const control = document.createElement(settings.options ? 'select' : 'input');
+function buildFieldControl(form, name, initialValue) {
+  const cfg = FIELD_CONFIG[name] || {};
+  const label = el(form, 'label', name.replaceAll('_', ' '));
+  const control = document.createElement(cfg.options ? 'select' : 'input');
   control.name = name;
   control.required = true;
-  if (settings.options) {
-    for (const value of settings.options) {
-      const item = add(control, 'option', value || 'Select…');
-      item.value = value;
+  if (cfg.options) {
+    for (const optVal of cfg.options) {
+      const opt = el(control, 'option', optVal || 'Select…');
+      opt.value = optVal;
     }
   } else {
-    control.type = settings.type || 'text';
+    control.type = cfg.type || 'text';
     if (control.type === 'number') {
       control.min = '0';
       control.step = 'any';
     }
   }
-  if (settings.value !== undefined) control.value = settings.value;
+  if (initialValue !== undefined && initialValue !== null) {
+    control.value = String(initialValue);
+  }
   label.append(control);
   return control;
 }
 
-function resume(view, decision, fields = {}) {
-  return perform(async () => {
-    const data = await request(`/api/runs/${run.run_id}/resume`, 'POST',
-      { interrupt_id: view.interrupt_id, decision, fields });
-    render(data);
-  });
+function parseFreeTextForFields(text, fields) {
+  const low = text.toLowerCase();
+  const parsed = {};
+  for (const name of fields) {
+    if (name === 'udyam_registered') {
+      if (/\b(no|not|unregistered|false)\b|नहीं|नाही/.test(low)) parsed[name] = false;
+      else if (/\b(yes|udyam|registered|true)\b|हाँ|होय/.test(low)) parsed[name] = true;
+    } else if (name === 'solar_upgrade_requested') {
+      if (/\b(no|not|false)\b|नहीं|नाही/.test(low)) parsed[name] = false;
+      else if (/\b(yes|solar|true)\b|हाँ|होय|सोलर/.test(low)) parsed[name] = true;
+    } else if (name === 'enterprise_scale') {
+      if (/\bmicro\b|सूक्ष्म/.test(low)) parsed[name] = 'micro';
+      else if (/\bsmall\b|लघु|लघू/.test(low)) parsed[name] = 'small';
+      else if (/\bmedium\b|मध्यम/.test(low)) parsed[name] = 'medium';
+    } else if (name === 'project_type') {
+      if (/\b(greenfield|new)\b|ग्रीनफील्ड|नवीन|नया/.test(low)) parsed[name] = 'greenfield';
+      else if (/\b(expansion|existing)\b|विस्तार/.test(low)) parsed[name] = 'expansion';
+    } else if (name === 'taluka_zone') {
+      const m = text.match(/\b(D\+|A|B|C|D)\b/i);
+      if (m) parsed[name] = m[1].toUpperCase();
+    } else if (name === 'commercial_production_date') {
+      const iso = text.match(/\b(\d{4}-\d{2}-\d{2})\b/);
+      if (iso) {
+        parsed[name] = iso[1];
+      } else {
+        const dmy = text.match(/\b(\d{2})[/-](\d{2})[/-](\d{4})\b/);
+        if (dmy) parsed[name] = `${dmy[3]}-${dmy[2]}-${dmy[1]}`;
+      }
+    } else if (NUM_FIELDS.has(name)) {
+      const num = text.match(/(\d+(?:\.\d+)?)/);
+      if (num) parsed[name] = Number(num[1]);
+    }
+  }
+  return parsed;
 }
 
-function render(view) {
-  result.replaceChildren();
-  if (view.plan && Array.isArray(view.plan.steps)) {
-    const summary = view.plan.steps.map(s => `${s.stage}:${s.status}`).join(' → ');
-    add(result, 'p', `Plan v${view.plan.version} (replans: ${view.plan.replans}) · ${summary}`);
+function renderViewIntoBubble(bubble, view) {
+  currentView = view;
+  updatePlanSidebar(view.plan);
+  if (run) {
+    sessionMetaEl.textContent = `Active session ${run.run_id.slice(0, 8)} · Status: ${view.status.replaceAll('_', ' ')}`;
   }
+
   if (view.status === 'needs_input') {
-    add(result, 'h2', 'Eligibility questions');
-    if (view.question) add(result, 'p', view.question);
-    const form = add(result, 'form', '');
-    const controls = view.fields.map(name => field(form, name, {
-      udyam_registered: {options: ['', 'Yes', 'No']},
-      solar_upgrade_requested: {options: ['', 'Yes', 'No']},
-      enterprise_scale: {options: ['', 'micro', 'small', 'medium']},
-      project_type: {options: ['', 'greenfield', 'expansion']},
-      taluka_zone: {options: ['', 'A', 'B', 'C', 'D', 'D+']},
-      plant_machinery_investment_lakhs: {type: 'number'},
-      annual_turnover_lakhs: {type: 'number'},
-      commercial_production_date: {type: 'date'},
-    }[name]));
-    add(form, 'button', 'Continue');
-    form.addEventListener('submit', event => {
+    el(bubble, 'h3', 'Quick follow-up needed');
+    el(bubble, 'p', view.question || 'Please provide the missing details below:');
+
+    const card = el(bubble, 'div', '', 'inline-card');
+    const form = el(card, 'form', '', 'inline-form');
+    const controls = view.fields.map(name => buildFieldControl(form, name));
+    const actions = el(card, 'div', '', 'inline-actions');
+    const submitBtn = el(actions, 'button', 'Send Answer', 'btn-primary');
+    submitBtn.type = 'submit';
+    form.append(actions);
+
+    form.addEventListener('submit', async event => {
       event.preventDefault();
-      const boolFields = new Set(['udyam_registered', 'solar_upgrade_requested']);
-      const numFields = new Set(['plant_machinery_investment_lakhs', 'annual_turnover_lakhs']);
-      const values = Object.fromEntries(controls.map(input => [input.name,
-        boolFields.has(input.name) ? input.value === 'Yes'
-          : numFields.has(input.name) ? Number(input.value)
-          : input.value]));
-      resume(view, null, values);
+      if (busy) return;
+      const values = Object.fromEntries(
+        controls.map(input => [
+          input.name,
+          BOOL_FIELDS.has(input.name)
+            ? input.value === 'Yes'
+            : NUM_FIELDS.has(input.name)
+            ? Number(input.value)
+            : input.value,
+        ])
+      );
+      const summary = Object.entries(values)
+        .map(([k, v]) => `${k.replaceAll('_', ' ')}: ${v}`)
+        .join(', ');
+      await handleResume(view, null, values, summary);
     });
+    messageInput.placeholder = `Reply in chat (e.g. "${view.fields.join(', ')}") or fill the card above…`;
   } else if (view.status === 'needs_approval') {
-    add(result, 'h2', 'Review mock application');
-    add(result, 'p', `Revision ${view.draft.revision} · ${view.draft.policy_id}`);
-    add(result, 'pre', JSON.stringify(view.draft.payload, null, 2));
-    if (view.missing_documents.length) {
-      add(result, 'p', `Demo checklist still missing: ${view.missing_documents.join(', ')}`);
+    el(bubble, 'h3', `Human Approval Gate · ${view.draft.policy_id} (Rev ${view.draft.revision})`);
+    el(
+      bubble,
+      'p',
+      'Review the exact mock-portal payload below. Approving mints an HMAC-SHA256 grant bound to this payload; editing invalidates any prior approval and triggers replanning.'
+    );
+
+    const card = el(bubble, 'div', '', 'inline-card');
+    el(card, 'pre', JSON.stringify(view.draft.payload, null, 2), 'code-block');
+
+    if (view.missing_documents && view.missing_documents.length) {
+      el(card, 'div', `Missing checklist documents: ${view.missing_documents.join(', ')}`, 'notice notice-warn');
     }
     if (view.mismatches && view.mismatches.length) {
-      add(result, 'p', `Document mismatches flagged (${view.mismatches.length}) — DIC review recommended.`);
+      el(card, 'div', `Document mismatches flagged (${view.mismatches.length}) — DIC officer review recommended.`, 'notice notice-warn');
     }
     if (view.human_referral_reason) {
-      add(result, 'p', `DIC Referral: ${view.human_referral_reason}`);
+      el(card, 'div', `DIC Referral: ${view.human_referral_reason}`, 'notice notice-warn');
     }
-    button(result, 'Approve mock submission', () => resume(view, 'approve'));
-    button(result, 'Reject', () => resume(view, 'reject'), true);
-    const form = add(result, 'form', '');
-    const investment = field(form, 'plant_machinery_investment_lakhs', {
-      type: 'number', value: view.draft.payload.plant_machinery_investment_lakhs ?? '',
-    });
-    add(form, 'button', 'Edit investment and recheck').className = 'secondary';
-    form.addEventListener('submit', event => {
+
+    const actions = el(card, 'div', '', 'inline-actions');
+    const approveBtn = el(actions, 'button', 'Approve & Submit', 'btn-primary');
+    approveBtn.type = 'button';
+    approveBtn.addEventListener('click', () => handleResume(view, 'approve', {}, 'Approve mock portal submission'));
+
+    const rejectBtn = el(actions, 'button', 'Reject', 'btn-reject');
+    rejectBtn.type = 'button';
+    rejectBtn.addEventListener('click', () => handleResume(view, 'reject', {}, 'Reject submission'));
+
+    const editForm = el(card, 'form', '', 'edit-row');
+    const invInput = buildFieldControl(
+      editForm,
+      'plant_machinery_investment_lakhs',
+      view.draft.payload.plant_machinery_investment_lakhs ?? ''
+    );
+    const editBtn = el(editForm, 'button', 'Edit & Replan', 'btn-secondary');
+    editBtn.type = 'submit';
+    editForm.addEventListener('submit', async event => {
       event.preventDefault();
-      resume(view, 'edit', {plant_machinery_investment_lakhs: investment.valueAsNumber});
+      if (busy) return;
+      const val = invInput.valueAsNumber;
+      await handleResume(
+        view,
+        'edit',
+        { plant_machinery_investment_lakhs: val },
+        `Edit machinery investment to Rs. ${val} lakhs and recheck`
+      );
     });
+
+    messageInput.placeholder = 'Type "approve", "reject", or "edit investment to 45 lakhs", or click above…';
   } else if (view.status === 'completed') {
-    add(result, 'h2', 'Demo results');
     if (view.guardrail_blocked) {
-      add(result, 'p', view.final_response || view.guardrail_reason || 'Request blocked by security guardrails.');
-      return;
+      el(bubble, 'h3', 'Blocked by Security Guardrail');
+      el(
+        bubble,
+        'div',
+        view.final_response || view.guardrail_reason || 'Request blocked by security guardrails.',
+        'notice notice-danger'
+      );
+    } else {
+      el(bubble, 'h3', 'Eligibility & Advisory Summary');
+      if (Array.isArray(view.verdicts) && view.verdicts.length) {
+        const list = el(bubble, 'ul', '', 'verdict-list');
+        for (const v of view.verdicts) {
+          const item = el(list, 'li', '', 'verdict-item');
+          el(item, 'strong', v.policy_id);
+          el(item, 'span', v.verdict.toUpperCase(), `pill pill-${v.verdict}`);
+          if (v.demo_clause) el(item, 'span', `[${v.demo_clause}]`, 'clause-tag');
+        }
+      }
+      if (view.human_referral_reason) {
+        el(bubble, 'div', `DIC Referral: ${view.human_referral_reason}`, 'notice notice-warn');
+      }
+      if (view.mock_tracking_id) {
+        el(bubble, 'div', `Submitted to Mock Portal · Tracking ID: ${view.mock_tracking_id}`, 'notice notice-ok');
+      }
+      if (view.final_response) {
+        el(bubble, 'div', view.final_response, 'response-text');
+      }
     }
-    const list = add(result, 'ul', '');
-    for (const verdict of view.verdicts) {
-      add(list, 'li', `${verdict.policy_id} · ${verdict.verdict} · demo clause ${verdict.demo_clause}`);
-    }
-    if (view.human_referral_reason) {
-      add(result, 'p', `DIC Referral: ${view.human_referral_reason}`);
-    }
-    add(result, 'p', view.mock_tracking_id
-      ? `Mock portal tracking ID: ${view.mock_tracking_id}`
-      : 'No mock submission was recorded.');
-    if (view.final_response) {
-      add(result, 'pre', view.final_response);
-    }
+    messageInput.placeholder = 'Ask another MSME subsidy question to start a new turn…';
   } else {
-    add(result, 'p', 'The run stopped before reaching the next review step. Delete it and start again.');
+    el(bubble, 'p', 'The run paused unexpectedly. Start a new chat to continue.');
+  }
+
+  scrollToBottom();
+}
+
+async function handleResume(view, decision, fields, userEcho) {
+  if (busy || !run) return;
+  if (userEcho) addUserBubble(userEcho);
+  const bubble = addAssistantBubble();
+  const working = el(bubble, 'p', 'Resuming LangGraph checkpoint…');
+  setBusy(true, 'Resuming checkpoint…');
+  try {
+    const nextView = await apiJson(`/api/runs/${run.run_id}/resume`, 'POST', {
+      interrupt_id: view.interrupt_id,
+      decision,
+      fields,
+    });
+    working.remove();
+    renderViewIntoBubble(bubble, nextView);
+  } catch (error) {
+    working.remove();
+    el(bubble, 'div', formatError(error.message), 'notice notice-danger');
+  } finally {
+    setBusy(false, '');
   }
 }
 
-start.addEventListener('submit', event => {
-  event.preventDefault();
-  perform(async () => {
-    const locale = start.locale ? start.locale.value : 'en';
-    const data = await request('/api/runs', 'POST', {message: start.message.value, locale});
-    run = {run_id: data.run_id, token: data.token};
+async function handleNewQuery(text, locale) {
+  if (busy) return;
+  addUserBubble(text);
+  const bubble = addAssistantBubble();
+  setBusy(true, 'Streaming agent response…');
+  try {
+    const data = await streamStartRun(text, locale, bubble);
+    run = { run_id: data.run_id, token: data.token };
     sessionStorage.setItem('saathi-run', JSON.stringify(run));
-    start.hidden = true;
-    forget.hidden = false;
-    render(data);
+    forgetBtn.hidden = false;
+    renderViewIntoBubble(bubble, data);
+  } catch (error) {
+    el(bubble, 'div', formatError(error.message), 'notice notice-danger');
+  } finally {
+    setBusy(false, '');
+  }
+}
+
+async function handleComposerSubmit(text) {
+  const trimmed = text.trim();
+  if (!trimmed || busy) return;
+  messageInput.value = '';
+  messageInput.style.height = 'auto';
+
+  // If currently paused at an intake question, try parsing natural-language answer into fields
+  if (run && currentView && currentView.status === 'needs_input') {
+    const parsed = parseFreeTextForFields(trimmed, currentView.fields || []);
+    const missing = (currentView.fields || []).filter(f => parsed[f] === undefined);
+    if (missing.length === 0) {
+      await handleResume(currentView, null, parsed, trimmed);
+      return;
+    }
+    addUserBubble(trimmed);
+    const hint = addAssistantBubble();
+    el(
+      hint,
+      'p',
+      `I still need: ${missing.map(f => f.replaceAll('_', ' ')).join(', ')}. You can include them in your reply or use the inline fields above.`
+    );
+    return;
+  }
+
+  // If currently paused at the HMAC approval gate, support natural-language approve / reject / edit
+  if (run && currentView && currentView.status === 'needs_approval') {
+    const low = trimmed.toLowerCase();
+    if (/\b(approve|approved|confirm|submit|yes)\b|मंजूर|हाँ|होय/.test(low)) {
+      await handleResume(currentView, 'approve', {}, trimmed);
+      return;
+    }
+    if (/\b(reject|cancel|decline|no)\b|नाकारा|नहीं|नाही/.test(low)) {
+      await handleResume(currentView, 'reject', {}, trimmed);
+      return;
+    }
+    if (/\b(edit|change|update|modify)\b/.test(low)) {
+      const m = trimmed.match(/(\d+(?:\.\d+)?)/);
+      if (m) {
+        await handleResume(
+          currentView,
+          'edit',
+          { plant_machinery_investment_lakhs: Number(m[1]) },
+          trimmed
+        );
+        return;
+      }
+    }
+  }
+
+  // Otherwise start a fresh streamed agent turn
+  await handleNewQuery(trimmed, localeSelect.value);
+}
+
+composer.addEventListener('submit', event => {
+  event.preventDefault();
+  handleComposerSubmit(messageInput.value);
+});
+
+messageInput.addEventListener('keydown', event => {
+  if (event.key === 'Enter' && !event.shiftKey) {
+    event.preventDefault();
+    handleComposerSubmit(messageInput.value);
+  }
+});
+
+messageInput.addEventListener('input', () => {
+  messageInput.style.height = 'auto';
+  messageInput.style.height = `${Math.min(messageInput.scrollHeight, 144)}px`;
+});
+
+starterButtons.forEach(btn => {
+  btn.addEventListener('click', () => {
+    if (busy) return;
+    const loc = btn.dataset.locale || 'en';
+    localeSelect.value = loc;
+    // Always start a fresh turn when clicking a starter scenario
+    currentView = null;
+    handleNewQuery(btn.dataset.prompt || '', loc);
   });
 });
 
-forget.addEventListener('click', () => {
-  if (!window.confirm('Delete this run and its saved mock application?')) return;
-  perform(async () => {
-    await request(`/api/runs/${run.run_id}`, 'DELETE');
+newChatBtn.addEventListener('click', () => {
+  if (busy) return;
+  run = null;
+  currentView = null;
+  sessionStorage.removeItem('saathi-run');
+  forgetBtn.hidden = true;
+  sessionMetaEl.textContent = 'Ready · Live LangGraph SSE streaming enabled';
+  messageInput.placeholder = 'Describe your MSME unit, answer a question, or type approve / reject...';
+  updatePlanSidebar(null);
+  messagesEl.replaceChildren();
+  addWelcomeMessage();
+});
+
+forgetBtn.addEventListener('click', async () => {
+  if (!run || busy) return;
+  if (!window.confirm('Permanently delete this session, checkpoints, and stored memory?')) return;
+  setBusy(true, 'Deleting session & memory…');
+  try {
+    await apiJson(`/api/runs/${run.run_id}`, 'DELETE');
     run = null;
+    currentView = null;
     sessionStorage.removeItem('saathi-run');
-    result.replaceChildren();
-    forget.hidden = true;
-    start.hidden = false;
-  });
+    forgetBtn.hidden = true;
+    updatePlanSidebar(null);
+    sessionMetaEl.textContent = 'Session deleted · Ready';
+    const bubble = addAssistantBubble();
+    el(bubble, 'div', 'All session checkpoints, mock submissions, and stored enterprise memory have been permanently deleted.', 'notice notice-ok');
+  } catch (error) {
+    const bubble = addAssistantBubble();
+    el(bubble, 'div', formatError(error.message), 'notice notice-danger');
+  } finally {
+    setBusy(false, '');
+  }
 });
 
+// Initialize workspace & restore any active session
+addWelcomeMessage();
 const saved = sessionStorage.getItem('saathi-run');
 if (saved) {
-  run = JSON.parse(saved);
-  start.hidden = true;
-  forget.hidden = false;
-  perform(async () => {
-    render(await request(`/api/runs/${run.run_id}`, 'GET'));
-  });
+  try {
+    run = JSON.parse(saved);
+    forgetBtn.hidden = false;
+    setBusy(true, 'Restoring previous session…');
+    apiJson(`/api/runs/${run.run_id}`, 'GET')
+      .then(view => {
+        const bubble = addAssistantBubble();
+        renderViewIntoBubble(bubble, view);
+      })
+      .catch(() => {
+        run = null;
+        sessionStorage.removeItem('saathi-run');
+        forgetBtn.hidden = true;
+      })
+      .finally(() => setBusy(false, ''));
+  } catch (_) {
+    sessionStorage.removeItem('saathi-run');
+  }
 }
