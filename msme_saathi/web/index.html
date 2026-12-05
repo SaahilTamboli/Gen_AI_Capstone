@@ -3,27 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>MSME Incentive Saathi</title>
-  <link rel="stylesheet" href="/assets/style.css">
-  <script defer src="/assets/app.js"></script>
+  <title>MSME Incentive Saathi — Chat</title>
+  <link rel="stylesheet" href="/assets/style.css?v=5">
+  <script defer src="/assets/app.js?v=5"></script>
 </head>
 <body>
-  <header><strong>MSME Incentive Saathi</strong><span>Local demo · synthetic policy data</span></header>
-  <main>
-    <aside>
-      <p class="eyebrow">Application workspace</p>
-      <h1>Explore MSME incentives</h1>
-      <p>Describe your enterprise, answer eligibility questions, and review a draft for the mock portal.</p>
-      <button type="button" id="forget" hidden>Delete this run</button>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo-dot" aria-hidden="true">S</div>
+      <div>
+        <strong>MSME Incentive Saathi</strong>
+        <span class="subtitle">LangGraph Multi-Agent · 189 Qdrant Schemes · Deterministic Rule Engine</span>
+      </div>
+    </div>
+    <div class="header-actions">
+      <span id="conn-badge" class="conn-badge conn-connecting">Connecting…</span>
+      <label class="lang-label" for="locale">Language</label>
+      <select id="locale" aria-label="Conversation language">
+        <option value="en">English</option>
+        <option value="hi">हिन्दी (Hindi)</option>
+        <option value="mr">मराठी (Marathi)</option>
+      </select>
+      <button type="button" id="new-chat" class="secondary">New chat</button>
+      <button type="button" id="forget" class="danger-outline" hidden>Delete &amp; forget</button>
+    </div>
+  </header>
+
+  <main class="shell">
+    <aside class="inspector" aria-label="Agent plan and extracted state">
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Execution Plan</h2>
+          <span id="plan-badge" class="pill pill-muted">Idle</span>
+        </div>
+        <ol id="plan-steps" class="plan-list"></ol>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <h2>Enterprise Profile</h2>
+        </div>
+        <div id="profile-pills" class="kv-grid">
+          <p class="empty-hint">Details extracted from chat will appear here.</p>
+        </div>
+      </div>
+
+      <div class="panel panel-grow">
+        <div class="panel-head">
+          <h2>Agent Trace</h2>
+        </div>
+        <ul id="trace-list" class="trace-list">
+          <li class="empty-hint">Waiting for first message…</li>
+        </ul>
+      </div>
     </aside>
-    <section aria-label="Application workflow">
-      <form id="start">
-        <label for="message">Tell us about your enterprise</label>
-        <textarea id="message" name="message" maxlength="4000" required>Akola precision engineering enterprise with 35 lakhs invested in machinery.</textarea>
-        <button>Check eligibility</button>
-      </form>
-      <p id="status" role="status"></p>
-      <div id="result"></div>
+
+    <section class="chat-panel" aria-label="Interactive agent chat">
+      <div id="starter-bar" class="starter-bar">
+        <span class="starter-label">Try a scenario:</span>
+        <div id="starter-chips" class="chip-row"></div>
+      </div>
+
+      <div id="chat-log" class="chat-log" role="log" aria-live="polite"></div>
+
+      <div class="composer-wrap">
+        <div class="doc-toolbar">
+          <button type="button" id="toggle-docs-btn" class="doc-btn">Upload Docs</button>
+          <button type="button" id="load-sample-docs-btn" class="doc-btn doc-btn-accent">Load Sample Docs (Demo)</button>
+          <button type="button" id="clear-docs-btn" class="doc-btn doc-btn-clear" hidden>Clear docs</button>
+          <label class="consent-toggle" for="memory-consent">
+            <input type="checkbox" id="memory-consent">
+            <span>Save memory (90-day consent)</span>
+          </label>
+        </div>
+        <div id="staged-docs" class="staged-docs" hidden></div>
+        <div id="docs-drawer" class="docs-drawer" hidden>
+          <div class="drawer-row">
+            <label class="drawer-label" for="doc-file-input">Upload .txt / .md / .json / .csv certificate files (max 6):</label>
+            <input type="file" id="doc-file-input" accept=".txt,.md,.json,.csv" multiple>
+          </div>
+          <div class="drawer-row drawer-samples">
+            <span class="starter-label">Demo presets:</span>
+            <button type="button" id="sample-mismatch-btn" class="chip">Sample: Akola Mismatch (3 docs)</button>
+            <button type="button" id="sample-clean-btn" class="chip">Sample: Clean Valid (2 docs)</button>
+            <button type="button" id="sample-injection-btn" class="chip">Sample: OCR Injection Test</button>
+          </div>
+          <div class="drawer-paste">
+            <select id="doc-type-select" aria-label="Document type">
+              <option value="udyam_certificate">Udyam Certificate</option>
+              <option value="gstin_certificate">GSTIN Certificate</option>
+              <option value="ca_investment_cert">CA Investment Certificate</option>
+              <option value="machinery_invoices">Machinery Invoices</option>
+              <option value="electricity_sanction_letter">Electricity Sanction Letter</option>
+              <option value="solar_quotation">Solar Quotation</option>
+              <option value="other">Other Document</option>
+            </select>
+            <textarea
+              id="doc-raw-text"
+              rows="2"
+              maxlength="4000"
+              placeholder="Or paste certificate / OCR text (e.g., Enterprise Name: ..., GSTIN: ..., Investment: Rs. 35 Lakhs)"
+            ></textarea>
+            <button type="button" id="add-doc-btn" class="doc-btn">Add pasted doc</button>
+          </div>
+        </div>
+        <div id="quick-replies" class="quick-replies" hidden></div>
+        <p id="status" class="status-line" role="status"></p>
+        <form id="composer" class="composer">
+          <textarea
+            id="message"
+            name="message"
+            rows="2"
+            maxlength="4000"
+            placeholder="Say hi, ask about any MSME scheme, or describe your unit in EN/HI/MR (Enter to send)…"
+            required
+          ></textarea>
+          <button type="submit" id="send-btn">Send</button>
+        </form>
+      </div>
     </section>
   </main>
 </body>

@@ -21,6 +21,7 @@ from pathlib import Path
 import re
 import sqlite3
 import threading
+import time
 from typing import Any, Sequence
 import uuid
 
@@ -79,7 +80,12 @@ def _get_qdrant_client(persist_directory: Path | None) -> QdrantClient:
     with _QDRANT_CLIENTS_LOCK:
         client = _QDRANT_CLIENTS.get(key)
         if client is None:
-            client = QdrantClient(path=key)
+            try:
+                client = QdrantClient(path=key)
+            except RuntimeError as exc:
+                if "already accessed by another instance" in str(exc):
+                    return QdrantClient(":memory:")
+                raise
             _QDRANT_CLIENTS[key] = client
         return client
 
@@ -186,7 +192,7 @@ class MultilingualDenseEmbedder:
         use_openrouter: bool | None = None,
         cache_dir: str | Path | None = None,
         dim: int = 256,
-        batch_size: int = 32,
+        batch_size: int = 16,
         strict_openrouter: bool = False,
     ) -> None:
         self.model = model or get_embedding_model()
@@ -201,6 +207,7 @@ class MultilingualDenseEmbedder:
         self.cache_hits = 0
         self.cache_misses = 0
         self.last_backend: str = "openrouter" if self.use_openrouter else "offline_hash"
+        self.last_error: str | None = None
 
     @property
     def active_model_id(self) -> str:
@@ -258,15 +265,18 @@ class MultilingualDenseEmbedder:
                 missing_by_hash.setdefault(h, text)
 
         if missing_by_hash:
-            missing_hashes = list(missing_by_hash.keys())
-            missing_texts = [missing_by_hash[h] for h in missing_hashes]
-            fetched = self._call_openrouter_embeddings(missing_texts, api_key)
-            if fetched is None or len(fetched) != len(missing_texts):
-                return None
-            newly_cached = dict(zip(missing_hashes, fetched))
-            if self._disk_cache is not None:
-                self._disk_cache.put_many(self.model, newly_cached)
-            cached.update(newly_cached)
+            missing_items = list(missing_by_hash.items())
+            for start in range(0, len(missing_items), self.batch_size):
+                batch_items = missing_items[start : start + self.batch_size]
+                batch_hashes = [h for h, _ in batch_items]
+                batch_texts = [t for _, t in batch_items]
+                fetched = self._call_openrouter_embeddings(batch_texts, api_key)
+                if fetched is None or len(fetched) != len(batch_texts):
+                    return None
+                newly_cached = dict(zip(batch_hashes, fetched))
+                if self._disk_cache is not None:
+                    self._disk_cache.put_many(self.model, newly_cached)
+                cached.update(newly_cached)
 
         return [cached[h] for h in hashes]
 
@@ -277,25 +287,47 @@ class MultilingualDenseEmbedder:
             "Content-Type": "application/json",
         }
         all_vectors: list[list[float]] = []
+        self.last_error = None
         try:
-            with httpx.Client(timeout=30.0) as client:
+            with httpx.Client(timeout=60.0) as client:
                 for start in range(0, len(texts), self.batch_size):
                     batch = texts[start : start + self.batch_size]
-                    resp = client.post(
-                        endpoint,
-                        headers=headers,
-                        json={"model": self.model, "input": batch},
-                    )
-                    resp.raise_for_status()
+                    resp: httpx.Response | None = None
+                    for attempt in range(1, 4):
+                        try:
+                            resp = client.post(
+                                endpoint,
+                                headers=headers,
+                                json={"model": self.model, "input": batch},
+                            )
+                            if resp.status_code in {429, 500, 502, 503, 504} and attempt < 3:
+                                time.sleep(1.0 * attempt)
+                                continue
+                            resp.raise_for_status()
+                            break
+                        except httpx.HTTPError as exc:
+                            status = getattr(getattr(exc, "response", None), "status_code", None)
+                            if attempt >= 3 or (status is not None and status not in {429, 500, 502, 503, 504}):
+                                raise
+                            time.sleep(1.0 * attempt)
+                    assert resp is not None
                     payload = resp.json()
                     data = payload.get("data")
                     if not isinstance(data, list) or len(data) != len(batch):
+                        self.last_error = f"Unexpected embedding payload length: expected {len(batch)}"
                         return None
-                    ordered = sorted(data, key=lambda item: item["index"])
-                    all_vectors.extend([float(x) for x in item["embedding"]] for item in ordered)
+                    ordered = sorted(
+                        enumerate(data),
+                        key=lambda pair: pair[1].get("index", pair[0]),
+                    )
+                    all_vectors.extend([float(x) for x in item["embedding"]] for _, item in ordered)
                     self.api_calls += 1
             return all_vectors
-        except Exception:
+        except Exception as exc:
+            detail = ""
+            if isinstance(exc, httpx.HTTPStatusError) and exc.response is not None:
+                detail = f" ({exc.response.status_code}: {exc.response.text[:240]})"
+            self.last_error = f"{type(exc).__name__}: {exc}{detail}"
             return None
 
     def _embed_single_offline(self, text: str) -> list[float]:
@@ -451,6 +483,7 @@ class HybridPolicyRetriever:
         want_openrouter = use_openrouter_embeddings() if use_openrouter is None else bool(use_openrouter)
         chosen_model = embedding_model or get_embedding_model()
         self.index_loaded_from_cache = False
+        self.fallback_error: str | None = None
 
         self._embedder = MultilingualDenseEmbedder(
             model=chosen_model,
@@ -460,7 +493,8 @@ class HybridPolicyRetriever:
         )
         try:
             self._collection_name, self.index_loaded_from_cache = self._init_qdrant_collection(index_docs)
-        except _OpenRouterEmbeddingError:
+        except _OpenRouterEmbeddingError as exc:
+            self.fallback_error = self._embedder.last_error or str(exc)
             self._embedder = MultilingualDenseEmbedder(
                 model=chosen_model,
                 use_openrouter=False,

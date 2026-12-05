@@ -49,10 +49,42 @@ def _detect_language(text: str, default: LanguageCode = "en") -> LanguageCode:
     return default
 
 
-def _extract_profile_fields(text: str, profile: EnterpriseProfile) -> EnterpriseProfile:
+def _parse_flexible_date(text: str) -> str | None:
+    """Parse YYYY-MM-DD, DD/MM/YYYY, DD-MM-YYYY, or 'Month [DD,] YYYY' into ISO YYYY-MM-DD."""
+    iso = re.search(r"\b(20\d{2}-\d{2}-\d{2})\b", text)
+    if iso:
+        return iso.group(1)
+    dmy = re.search(r"\b(\d{1,2})[/\-](\d{1,2})[/\-](20\d{2})\b", text)
+    if dmy:
+        day, month, year = int(dmy.group(1)), int(dmy.group(2)), int(dmy.group(3))
+        if 1 <= month <= 12 and 1 <= day <= 31:
+            return f"{year:04d}-{month:02d}-{day:02d}"
+    months = {
+        "jan": 1, "january": 1, "feb": 2, "february": 2, "mar": 3, "march": 3,
+        "apr": 4, "april": 4, "may": 5, "jun": 6, "june": 6, "jul": 7, "july": 7,
+        "aug": 8, "august": 8, "sep": 9, "sept": 9, "september": 9,
+        "oct": 10, "october": 10, "nov": 11, "november": 11, "dec": 12, "december": 12,
+    }
+    my = re.search(r"\b(" + "|".join(months) + r")\.?\s+(?:(\d{1,2}),?\s+)?(20\d{2})\b", text, re.I)
+    if my:
+        m_num = months[my.group(1).lower()]
+        d_num = int(my.group(2)) if my.group(2) else 1
+        y_num = int(my.group(3))
+        if 1 <= d_num <= 31:
+            return f"{y_num:04d}-{m_num:02d}-{d_num:02d}"
+    return None
+
+
+def _extract_profile_fields(
+    text: str,
+    profile: EnterpriseProfile,
+    *,
+    expected_fields: list[str] | None = None,
+) -> EnterpriseProfile:
     """Extract EnterpriseProfile attributes identically across EN, HI, and MR inputs."""
     normalized = normalize_digits(text)
     lower = normalized.lower()
+    expected = set(expected_fields or ())
     updates: dict[str, Any] = {}
 
     if not profile.district:
@@ -84,6 +116,10 @@ def _extract_profile_fields(text: str, profile: EnterpriseProfile) -> Enterprise
         )
         if m:
             updates["plant_machinery_investment_lakhs"] = float(m.group(1))
+        elif "plant_machinery_investment_lakhs" in expected:
+            bare = re.search(r"\b(\d+(?:\.\d+)?)\b", lower)
+            if bare:
+                updates["plant_machinery_investment_lakhs"] = float(bare.group(1))
 
     if profile.annual_turnover_lakhs is None:
         tm = re.search(r"turnover[^\d]{0,20}(\d+(?:\.\d+)?)\s*(?:lakhs?|lacs?|लाख)", lower)
@@ -95,18 +131,36 @@ def _extract_profile_fields(text: str, profile: EnterpriseProfile) -> Enterprise
     ):
         updates["solar_upgrade_requested"] = True
 
-    if profile.udyam_registered is None and any(w in lower or w in normalized for w in ("udyam", "उद्यम")):
-        if any(neg in lower or neg in normalized for neg in ("not registered", "no udyam", "unregistered", "नाही", "नहीं")):
-            updates["udyam_registered"] = False
-        else:
-            updates["udyam_registered"] = True
+    if profile.udyam_registered is None:
+        if any(w in lower or w in normalized for w in ("udyam", "उद्यम")):
+            if re.search(r"\b(?:not\s+registered|no\s+udyam|unregistered)\b", lower) or any(
+                neg in normalized for neg in ("नाही", "नहीं")
+            ):
+                updates["udyam_registered"] = False
+            else:
+                updates["udyam_registered"] = True
+        elif "udyam_registered" in expected:
+            if re.search(r"\b(?:no|not\s+registered|unregistered|nope)\b", lower) or any(
+                neg in normalized for neg in ("नाही", "नहीं")
+            ):
+                updates["udyam_registered"] = False
+            elif re.search(r"\b(?:yes|registered|have\s+it|yep)\b", lower) or any(
+                pos in normalized for pos in ("होय", "हाँ", "हां", "हा")
+            ):
+                updates["udyam_registered"] = True
+
+    if profile.solar_upgrade_requested is None and "solar_upgrade_requested" in expected:
+        if re.search(r"\b(?:no|nope)\b", lower) or any(neg in normalized for neg in ("नाही", "नहीं")):
+            updates["solar_upgrade_requested"] = False
+        elif re.search(r"\b(?:yes|yep)\b", lower) or any(pos in normalized for pos in ("होय", "हाँ", "हां")):
+            updates["solar_upgrade_requested"] = True
 
     if profile.enterprise_scale is None:
-        if any(w in lower or w in normalized for w in ("micro", "सूक्ष्म")):
+        if any(w in lower or w in normalized for w in ("micro", "सूक्ष्म", "मायक्रो")):
             updates["enterprise_scale"] = "micro"
-        elif any(w in lower or w in normalized for w in ("medium", "मध्यम")):
+        elif any(w in lower or w in normalized for w in ("medium", "मध्यम", "मीडियम")):
             updates["enterprise_scale"] = "medium"
-        elif any(w in lower or w in normalized for w in ("small", "लघु", "लघू", "छोटा")):
+        elif any(w in lower or w in normalized for w in ("small", "लघु", "लघू", "छोटा", "लहान")):
             updates["enterprise_scale"] = "small"
 
     if profile.project_type is None:
@@ -116,18 +170,23 @@ def _extract_profile_fields(text: str, profile: EnterpriseProfile) -> Enterprise
             updates["project_type"] = "expansion"
 
     if profile.commercial_production_date is None:
-        dm = re.search(r"\b(20\d{2}-\d{2}-\d{2})\b", normalized)
-        if dm:
-            updates["commercial_production_date"] = dm.group(1)
+        parsed_date = _parse_flexible_date(normalized)
+        if parsed_date:
+            updates["commercial_production_date"] = parsed_date
 
     merged = profile.model_copy(update=updates)
 
     # Optional OpenRouter LLM structured extraction when live LLM mode is enabled
     if use_llm():
+        user_payload = (
+            f"Requested missing fields: {sorted(expected)}\nUser reply: {normalized}"
+            if expected
+            else normalized
+        )
         res = OpenRouterClient().chat(
             role="specialist",
             prompt_name="intake_extract",
-            user_content=normalized,
+            user_content=user_payload,
             json_mode=True,
         )
         if res and res.parsed_json:
@@ -201,8 +260,35 @@ def intake_agent_node(state: MSMEState) -> dict[str, Any]:
 
     updated = profile.model_copy(deep=True)
     if isinstance(reply, dict):
-        valid = {k: v for k, v in reply.items() if hasattr(updated, k)}
+        valid = {k: v for k, v in reply.items() if k != "_message" and hasattr(updated, k)}
         updated = updated.model_copy(update=valid)
+        msg_text = reply.get("_message")
+        if isinstance(msg_text, str) and msg_text.strip():
+            guard_reply = run_input_guardrails(
+                msg_text,
+                language=lang,
+                enterprise_id=profile.enterprise_id,
+                defenses_enabled=defenses_enabled,
+            )
+            if not guard_reply.allowed:
+                return {
+                    "guardrail_blocked": True,
+                    "guardrail_reason": guard_reply.localized_refusal or guard_reply.reason,
+                    "pending_missing_fields": [],
+                    "handoffs": [
+                        AgentHandoff(
+                            from_agent="intake_agent",
+                            to_agent="supervisor_planner",
+                            stage="profile",
+                            summary=f"Follow-up blocked by input guardrail ({guard_reply.blocked_category}).",
+                        )
+                    ],
+                }
+            updated = _extract_profile_fields(
+                guard_reply.sanitized_text,
+                updated,
+                expected_fields=list(missing_fields),
+            )
     elif isinstance(reply, str):
         guard_reply = run_input_guardrails(
             reply,
@@ -224,7 +310,11 @@ def intake_agent_node(state: MSMEState) -> dict[str, Any]:
                     )
                 ],
             }
-        updated = _extract_profile_fields(guard_reply.sanitized_text, updated)
+        updated = _extract_profile_fields(
+            guard_reply.sanitized_text,
+            updated,
+            expected_fields=list(missing_fields),
+        )
 
     return {
         "profile": updated,

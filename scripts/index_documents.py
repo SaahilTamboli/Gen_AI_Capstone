@@ -8,6 +8,7 @@ from __future__ import annotations
 import argparse
 import json
 from pathlib import Path
+import sys
 from typing import Any
 
 from msme_saathi.knowledge.hybrid_retriever import HybridPolicyRetriever
@@ -25,6 +26,7 @@ def _summarize_retriever(label: str, retriever: HybridPolicyRetriever) -> dict[s
         "flagged_sources": [f.policy_id for f in retriever.report.flagged_sources],
         "embedding_model_id": retriever.embedding_model_id,
         "embedding_backend": retriever._embedder.last_backend,
+        "fallback_error": retriever.fallback_error,
         "index_loaded_from_cache": retriever.index_loaded_from_cache,
         "openrouter_api_calls": retriever._embedder.api_calls,
         "cache_hits": retriever._embedder.cache_hits,
@@ -39,15 +41,29 @@ def index_all(*, offline: bool = False, reimport: bool = False) -> dict[str, Any
     if reimport or not DEFAULT_MYSCHEME_CORPUS_PATH.exists():
         import_myscheme_corpus(output_path=DEFAULT_MYSCHEME_CORPUS_PATH)
 
+    print("[index_documents] Indexing 42 curated schemes into Qdrant...", file=sys.stderr, flush=True)
     core_retriever = HybridPolicyRetriever(
         corpus_path=DEFAULT_CORPUS_PATH,
         include_untrusted_for_audit=True,
         use_openrouter=use_openrouter,
     )
+    print(
+        f"[index_documents] Core ready: {core_retriever._collection_name} "
+        f"(backend={core_retriever._embedder.last_backend}, cached={core_retriever.index_loaded_from_cache})",
+        file=sys.stderr,
+        flush=True,
+    )
+    print("[index_documents] Indexing 147 myScheme schemes into Qdrant...", file=sys.stderr, flush=True)
     myscheme_retriever = HybridPolicyRetriever(
         corpus_path=DEFAULT_MYSCHEME_CORPUS_PATH,
         include_untrusted_for_audit=False,
         use_openrouter=use_openrouter,
+    )
+    print(
+        f"[index_documents] myScheme ready: {myscheme_retriever._collection_name} "
+        f"(backend={myscheme_retriever._embedder.last_backend}, cached={myscheme_retriever.index_loaded_from_cache})",
+        file=sys.stderr,
+        flush=True,
     )
 
     sample_queries = [

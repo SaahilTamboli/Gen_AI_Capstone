@@ -87,7 +87,7 @@ def compare_document_fields(
     enriched_docs: list[dict[str, Any]] = []
     for idx, doc in enumerate(uploaded_docs or []):
         doc_copy = dict(doc)
-        if doc_copy.get("raw_text") and "enterprise_name" not in doc_copy:
+        if doc_copy.get("raw_text"):
             parsed = extract_document_fields(
                 document_id=str(doc_copy.get("document_id") or f"DOC-{idx + 1}"),
                 document_type=str(doc_copy.get("document_type") or "unknown"),
@@ -166,10 +166,30 @@ def compare_document_fields(
                 }
             )
 
+    safe_summary_keys = (
+        "document_id",
+        "document_type",
+        "filename",
+        "enterprise_name",
+        "udyam_number",
+        "gst_state",
+        "pan_masked",
+        "document_date",
+        "investment_lakhs",
+    )
+    extracted_documents: list[dict[str, Any]] = []
+    for d in enriched_docs:
+        summary = {k: d[k] for k in safe_summary_keys if d.get(k) is not None}
+        if d.get("gstin"):
+            g = str(d["gstin"])
+            summary["gstin_masked"] = f"{g[:2]}**********{g[-3:]}" if len(g) >= 5 else "[REDACTED_GSTIN]"
+        extracted_documents.append(summary)
+
     return {
         "ok": True,
         "present_documents": sorted(present),
         "missing_documents": missing,
         "mismatches": mismatches,
+        "extracted_documents": extracted_documents,
         "requires_human_referral": bool(mismatches),
     }
