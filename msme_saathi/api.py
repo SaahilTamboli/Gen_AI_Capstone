@@ -226,6 +226,37 @@ def _assistant_reply(message: str, locale: str) -> dict:
             "guardrail_blocked": False,
         }
 
+    # Catalog listing intent: "what are all official schemes", "list all schemes", etc.
+    if re.search(r"\b(?:all\s+(?:official\s+)?schemes?|list\s+(?:all\s+)?schemes?|show\s+(?:all\s+)?schemes?|available\s+schemes?)\b", cleaned):
+        retriever = get_default_retriever()
+        schemes = list(retriever.ingestor.schemes_by_id.values())
+        state_schemes = sorted([s for s in schemes if str(s.get("policy_id", "")).startswith("MH-")], key=lambda s: s["policy_id"])
+        central_schemes = sorted([s for s in schemes if not str(s.get("policy_id", "")).startswith("MH-")], key=lambda s: s["policy_id"])
+        lines = [
+            f"We track {len(schemes)} curated official MSME schemes with deterministic eligibility rules (plus 147 searchable myScheme policies):",
+            f"\nMaharashtra State Schemes ({len(state_schemes)}):",
+            *[f"- {s['scheme_name']} ({s['policy_id']})" for s in state_schemes],
+            f"\nCentral Government Schemes ({len(central_schemes)}):",
+            *[f"- {s['scheme_name']} ({s['policy_id']})" for s in central_schemes],
+            "\nShare your enterprise details (location, sector, machinery investment, solar plans) to check which of these you qualify for!",
+        ]
+        sources = [
+            {
+                "policy_id": s["policy_id"],
+                "scheme_name": s["scheme_name"],
+                "authority": s.get("authority", ""),
+                "clause_id": (s.get("clauses") or [{}])[0].get("clause_id", ""),
+                "source_url": s.get("source_url", ""),
+            }
+            for s in schemes
+        ]
+        return {
+            "mode": "catalog",
+            "answer": "\n".join(lines),
+            "sources": sources,
+            "guardrail_blocked": False,
+        }
+
     hits = list(get_default_retriever().search_policies(query=guard.sanitized_text, broadened=True, top_k=3))
     if DEFAULT_MYSCHEME_CORPUS_PATH.exists():
         hits.extend(get_myscheme_retriever().search_policies(query=guard.sanitized_text, broadened=True, top_k=3))

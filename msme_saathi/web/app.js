@@ -819,7 +819,7 @@ async function handleNewQuery(text, locale, selectedPolicyId = null) {
   }
 }
 
-const GREETING_OR_QA_RE = /^(?:hi|hello|hey|hii|namaste|namaskar|help|नमस्ते|नमस्कार)[!?. ]*$|^what\s+is\b|^explain\b|^tell\s+me\s+about\b/i;
+const GREETING_OR_QA_RE = /^(?:hi|hello|hey|hii|namaste|namaskar|help|नमस्ते|नमस्कार)[!?. ]*$|^what\s+(?:is|are)\b|^explain\b|^tell\s+me\s+about\b|\b(?:all\s+(?:official\s+)?schemes?|list\s+(?:all\s+)?schemes?|show\s+(?:all\s+)?schemes?|available\s+schemes?)\b/i;
 
 async function handleAssistantQA(text, locale) {
   addUserBubble(text);
