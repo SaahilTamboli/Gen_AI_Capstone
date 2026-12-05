@@ -84,6 +84,12 @@ class DemoRunner:
         doc_report = values.get("document_report") or {}
         mismatches = doc_report.get("mismatches", [])
         referral = values.get("human_referral_reason")
+        candidates = values.get("candidate_policies") or []
+        name_by_id = {
+            str(c.get("policy_id")): str(c.get("scheme_name"))
+            for c in candidates
+            if isinstance(c, dict) and c.get("policy_id") and c.get("scheme_name")
+        }
         if snapshot.interrupts:
             pending = snapshot.interrupts[0]
             value = pending.value
@@ -97,10 +103,12 @@ class DemoRunner:
                 }
             if value["type"] == "approval_gate":
                 draft = value["draft"]
+                draft_view = {key: draft[key] for key in ("draft_id", "policy_id", "revision", "payload")}
+                draft_view["scheme_name"] = name_by_id.get(draft["policy_id"], draft["policy_id"])
                 return {
                     "status": "needs_approval",
                     "interrupt_id": pending.id,
-                    "draft": {key: draft[key] for key in ("draft_id", "policy_id", "revision", "payload")},
+                    "draft": draft_view,
                     "missing_documents": (value.get("document_report") or {}).get("missing_documents", []),
                     "mismatches": (value.get("document_report") or {}).get("mismatches", mismatches),
                     "human_referral_reason": referral,
@@ -112,8 +120,15 @@ class DemoRunner:
         return {
             "status": "completed",
             "verdicts": [
-                {"policy_id": verdict["policy_id"], "verdict": verdict["verdict"],
-                 "demo_clause": verdict["deciding_clause"]}
+                {
+                    "policy_id": verdict["policy_id"],
+                    "scheme_name": verdict.get("scheme_name") or name_by_id.get(verdict["policy_id"], verdict["policy_id"]),
+                    "verdict": verdict["verdict"],
+                    "demo_clause": verdict["deciding_clause"],
+                    "reason": verdict.get("reason", ""),
+                    "estimated_subsidy_inr": verdict.get("estimated_subsidy_inr"),
+                    "missing_fields": verdict.get("missing_fields", []),
+                }
                 for verdict in values.get("verdicts", {}).values()
             ],
             "mock_tracking_id": (values.get("submission_result") or {}).get("tracking_id"),

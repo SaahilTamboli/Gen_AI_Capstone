@@ -241,6 +241,40 @@ function parseFreeTextForFields(text, fields) {
   return parsed;
 }
 
+function formatInr(amount) {
+  if (typeof amount !== 'number' || !Number.isFinite(amount) || amount <= 0) return '';
+  return `Est. ₹${Math.round(amount).toLocaleString('en-IN')}`;
+}
+
+function renderSchemeSection(parent, title, items, kind) {
+  if (!items.length) return;
+  const section = el(parent, 'div', '', `scheme-group scheme-group-${kind}`);
+  el(section, 'h4', `${title} (${items.length})`, 'scheme-group-title');
+  const list = el(section, 'ul', '', 'verdict-list');
+  for (const v of items) {
+    const li = el(list, 'li', '', `verdict-card verdict-card-${kind}`);
+    const head = el(li, 'div', '', 'verdict-head');
+    el(head, 'strong', v.scheme_name || v.policy_id, 'scheme-title');
+    if (kind === 'eligible' && v.estimated_subsidy_inr) {
+      el(head, 'span', formatInr(v.estimated_subsidy_inr), 'pill pill-eligible');
+    } else {
+      const badgeLabel = kind === 'eligible' ? 'Eligible' : kind === 'cant_tell' ? 'Needs Info' : 'Not Eligible';
+      el(head, 'span', badgeLabel, `pill pill-${kind}`);
+    }
+    const reasonText = (v.reason || '').trim();
+    if (reasonText) {
+      const prefix = kind === 'not_eligible' ? 'Why not eligible: ' : kind === 'cant_tell' ? 'Missing: ' : '';
+      el(li, 'p', `${prefix}${reasonText}`, 'verdict-reason');
+    }
+    const metaParts = [];
+    if (v.policy_id && v.scheme_name && v.scheme_name !== v.policy_id) metaParts.push(v.policy_id);
+    if (v.demo_clause) metaParts.push(`Clause: ${v.demo_clause}`);
+    if (metaParts.length) {
+      el(li, 'div', metaParts.join(' · '), 'clause-tag');
+    }
+  }
+}
+
 function renderViewIntoBubble(bubble, view) {
   currentView = view;
   updatePlanSidebar(view.plan);
@@ -280,11 +314,14 @@ function renderViewIntoBubble(bubble, view) {
     });
     messageInput.placeholder = `Reply in chat (e.g. "${view.fields.join(', ')}") or fill the card above…`;
   } else if (view.status === 'needs_approval') {
-    el(bubble, 'h3', `Human Approval Gate · ${view.draft.policy_id} (Rev ${view.draft.revision})`);
+    const draftTitle = view.draft.scheme_name && view.draft.scheme_name !== view.draft.policy_id
+      ? `${view.draft.scheme_name} (${view.draft.policy_id})`
+      : view.draft.policy_id;
+    el(bubble, 'h3', `Review Application Draft · ${draftTitle}`);
     el(
       bubble,
       'p',
-      'Review the exact mock-portal payload below. Approving mints an HMAC-SHA256 grant bound to this payload; editing invalidates any prior approval and triggers replanning.'
+      `Revision ${view.draft.revision} — Please review the exact details below before I submit to the mock portal. You can approve, edit your investment (which rechecks eligibility and invalidates prior approval), or reject.`
     );
 
     const card = el(bubble, 'div', '', 'inline-card');
@@ -332,7 +369,7 @@ function renderViewIntoBubble(bubble, view) {
     messageInput.placeholder = 'Type "approve", "reject", or "edit investment to 45 lakhs", or click above…';
   } else if (view.status === 'completed') {
     if (view.guardrail_blocked) {
-      el(bubble, 'h3', 'Blocked by Security Guardrail');
+      el(bubble, 'h3', 'Request Blocked by Security Guardrail');
       el(
         bubble,
         'div',
@@ -340,27 +377,45 @@ function renderViewIntoBubble(bubble, view) {
         'notice notice-danger'
       );
     } else {
-      el(bubble, 'h3', 'Eligibility & Advisory Summary');
-      if (Array.isArray(view.verdicts) && view.verdicts.length) {
-        const list = el(bubble, 'ul', '', 'verdict-list');
-        for (const v of view.verdicts) {
-          const item = el(list, 'li', '', 'verdict-item');
-          el(item, 'strong', v.policy_id);
-          el(item, 'span', v.verdict.toUpperCase(), `pill pill-${v.verdict}`);
-          if (v.demo_clause) el(item, 'span', `[${v.demo_clause}]`, 'clause-tag');
+      const verdicts = Array.isArray(view.verdicts) ? view.verdicts : [];
+      const eligible = verdicts.filter(v => v.verdict === 'eligible');
+      const cantTell = verdicts.filter(v => v.verdict === 'cant_tell');
+      const notEligible = verdicts.filter(v => v.verdict === 'not_eligible');
+
+      if (!verdicts.length && view.final_response) {
+        el(bubble, 'p', view.final_response);
+      } else {
+        const headline = eligible.length
+          ? `Good news — your enterprise qualifies for ${eligible.length} scheme${eligible.length === 1 ? '' : 's'}!`
+          : 'I checked the matching schemes for your enterprise profile.';
+        el(bubble, 'h3', headline);
+
+        const summaryParts = [];
+        if (eligible.length) summaryParts.push(`${eligible.length} eligible`);
+        if (cantTell.length) summaryParts.push(`${cantTell.length} need more info`);
+        if (notEligible.length) summaryParts.push(`${notEligible.length} not eligible`);
+        if (summaryParts.length) {
+          el(bubble, 'p', `Here is the breakdown (${summaryParts.join(', ')}), with exact policy clauses and reasons:`);
+        }
+
+        renderSchemeSection(bubble, 'Eligible Schemes', eligible, 'eligible');
+        renderSchemeSection(bubble, 'Needs More Information', cantTell, 'cant_tell');
+        renderSchemeSection(bubble, 'Not Eligible — Why', notEligible, 'not_eligible');
+
+        if (view.human_referral_reason) {
+          el(bubble, 'div', `DIC Officer Referral: ${view.human_referral_reason}`, 'notice notice-warn');
+        }
+        if (view.mock_tracking_id) {
+          el(bubble, 'div', `Application Submitted · Mock Portal Tracking ID: ${view.mock_tracking_id}`, 'notice notice-ok');
+        }
+        if (view.final_response) {
+          const details = el(bubble, 'details', '', 'raw-summary');
+          el(details, 'summary', 'View full clause-cited text summary');
+          el(details, 'div', view.final_response, 'response-text');
         }
       }
-      if (view.human_referral_reason) {
-        el(bubble, 'div', `DIC Referral: ${view.human_referral_reason}`, 'notice notice-warn');
-      }
-      if (view.mock_tracking_id) {
-        el(bubble, 'div', `Submitted to Mock Portal · Tracking ID: ${view.mock_tracking_id}`, 'notice notice-ok');
-      }
-      if (view.final_response) {
-        el(bubble, 'div', view.final_response, 'response-text');
-      }
     }
-    messageInput.placeholder = 'Ask another MSME subsidy question to start a new turn…';
+    messageInput.placeholder = 'Ask a follow-up question or describe another MSME unit…';
   } else {
     el(bubble, 'p', 'The run paused unexpectedly. Start a new chat to continue.');
   }

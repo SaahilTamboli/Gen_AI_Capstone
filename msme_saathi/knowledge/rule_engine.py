@@ -55,6 +55,7 @@ class PolicyRuleEngine:
             return {
                 "ok": True,
                 "policy_id": policy_id,
+                "scheme_name": spec.scheme_name,
                 "verdict": "cant_tell",
                 "deciding_clause": spec.missing_field_clause,
                 "missing_fields": missing,
@@ -69,6 +70,7 @@ class PolicyRuleEngine:
                 return {
                     "ok": True,
                     "policy_id": policy_id,
+                    "scheme_name": spec.scheme_name,
                     "verdict": "not_eligible",
                     "deciding_clause": cond.source_clause,
                     "missing_fields": [],
@@ -81,6 +83,7 @@ class PolicyRuleEngine:
         return {
             "ok": True,
             "policy_id": policy_id,
+            "scheme_name": spec.scheme_name,
             "verdict": "eligible",
             "deciding_clause": spec.subsidy_formula.source_clause,
             "missing_fields": [],

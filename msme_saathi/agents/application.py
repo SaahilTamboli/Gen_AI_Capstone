@@ -178,32 +178,71 @@ def response_synthesizer_node(state: MSMEState) -> dict[str, Any]:
 
     plan = state.get("plan")
     verdicts = state.get("verdicts", {})
+    candidates = state.get("candidate_policies") or []
+    name_by_id: dict[str, str] = {
+        str(c.get("policy_id")): str(c.get("scheme_name"))
+        for c in candidates
+        if c.get("policy_id") and c.get("scheme_name")
+    }
     doc_report = state.get("document_report")
     submission = state.get("submission_result")
     scam_warnings = state.get("scam_warnings", [])
     referral = state.get("human_referral_reason")
 
-    header = {
-        "en": f"Plan v{plan.version} (replans: {len(plan.replans)})" if plan else "Plan: N/A",
-        "hi": f"योजना v{plan.version} (पुनर्योजना: {len(plan.replans)}) — पात्रता सारांश" if plan else "योजना: उपलब्ध नहीं",
-        "mr": f"योजना v{plan.version} (पुनर्नियोजन: {len(plan.replans)}) — पात्रता सारांश" if plan else "योजना: उपलब्ध नाही",
-    }.get(lang, f"Plan v{plan.version} (replans: {len(plan.replans)})" if plan else "Plan: N/A")
+    def _scheme_label(v: dict[str, Any]) -> str:
+        pid = str(v["policy_id"])
+        name = str(v.get("scheme_name") or name_by_id.get(pid) or "").strip()
+        if name and name != pid:
+            return f"{name} ({pid})"
+        return pid
 
-    lines = [header]
-    for v in verdicts.values():
-        est = f" | Est. Subsidy: INR {v['estimated_subsidy_inr']:,.0f}" if v.get("estimated_subsidy_inr") else ""
-        lines.append(f"- {v['policy_id']}: {v['verdict'].upper()} [Clause: {v['deciding_clause']}]{est}")
+    eligible_list = [v for v in verdicts.values() if v.get("verdict") == "eligible"]
+    cant_tell_list = [v for v in verdicts.values() if v.get("verdict") == "cant_tell"]
+    not_eligible_list = [v for v in verdicts.values() if v.get("verdict") == "not_eligible"]
+
+    intro = {
+        "en": f"Here is your eligibility summary ({len(eligible_list)} eligible, {len(not_eligible_list)} not eligible"
+              + (f", {len(cant_tell_list)} need more info" if cant_tell_list else "")
+              + (f" · Plan v{plan.version}, {len(plan.replans)} replans" if plan else "")
+              + "):",
+        "hi": f"आपके उद्यम के लिए पात्रता सारांश ({len(eligible_list)} पात्र, {len(not_eligible_list)} अपात्र"
+              + (f", {len(cant_tell_list)} के लिए और जानकारी आवश्यक" if cant_tell_list else "")
+              + (f" · योजना v{plan.version}, पुनर्योजना: {len(plan.replans)}" if plan else "")
+              + "):",
+        "mr": f"तुमच्या उद्योगासाठी पात्रता सारांश ({len(eligible_list)} पात्र, {len(not_eligible_list)} अपात्र"
+              + (f", {len(cant_tell_list)} साठी अधिक माहिती आवश्यक" if cant_tell_list else "")
+              + (f" · योजना v{plan.version}, पुनर्नियोजन: {len(plan.replans)}" if plan else "")
+              + "):",
+    }.get(lang, f"Eligibility summary ({len(eligible_list)} eligible, {len(not_eligible_list)} not eligible):")
+
+    lines = [intro]
+    if eligible_list:
+        lines.append("\nEligible Schemes:")
+        for v in eligible_list:
+            est = f" — Estimated Subsidy: INR {v['estimated_subsidy_inr']:,.0f}" if v.get("estimated_subsidy_inr") else ""
+            reason = f" Reason: {v['reason']}" if v.get("reason") else ""
+            lines.append(f"- {_scheme_label(v)}{est}.{reason} [Clause: {v['deciding_clause']}]")
+    if cant_tell_list:
+        lines.append("\nNeeds More Information (CANT_TELL):")
+        for v in cant_tell_list:
+            reason = f" — {v['reason']}" if v.get("reason") else ""
+            lines.append(f"- {_scheme_label(v)}{reason} [Clause: {v['deciding_clause']}]")
+    if not_eligible_list:
+        lines.append("\nNot Eligible Schemes (with Reasons):")
+        for v in not_eligible_list:
+            reason = str(v.get("reason") or "Does not meet statutory scheme criteria.")
+            lines.append(f"- {_scheme_label(v)} — Why not eligible: {reason} [Clause: {v['deciding_clause']}]")
     if scam_warnings:
         ids = ", ".join(w["policy_id"] for w in scam_warnings)
-        lines.append(f"- Security Notice: Flagged & ignored untrusted/scam source(s): {ids}")
+        lines.append(f"\nSecurity Notice: Flagged & ignored untrusted/scam source(s): {ids}")
     if doc_report and doc_report.get("mismatches"):
-        lines.append(f"- Document Mismatches: {len(doc_report['mismatches'])} (DIC review required)")
+        lines.append(f"Document Mismatches: {len(doc_report['mismatches'])} (DIC review required)")
     if referral:
-        lines.append(f"- DIC Referral: {referral}")
+        lines.append(f"DIC Referral: {referral}")
     if submission and submission.get("ok"):
-        lines.append(f"- Submitted to mock portal: {submission['tracking_id']}")
+        lines.append(f"Submitted to mock portal: {submission['tracking_id']}")
     else:
-        lines.append("- Submission: Not submitted")
+        lines.append("Submission: Not submitted")
 
     reply = "\n".join(lines)
 
