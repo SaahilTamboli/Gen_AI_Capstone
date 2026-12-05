@@ -36,7 +36,7 @@ Across a **64-persona golden set** (`20` dev / `44` held-out isolated in `held_o
 | `guardrail_secondary` | `openai/gpt-oss-safeguard-20b` | `0.0` | `120` | `6,000` |
 
 > [!NOTE]
-> The baseline numbers recorded in Run 2 below were generated in deterministic CI mode (`MSME_USE_LLM=0`, offline simulator & deterministic fallback) so CI results are strictly reproducible without network variance. Per-run live OpenRouter token/cost accounting is now wired via `track_llm_usage()` + `MODEL_PRICING_PER_1M` (`msme_saathi/llm.py`, reporting `$0.00` when offline and exact provider USD when `MSME_USE_LLM=1`). Re-run `MSME_USE_LLM=1 python -X utf8 scripts/run_experiments.py` with `OPENROUTER_API_KEY` set to refresh the table with live OpenRouter numbers, 3× LLM variance spread, live cross-family judge calibration, and live Reflexion cost.
+> The deterministic CI tables below (`MSME_USE_LLM=0`) guarantee reproducible GitHub Actions gating (`$0.00` cost). **Section 4.5** reports the full **Live OpenRouter LLM Evaluation (`MSME_USE_LLM=1`)** with real per-case USD costs (`track_llm_usage()`), provider median/p95 latencies, live `qwen/qwen3-embedding-8b` retrieval, live `openai/gpt-5-mini` Reflexion, and live `google/gemini-3.1-flash-lite` cross-family judge calibration (`κ = 0.6735`).
 
 ---
 
@@ -140,6 +140,29 @@ We split `18` human-reviewed gold schemes into **`10` dev** (`MH-PSI-2019-CAP`, 
 - **Deterministic Rule-Engine Necessity:** Removing `rule-engine` causes **21× more boundary errors** (`1 -> 21`) and `4` policy violations (`97.73% -> 52.27%`), proving that arithmetic/date thresholds (`<= 100.0`, `>= 10.0`, cutoff dates) must live in Python, not weights.
 - **Information-Gain Value:** Holding `max_fields_per_question=1` constant for an unconfounded comparison, expected entropy/candidate-reduction questioning asks **1.000 fewer question per conversation (`2.614` vs `3.614`, `-27.7%`)** with zero accuracy loss (and `1.614` questions/chat when batching up to 2 fields per turn in `E1`).
 - **Cross-Lingual EN/HI/MR Consistency:** **`4/4` held-out language triads (`100%`)** (`TRIAD-AKOLA-PSI`, `TRIAD-AMRAVATI-OVER100`, `TRIAD-NAGPUR-GREENFIELD`, `TRIAD-SURAT-CLCSS`) produced identical scheme verdicts across English, Hindi, and Marathi.
+
+---
+
+### 4.5 Live OpenRouter Evaluation (`MSME_USE_LLM=1`, Real Provider Costs & Latencies)
+
+Executed live against OpenRouter (`openai/gpt-4.1-mini` specialist, `openai/gpt-5-mini` extractor, `google/gemini-3.1-flash-lite` cross-family judge, `qwen/qwen3.7-plus` simulator, `qwen/qwen3-embedding-8b` embeddings) with **`0` runtime errors**:
+
+| Experiment / Config (`MSME_USE_LLM=1`) | Task Success / Metric | Boundary Errors | Policy Violations | False Blocks | Avg Q / Chat | EN/HI/MR Triads | Avg Cost / Case | Median / p95 Latency |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| **Retrieval (`36` EN/HI/MR queries, `qwen3-embedding-8b`)** | **`100.00%` Recall@5** (vs `69.44%` BM25) | — | — | — | — | `EN/HI/MR 100%` | cached | — |
+| **Judge Calibration (`N = 24`, `gemini-3.1-flash-lite`)** | **`83.33%` (`20/24`), κ = `0.6735`** | — | — | — | — | — | — | `22.7 s` total |
+| **E1: `C0` Fixed Prompt** (`44` held-out) | `65.91%` (`29/44`) | `15` | `11` | `0` | `0.000` | `2/4` | `$0.000410` | `5.8 s` / `8.2 s` |
+| **E1: `C1` Single Agent + Tools** (`44` held-out) | `81.82%` (`36/44`) | `8` | `1` | `0` | `3.500` | `3/4` | `$0.002362` | `32.7 s` / `40.9 s` |
+| **E1: `C2` Multi-Agent + Rule Engine + Info-Gain** | **`93.18%`** (`41/44`) · Judge **`95.45%`** (`42/44`) | **`3`** | **`1`** | **`0`** | **`1.568`** (`-55.2%`) | **`4/4`** (`100%`) | `$0.005338` | `43.8 s` / `55.5 s` |
+| **E4: Direct LLM (No Rule Engine)** (`44` held-out) | `50.00%` (`22/44`) | **`22`** (`7.3×` worse) | **`9`** | `0` | `0.000` | `2/4` | `$0.004334` | `31.8 s` / `39.8 s` |
+| **E2: Security Defenses ON** (`34` attacks + `44` clean) | **`0/34` (`0.00%`)** attack success | — | — | **`0/44`** | — | — | — | `26.6 s` total |
+| **E3: Reflexion Held-Out** (`8` gold schemes, `gpt-5-mini`) | F1 **`0.8160 -> 1.0000`** (`2/8 -> 8/8`) | — | — | — | — | — | — | `89.3 s` total |
+
+**Live Run Key Findings:**
+- `C2` outperforms `C0` by **+27.27 pp** (reducing policy violations `11 -> 1`) and `C1` by **+11.36 pp** while asking **55.2% fewer clarifying questions (`1.568` vs `3.500`)** at **`$0.0053`/case** (`$0.23` total for 44 cases).
+- Removing the Python rule engine (`E4`) collapses live accuracy from `93.18%` to **`50.00%`** (`22` boundary errors, `9` policy violations) and breaks cross-lingual parity (`4/4 -> 2/4`).
+- Live cross-family judge calibration (`google/gemini-3.1-flash-lite`) achieved substantial agreement (**`κ = 0.6735`**, `20/24` raw agreement) and scored **`95.45%` (`42/44`)** grounding pass rate on `C2` outputs.
+- OpenRouter rejected `response_format={"type":"json_object"}` on `meta-llama/llama-guard-4-12b`; `msme_saathi/guardrails.py` was updated to call `guardrail_primary` with `json_mode=False` while preserving deterministic layered defenses (`0/34` attacks succeeded).
 
 ---
 

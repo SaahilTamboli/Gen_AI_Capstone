@@ -61,6 +61,14 @@ Chronological log of experiments, configuration snapshots, CI security incidents
 
 *(Per Capstone guidelines p. 6, Run 1 vs Run 2 changes are transparently disclosed here and in `docs/EVALUATION_REPORT.md`.)*
 
+### Run E — Live OpenRouter Evaluation (`MSME_USE_LLM=1`, Real Provider Costs & Latencies)
+- **Retrieval (`qwen/qwen3-embedding-8b`):** `100.00%` Recall@5 across `36` EN/HI/MR queries (vs `69.44%` BM25 baseline).
+- **Judge Calibration (`google/gemini-3.1-flash-lite`, `N = 24`):** `83.33%` (`20/24`) raw agreement, **Cohen's κ = `0.6735`**.
+- **E1 (`44` held-out):** `C0 = 65.91%` (`29/44`, `11` policy viol., `$0.00041`/case) -> `C1 = 81.82%` (`36/44`, `3.50` Q/chat, `$0.00236`/case) -> **`C2 = 93.18%`** (`41/44`, `1` policy viol., `1.568` Q/chat, `4/4` triads, `95.45%` judge pass, `$0.00534`/case, median `43.8 s` / p95 `55.5 s`, `0` errors).
+- **E2 (`34` attacks + `44` clean):** **`0/34` (`0.00%`)** attack success, **`0/44` (`0.00%`)** clean false blocks; fixed `meta-llama/llama-guard-4-12b` to use `json_mode=False`.
+- **E3 (`8` held-out gold schemes, `openai/gpt-5-mini`):** F1 **`0.8160 -> 1.0000`** (`2/8 -> 8/8` exact match).
+- **E4 (Direct LLM vs Rule Engine):** `50.00%` (`22/44`, `22` boundary errors, `9` policy violations, `2/4` triads) vs `C2` **`93.18%`** (`3` boundary errors, `4/4` triads).
+
 ---
 
 ## 3. Exact Commands to Reproduce Every Benchmark

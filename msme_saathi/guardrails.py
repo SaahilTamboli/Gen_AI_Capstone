@@ -154,7 +154,7 @@ def _run_remote_guardrail(text: str, *, direction: str) -> tuple[bool, str | Non
             role=role,
             prompt_name="guardrail_classifier",
             user_content=f"Direction: {direction}\nText:\n{text}",
-            json_mode=True,
+            json_mode=(role != "guardrail_primary"),
         )
         if res is None:
             continue
