@@ -819,11 +819,48 @@ async function handleNewQuery(text, locale, selectedPolicyId = null) {
   }
 }
 
+const GREETING_OR_QA_RE = /^(?:hi|hello|hey|hii|namaste|namaskar|help|नमस्ते|नमस्कार)[!?. ]*$|^what\s+is\b|^explain\b|^tell\s+me\s+about\b/i;
+
+async function handleAssistantQA(text, locale) {
+  addUserBubble(text);
+  const bubble = addAssistantBubble();
+  const working = el(bubble, 'p', 'Searching 189 official MSME & myScheme policies…');
+  setBusy(true, 'Searching schemes…');
+  try {
+    const res = await fetch('/api/assistant', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ message: text, locale }),
+    });
+    const data = await res.json();
+    working.remove();
+    if (!res.ok) throw new Error(data.code || 'request_failed');
+    if (data.guardrail_blocked) {
+      el(bubble, 'h3', 'Request Blocked by Security Guardrail');
+      el(bubble, 'div', data.answer, 'notice notice-danger');
+    } else {
+      el(bubble, 'div', data.answer, 'response-text');
+    }
+  } catch (error) {
+    working.remove();
+    el(bubble, 'div', formatError(error.message), 'notice notice-danger');
+  } finally {
+    setBusy(false, '');
+    scrollToBottom();
+  }
+}
+
 async function handleComposerSubmit(text) {
   const trimmed = text.trim();
   if (!trimmed || busy) return;
   messageInput.value = '';
   messageInput.style.height = 'auto';
+
+  // 0. Greetings or general "What is <scheme>?" Q&A (when not answering an active interrupt)
+  if ((!currentView || currentView.status === 'completed') && GREETING_OR_QA_RE.test(trimmed)) {
+    await handleAssistantQA(trimmed, localeSelect.value);
+    return;
+  }
 
   // 1. Paused at intake question: parse natural language into requested fields
   if (run && currentView && currentView.status === 'needs_input') {

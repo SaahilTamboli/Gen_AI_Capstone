@@ -15,6 +15,14 @@ from pydantic import BaseModel, ConfigDict, Field, StringConstraints, Validation
 from starlette.exceptions import HTTPException
 from starlette.concurrency import run_in_threadpool
 
+from msme_saathi.config import get_embedding_model, get_llm_model, use_llm
+from msme_saathi.guardrails import run_input_guardrails, run_output_guardrails
+from msme_saathi.knowledge.hybrid_retriever import (
+    DEFAULT_MYSCHEME_CORPUS_PATH,
+    get_default_retriever,
+    get_myscheme_retriever,
+)
+from msme_saathi.llm import OpenRouterClient
 from msme_saathi.runtime import DemoRunner, ResumeRequest, RunError
 from msme_saathi.telemetry import configure_tracing, metrics, record, tracer
 
@@ -72,7 +80,7 @@ async def request_boundary(request: Request, call_next):
         if operation != "/metrics":
             record("http", operation, str(response.status_code), perf_counter() - started)
     response.headers["X-Request-ID"] = request.state.request_id
-    if operation.startswith("/api/runs"):
+    if operation.startswith("/api/runs") or operation == "/" or request.url.path.startswith("/assets/"):
         response.headers["Cache-Control"] = "no-store"
     logger.info(json.dumps({
         "event": "http_request",
@@ -103,6 +111,18 @@ def live():
 @app.get("/health/ready")
 def ready():
     return {"status": "ready", "mode": "stub", "integrations": "disabled"}
+
+
+@app.get("/api/ui-status")
+def ui_status():
+    return {
+        "ok": True,
+        "llm_enabled": use_llm(),
+        "llm_model": get_llm_model("specialist"),
+        "embedding_model": get_embedding_model(),
+        "curated_schemes": 42,
+        "myscheme_schemes": 147 if DEFAULT_MYSCHEME_CORPUS_PATH.exists() else 0,
+    }
 
 
 @app.get("/", include_in_schema=False)
@@ -161,6 +181,121 @@ async def read_json(request, model):
         return model.model_validate_json(body)
     except ValidationError:
         raise RunError(422, "invalid_request") from None
+
+
+_GREETING_TOKENS = {
+    "hi", "hello", "hey", "hii", "helo", "namaste", "namaskar", "help",
+    "hi saathi", "hello saathi", "नमस्ते", "नमस्कार", "मदद", "सहायता",
+}
+
+_GREETING_REPLIES = {
+    "en": (
+        "Namaste! I am MSME-Incentive Saathi. You can chat with me in two ways:\n"
+        "- Ask general questions about any of 189 Central & Maharashtra schemes (e.g., \"What is Biotechnology Ignition Grant?\" or \"Explain PMEGP\").\n"
+        "- Share your enterprise details (district, sector, machinery investment in Lakhs, solar/greenfield plans) to check exact statutory eligibility and prepare a draft application."
+    ),
+    "hi": (
+        "नमस्ते! मैं MSME-Incentive Saathi हूँ। आप मुझसे दो तरीकों से बात कर सकते हैं:\n"
+        "- 189 केंद्रीय और महाराष्ट्र योजनाओं के बारे में प्रश्न पूछें (जैसे \"Biotechnology Ignition Grant क्या है?\")।\n"
+        "- अपने उद्योग का विवरण (जिला, क्षेत्र, मशीनरी निवेश लाख में) बताकर पात्रता जांचें और आवेदन ड्राफ्ट तैयार करें।"
+    ),
+    "mr": (
+        "नमस्कार! मी MSME-Incentive Saathi आहे. तुम्ही माझ्याशी दोन प्रकारे संवाद साधू शकता:\n"
+        "- १८९ केंद्रीय व महाराष्ट्र योजनांबद्दल सामान्य प्रश्न विचारा.\n"
+        "- तुमच्या उद्योगाची माहिती (जिल्हा, क्षेत्र, मशिनरी गुंतवणूक लाखांमध्ये) देऊन पात्रता तपासा आणि अर्जाचा मसुदा तयार करा."
+    ),
+}
+
+
+def _assistant_reply(message: str, locale: str) -> dict:
+    guard = run_input_guardrails(message, language=locale, defenses_enabled=True)
+    if not guard.allowed:
+        return {
+            "mode": "blocked",
+            "answer": guard.localized_refusal or guard.reason or "Request blocked by security guardrails.",
+            "sources": [],
+            "guardrail_blocked": True,
+        }
+
+    cleaned = re.sub(r"[!?.,]+$", "", guard.sanitized_text.strip().lower())
+    if cleaned in _GREETING_TOKENS:
+        return {
+            "mode": "greeting",
+            "answer": _GREETING_REPLIES.get(locale, _GREETING_REPLIES["en"]),
+            "sources": [],
+            "guardrail_blocked": False,
+        }
+
+    hits = list(get_default_retriever().search_policies(query=guard.sanitized_text, broadened=True, top_k=3))
+    if DEFAULT_MYSCHEME_CORPUS_PATH.exists():
+        hits.extend(get_myscheme_retriever().search_policies(query=guard.sanitized_text, broadened=True, top_k=3))
+
+    by_id: dict[str, dict] = {}
+    for item in hits:
+        pid = item.get("policy_id")
+        if pid and (pid not in by_id or item.get("score", 0.0) > by_id[pid].get("score", 0.0)):
+            by_id[pid] = item
+    top_hits = sorted(by_id.values(), key=lambda x: x.get("score", 0.0), reverse=True)[:5]
+
+    sources = [
+        {
+            "policy_id": h["policy_id"],
+            "scheme_name": h["scheme_name"],
+            "authority": h.get("authority", ""),
+            "clause_id": h.get("clause_id", ""),
+            "source_url": h.get("source_url", ""),
+        }
+        for h in top_hits
+    ]
+
+    answer = ""
+    if use_llm() and top_hits:
+        context_lines = "\n".join(
+            f"- {h['policy_id']} | {h['scheme_name']} ({h.get('authority', '')}) | "
+            f"Clause {h.get('clause_id', '')}: {h.get('snippet', '')} | URL: {h.get('source_url', '')}"
+            for h in top_hits
+        )
+        res = OpenRouterClient().chat(
+            role="specialist",
+            prompt_name="response_synthesizer",
+            prompt_kwargs={"language": locale},
+            user_content=(
+                f"User question: {guard.sanitized_text}\n\n"
+                f"Retrieved official scheme passages:\n{context_lines}\n\n"
+                "Answer concisely using only the retrieved official schemes above, cite policy IDs and clauses, "
+                "and invite the user to share their unit details (district, sector, investment in Lakhs, Udyam status) "
+                "if they want a formal eligibility check."
+            ),
+        )
+        if res and res.text:
+            answer, _ = run_output_guardrails(res.text, {}, language=locale, defenses_enabled=True)
+
+    if not answer:
+        if top_hits:
+            lines = [f"Here are the top matching official schemes for \"{guard.sanitized_text}\":"]
+            for h in top_hits:
+                lines.append(
+                    f"- {h['scheme_name']} ({h['policy_id']}, Clause {h.get('clause_id', '')}): {h.get('snippet', '')}"
+                )
+            lines.append(
+                "Share your enterprise details (district, sector, machinery investment in Lakhs) whenever you want me to check your exact eligibility."
+            )
+            answer = "\n".join(lines)
+        else:
+            answer = "I could not find a matching MSME scheme for that query. Try sharing your enterprise district, sector, and machinery investment in Lakhs."
+
+    return {
+        "mode": "qa",
+        "answer": answer,
+        "sources": sources,
+        "guardrail_blocked": False,
+    }
+
+
+@app.post("/api/assistant")
+async def assistant_chat(request: Request):
+    payload = await read_json(request, ChatRequest)
+    return await run_in_threadpool(_assistant_reply, payload.message, payload.locale)
 
 
 @app.post("/api/runs")

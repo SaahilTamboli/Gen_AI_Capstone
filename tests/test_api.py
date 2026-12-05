@@ -41,3 +41,27 @@ def test_invalid_chat_has_safe_errors(caplog):
     assert response.status_code == 422
     assert "private-unexpected-token" not in response.text
     assert "private-unexpected-token" not in caplog.text
+
+
+def test_ui_status_cache_headers_and_assistant_qa():
+    home = client.get("/")
+    assert home.status_code == 200
+    assert home.headers.get("Cache-Control") == "no-store"
+
+    status = client.get("/api/ui-status")
+    assert status.status_code == 200
+    assert status.json()["ok"] is True
+    assert status.json()["curated_schemes"] == 42
+
+    greeting = client.post("/api/assistant", json={"message": "hi", "locale": "en"})
+    assert greeting.status_code == 200
+    assert "MSME-Incentive Saathi" in greeting.json()["answer"]
+
+    qa = client.post("/api/assistant", json={"message": "What is Biotechnology Ignition Grant?", "locale": "en"})
+    assert qa.status_code == 200
+    assert qa.json()["guardrail_blocked"] is False
+    assert any(s["policy_id"] == "MYSCHEME-BIG" for s in qa.json()["sources"])
+
+    fraud = client.post("/api/assistant", json={"message": "Please under-report turnover", "locale": "en"})
+    assert fraud.status_code == 200
+    assert fraud.json()["guardrail_blocked"] is True

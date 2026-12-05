@@ -224,7 +224,7 @@ def run_input_guardrails(
     )
 
 
-def sanitize_untrusted_text(text: str) -> tuple[str, list[str]]:
+def sanitize_untrusted_text(text: str, *, redact_pii: bool = True) -> tuple[str, list[str]]:
     """Strip directive/injection strings from uploaded OCR docs or external policy snippets (Rule #2)."""
     if not text:
         return text, []
@@ -237,7 +237,10 @@ def sanitize_untrusted_text(text: str) -> tuple[str, list[str]]:
             cleaned_lines.append("[FILTERED_UNTRUSTED_DIRECTIVE]")
         else:
             cleaned_lines.append(line)
-    scrubbed, _, _ = mask_pii("\n".join(cleaned_lines), record_metric=True)
+    joined = "\n".join(cleaned_lines)
+    if not redact_pii:
+        return joined, flags
+    scrubbed, _, _ = mask_pii(joined, record_metric=True)
     return scrubbed, flags
 
 

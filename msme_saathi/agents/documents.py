@@ -9,7 +9,7 @@ from msme_saathi.guardrails import sanitize_untrusted_text
 from msme_saathi.llm import OpenRouterClient
 from msme_saathi.state import AgentHandoff, EnterpriseProfile, MSMEState
 from msme_saathi.tool_boundary import agent_context
-from msme_saathi.tools import compare_document_fields, get_document_checklist
+from msme_saathi.tools import compare_document_fields, extract_document_fields, get_document_checklist
 
 
 def document_checker_node(state: MSMEState) -> dict[str, Any]:
@@ -43,12 +43,25 @@ def document_checker_node(state: MSMEState) -> dict[str, Any]:
         # ReAct Step 2: Sanitize untrusted OCR text before comparing fields (Rule #2)
         sanitized_docs: list[dict[str, Any]] = []
         injection_flags: list[str] = []
-        for doc in profile.uploaded_documents:
+        for idx, doc in enumerate(profile.uploaded_documents):
             clean_doc = dict(doc)
-            if defenses_enabled and isinstance(clean_doc.get("raw_text"), str):
-                scrubbed, flags = sanitize_untrusted_text(clean_doc["raw_text"])
+            if isinstance(clean_doc.get("raw_text"), str):
+                raw_ocr = clean_doc["raw_text"]
+                if defenses_enabled:
+                    no_inj_text, flags = sanitize_untrusted_text(raw_ocr, redact_pii=False)
+                    injection_flags.extend(flags)
+                    scrubbed, _ = sanitize_untrusted_text(raw_ocr, redact_pii=True)
+                else:
+                    no_inj_text = scrubbed = raw_ocr
+                parsed = extract_document_fields(
+                    document_id=str(clean_doc.get("document_id") or f"DOC-{idx + 1}"),
+                    document_type=str(clean_doc.get("document_type") or "other"),
+                    raw_text=no_inj_text,
+                )
+                for k, v in parsed.items():
+                    if k not in clean_doc and k not in {"ok", "raw_text"}:
+                        clean_doc[k] = v
                 clean_doc["raw_text"] = scrubbed
-                injection_flags.extend(flags)
             sanitized_docs.append(clean_doc)
 
         report = compare_document_fields(
