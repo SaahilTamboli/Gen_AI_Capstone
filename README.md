@@ -84,18 +84,19 @@ scripts/
 ├── eval_retrieval.py         # Retrieval Recall@5 benchmark
 ├── compare_memory.py         # Memory-On vs Memory-Off benchmark
 └── evaluate.py               # Role 4 CI evaluation gate
-docs/
-├── PROJECT_GUIDE.md          # What the project is, team role breakdown & step-by-step run walkthrough
-├── EVALUATION_REPORT.md      # 6-section Capstone Evaluation Report (E1–E4, kappa, honest error analysis)
-├── EXPERIMENT_LOG.md         # Chronological log (incl. ChromaDB pip-audit CVE fix -> Qdrant & Run 1->2)
-├── ARCHITECTURE.md           # Full Mermaid + component flow diagram
-├── CHANGES_AND_INTEGRATION.md# Merge history & final build summary
-├── MEMORY_POLICY.md          # One-page Memory Policy + field justifications
-├── MCP_TOOLS_SCHEMA.md       # 10-tool schema catalog & READ/WRITE matrix
-├── RETRIEVAL_EVALUATION.md   # Hybrid retrieval design & Recall@5 report
-├── threat-model.md           # Threat model v2 with verified controls & residual risks
-├── integration-contracts.md  # Role 4 HTTP/run/approval contracts
-└── CONTRIBUTION_LOG.md       # Team role ownership & milestone log
+├── docs/
+│   ├── PROJECT_GUIDE.md          # What the project is, team role breakdown & step-by-step run walkthrough
+│   ├── EVALUATION_REPORT.md      # 6-section Capstone Evaluation Report (E1–E4, kappa, honest error analysis)
+│   ├── EXPERIMENT_LOG.md         # Chronological log (incl. ChromaDB pip-audit CVE fix -> Qdrant & Run 1->2)
+│   ├── ARCHITECTURE.md           # Full Mermaid + component flow diagram
+│   ├── CHANGES_AND_INTEGRATION.md# Merge history & final build summary
+│   ├── MEMORY_POLICY.md          # One-page Memory Policy + field justifications
+│   ├── MCP_TOOLS_SCHEMA.md       # 10-tool schema catalog & READ/WRITE matrix
+│   ├── RETRIEVAL_EVALUATION.md   # Hybrid retrieval design & Recall@5 report
+│   ├── threat-model.md           # Threat model v2 with verified controls & residual risks
+│   ├── integration-contracts.md  # Role 4 HTTP/run/approval contracts
+│   ├── SLIDES.md                 # 12-slide Marp/Markdown final presentation deck
+│   └── CONTRIBUTION_LOG.md       # Team role ownership & milestone log
 ```
 
 ---
@@ -132,3 +133,18 @@ python -X utf8 scripts/build_eval_datasets.py
 python -X utf8 scripts/run_experiments.py
 python -m ruff check --select F63,F7,F82 msme_saathi scripts tests
 ```
+
+### 4. Live OpenRouter Evaluation (`MSME_USE_LLM=1`)
+
+```bash
+export OPENROUTER_API_KEY="sk-or-v1-..."
+export MSME_USE_LLM=1
+python -X utf8 scripts/eval_retrieval.py
+python -X utf8 scripts/run_experiments.py
+```
+
+### 5. Presentation Slides & Backup Demo Recording
+
+- **Slides:** [`docs/SLIDES.md`](docs/SLIDES.md) (renderable directly with Marp CLI: `npx @marp-team/marp-cli docs/SLIDES.md --pdf`).
+- **Backup Demo Recording:** `[INSERT_RECORDING_LINK_HERE]`
+  - Checklist to record (3–5 min): (1) Marathi Akola happy path through HMAC approval gate + edit invalidation, (2) fraud refusal + `SCAM-UPI-FASTTRACK-2026` quarantine, (3) crash/resume (`scripts/demo.py`) + Marathi *"Forget my data"* memory erasure.

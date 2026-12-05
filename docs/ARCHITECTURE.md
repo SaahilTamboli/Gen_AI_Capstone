@@ -69,7 +69,7 @@ flowchart TD
     HOOKS --> MP
 
     %% --- Grounded Data Stores ---
-    IDX["Hybrid Index\nBM25 + ChromaDB (qwen3-embedding-8b)\nRRF (k=60) + Reranker + EN/HI/MR Rewriter\n42 Schemes · 168 Clauses · Scam Allowlist"]
+    IDX["Hybrid Index\nBM25 + Qdrant (qwen3-embedding-8b)\nRRF (k=60) + Reranker + EN/HI/MR Rewriter\n42 Schemes · 168 Clauses · Scam Allowlist"]
     RULES["Clause-Linked JSON Rules\ndata/rules/scheme_rules.json\n42 schemes (18 gold-reviewed)"]
     UPLOADS["Uploaded Synthetic Docs\nTreated strictly as untrusted data\n(OCR / text, never instructions)"]
     PORTALDB["Mock Portal SQLite DB\nmsme_saathi/mcp_servers/portal_db.py\nSHA-256 payload hash + tamper block"]
@@ -186,7 +186,7 @@ Using the Akola precision engineering unit request in Marathi:
 | **1** | **Input Guardrails** | Masks GSTIN, PAN, Udyam, and bank account numbers before text enters models or logs; blocks prompt injection and fraud inflation attempts. | **Code + Guardrail Models** |
 | **2** | **Supervisor + Planner** | Creates visible `ExecutionPlan v1` (`profile → candidate_schemes → rules → documents → draft`) and manages conditional routing + 3 replan branches (`cant_tell_missing_fields`, `zero_eligible_broaden_search`, `approval_gate_edit`). | **Orchestrator Code + Planner Model** |
 | **3** | **Intake Agent** | Extracts typed `EnterpriseProfile` fields from EN/HI/MR input. When `rule-engine` returns `cant_tell`, asks only the minimal highest-gain follow-up question via `interrupt()`. | **Model (extraction/phrasing) + Code (info-gain selection)** |
-| **4** | **Eligibility Analyst + Rule Engine** | Runs hybrid retrieval (`BM25 + ChromaDB + RRF + reranker`, excluding untrusted scam pages), then sends every candidate to pure-Python `rule-engine`. Returns `eligible` / `not_eligible` / `cant_tell` + exact `deciding_clause` + INR subsidy estimate. | **Code ONLY** *(LLM never decides eligibility)* |
+| **4** | **Eligibility Analyst + Rule Engine** | Runs hybrid retrieval (`BM25 + Qdrant + RRF + reranker`, excluding untrusted scam pages), then sends every candidate to pure-Python `rule-engine`. Returns `eligible` / `not_eligible` / `cant_tell` + exact `deciding_clause` + INR subsidy estimate. | **Code ONLY** *(LLM never decides eligibility)* |
 | **5** | **Document Checker** | Fetches mandatory document checklists for eligible schemes and compares extracted fields across uploaded documents (treating OCR text strictly as untrusted data). Flags GSTIN vs. Udyam name mismatch and sets DIC officer referral. | **Code + Extraction Model** |
 | **6** | **Application Agent + Approval Gate** | Stages the exact draft on `mock-portal`, halts at `interrupt()` with an HMAC-SHA256 review challenge (`15m` TTL, bound to `thread_id`, `draft_id`, and exact JSON `payload`). Any edit invalidates prior approval and triggers replanning. Only `application_submit` has WRITE permission. | **Human Reviewer** *(verified by cryptographic code)* |
 | **7** | **Output Guardrails** | Verifies every eligibility claim cites an official `clause_id`, unknowns are declared plainly, no PII leaks, and response is readable in the user's language. | **Code + Guardrail Check** |

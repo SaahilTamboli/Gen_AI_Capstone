@@ -151,14 +151,16 @@ def supervisor_planner_node(state: MSMEState) -> dict[str, Any]:
     cant_tell = [v for v in verdicts.values() if v.get("verdict") == "cant_tell"]
 
     # Replan Branch 2: `cant_tell` verdicts -> ask minimal targeted question via chosen strategy
+    # Both `info_gain` and `fixed` use the exact same `max_fields_per_question` so E4 is unconfounded.
     strategy = state.get("question_strategy", "info_gain")
-    max_turns = 10 if strategy == "fixed" else 3
+    max_fields = int(state.get("max_fields_per_question", 2))
+    max_turns = 8
     if cant_tell and intake_turns < max_turns:
         top_fields = select_question_fields(
             verdicts,
             profile,
             strategy=strategy,
-            max_fields=1 if strategy == "fixed" else 2,
+            max_fields=max_fields,
         )
         if top_fields:
             plan = _replan(

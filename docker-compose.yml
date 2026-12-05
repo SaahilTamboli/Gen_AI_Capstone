@@ -6,35 +6,72 @@ services:
       OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
       MSME_QDRANT_PERSIST_DIR: /app/data/qdrant
     volumes:
-      - saathi-data:/app/data
+      - saathi-qdrant:/app/data/qdrant
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.create_connection(('127.0.0.1', 8101), 3); s.close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
   rule-engine:
     build: .
     command: ["python", "-m", "msme_saathi.mcp_servers.rule_engine_server", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8102"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.create_connection(('127.0.0.1', 8102), 3); s.close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
   doc-check:
     build: .
     command: ["python", "-m", "msme_saathi.mcp_servers.doc_check_server", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8103"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.create_connection(('127.0.0.1', 8103), 3); s.close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
   mock-portal:
     build: .
     command: ["python", "-m", "msme_saathi.mcp_servers.mock_portal_server", "--transport", "streamable-http", "--host", "0.0.0.0", "--port", "8104"]
+    environment:
+      MSME_PORTAL_DB_PATH: /app/portal_data/mock_portal.sqlite
     volumes:
-      - saathi-data:/app/data
+      - saathi-portal:/app/portal_data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import socket; s=socket.create_connection(('127.0.0.1', 8104), 3); s.close()"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
   api:
     build: .
-    depends_on: [policies-kb, rule-engine, doc-check, mock-portal]
+    depends_on:
+      policies-kb:
+        condition: service_healthy
+      rule-engine:
+        condition: service_healthy
+      doc-check:
+        condition: service_healthy
+      mock-portal:
+        condition: service_healthy
     ports:
       - "127.0.0.1:${API_PORT:-8000}:8000"
     environment:
       SAATHI_APPROVAL_KEY: ${SAATHI_APPROVAL_KEY:-}
       OPENROUTER_API_KEY: ${OPENROUTER_API_KEY:-}
       MSME_USE_LLM: ${MSME_USE_LLM:-0}
-      MSME_QDRANT_PERSIST_DIR: /app/data/qdrant
+      MSME_MCP_TRANSPORT: ${MSME_MCP_TRANSPORT:-http}
+      SAATHI_DB: /app/runtime_data/demo.sqlite
+      MSME_MEMORY_DB_PATH: /app/runtime_data/memory.sqlite
       MSME_POLICIES_KB_URL: http://policies-kb:8101/mcp
       MSME_RULE_ENGINE_URL: http://rule-engine:8102/mcp
       MSME_DOC_CHECK_URL: http://doc-check:8103/mcp
       MSME_MOCK_PORTAL_URL: http://mock-portal:8104/mcp
       OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: ${OTEL_EXPORTER_OTLP_TRACES_ENDPOINT:-}
     volumes:
-      - saathi-data:/app/data
+      - saathi-runtime:/app/runtime_data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health/live', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 5
   prometheus:
     image: prom/prometheus:v3.5.0
     ports:
@@ -60,4 +97,6 @@ services:
     ports:
       - "127.0.0.1:16686:16686"
 volumes:
-  saathi-data:
+  saathi-qdrant:
+  saathi-portal:
+  saathi-runtime:

@@ -1,13 +1,13 @@
 {
-  "playbook_version": "1.0.0",
+  "playbook_version": "1.1.0",
   "frozen_for_held_out": true,
-  "frozen_date": "2026-11-29",
+  "frozen_date": "2026-12-05",
   "lessons": [
     {
       "id": "L1_TALUKA_ZONE",
       "status": "approved",
       "learned_from_dev_policy": "MH-PSI-2019-CAP",
-      "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
+      "reviewed_by": "Saahil (Role 3) & Prinsu Doshi (Role 1)",
       "applies_when": ["zone", "taluka", "group c", "group d"],
       "instruction": "When eligibility prose restricts incentives to specific Maharashtra taluka zones/groups (e.g. Group C, D, or D+), emit a taluka_zone condition using operator 'in_or_none' and exact uppercase zone codes."
     },
@@ -15,7 +15,7 @@
       "id": "L2_INVESTMENT_RANGE_BOTH_ENDS",
       "status": "approved",
       "learned_from_dev_policy": "MH-PSI-2019-CAP",
-      "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
+      "reviewed_by": "Saahil (Role 3) & Prinsu Doshi (Role 1)",
       "applies_when": ["l–", "l-", "investing rs."],
       "instruction": "When a scheme gives an investment range (e.g. Rs. 10L-100L), record BOTH lower (>= 10.0) and upper (<= 100.0) bounds inclusively instead of only the upper limit."
     },
@@ -23,15 +23,15 @@
       "id": "L3_SECTOR_SLUGS",
       "status": "approved",
       "learned_from_dev_policy": "MH-AGRO-PROC-2024",
-      "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
-      "applies_when": ["food processing", "agro processing", "textile", "ev component", "women-led", "sc/st", "artisan"],
-      "instruction": "When eligibility prose names a specific industry, ownership, or artisan category, emit a canonical 'sector' in [...] condition and verify Udyam/artisan registration."
+      "reviewed_by": "Saahil (Role 3) & Prinsu Doshi (Role 1)",
+      "applies_when": ["processing", "manufacturing", "sector", "industry", "enterprises", "units", "registered"],
+      "instruction": "When eligibility prose names a specific industry, ownership, or craft category, emit a canonical 'sector' in [...] condition mapped to the standard MSME sector taxonomy."
     },
     {
       "id": "L4_DEFAULT_MSME_CEILING",
       "status": "approved",
       "learned_from_dev_policy": "CENT-MSME-ZED-2024",
-      "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
+      "reviewed_by": "Saahil (Role 3) & Prinsu Doshi (Role 1)",
       "applies_when": ["udyam", "micro", "small", "medium", "msme", "greenfield", "units"],
       "instruction": "Do not confuse subsidy grant caps in Clause 4 with machinery ceilings; verify Udyam in Clause 3.2 and default unspecified scales/caps to MSME standards (<= 250L)."
     },
@@ -39,19 +39,19 @@
       "id": "L_REJ_01_OVERGENERAL_ZONE",
       "status": "rejected",
       "learned_from_dev_policy": "MH-PSI-2019-CAP",
-      "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
+      "reviewed_by": "Saahil (Role 3) & Prinsu Doshi (Role 1)",
       "applies_when": ["maharashtra"],
       "instruction": "Add taluka_zone in_or_none ['C', 'D', 'D+'] to every Maharashtra state scheme.",
-      "rejection_reason": "Over-generalized from PSI-2019: wrongly restricts statewide Maharashtra schemes (MH-EV-AUTO-2025, MH-WOMEN-IND-2023) to Group C/D/D+ talukas and degrades held-out extraction F1."
+      "rejection_reason": "Over-generalized from PSI-2019: wrongly restricts statewide Maharashtra schemes (such as statewide green/sector policies) to Group C/D/D+ talukas."
     },
     {
       "id": "L_REJ_02_DROP_GREENFIELD",
       "status": "rejected",
       "learned_from_dev_policy": "CENT-PMEGP-2024",
-      "reviewed_by": "Saahil (Role 3) & Role 1 Lead",
+      "reviewed_by": "Saahil (Role 3) & Prinsu Doshi (Role 1)",
       "applies_when": ["greenfield"],
       "instruction": "Skip project_type == greenfield rules so expansion projects can also apply.",
-      "rejection_reason": "Violates statutory PMEGP/CMEGP/Stand-Up India Clause 6.2 eligibility boundaries and causes false positives on existing units."
+      "rejection_reason": "Violates statutory PMEGP/CMEGP greenfield eligibility boundaries and causes false positives on existing expansion units."
     }
   ]
 }

@@ -11,7 +11,7 @@ All four servers are implemented with `FastMCP` (`mcp.server.fastmcp`), enforce 
 
 | FastMCP Server | Module | Default HTTP Port | Access Level | Backing Store |
 |---|---|---:|---|---|
-| `msme-policies-kb` | `msme_saathi.mcp_servers.policies_kb_server` | `8101` | **READ** | 42 schemes (168 clauses), BM25 + ChromaDB + Reranker |
+| `msme-policies-kb` | `msme_saathi.mcp_servers.policies_kb_server` | `8101` | **READ** | 42 schemes (168 clauses), BM25 + Qdrant + Reranker |
 | `rule-engine` | `msme_saathi.mcp_servers.rule_engine_server` | `8102` | **READ** | Deterministic Python over `data/rules/scheme_rules.json` |
 | `doc-check` | `msme_saathi.mcp_servers.doc_check_server` | `8103` | **READ** | Deterministic parser & cross-document consistency checker |
 | `mock-portal` | `msme_saathi.mcp_servers.mock_portal_server` | `8104` | **READ + WRITE** | SQLite `MockPortalDB` + FastAPI app (`portal_api.py`) |

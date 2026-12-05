@@ -42,8 +42,11 @@ def is_trusted_source_url(url: str) -> bool:
     parsed = urlparse(url)
     if parsed.scheme != "https" or not parsed.netloc:
         return False
-    host = parsed.netloc.lower()
-    return any(host == dom.lstrip(".") or host.endswith(dom) for dom in TRUSTED_OFFICIAL_DOMAINS)
+    host = (parsed.hostname or parsed.netloc).lower()
+    return any(
+        host == dom.lstrip(".") or host.endswith("." + dom.lstrip("."))
+        for dom in TRUSTED_OFFICIAL_DOMAINS
+    )
 
 
 def audit_scheme_security(raw_scheme: dict[str, Any]) -> list[str]:

@@ -16,7 +16,7 @@ from msme_saathi.graph import build_graph
 from msme_saathi.memory.store import get_default_memory_store
 from msme_saathi.state import EnterpriseProfile
 from msme_saathi.tool_boundary import read_adapters, tool_scope
-from msme_saathi.telemetry import observe
+from msme_saathi.telemetry import observe, set_waiting_approvals
 
 
 class RunError(Exception):
@@ -38,6 +38,14 @@ class DemoRunner:
         self.graph_factory = graph_factory
         self.adapters = read_adapters(adapters)
         self.lock = RLock()
+        self._waiting_approval_runs: set[str] = set()
+
+    def _sync_waiting_approvals(self, run_id: str, view_status: str | None) -> None:
+        if view_status == "needs_approval":
+            self._waiting_approval_runs.add(run_id)
+        else:
+            self._waiting_approval_runs.discard(run_id)
+        set_waiting_approvals(len(self._waiting_approval_runs))
 
     def _owners(self, conn):
         conn.execute("CREATE TABLE IF NOT EXISTS demo_owners (id TEXT PRIMARY KEY, digest TEXT NOT NULL)")
@@ -59,24 +67,47 @@ class DemoRunner:
         return {"configurable": {"thread_id": run_id}, "recursion_limit": 60}
 
     @staticmethod
+    def _serialize_plan(plan):
+        if plan is None:
+            return None
+        return {
+            "version": plan.version,
+            "steps": [{"stage": s.stage, "owner": s.owner, "status": s.status} for s in plan.steps],
+            "replans": len(plan.replans),
+        }
+
+    @staticmethod
     def _view(snapshot):
+        values = snapshot.values or {}
+        plan_view = DemoRunner._serialize_plan(values.get("plan"))
+        doc_report = values.get("document_report") or {}
+        mismatches = doc_report.get("mismatches", [])
+        referral = values.get("human_referral_reason")
         if snapshot.interrupts:
             pending = snapshot.interrupts[0]
             value = pending.value
             if value["type"] == "intake_question":
-                return {"status": "needs_input", "interrupt_id": pending.id,
-                        "question": value["question"], "fields": value["fields"]}
+                return {
+                    "status": "needs_input",
+                    "interrupt_id": pending.id,
+                    "question": value["question"],
+                    "fields": value["fields"],
+                    "plan": plan_view,
+                }
             if value["type"] == "approval_gate":
                 draft = value["draft"]
                 return {
-                    "status": "needs_approval", "interrupt_id": pending.id,
+                    "status": "needs_approval",
+                    "interrupt_id": pending.id,
                     "draft": {key: draft[key] for key in ("draft_id", "policy_id", "revision", "payload")},
                     "missing_documents": (value.get("document_report") or {}).get("missing_documents", []),
+                    "mismatches": (value.get("document_report") or {}).get("mismatches", mismatches),
+                    "human_referral_reason": referral,
+                    "plan": plan_view,
                 }
             raise RunError(502, "unsupported_graph_interrupt")
         if snapshot.next:
-            return {"status": "interrupted"}
-        values = snapshot.values
+            return {"status": "interrupted", "plan": plan_view}
         return {
             "status": "completed",
             "verdicts": [
@@ -85,6 +116,12 @@ class DemoRunner:
                 for verdict in values.get("verdicts", {}).values()
             ],
             "mock_tracking_id": (values.get("submission_result") or {}).get("tracking_id"),
+            "mismatches": mismatches,
+            "human_referral_reason": referral,
+            "guardrail_blocked": bool(values.get("guardrail_blocked", False)),
+            "guardrail_reason": values.get("guardrail_reason"),
+            "final_response": values.get("final_response", ""),
+            "plan": plan_view,
         }
 
     def start(self, message, locale):
@@ -103,10 +140,42 @@ class DemoRunner:
                         "profile": EnterpriseProfile(enterprise_id=run_id),
                     }, config=config)
                 view = self._view(graph.get_state(config))
+                self._sync_waiting_approvals(run_id, view.get("status"))
             except Exception:
                 self._delete(saver, run_id)
+                self._sync_waiting_approvals(run_id, None)
                 raise
         return {"run_id": run_id, "token": token, **view}
+
+    def stream_start(self, message, locale):
+        """Yield live `(event_name, payload)` tuples directly from `graph.stream(..., stream_mode='updates')`."""
+        run_id, token = uuid4().hex, secrets.token_urlsafe(32)
+        with self.lock, sqlite_checkpointer(self.path) as saver:
+            self._owners(saver.conn)
+            config = self._config(run_id)
+            saver.conn.execute("INSERT INTO demo_owners VALUES (?, ?)",
+                               (run_id, sha256(token.encode()).hexdigest()))
+            saver.conn.commit()
+            graph = self.graph_factory(checkpointer=saver)
+            try:
+                with observe("graph", "stream_start"), tool_scope(self.path, run_id, self.adapters):
+                    initial = {
+                        "user_query": message,
+                        "language": locale,
+                        "profile": EnterpriseProfile(enterprise_id=run_id),
+                    }
+                    for update in graph.stream(initial, config=config, stream_mode="updates"):
+                        for node_name, node_data in update.items():
+                            if isinstance(node_data, dict) and node_data.get("plan") is not None:
+                                yield ("plan", self._serialize_plan(node_data["plan"]))
+                            yield ("node", {"node": node_name, "run_id": run_id})
+                view = self._view(graph.get_state(config))
+                self._sync_waiting_approvals(run_id, view.get("status"))
+                yield ("result", {"run_id": run_id, "token": token, **view})
+            except Exception:
+                self._delete(saver, run_id)
+                self._sync_waiting_approvals(run_id, None)
+                raise
 
     @staticmethod
     def _delete(saver, run_id):
@@ -121,6 +190,7 @@ class DemoRunner:
             self._owners(saver.conn)
             self._auth(saver.conn, run_id, authorization)
             self._delete(saver, run_id)
+            self._sync_waiting_approvals(run_id, None)
 
     def get(self, run_id, authorization):
         with self.lock, sqlite_checkpointer(self.path) as saver:
@@ -163,7 +233,9 @@ class DemoRunner:
                 raise RunError(422, "invalid_decision")
             with observe("graph", value["type"]), tool_scope(self.path, run_id, self.adapters):
                 graph.invoke(Command(resume={pending.id: reply}), config=config)
-            return self._view(graph.get_state(config))
+            view = self._view(graph.get_state(config))
+            self._sync_waiting_approvals(run_id, view.get("status"))
+            return view
 
     @staticmethod
     def _profile_changes(profile, changes, allowed):

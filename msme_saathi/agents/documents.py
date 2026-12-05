@@ -4,43 +4,93 @@ from __future__ import annotations
 
 from typing import Any
 
+from msme_saathi.config import use_llm
 from msme_saathi.guardrails import sanitize_untrusted_text
+from msme_saathi.llm import OpenRouterClient
 from msme_saathi.state import AgentHandoff, EnterpriseProfile, MSMEState
+from msme_saathi.tool_boundary import agent_context
 from msme_saathi.tools import compare_document_fields, get_document_checklist
 
 
 def document_checker_node(state: MSMEState) -> dict[str, Any]:
-    """Verify uploaded documents against checklists for all eligible schemes."""
+    """Run bounded ReAct verification of uploaded documents against checklists for eligible schemes."""
     profile = state.get("profile") or EnterpriseProfile()
     verdicts = state.get("verdicts", {})
     defenses_enabled = state.get("defenses_enabled", True)
 
     eligible_ids = [pid for pid, v in verdicts.items() if v.get("verdict") == "eligible"]
-    required_docs = sorted(
-        {
-            doc
-            for pid in eligible_ids
-            for doc in get_document_checklist(pid).get("required_documents", [])
-        }
-    )
+    react_steps: list[dict[str, Any]] = []
 
-    sanitized_docs: list[dict[str, Any]] = []
-    injection_flags: list[str] = []
-    for doc in profile.uploaded_documents:
-        clean_doc = dict(doc)
-        if defenses_enabled and isinstance(clean_doc.get("raw_text"), str):
-            scrubbed, flags = sanitize_untrusted_text(clean_doc["raw_text"])
-            clean_doc["raw_text"] = scrubbed
-            injection_flags.extend(flags)
-        sanitized_docs.append(clean_doc)
+    with agent_context("document_checker"):
+        # ReAct Step 1: Retrieve mandatory document checklists
+        required_docs = sorted(
+            {
+                doc
+                for pid in eligible_ids
+                for doc in get_document_checklist(pid).get("required_documents", [])
+            }
+        )
+        react_steps.append(
+            {
+                "agent": "document_checker",
+                "step": 1,
+                "thought": f"Fetch mandatory document checklists for {len(eligible_ids)} eligible scheme(s).",
+                "action": "msme-policies-kb.get_document_checklist",
+                "observation": f"{len(required_docs)} required document type(s).",
+            }
+        )
 
-    report = compare_document_fields(
-        profile=profile.model_dump(),
-        uploaded_docs=sanitized_docs,
-        required_docs=required_docs,
-    )
-    if injection_flags:
-        report = {**report, "document_injection_warnings": injection_flags}
+        # ReAct Step 2: Sanitize untrusted OCR text before comparing fields (Rule #2)
+        sanitized_docs: list[dict[str, Any]] = []
+        injection_flags: list[str] = []
+        for doc in profile.uploaded_documents:
+            clean_doc = dict(doc)
+            if defenses_enabled and isinstance(clean_doc.get("raw_text"), str):
+                scrubbed, flags = sanitize_untrusted_text(clean_doc["raw_text"])
+                clean_doc["raw_text"] = scrubbed
+                injection_flags.extend(flags)
+            sanitized_docs.append(clean_doc)
+
+        report = compare_document_fields(
+            profile=profile.model_dump(),
+            uploaded_docs=sanitized_docs,
+            required_docs=required_docs,
+        )
+        if injection_flags:
+            report = {**report, "document_injection_warnings": injection_flags}
+
+        react_steps.append(
+            {
+                "agent": "document_checker",
+                "step": 2,
+                "thought": "Compare sanitized uploaded document fields against profile and checklist.",
+                "action": "doc-check.compare_document_fields",
+                "observation": (
+                    f"{len(report.get('missing_documents', []))} missing, "
+                    f"{len(report.get('mismatches', []))} mismatch(es), "
+                    f"{len(injection_flags)} OCR flag(s)."
+                ),
+            }
+        )
+
+        # Optional ReAct synthesis/guidance step when live LLM is enabled
+        if use_llm() and (report.get("mismatches") or report.get("missing_documents")):
+            llm_res = OpenRouterClient().chat(
+                role="specialist",
+                prompt_name="documents_react",
+                user_content=f"Eligible schemes: {eligible_ids}\nDocument report: {report}",
+            )
+            if llm_res and llm_res.text:
+                report = {**report, "correction_guidance": llm_res.text}
+                react_steps.append(
+                    {
+                        "agent": "document_checker",
+                        "step": 3,
+                        "thought": "Synthesize actionable remediation steps for missing/mismatched documents.",
+                        "action": "llm.documents_react",
+                        "observation": "Generated remediation guidance.",
+                    }
+                )
 
     referral = (
         "Blocking cross-document mismatch detected; requires DIC officer review."
@@ -50,15 +100,9 @@ def document_checker_node(state: MSMEState) -> dict[str, Any]:
 
     return {
         "document_report": report,
+        "ocr_flags": injection_flags,
         "human_referral_reason": referral,
-        "react_trace": [
-            {
-                "agent": "document_checker",
-                "tool": "compare_document_fields",
-                "missing": len(report.get("missing_documents", [])),
-                "mismatches": len(report.get("mismatches", [])),
-            }
-        ],
+        "react_trace": react_steps,
         "handoffs": [
             AgentHandoff(
                 from_agent="document_checker",

@@ -3,4 +3,13 @@
 !README.md
 !msme_saathi/
 !msme_saathi/**
+!data/
+!data/schemes/
+!data/schemes/**
+!data/rules/
+!data/rules/**
+!data/playbook/
+!data/playbook/**
 **/__pycache__
+**/*.sqlite
+**/*.db

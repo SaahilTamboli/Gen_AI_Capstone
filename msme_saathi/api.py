@@ -139,14 +139,12 @@ async def start_run(request: Request):
 
 @app.post("/api/runs/stream")
 async def stream_run(request: Request):
-    """Stream Server-Sent Events (plan -> node -> result) over FastAPI."""
+    """Stream live LangGraph node updates (`plan` -> `node` -> `result`) over FastAPI SSE."""
     payload = await read_json(request, ChatRequest)
-    outcome = await run_in_threadpool(app.state.runner.start, payload.message, payload.locale)
 
     def _event_stream():
-        yield f"event: plan\ndata: {json.dumps({'stages': ['profile', 'candidate_schemes', 'rules', 'documents', 'draft']})}\n\n"
-        yield f"event: node\ndata: {json.dumps({'status': outcome.get('status'), 'run_id': outcome.get('run_id')})}\n\n"
-        yield f"event: result\ndata: {json.dumps(outcome)}\n\n"
+        for event_name, data in app.state.runner.stream_start(payload.message, payload.locale):
+            yield f"event: {event_name}\ndata: {json.dumps(data, ensure_ascii=False)}\n\n"
 
     return StreamingResponse(
         _event_stream(),

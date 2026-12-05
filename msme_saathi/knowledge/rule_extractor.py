@@ -93,7 +93,7 @@ def extract_rules_from_scheme_clauses(
 
     # 6. Investment range / ceiling extraction (improved when range-boundary lesson is present)
     range_match = re.search(r"rs\.?\s*(\d+(?:\.\d+)?)\s*l\s*[–-]\s*(\d+(?:\.\d+)?)\s*l", lower_elig)
-    if range_match and ("both ends" in lessons_blob or "range" in lessons_blob or True):
+    if range_match and ("both ends" in lessons_blob or "range" in lessons_blob):
         min_v, max_v = float(range_match.group(1)), float(range_match.group(2))
         conditions.append(
             {"field": "plant_machinery_investment_lakhs", "operator": ">=", "value": min_v, "source_clause": quantum_clause}

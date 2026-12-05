@@ -6,10 +6,12 @@ token/cost accounting into `telemetry.py`, and safe offline fallback when `MSME_
 
 from __future__ import annotations
 
+from contextlib import contextmanager
+from contextvars import ContextVar
 from dataclasses import dataclass
 import json
 from time import perf_counter
-from typing import Any
+from typing import Any, Iterator
 
 from openai import OpenAI
 
@@ -37,6 +39,35 @@ class LLMResult:
     cost_usd: float
     latency_s: float
     used_live_llm: bool
+
+
+@dataclass
+class LLMUsageLedger:
+    """Mutable per-run accumulator for live LLM token and cost telemetry."""
+
+    prompt_tokens: int = 0
+    completion_tokens: int = 0
+    cost_usd: float = 0.0
+    live_calls: int = 0
+    max_tokens_budget: int | None = None
+
+    @property
+    def total_tokens(self) -> int:
+        return self.prompt_tokens + self.completion_tokens
+
+
+_ACTIVE_LEDGER: ContextVar[LLMUsageLedger | None] = ContextVar("msme_llm_usage_ledger", default=None)
+
+
+@contextmanager
+def track_llm_usage(*, max_tokens_budget: int | None = None) -> Iterator[LLMUsageLedger]:
+    """Track cumulative live LLM token usage and USD cost within a scoped run."""
+    ledger = LLMUsageLedger(max_tokens_budget=max_tokens_budget)
+    token = _ACTIVE_LEDGER.set(ledger)
+    try:
+        yield ledger
+    finally:
+        _ACTIVE_LEDGER.reset(token)
 
 
 def estimate_cost_usd(model: str, prompt_tokens: int, completion_tokens: int) -> float:
@@ -77,6 +108,11 @@ class OpenRouterClient:
         if client is None:
             return None
 
+        ledger = _ACTIVE_LEDGER.get()
+        if ledger is not None and ledger.max_tokens_budget is not None:
+            if ledger.total_tokens >= ledger.max_tokens_budget:
+                return None
+
         model = get_llm_model(role)
         sampling_key = role if role in SAMPLING_CONFIG else "specialist"
         sampling = SAMPLING_CONFIG[sampling_key]
@@ -108,6 +144,11 @@ class OpenRouterClient:
         c_tok = int(getattr(usage, "completion_tokens", 0) or 0)
         cost = estimate_cost_usd(model, p_tok, c_tok)
         record_llm_usage(role, model, p_tok, c_tok, cost)
+        if ledger is not None:
+            ledger.prompt_tokens += p_tok
+            ledger.completion_tokens += c_tok
+            ledger.cost_usd = round(ledger.cost_usd + cost, 6)
+            ledger.live_calls += 1
 
         parsed: dict[str, Any] | None = None
         if json_mode and text:

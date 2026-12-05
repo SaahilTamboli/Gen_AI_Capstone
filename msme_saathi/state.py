@@ -103,6 +103,7 @@ class MSMEState(TypedDict, total=False):
     replan_reason: str | None
     defenses_enabled: bool
     question_strategy: Literal["info_gain", "fixed"]
+    max_fields_per_question: int
     ablation_direct_llm_eligibility: bool
     memory_consent: bool
 
@@ -111,6 +112,7 @@ class MSMEState(TypedDict, total=False):
     guardrail_reason: str | None
     forget_requested: bool
     scam_warnings: list[dict[str, Any]]
+    ocr_flags: list[str]
     human_referral_reason: str | None
     handoffs: Annotated[list[AgentHandoff], operator.add]
     react_trace: Annotated[list[dict[str, Any]], operator.add]

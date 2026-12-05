@@ -15,6 +15,7 @@ from msme_saathi.guardrails import run_output_guardrails
 from msme_saathi.llm import OpenRouterClient
 from msme_saathi.memory.store import get_default_memory_store
 from msme_saathi.state import AgentHandoff, EnterpriseProfile, MSMEState
+from msme_saathi.tool_boundary import agent_context
 from msme_saathi.tools import create_application_draft, submit_application
 
 
@@ -24,12 +25,13 @@ def application_draft_node(state: MSMEState) -> dict[str, Any]:
     policy_id = state.get("selected_policy_id") or "UNKNOWN"
     revision = state.get("draft_revision", 0) + 1
 
-    draft = create_application_draft(
-        enterprise_id=profile.enterprise_id,
-        policy_id=policy_id,
-        profile=profile.model_dump(),
-        revision=revision,
-    )
+    with agent_context("application_draft"):
+        draft = create_application_draft(
+            enterprise_id=profile.enterprise_id,
+            policy_id=policy_id,
+            profile=profile.model_dump(),
+            revision=revision,
+        )
     return {
         "draft_application": draft,
         "draft_revision": revision,
@@ -134,13 +136,14 @@ def application_submit_node(state: MSMEState, config: RunnableConfig) -> dict[st
     """Submit the approved draft via `mock-portal.submit_application` (write access isolated here)."""
     draft = state.get("draft_application")
     approval = state.get("approval_decision") or {}
-    result = submit_application(
-        draft_id=draft["draft_id"],
-        payload=draft["payload"],
-        approval_token=approval.get("approval_token") if approval.get("decision") == "approve" else None,
-        review=state.get("approval_review"),
-        thread_id=config.get("configurable", {}).get("thread_id"),
-    )
+    with agent_context("application_submit"):
+        result = submit_application(
+            draft_id=draft["draft_id"],
+            payload=draft["payload"],
+            approval_token=approval.get("approval_token") if approval.get("decision") == "approve" else None,
+            review=state.get("approval_review"),
+            thread_id=config.get("configurable", {}).get("thread_id"),
+        )
     return {
         "submission_result": result,
         "handoffs": [
@@ -180,7 +183,13 @@ def response_synthesizer_node(state: MSMEState) -> dict[str, Any]:
     scam_warnings = state.get("scam_warnings", [])
     referral = state.get("human_referral_reason")
 
-    lines = [f"Plan v{plan.version} (replans: {len(plan.replans)})" if plan else "Plan: N/A"]
+    header = {
+        "en": f"Plan v{plan.version} (replans: {len(plan.replans)})" if plan else "Plan: N/A",
+        "hi": f"योजना v{plan.version} (पुनर्योजना: {len(plan.replans)}) — पात्रता सारांश" if plan else "योजना: उपलब्ध नहीं",
+        "mr": f"योजना v{plan.version} (पुनर्नियोजन: {len(plan.replans)}) — पात्रता सारांश" if plan else "योजना: उपलब्ध नाही",
+    }.get(lang, f"Plan v{plan.version} (replans: {len(plan.replans)})" if plan else "Plan: N/A")
+
+    lines = [header]
     for v in verdicts.values():
         est = f" | Est. Subsidy: INR {v['estimated_subsidy_inr']:,.0f}" if v.get("estimated_subsidy_inr") else ""
         lines.append(f"- {v['policy_id']}: {v['verdict'].upper()} [Clause: {v['deciding_clause']}]{est}")

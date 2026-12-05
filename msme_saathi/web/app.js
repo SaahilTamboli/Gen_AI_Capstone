@@ -83,8 +83,13 @@ function resume(view, decision, fields = {}) {
 
 function render(view) {
   result.replaceChildren();
+  if (view.plan && Array.isArray(view.plan.steps)) {
+    const summary = view.plan.steps.map(s => `${s.stage}:${s.status}`).join(' → ');
+    add(result, 'p', `Plan v${view.plan.version} (replans: ${view.plan.replans}) · ${summary}`);
+  }
   if (view.status === 'needs_input') {
     add(result, 'h2', 'Eligibility questions');
+    if (view.question) add(result, 'p', view.question);
     const form = add(result, 'form', '');
     const controls = view.fields.map(name => field(form, name, {
       udyam_registered: {options: ['', 'Yes', 'No']},
@@ -105,6 +110,12 @@ function render(view) {
     if (view.missing_documents.length) {
       add(result, 'p', `Demo checklist still missing: ${view.missing_documents.join(', ')}`);
     }
+    if (view.mismatches && view.mismatches.length) {
+      add(result, 'p', `Document mismatches flagged (${view.mismatches.length}) — DIC review recommended.`);
+    }
+    if (view.human_referral_reason) {
+      add(result, 'p', `DIC Referral: ${view.human_referral_reason}`);
+    }
     button(result, 'Approve mock submission', () => resume(view, 'approve'));
     button(result, 'Reject', () => resume(view, 'reject'), true);
     const form = add(result, 'form', '');
@@ -118,9 +129,16 @@ function render(view) {
     });
   } else if (view.status === 'completed') {
     add(result, 'h2', 'Demo results');
+    if (view.guardrail_blocked) {
+      add(result, 'p', view.final_response || view.guardrail_reason || 'Request blocked by security guardrails.');
+      return;
+    }
     const list = add(result, 'ul', '');
     for (const verdict of view.verdicts) {
       add(list, 'li', `${verdict.policy_id} · ${verdict.verdict} · demo clause ${verdict.demo_clause}`);
+    }
+    if (view.human_referral_reason) {
+      add(result, 'p', `DIC Referral: ${view.human_referral_reason}`);
     }
     add(result, 'p', view.mock_tracking_id
       ? `Mock portal tracking ID: ${view.mock_tracking_id}`

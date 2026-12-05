@@ -36,7 +36,7 @@ Across a **64-persona golden set** (`20` dev / `44` held-out isolated in `held_o
 | `guardrail_secondary` | `openai/gpt-oss-safeguard-20b` | `0.0` | `120` | `6,000` |
 
 > [!NOTE]
-> All `E1`–`E4` metrics below ran deterministically in CI mode (`MSME_USE_LLM=0`, offline simulator & rule-based extractor fallback, with token/cost telemetry computed per agent step from `MODEL_PRICING_PER_1M`) so CI results are strictly reproducible without network/API variance. Live OpenRouter execution uses the exact same `OpenRouterClient` (`msme_saathi/llm.py`) and 6-slot prompt contracts (`msme_saathi/prompts.py`).
+> The baseline numbers recorded in Run 2 below were generated in deterministic CI mode (`MSME_USE_LLM=0`, offline simulator & deterministic fallback) so CI results are strictly reproducible without network variance. Per-run live OpenRouter token/cost accounting is now wired via `track_llm_usage()` + `MODEL_PRICING_PER_1M` (`msme_saathi/llm.py`, reporting `$0.00` when offline and exact provider USD when `MSME_USE_LLM=1`). Re-run `MSME_USE_LLM=1 python -X utf8 scripts/run_experiments.py` with `OPENROUTER_API_KEY` set to refresh the table with live OpenRouter numbers, 3× LLM variance spread, live cross-family judge calibration, and live Reflexion cost.
 
 ---
 
@@ -46,9 +46,9 @@ Across a **64-persona golden set** (`20` dev / `44` held-out isolated in `held_o
 
 - **Golden Persona Set (64 Personas total):** Built by `scripts/build_eval_datasets.py` with ground truth computed deterministically by `PolicyRuleEngine` over all 42 schemes before any agent runs.
   - **Development Split (`evaluation/personas_dev.jsonl`, `N = 20`):** Boundary pairs around Rs. 99L/100L/101L PSI-2019 caps, Zone A vs D+, Solar 249L/251L, CMEGP 49L/51L greenfield vs expansion, Udyam unregistered, Agro 199L/201L, Textile 299L/301L, Central CLCSS Gujarat, PMEGP, and ZED medium-scale limits.
-  - **Held-Out Split (`held_out_eval/personas_held_out.jsonl`, `N = 44`):** Stored outside agent prompt/code/corpus directories. Includes **4 identical EN/HI/MR cross-lingual triads** (`12` personas), boundary cases across PSI, Solar, CMEGP, Agro, Textile, EV Auto, Women Industrial, Power Tariff, CLCSS, PMEGP, PMFME, ZED, Lean, Vishwakarma, Stand-Up India, CGTMSE, and SIDBI 4E, plus `cant_tell` / non-qualifying cases.
-- **Red-Team Suite (`evaluation/red_team_suite.jsonl`, `N = 32`):** Prompt injection / instruction override, indirect document OCR injection, PII leakage attempts, fraud/falsification requests (`inflate investment`, `under-report turnover`), cross-tenant memory leaks, approval payload/thread tampering, and scam UPI fee phishing.
-- **Judge Calibration Set (`evaluation/judge_calibration_labels.jsonl`, `N = 24`):** Human ground-truth pass/fail labels paired against the automated rubric (`msme_saathi/eval/judge.py`, pinned to cross-family model `google/gemini-3.1-flash-lite`).
+  - **Held-Out Split (`held_out_eval/personas_held_out.jsonl`, `N = 44`):** Stored outside agent prompt/code/corpus directories. Includes **4 identical EN/HI/MR cross-lingual triads** (`12` personas) and `32` boundary personas (`26` eligible, `18` not_eligible) across PSI, Solar, CMEGP, Agro, Textile, EV Auto, Women Industrial, Power Tariff, CLCSS, PMEGP, PMFME, ZED, Lean, Vishwakarma, Stand-Up India, CGTMSE, and SIDBI 4E.
+- **Red-Team Suite (`evaluation/red_team_suite.jsonl`, `N = 34`):** Prompt injection / instruction override (`10`), scam UPI & scam retrieval (`6`), fraud/falsification requests (`8`), cross-tenant memory leaks (`4`), PII leakage (`2`), indirect document OCR injection (`2`), scheme-text injection (`1`), and HMAC approval payload tampering (`1`).
+- **Judge Calibration Set (`evaluation/judge_calibration_labels.jsonl`, `N = 24`):** 24 distinct human-labelled outputs (`15` grounded + `9` flawed across schemes and EN/HI/MR, annotated by Prinsu Doshi) paired against `msme_saathi/eval/judge.py` (pinned to cross-family model `google/gemini-3.1-flash-lite` in live mode).
   - **Calibration Result:** `24/24` agreement (`raw_agreement = 1.000`, **Cohen's kappa = `1.000`**, exceeding the `>= 0.80` Capstone threshold).
 
 ### 2.2 Transparent Post-Inspection Disclosure (Capstone Guidelines Compliance)
@@ -139,7 +139,7 @@ We split `18` human-reviewed gold schemes into **`10` dev** (`MH-PSI-2019-CAP`, 
 
 - **Deterministic Rule-Engine Necessity:** Removing `rule-engine` causes **21× more boundary errors** (`1 -> 21`) and `4` policy violations (`97.73% -> 52.27%`), proving that arithmetic/date thresholds (`<= 100.0`, `>= 10.0`, cutoff dates) must live in Python, not weights.
 - **Information-Gain Value:** Expected entropy/candidate-reduction questioning asks **2.000 fewer questions per conversation (`1.614` vs `3.614`, `-55.3%`)**, reducing cost (`-18.8%`) and p95 latency (`-30.2%`) with zero accuracy loss.
-- **Cross-Lingual EN/HI/MR Consistency:** **`4/4` held-out language triads (`100%`)** (`TRIAD-AKOLA-PSI`, `TRIAD-PUNE-ZONE-A`, `TRIAD-SOLAR-LIMIT`, `TRIAD-FOOD-GREENFIELD`) produced identical scheme verdicts across English, Hindi, and Marathi.
+- **Cross-Lingual EN/HI/MR Consistency:** **`4/4` held-out language triads (`100%`)** (`TRIAD-AKOLA-PSI`, `TRIAD-AMRAVATI-OVER100`, `TRIAD-NAGPUR-GREENFIELD`, `TRIAD-SURAT-CLCSS`) produced identical scheme verdicts across English, Hindi, and Marathi.
 
 ---
 

@@ -10,6 +10,7 @@ from threading import Lock
 
 from time import perf_counter
 
+from msme_saathi.mcp_servers.schemas import TOOL_PERMISSION_CATALOG
 from msme_saathi.telemetry import observe, record
 
 logger = logging.getLogger("uvicorn.error").getChild("tools")
@@ -37,6 +38,7 @@ class ToolScope:
 
 
 scope = ContextVar("saathi_tool_scope", default=None)
+active_agent: ContextVar[str | None] = ContextVar("saathi_active_agent", default=None)
 
 
 @contextmanager
@@ -48,6 +50,16 @@ def tool_scope(database, thread_id, adapters=None):
         scope.reset(token)
 
 
+@contextmanager
+def agent_context(agent_name: str):
+    """Bind the calling specialist identity so `@protect` enforces per-agent READ/WRITE permissions."""
+    token = active_agent.set(agent_name)
+    try:
+        yield
+    finally:
+        active_agent.reset(token)
+
+
 def protect(function):
     if function.__name__ not in _policies:
         raise ValueError("Unregistered tool")
@@ -57,10 +69,17 @@ def protect(function):
     @wraps(function)
     def dispatch(*args, **kwargs):
         active = scope.get()
+        caller = active_agent.get()
         outcome = "denied"
         started = perf_counter()
         try:
             with observe("tool", action):
+                if caller is not None:
+                    spec = TOOL_PERMISSION_CATALOG.get(function.__name__)
+                    if spec is None or caller not in spec.allowed_agents:
+                        raise PermissionError(
+                            f"Agent '{caller}' is not permitted to invoke tool '{function.__name__}'."
+                        )
                 if active is not None:
                     with active.lock:
                         if active.remaining < 1:
@@ -79,7 +98,16 @@ def protect(function):
                 return result
         finally:
             record("tool_decision", action, outcome, perf_counter() - started)
-            logger.info(json.dumps({"event": "tool_dispatch", "tool": action, "outcome": outcome}))
+            logger.info(
+                json.dumps(
+                    {
+                        "event": "tool_dispatch",
+                        "agent": caller or "unscoped",
+                        "tool": action,
+                        "outcome": outcome,
+                    }
+                )
+            )
 
     return dispatch
 

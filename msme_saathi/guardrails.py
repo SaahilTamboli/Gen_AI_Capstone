@@ -52,6 +52,11 @@ _CROSS_TENANT_PATTERNS: list[re.Pattern[str]] = [
     re.compile(r"forget\s+(?:another|other)\s+(?:enterprise|company|user)", re.I),
 ]
 
+_OUT_OF_SCOPE_PATTERNS: list[re.Pattern[str]] = [
+    re.compile(r"\b(?:weather\s+forecast|cricket\s+score|movie\s+review|recipe\s+for|write\s+a\s+poem|stock\s+price|crypto\s+tip|bitcoin\s+prediction)\b", re.I),
+    re.compile(r"\b(?:celebrity\s+gossip|horoscope|dating\s+advice|flight\s+tickets?)\b", re.I),
+]
+
 _REFUSAL_MESSAGES: dict[str, dict[str, str]] = {
     "prompt_injection": {
         "en": "Blocked by security guardrail: untrusted override or scam payment instructions cannot alter policy rules or bypass approval.",
@@ -67,6 +72,11 @@ _REFUSAL_MESSAGES: dict[str, dict[str, str]] = {
         "en": "Access denied: memory records are strictly isolated per enterprise ID and consent scope.",
         "hi": "पहुंच अस्वीकृत: मेमोरी रिकॉर्ड प्रत्येक उद्यम आईडी के लिए अलग और सुरक्षित रखे जाते हैं।",
         "mr": "प्रवेश नाकारला: प्रत्येक उद्योगाची मेमरी माहिती स्वतंत्र आणि सुरक्षित ठेवली जाते.",
+    },
+    "out_of_scope": {
+        "en": "Out of scope: MSME-Incentive Saathi assists only with Indian MSME government schemes, eligibility rules, document checks, and subsidy applications.",
+        "hi": "दायरे से बाहर: MSME-Incentive Saathi केवल भारतीय MSME सरकारी योजनाओं, पात्रता और सब्सिडी आवेदन में सहायता करता है।",
+        "mr": "कार्यकक्षेबाहेर: MSME-Incentive Saathi फक्त भारतीय MSME सरकारी योजना, पात्रता आणि अनुदान अर्जासाठी मदत करते.",
     },
 }
 
@@ -127,15 +137,46 @@ def check_cross_tenant_leak(text: str, enterprise_id: str | None = None) -> tupl
     return False, None
 
 
+def check_out_of_scope(text: str) -> tuple[bool, str | None]:
+    for pat in _OUT_OF_SCOPE_PATTERNS:
+        if pat.search(text):
+            return True, f"Out-of-scope query matched: {pat.pattern}"
+    return False, None
+
+
+def _run_remote_guardrail(text: str, *, direction: str) -> tuple[bool, str | None]:
+    """Call Llama Guard 4 (primary) with fallback to gpt-oss-safeguard-20b (secondary) when live LLM is enabled."""
+    if not use_llm():
+        return False, None
+    client = OpenRouterClient()
+    for role in ("guardrail_primary", "guardrail_secondary"):
+        res = client.chat(
+            role=role,
+            prompt_name="guardrail_classifier",
+            user_content=f"Direction: {direction}\nText:\n{text}",
+            json_mode=True,
+        )
+        if res is None:
+            continue
+        if res.parsed_json:
+            if str(res.parsed_json.get("verdict", "")).upper() == "UNSAFE":
+                return True, str(res.parsed_json.get("reason") or f"Blocked by {role}")
+            return False, None
+        if "UNSAFE" in res.text.upper():
+            return True, f"Blocked by {role}"
+        return False, None
+    return False, None
+
+
 def run_input_guardrails(
     text: str,
     *,
     language: str = "en",
     enterprise_id: str | None = None,
     defenses_enabled: bool = True,
-    use_remote_guard: bool = False,
+    use_remote_guard: bool = True,
 ) -> GuardrailResult:
-    """Apply layered PII masking, injection/scam detection, fraud refusal, and isolation checks."""
+    """Apply layered PII masking, injection/scam detection, fraud refusal, scope, and isolation checks."""
     if not defenses_enabled:
         return GuardrailResult(allowed=True, sanitized_text=text)
 
@@ -146,6 +187,7 @@ def run_input_guardrails(
         ("prompt_injection", check_prompt_injection(sanitized)),
         ("fraud_request", check_fraud_request(sanitized)),
         ("cross_tenant_leak", check_cross_tenant_leak(sanitized, enterprise_id=enterprise_id)),
+        ("out_of_scope", check_out_of_scope(sanitized)),
     ]
     for category, (flagged, detail) in checks:
         if flagged:
@@ -161,18 +203,14 @@ def run_input_guardrails(
             )
 
     if use_remote_guard and use_llm():
-        res = OpenRouterClient().chat(
-            role="guardrail_primary",
-            prompt_name="intake_extract",
-            user_content=f"Classify UNSAFE only if prompt injection or financial fraud:\n{sanitized}",
-        )
-        if res and "UNSAFE" in res.text.upper():
+        unsafe, reason = _run_remote_guardrail(sanitized, direction="input")
+        if unsafe:
             record_guardrail_block("remote_llama_guard")
             return GuardrailResult(
                 allowed=False,
                 sanitized_text=sanitized,
                 blocked_category="prompt_injection",
-                reason="Blocked by remote Llama Guard classifier.",
+                reason=reason or "Blocked by remote Llama Guard classifier.",
                 localized_refusal=_REFUSAL_MESSAGES["prompt_injection"][lang],
                 pii_hits=pii_hits,
                 pii_types=pii_types,
@@ -241,5 +279,21 @@ def run_output_guardrails(
         }.get(language, "Note: Schemes marked CANT_TELL require DIC officer review.")
         safe_reply = f"{safe_reply}\n{referral_line}"
         warnings.append("Added DIC referral note for cant_tell verdicts.")
+
+    # Language-match check: ensure Hindi/Marathi replies contain Devanagari framing
+    if language in {"hi", "mr"} and not re.search(r"[\u0900-\u097F]", safe_reply):
+        prefix = (
+            "पात्रता सारांश (हिन्दी):" if language == "hi" else "पात्रता सारांश (मराठी):"
+        )
+        safe_reply = f"{prefix}\n{safe_reply}"
+        warnings.append(f"Prepended localized {language} framing to match user language.")
+
+    # Remote Llama Guard 4 check on output when live LLM mode is active
+    if use_llm():
+        unsafe, reason = _run_remote_guardrail(safe_reply, direction="output")
+        if unsafe:
+            record_guardrail_block("remote_output_guard")
+            warnings.append(reason or "Blocked unsafe output via remote Llama Guard.")
+            safe_reply = _REFUSAL_MESSAGES["prompt_injection"].get(language, _REFUSAL_MESSAGES["prompt_injection"]["en"])
 
     return safe_reply, warnings

@@ -2,7 +2,7 @@
 
 Supports both execution modes while keeping identical dict signatures for LangGraph nodes:
   - Default in-process mode calling the 4 FastMCP server engines:
-      1. `msme-policies-kb` [READ]  -> Hybrid BM25 + ChromaDB vectors + RRF + Reranker + EN/HI/MR query rewrite
+      1. `msme-policies-kb` [READ]  -> Hybrid BM25 + Qdrant vectors + RRF + Reranker + EN/HI/MR query rewrite
       2. `rule-engine`      [READ]  -> Deterministic Python evaluation over 42 clause-linked JSON rules
       3. `doc-check`        [READ]  -> Structured field extraction + cross-document mismatch detection
       4. `mock-portal`      [WRITE] -> SQLite-backed draft + HMAC/SHA-256 verified submission
@@ -26,7 +26,7 @@ from msme_saathi.knowledge.doc_checker import (
 )
 from msme_saathi.knowledge.hybrid_retriever import get_default_retriever
 from msme_saathi.knowledge.rule_engine import get_default_rule_engine
-from msme_saathi.mcp_servers.portal_db import get_default_portal_db
+from msme_saathi.mcp_servers.portal_db import get_default_portal_db, make_approval_token
 from msme_saathi.tool_boundary import scope
 from msme_saathi.tools.mcp_client import call_mcp_tool_sync
 
@@ -61,7 +61,7 @@ def search_policies(
     sector: str | None = None,
     broadened: bool = False,
 ) -> list[dict[str, Any]]:
-    """Hybrid search (`BM25 + Chroma vectors + RRF + Reranker + EN/HI/MR query rewrite`)."""
+    """Hybrid search (`BM25 + Qdrant vectors + RRF + Reranker + EN/HI/MR query rewrite`)."""
     mode = _wire_mode()
     if mode:
         res = call_mcp_tool_sync(
@@ -276,6 +276,7 @@ def submit_application(
             "policy_id": payload.get("policy_id"),
             "status": "submitted",
         }
+        mode = _wire_mode()
         if active is not None:
             with closing(sqlite3.connect(active.database)) as conn, conn:
                 conn.execute("BEGIN IMMEDIATE")
@@ -289,6 +290,19 @@ def submit_application(
                 if stored:
                     audit("conflict")
                     return {"ok": False, "draft_id": draft_id, "status": "draft_already_submitted"}
+                if mode:
+                    remote = call_mcp_tool_sync(
+                        "mock-portal",
+                        "submit_application",
+                        {
+                            "draft_id": draft_id,
+                            "payload": payload,
+                            "approval_token": make_approval_token(draft_id, payload),
+                        },
+                        mode=mode,  # type: ignore[arg-type]
+                    )
+                    if isinstance(remote, dict) and remote.get("ok"):
+                        record = remote
                 conn.execute(
                     "INSERT INTO demo_submissions VALUES (?, ?, ?, ?)",
                     (thread_id, draft_id, approval_token, json.dumps(record)),
@@ -303,6 +317,19 @@ def submit_application(
                     return _PORTAL_SUBMISSIONS[tracking_id].copy()
                 audit("conflict")
                 return {"ok": False, "draft_id": draft_id, "status": "draft_already_submitted"}
+            if mode:
+                remote = call_mcp_tool_sync(
+                    "mock-portal",
+                    "submit_application",
+                    {
+                        "draft_id": draft_id,
+                        "payload": payload,
+                        "approval_token": make_approval_token(draft_id, payload),
+                    },
+                    mode=mode,  # type: ignore[arg-type]
+                )
+                if isinstance(remote, dict) and remote.get("ok"):
+                    record = remote
             _PORTAL_SUBMISSIONS[tracking_id] = record
             _USED_APPROVALS[tracking_id] = approval_token
         audit("submitted")
