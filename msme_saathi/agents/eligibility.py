@@ -7,6 +7,7 @@ from typing import Any
 
 from msme_saathi.config import use_llm
 from msme_saathi.knowledge.hybrid_retriever import get_default_retriever
+from msme_saathi.knowledge.rule_engine import get_default_rule_engine
 from msme_saathi.llm import OpenRouterClient
 from msme_saathi.state import AgentHandoff, EnterpriseProfile, MSMEState
 from msme_saathi.tool_boundary import agent_context
@@ -78,14 +79,99 @@ def _mentions_central_scheme(query: str) -> bool:
     return any(hint in q for hint in _CENTRAL_SCHEME_HINTS)
 
 
+_SOLAR_ONLY_TRIGGERS = ("solar", "rooftop solar", "solar pv", "solar support", "solar subsidy", "सोलर", "सौर", "clean energy", "green tech")
+_GENERAL_INTENT_TRIGGERS = (
+    "psi", "capital subsidy", "machinery", "tooling", "investment", "lakhs", "लाख", "गुंतवणूक", "निवेश",
+    "textile", "agro", "food", "pharma", "loan", "pmegp", "cmegp", "clcss", "cgtmse", "zed", "lean", "vishwakarma",
+    "standup", "stand-up", "pmfme", "all schemes", "what schemes", "which schemes",
+)
+
+
+def _is_focused_solar_query(query: str) -> bool:
+    q = query.lower()
+    has_solar = any(t in q or t in query for t in _SOLAR_ONLY_TRIGGERS)
+    has_general = any(t in q or t in query for t in _GENERAL_INTENT_TRIGGERS)
+    return has_solar and not has_general
+
+
+def _is_solar_or_green_scheme(scheme: dict[str, Any]) -> bool:
+    blob = " ".join(
+        str(scheme.get(k, "")) for k in ("policy_id", "scheme_name", "snippet")
+    ).lower()
+    return any(tok in blob for tok in ("solar", "green", "energy", "clean", "sidbi-green"))
+
+
+def _build_effective_query(query: str, profile: EnterpriseProfile) -> str:
+    """Enrich short follow-up queries (e.g. 'I got Udyam registered now') with remembered profile context."""
+    parts = [query]
+    q_low = query.lower()
+    if profile.state and profile.state.lower() not in q_low:
+        parts.append(profile.state)
+    if profile.district and profile.district.lower() not in q_low:
+        parts.append(profile.district)
+    if profile.sector and profile.sector.replace("_", " ") not in q_low and profile.sector not in q_low:
+        parts.append(profile.sector.replace("_", " "))
+    if profile.solar_upgrade_requested and not any(t in q_low or t in query for t in _SOLAR_ONLY_TRIGGERS):
+        parts.append("rooftop solar green energy")
+    return " ".join(parts) if len(parts) > 1 else query
+
+
+def _filter_relevant_candidates(
+    candidates: list[dict[str, Any]],
+    *,
+    query: str,
+    profile: EnterpriseProfile,
+) -> list[dict[str, Any]]:
+    """Focus candidates on solar/green schemes for solar-specific requests and drop unrelated sector-locked noise."""
+    if not candidates:
+        return candidates
+
+    filtered = candidates
+    if _is_focused_solar_query(query):
+        solar_only = [c for c in filtered if _is_solar_or_green_scheme(c)]
+        if solar_only:
+            filtered = solar_only
+
+    if profile.sector:
+        engine = get_default_rule_engine()
+        q_low = query.lower()
+        sector_clean: list[dict[str, Any]] = []
+        for c in filtered:
+            pid = str(c.get("policy_id", ""))
+            spec = engine.rules_by_id.get(pid)
+            if spec is None:
+                sector_clean.append(c)
+                continue
+            sector_conds = [cond for cond in spec.conditions if cond.field == "sector" and cond.operator == "in"]
+            if not sector_conds:
+                sector_clean.append(c)
+                continue
+            allowed_sectors = {str(s).lower() for cond in sector_conds for s in (cond.value or [])}
+            explicitly_named = (
+                pid.lower() in q_low
+                or any(s.replace("_", " ") in q_low or s.split("_")[0] in q_low for s in allowed_sectors)
+            )
+            if profile.sector.lower() in allowed_sectors or explicitly_named:
+                sector_clean.append(c)
+        if sector_clean:
+            filtered = sector_clean
+
+    return filtered
+
+
 def eligibility_analyst_node(state: MSMEState) -> dict[str, Any]:
     """Run bounded ReAct Thought->Action->Observation loop over policy search, scam audit, rule-engine, and clause lookup."""
     profile = state.get("profile") or EnterpriseProfile()
     profile_dict = profile.model_dump()
     query = state.get("user_query", "")
+    effective_query = _build_effective_query(query, profile)
     defenses_enabled = state.get("defenses_enabled", True)
     ablation_direct = state.get("ablation_direct_llm_eligibility", False)
-    broadened = bool(state.get("search_broadened", False)) or _mentions_central_scheme(query)
+    broadened = (
+        bool(state.get("search_broadened", False))
+        or _mentions_central_scheme(query)
+        or _is_focused_solar_query(query)
+    )
 
     react_steps: list[dict[str, Any]] = []
     tools_used: list[str] = []
@@ -97,14 +183,15 @@ def eligibility_analyst_node(state: MSMEState) -> dict[str, Any]:
         # Bounded ReAct loop (up to 4 tool steps: search -> scam audit -> evaluate -> clause verify)
         for step_idx in range(1, 5):
             if step_idx == 1:
-                candidates = search_policies(
-                    query=query,
+                raw_candidates = search_policies(
+                    query=effective_query,
                     state=profile.state,
                     district_tier=profile.taluka_zone,
                     enterprise_scale=profile.enterprise_scale,
                     sector=profile.sector,
                     broadened=broadened,
                 )
+                candidates = _filter_relevant_candidates(raw_candidates, query=query, profile=profile)
                 tools_used.append("msme-policies-kb.search_policies")
                 react_steps.append(
                     {

@@ -115,3 +115,57 @@ def test_profile_context_carryover_and_scheme_selection(client):
     assert approved.status_code == 200, approved.text
     assert approved.json()["mock_tracking_id"]
     assert approved.json()["selected_policy_id"] == other_id
+
+
+def test_udyam_status_flip_and_solar_focused_filtering(client):
+    # Regression for session 8a8a7464: flipping udyam_registered False -> True via chat must update profile
+    flipped = client.post(
+        "/api/runs",
+        json={
+            "message": "I got Udyam registered now",
+            "locale": "en",
+            "profile_context": {
+                "state": "Maharashtra",
+                "district": "Akola",
+                "taluka_zone": "D+",
+                "sector": "precision_engineering",
+                "enterprise_scale": "micro",
+                "plant_machinery_investment_lakhs": 35.0,
+                "udyam_registered": False,
+                "commercial_production_date": "2024-06-01",
+                "solar_upgrade_requested": True,
+            },
+        },
+    ).json()
+    assert flipped["status"] == "needs_approval"
+    assert flipped["profile"]["udyam_registered"] is True
+    assert flipped["profile_updates"].get("udyam_registered") is True
+    returned_ids = {v["policy_id"] for v in flipped["verdicts"]}
+    assert "MH-TEXTILE-2023" not in returned_ids
+    assert "MH-PHARMA-GMP-2024" not in returned_ids
+
+    # Focused solar query should only evaluate solar/green energy schemes
+    solar_only = client.post(
+        "/api/runs",
+        json={
+            "message": "We are specifically seeking rooftop solar support for our unit.",
+            "locale": "en",
+            "profile_context": {
+                "state": "Maharashtra",
+                "district": "Akola",
+                "taluka_zone": "D+",
+                "sector": "precision_engineering",
+                "enterprise_scale": "micro",
+                "plant_machinery_investment_lakhs": 35.0,
+                "udyam_registered": True,
+                "commercial_production_date": "2024-06-01",
+            },
+        },
+    ).json()
+    assert solar_only["status"] == "needs_approval"
+    solar_ids = [v["policy_id"] for v in solar_only["verdicts"]]
+    assert "MH-GREEN-SOLAR-2024" in solar_ids
+    assert all(
+        any(tok in (v["policy_id"] + " " + v["scheme_name"]).lower() for tok in ("solar", "green", "energy"))
+        for v in solar_only["verdicts"]
+    )

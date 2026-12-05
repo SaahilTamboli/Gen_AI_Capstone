@@ -91,6 +91,7 @@ class MSMEState(TypedDict, total=False):
 
     # Profile & intake tracking
     profile: EnterpriseProfile
+    profile_updates: dict[str, Any]
     intake_done: bool
     intake_turns: int
     pending_missing_fields: list[str]

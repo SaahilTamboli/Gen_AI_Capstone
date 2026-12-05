@@ -127,6 +127,7 @@ class DemoRunner:
         values = snapshot.values or {}
         plan_view = DemoRunner._serialize_plan(values.get("plan"))
         profile_view = DemoRunner._serialize_profile(values.get("profile"))
+        profile_updates = values.get("profile_updates") or {}
         verdicts_view, name_by_id = DemoRunner._serialize_verdicts(values)
         doc_report = values.get("document_report") or {}
         mismatches = doc_report.get("mismatches", [])
@@ -141,6 +142,7 @@ class DemoRunner:
                     "question": value["question"],
                     "fields": value["fields"],
                     "profile": profile_view,
+                    "profile_updates": profile_updates,
                     "verdicts": verdicts_view,
                     "plan": plan_view,
                 }
@@ -153,6 +155,7 @@ class DemoRunner:
                     "interrupt_id": pending.id,
                     "draft": draft_view,
                     "profile": profile_view,
+                    "profile_updates": profile_updates,
                     "verdicts": verdicts_view,
                     "missing_documents": (value.get("document_report") or {}).get("missing_documents", []),
                     "mismatches": (value.get("document_report") or {}).get("mismatches", mismatches),
@@ -161,10 +164,11 @@ class DemoRunner:
                 }
             raise RunError(502, "unsupported_graph_interrupt")
         if snapshot.next:
-            return {"status": "interrupted", "profile": profile_view, "plan": plan_view}
+            return {"status": "interrupted", "profile": profile_view, "profile_updates": profile_updates, "plan": plan_view}
         return {
             "status": "completed",
             "profile": profile_view,
+            "profile_updates": profile_updates,
             "verdicts": verdicts_view,
             "mock_tracking_id": (values.get("submission_result") or {}).get("tracking_id"),
             "selected_policy_id": values.get("selected_policy_id"),

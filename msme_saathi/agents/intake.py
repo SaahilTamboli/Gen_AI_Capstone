@@ -50,75 +50,88 @@ def _detect_language(text: str, default: LanguageCode = "en") -> LanguageCode:
 
 
 def _extract_profile_fields(text: str, profile: EnterpriseProfile) -> EnterpriseProfile:
-    """Extract EnterpriseProfile attributes identically across EN, HI, and MR inputs."""
+    """Extract and update EnterpriseProfile attributes identically across EN, HI, and MR inputs.
+
+    Explicitly stated attributes in the new user message update existing profile values so
+    conversational corrections (e.g. "I got Udyam registered now") take effect immediately.
+    """
     normalized = normalize_digits(text)
     lower = normalized.lower()
     updates: dict[str, Any] = {}
 
-    if not profile.district:
-        for triggers, (dist, st, zone) in _DISTRICT_TO_STATE_ZONE.items():
-            if any(t in lower or t in normalized for t in triggers):
+    for triggers, (dist, st, zone) in _DISTRICT_TO_STATE_ZONE.items():
+        if any(t in lower or t in normalized for t in triggers):
+            if profile.district != dist:
                 updates["district"] = dist
-                if not profile.state:
-                    updates["state"] = st
-                if not profile.taluka_zone:
-                    updates["taluka_zone"] = zone
-                break
+            if profile.state != st:
+                updates["state"] = st
+            if profile.taluka_zone != zone:
+                updates["taluka_zone"] = zone
+            break
 
-    if not profile.state:
+    if "state" not in updates:
         if any(s in lower or s in normalized for s in ("maharashtra", "महाराष्ट्र")):
-            updates["state"] = "Maharashtra"
+            if profile.state != "Maharashtra":
+                updates["state"] = "Maharashtra"
         elif any(s in lower or s in normalized for s in ("gujarat", "गुजरात")):
-            updates["state"] = "Gujarat"
+            if profile.state != "Gujarat":
+                updates["state"] = "Gujarat"
 
-    if not profile.sector:
-        for triggers, sector_slug in _SECTOR_TRIGGERS:
-            if any(t in lower or t in normalized for t in triggers):
+    for triggers, sector_slug in _SECTOR_TRIGGERS:
+        if any(t in lower or t in normalized for t in triggers):
+            if profile.sector != sector_slug:
                 updates["sector"] = sector_slug
-                break
+            break
 
-    if profile.plant_machinery_investment_lakhs is None:
-        m = re.search(
-            r"(?:₹|rs\.?|inr)?\s*(\d+(?:\.\d+)?)\s*(?:lakhs?|lacs?|लाख|\bl\b)",
-            lower,
-        )
-        if m:
-            updates["plant_machinery_investment_lakhs"] = float(m.group(1))
+    m = re.search(
+        r"(?:₹|rs\.?|inr)?\s*(\d+(?:\.\d+)?)\s*(?:lakhs?|lacs?|लाख|\bl\b)",
+        lower,
+    )
+    if m:
+        inv_val = float(m.group(1))
+        if profile.plant_machinery_investment_lakhs != inv_val:
+            updates["plant_machinery_investment_lakhs"] = inv_val
 
-    if profile.annual_turnover_lakhs is None:
-        tm = re.search(r"turnover[^\d]{0,20}(\d+(?:\.\d+)?)\s*(?:lakhs?|lacs?|लाख)", lower)
-        if tm:
-            updates["annual_turnover_lakhs"] = float(tm.group(1))
+    tm = re.search(r"turnover[^\d]{0,20}(\d+(?:\.\d+)?)\s*(?:lakhs?|lacs?|लाख)", lower)
+    if tm:
+        turn_val = float(tm.group(1))
+        if profile.annual_turnover_lakhs != turn_val:
+            updates["annual_turnover_lakhs"] = turn_val
 
-    if profile.solar_upgrade_requested is None and any(
-        w in lower or w in normalized for w in ("solar", "सोलर", "सौर", "green tech", "clean energy")
-    ):
-        updates["solar_upgrade_requested"] = True
+    if any(w in lower or w in normalized for w in ("solar", "सोलर", "सौर", "green tech", "clean energy")):
+        if any(neg in lower or neg in normalized for neg in ("no solar", "without solar", "don't need solar", "not solar", "सोलर नाही", "सोलर नहीं")):
+            if profile.solar_upgrade_requested is not False:
+                updates["solar_upgrade_requested"] = False
+        elif profile.solar_upgrade_requested is not True:
+            updates["solar_upgrade_requested"] = True
 
-    if profile.udyam_registered is None and any(w in lower or w in normalized for w in ("udyam", "उद्यम")):
-        if any(neg in lower or neg in normalized for neg in ("not registered", "no udyam", "unregistered", "नाही", "नहीं")):
-            updates["udyam_registered"] = False
-        else:
+    if any(w in lower or w in normalized for w in ("udyam", "udyma", "उद्यम")):
+        if any(neg in lower or neg in normalized for neg in ("not registered", "no udyam", "unregistered", "without udyam", "नाही", "नहीं")):
+            if profile.udyam_registered is not False:
+                updates["udyam_registered"] = False
+        elif profile.udyam_registered is not True:
             updates["udyam_registered"] = True
 
-    if profile.enterprise_scale is None:
-        if any(w in lower or w in normalized for w in ("micro", "सूक्ष्म")):
+    if any(w in lower or w in normalized for w in ("micro", "सूक्ष्म")):
+        if profile.enterprise_scale != "micro":
             updates["enterprise_scale"] = "micro"
-        elif any(w in lower or w in normalized for w in ("medium", "मध्यम")):
+    elif any(w in lower or w in normalized for w in ("medium", "मध्यम")):
+        if profile.enterprise_scale != "medium":
             updates["enterprise_scale"] = "medium"
-        elif any(w in lower or w in normalized for w in ("small", "लघु", "लघू", "छोटा")):
+    elif any(w in lower or w in normalized for w in ("small", "लघु", "लघू", "छोटा")):
+        if profile.enterprise_scale != "small":
             updates["enterprise_scale"] = "small"
 
-    if profile.project_type is None:
-        if any(w in lower or w in normalized for w in ("greenfield", "new unit", "new project", "ग्रीनफील्ड", "नवीन युनिट", "नया यूनिट", "नवीन प्रकल्प")):
+    if any(w in lower or w in normalized for w in ("greenfield", "new unit", "new project", "ग्रीनफील्ड", "नवीन युनिट", "नया यूनिट", "नवीन प्रकल्प")):
+        if profile.project_type != "greenfield":
             updates["project_type"] = "greenfield"
-        elif any(w in lower or w in normalized for w in ("expansion", "upgrade", "upgrading", "tooling", "अपग्रेड", "विस्तार", "टूलिंग")):
+    elif any(w in lower or w in normalized for w in ("expansion", "upgrade", "upgrading", "tooling", "अपग्रेड", "विस्तार", "टूलिंग")):
+        if profile.project_type != "expansion":
             updates["project_type"] = "expansion"
 
-    if profile.commercial_production_date is None:
-        dm = re.search(r"\b(20\d{2}-\d{2}-\d{2})\b", normalized)
-        if dm:
-            updates["commercial_production_date"] = dm.group(1)
+    dm = re.search(r"\b(20\d{2}-\d{2}-\d{2})\b", normalized)
+    if dm and profile.commercial_production_date != dm.group(1):
+        updates["commercial_production_date"] = dm.group(1)
 
     merged = profile.model_copy(update=updates)
 
@@ -134,11 +147,12 @@ def _extract_profile_fields(text: str, profile: EnterpriseProfile) -> Enterprise
             llm_updates = {
                 k: v
                 for k, v in res.parsed_json.items()
-                if v is not None and hasattr(merged, k) and getattr(merged, k) is None
+                if v is not None and hasattr(merged, k) and getattr(merged, k) != v
             }
             if llm_updates:
                 try:
                     merged = EnterpriseProfile.model_validate(merged.model_dump() | llm_updates)
+                    updates.update(llm_updates)
                 except Exception:
                     pass
 
@@ -178,11 +192,19 @@ def intake_agent_node(state: MSMEState) -> dict[str, Any]:
                 ],
             }
 
+        before = profile.model_dump()
         extracted = _extract_profile_fields(guard.sanitized_text, profile)
+        after = extracted.model_dump()
+        changed = {
+            k: v
+            for k, v in after.items()
+            if k not in {"enterprise_id", "uploaded_documents"} and v is not None and before.get(k) != v
+        }
         return {
             "language": lang,
             "user_query": guard.sanitized_text,
             "profile": extracted,
+            "profile_updates": changed,
             "intake_done": True,
             "guardrail_blocked": False,
             "handoffs": [
@@ -190,7 +212,7 @@ def intake_agent_node(state: MSMEState) -> dict[str, Any]:
                     from_agent="intake_agent",
                     to_agent="supervisor_planner",
                     stage="profile",
-                    summary="Extracted typed EnterpriseProfile after input guardrails.",
+                    summary=f"Extracted typed EnterpriseProfile after input guardrails (updated: {list(changed.keys())}).",
                 )
             ],
         }

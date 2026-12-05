@@ -386,13 +386,26 @@ function renderViewIntoBubble(bubble, view) {
   const cantTell = verdicts.filter(v => v.verdict === 'cant_tell');
   const notEligible = verdicts.filter(v => v.verdict === 'not_eligible');
 
+  // Explicitly acknowledge any profile updates extracted from the user's latest message
+  const updates = view.profile_updates && typeof view.profile_updates === 'object'
+    ? Object.entries(view.profile_updates)
+    : [];
+  if (updates.length && !view.guardrail_blocked) {
+    const updateText = updates
+      .map(([k, v]) => `${FIELD_LABELS[k] || k.replaceAll('_', ' ')} → ${formatFieldValue(k, v)}`)
+      .join(' · ');
+    el(bubble, 'div', `Got it — updated your profile: ${updateText}`, 'profile-note');
+  }
+
   if (view.status === 'needs_input') {
-    const knownEntries = Object.entries(view.profile || {});
-    if (knownEntries.length) {
-      const knownSummary = knownEntries
-        .map(([k, v]) => `${FIELD_LABELS[k] || k}: ${formatFieldValue(k, v)}`)
-        .join(' · ');
-      el(bubble, 'div', `Profile noted so far: ${knownSummary}`, 'profile-note');
+    if (!updates.length) {
+      const knownEntries = Object.entries(view.profile || {});
+      if (knownEntries.length) {
+        const knownSummary = knownEntries
+          .map(([k, v]) => `${FIELD_LABELS[k] || k}: ${formatFieldValue(k, v)}`)
+          .join(' · ');
+        el(bubble, 'div', `Profile noted so far: ${knownSummary}`, 'profile-note');
+      }
     }
 
     el(bubble, 'h3', 'Just a quick detail before I confirm your eligible schemes');
