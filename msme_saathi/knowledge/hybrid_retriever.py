@@ -21,7 +21,7 @@ from pathlib import Path
 import re
 import sqlite3
 import threading
-from typing import Any
+from typing import Any, Sequence
 import uuid
 
 import httpx
@@ -35,7 +35,11 @@ from msme_saathi.config import (
     get_vector_persist_dir,
     use_openrouter_embeddings,
 )
-from msme_saathi.knowledge.ingestion import DEFAULT_CORPUS_PATH, PolicyCorpusIngestor
+from msme_saathi.knowledge.ingestion import (
+    DEFAULT_CORPUS_PATH,
+    DEFAULT_MYSCHEME_CORPUS_PATH,
+    PolicyCorpusIngestor,
+)
 from msme_saathi.knowledge.models import FlaggedSourceRecord, PolicyClauseChunk
 from msme_saathi.knowledge.query_rewriter import normalize_digits, rewrite_query
 
@@ -416,11 +420,13 @@ class HybridPolicyRetriever:
         include_multilingual_keywords: bool = True,
         use_openrouter: bool | None = None,
         embedding_model: str | None = None,
+        extra_corpus_paths: Sequence[str | Path] = (),
     ) -> None:
         self.include_multilingual_keywords = include_multilingual_keywords
         self.ingestor = PolicyCorpusIngestor(
             corpus_path=corpus_path,
             include_untrusted_for_audit=include_untrusted_for_audit,
+            extra_corpus_paths=extra_corpus_paths,
         )
         self.report = self.ingestor.ingest()
         self.chunks: list[PolicyClauseChunk] = self.ingestor.chunks
@@ -683,6 +689,7 @@ class HybridPolicyRetriever:
 
 
 _DEFAULT_RETRIEVER: HybridPolicyRetriever | None = None
+_DEFAULT_MYSCHEME_RETRIEVER: HybridPolicyRetriever | None = None
 
 
 def get_default_retriever() -> HybridPolicyRetriever:
@@ -691,3 +698,14 @@ def get_default_retriever() -> HybridPolicyRetriever:
     if _DEFAULT_RETRIEVER is None:
         _DEFAULT_RETRIEVER = HybridPolicyRetriever()
     return _DEFAULT_RETRIEVER
+
+
+def get_myscheme_retriever() -> HybridPolicyRetriever:
+    """Lazy singleton retriever indexing Prinsu's 147 official myscheme.gov.in schemes."""
+    global _DEFAULT_MYSCHEME_RETRIEVER
+    if _DEFAULT_MYSCHEME_RETRIEVER is None:
+        _DEFAULT_MYSCHEME_RETRIEVER = HybridPolicyRetriever(
+            corpus_path=DEFAULT_MYSCHEME_CORPUS_PATH,
+            include_untrusted_for_audit=False,
+        )
+    return _DEFAULT_MYSCHEME_RETRIEVER

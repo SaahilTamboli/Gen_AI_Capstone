@@ -85,6 +85,7 @@ scripts/
 ├── compare_memory.py         # Memory-On vs Memory-Off benchmark
 └── evaluate.py               # Role 4 CI evaluation gate
 docs/
+├── PROJECT_GUIDE.md          # What the project is, team role breakdown & step-by-step run walkthrough
 ├── EVALUATION_REPORT.md      # 6-section Capstone Evaluation Report (E1–E4, kappa, honest error analysis)
 ├── EXPERIMENT_LOG.md         # Chronological log (incl. ChromaDB pip-audit CVE fix -> Qdrant & Run 1->2)
 ├── ARCHITECTURE.md           # Full Mermaid + component flow diagram

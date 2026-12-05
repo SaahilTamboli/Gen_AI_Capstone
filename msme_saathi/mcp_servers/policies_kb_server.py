@@ -13,7 +13,11 @@ from typing import Any
 from mcp.server.fastmcp import FastMCP
 from mcp.types import ToolAnnotations
 
-from msme_saathi.knowledge.hybrid_retriever import get_default_retriever
+from msme_saathi.knowledge.hybrid_retriever import (
+    DEFAULT_MYSCHEME_CORPUS_PATH,
+    get_default_retriever,
+    get_myscheme_retriever,
+)
 from msme_saathi.mcp_servers.schemas import TOOL_PERMISSION_CATALOG
 
 READ_ANNOTATIONS = ToolAnnotations(
@@ -82,6 +86,8 @@ def create_policies_kb_mcp(host: str = "127.0.0.1", port: int = 8101) -> FastMCP
                     "error": {"code": "INVALID_INPUT", "message": "policy_id and clause_id are required."},
                 }
             res = get_default_retriever().get_policy_clause(policy_id=policy_id, clause_id=clause_id)
+            if res is None and policy_id.startswith("MYSCHEME-") and DEFAULT_MYSCHEME_CORPUS_PATH.exists():
+                res = get_myscheme_retriever().get_policy_clause(policy_id=policy_id, clause_id=clause_id)
             if res is None:
                 return {
                     "ok": False,
@@ -114,6 +120,8 @@ def create_policies_kb_mcp(host: str = "127.0.0.1", port: int = 8101) -> FastMCP
                     "error": {"code": "INVALID_INPUT", "message": "policy_id is required."},
                 }
             res = get_default_retriever().get_document_checklist(policy_id=policy_id)
+            if res is None and policy_id.startswith("MYSCHEME-") and DEFAULT_MYSCHEME_CORPUS_PATH.exists():
+                res = get_myscheme_retriever().get_document_checklist(policy_id=policy_id)
             if res is None:
                 return {
                     "ok": False,

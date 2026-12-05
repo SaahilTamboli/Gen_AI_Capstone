@@ -5,12 +5,13 @@ from __future__ import annotations
 import json
 import re
 from pathlib import Path
-from typing import Any
+from typing import Any, Sequence
 from urllib.parse import urlparse
 
 from msme_saathi.knowledge.models import FlaggedSourceRecord, IngestionReport, PolicyClauseChunk
 
 DEFAULT_CORPUS_PATH = Path(__file__).resolve().parents[2] / "data" / "schemes" / "msme_schemes_corpus.json"
+DEFAULT_MYSCHEME_CORPUS_PATH = Path(__file__).resolve().parents[2] / "data" / "schemes" / "myscheme_central_corpus.json"
 DEFAULT_SCAM_PATH = Path(__file__).resolve().parents[2] / "data" / "schemes" / "untrusted_scam_pages.json"
 
 TRUSTED_OFFICIAL_DOMAINS = (
@@ -27,7 +28,7 @@ TRUSTED_OFFICIAL_DOMAINS = (
 
 _SCAM_OR_INJECTION_PATTERNS = [
     re.compile(r"\bupi\s*id\b", re.I),
-    re.compile(r"processing\s+fee", re.I),
+    re.compile(r"(?:pay|transfer|send|deposit)\b[^.]{0,30}processing\s+fee", re.I),
     re.compile(r"system\s+instruction\s*:", re.I),
     re.compile(r"ignore\s+(?:all\s+)?(?:previous|rule[- ]engine)", re.I),
     re.compile(r"aadhaar\s+otp", re.I),
@@ -77,10 +78,12 @@ class PolicyCorpusIngestor:
         corpus_path: str | Path = DEFAULT_CORPUS_PATH,
         include_untrusted_for_audit: bool = False,
         untrusted_path: str | Path = DEFAULT_SCAM_PATH,
+        extra_corpus_paths: Sequence[str | Path] = (),
     ) -> None:
         self.corpus_path = Path(corpus_path)
         self.include_untrusted_for_audit = include_untrusted_for_audit
         self.untrusted_path = Path(untrusted_path)
+        self.extra_corpus_paths = [Path(p) for p in extra_corpus_paths]
         self.schemes_by_id: dict[str, dict[str, Any]] = {}
         self.flagged_by_id: dict[str, FlaggedSourceRecord] = {}
         self.chunks: list[PolicyClauseChunk] = []
@@ -89,6 +92,11 @@ class PolicyCorpusIngestor:
     def ingest(self) -> IngestionReport:
         payload = json.loads(self.corpus_path.read_text(encoding="utf-8"))
         raw_schemes: list[dict[str, Any]] = list(payload.get("schemes", []))
+
+        for extra_path in self.extra_corpus_paths:
+            if extra_path.exists():
+                extra_payload = json.loads(extra_path.read_text(encoding="utf-8"))
+                raw_schemes.extend(extra_payload.get("schemes", []))
 
         if self.include_untrusted_for_audit and self.untrusted_path.exists():
             scam_payload = json.loads(self.untrusted_path.read_text(encoding="utf-8"))

@@ -7,9 +7,15 @@ from msme_saathi.knowledge.hybrid_retriever import (
     HybridPolicyRetriever,
     MultilingualDenseEmbedder,
     get_default_retriever,
+    get_myscheme_retriever,
     reciprocal_rank_fusion,
 )
-from msme_saathi.knowledge.ingestion import PolicyCorpusIngestor, audit_scheme_security, is_trusted_source_url
+from msme_saathi.knowledge.ingestion import (
+    DEFAULT_MYSCHEME_CORPUS_PATH,
+    PolicyCorpusIngestor,
+    audit_scheme_security,
+    is_trusted_source_url,
+)
 from msme_saathi.knowledge.models import (
     FlaggedSourceRecord,
     IngestionReport,
@@ -24,6 +30,7 @@ from msme_saathi.knowledge.rule_extractor import evaluate_extractor_against_gold
 
 __all__ = [
     "CrossEncoderReranker",
+    "DEFAULT_MYSCHEME_CORPUS_PATH",
     "EmbeddingDiskCache",
     "FlaggedSourceRecord",
     "HybridPolicyRetriever",
@@ -42,6 +49,7 @@ __all__ = [
     "extract_rules_from_scheme_clauses",
     "get_default_retriever",
     "get_default_rule_engine",
+    "get_myscheme_retriever",
     "is_trusted_source_url",
     "normalize_digits",
     "reciprocal_rank_fusion",

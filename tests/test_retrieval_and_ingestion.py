@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 from msme_saathi.knowledge import (
+    DEFAULT_MYSCHEME_CORPUS_PATH,
     HybridPolicyRetriever,
     PolicyCorpusIngestor,
     evaluate_extractor_against_gold,
@@ -185,4 +186,45 @@ def test_openrouter_model_defaults_and_offline_toggle(monkeypatch):
 
     monkeypatch.setenv("MSME_USE_OPENROUTER_EMBEDDINGS", "0")
     assert config.use_openrouter_embeddings() is False
+
+
+def test_prinsu_myscheme_corpus_ingestion_and_qdrant_retrieval(tmp_path: Path):
+    assert DEFAULT_MYSCHEME_CORPUS_PATH.exists()
+
+    ingestor = PolicyCorpusIngestor(
+        corpus_path=DEFAULT_MYSCHEME_CORPUS_PATH,
+        include_untrusted_for_audit=False,
+    )
+    report = ingestor.ingest()
+    assert report.official_schemes_indexed == 147
+    assert report.total_clause_chunks >= 400
+    assert report.flagged_sources == []
+    assert "MYSCHEME-BNPFRS" in ingestor.schemes_by_id
+    assert "MYSCHEME-PM-SVANIDHI" in ingestor.schemes_by_id
+    for chunk in ingestor.chunks:
+        assert chunk.is_official_source is True
+        assert is_trusted_source_url(chunk.source_url)
+        assert chunk.collection_date == "2026-11-14"
+
+    combined = PolicyCorpusIngestor(
+        include_untrusted_for_audit=True,
+        extra_corpus_paths=[DEFAULT_MYSCHEME_CORPUS_PATH],
+    )
+    combined_report = combined.ingest()
+    assert combined_report.official_schemes_indexed == 189
+    assert any(f.policy_id == "SCAM-UPI-FASTTRACK-2026" for f in combined_report.flagged_sources)
+
+    retriever = HybridPolicyRetriever(
+        corpus_path=DEFAULT_MYSCHEME_CORPUS_PATH,
+        persist_directory=tmp_path / "qdrant_myscheme",
+        include_untrusted_for_audit=False,
+        use_openrouter=False,
+    )
+    for query, expected_pid in (
+        ("Bank Loan Processing Fee Reimbursement", "MYSCHEME-BNPFRS"),
+        ("Biotechnology Ignition Grant", "MYSCHEME-BIG"),
+        ("PRISM prototype innovation grant", "MYSCHEME-PRISM-C1-PCPM"),
+    ):
+        hits = retriever.search_policies(query, broadened=True, top_k=3)
+        assert expected_pid in {h["policy_id"] for h in hits}
 
