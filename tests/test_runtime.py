@@ -8,7 +8,7 @@ from msme_saathi.runtime import DemoRunner
 
 @pytest.fixture
 def client(monkeypatch, tmp_path):
-    monkeypatch.setattr(app.state, "runner", DemoRunner(tmp_path / "demo.sqlite"))
+    monkeypatch.setitem(app.state._state, "runner", DemoRunner(tmp_path / "demo.sqlite"))
     return TestClient(app)
 
 

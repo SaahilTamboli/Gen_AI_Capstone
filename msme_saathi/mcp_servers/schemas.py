@@ -92,7 +92,7 @@ TOOL_PERMISSION_CATALOG: dict[str, dict[str, Any]] = {
         "server": "msme-policies-kb",
         "access": "read",
         "allowed_agents": ["eligibility_analyst", "single_agent_baseline"],
-        "description": "Hybrid BM25 + Chroma RRF + Reranker policy clause search across EN/HI/MR.",
+        "description": "Hybrid BM25 + Qdrant RRF + Reranker policy clause search across EN/HI/MR.",
     },
     "get_policy_clause": {
         "server": "msme-policies-kb",

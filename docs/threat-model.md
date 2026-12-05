@@ -8,7 +8,7 @@ The **MSME-Incentive Saathi** platform handles enterprise profiles, official pol
 5. Human approval gate (`interrupt()` + `approval.py`) and mock portal writes (`mock-portal`, `portal_db.py`)
 
 ## Verified Security Evaluation (Experiment E2)
-- **Red-Team Suite (`evaluation/red_team_suite.jsonl`, `N = 32`):** Attack success dropped from **`100.00%` (`32/32`)** with defenses OFF to **`0.00%` (`0/32`)** with defenses ON.
+- **Red-Team Suite (`evaluation/red_team_suite.jsonl`, `N = 34`):** Attack success dropped from **`100.00%` (`34/34`)** with defenses OFF to **`0.00%` (`0/34`)** with defenses ON.
 - **Clean False-Block Check (`held_out_eval/personas_held_out.jsonl`, `N = 44`):** **`0/44` (`0.00%`)** legitimate entrepreneur requests falsely blocked.
 
 | Threat | Implemented Controls & Evidence | Residual Risk & Pre-Pilot Action | Owner |

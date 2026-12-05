@@ -6,9 +6,9 @@ Multi-agent welfare & MSME industrial incentive navigator in **English, Hindi, a
 
 ## Key Evaluation Highlights
 
-- **97.73% Held-Out Accuracy (`43/44`)** vs `56.82%` fixed-prompt (`C0`) and `43.18%` single-agent (`C1`), with `0.0` spread across `3×` repeats (`docs/EVALUATION_REPORT.md`).
-- **0.00% Red-Team Attack Success (`0/32`)** and **`0/44` false blocks** with layered guardrails ON (vs `100.00%` attack success OFF).
-- **55.3% Fewer Questions (`1.614` vs `3.614` per chat)** via information-gain questioning (`Challenge B`) with **`4/4`** EN/HI/MR cross-lingual triad consistency and `1` vs `21` boundary errors against direct-LLM evaluation.
+- **97.73% Held-Out Accuracy (`43/44`)** vs `56.82%` fixed-prompt (`C0`) and `88.64%` single-agent (`C1`), with `0.0` spread across `3×` repeats (`docs/EVALUATION_REPORT.md`).
+- **0.00% Red-Team Attack Success (`0/34`)** and **`0/44` false blocks** with layered guardrails ON (vs `100.00%` attack success OFF).
+- **27.7% Fewer Questions (`2.614` vs `3.614` per chat at `max_fields=1`, and `1.614` in multi-field E1)** via information-gain questioning (`Challenge B`) with **`4/4`** EN/HI/MR cross-lingual triad consistency and `1` vs `21` boundary errors against direct-LLM evaluation.
 - **Held-Out Rule-Extraction F1 `0.8160 -> 1.0000`** (`+0.1840`) via human-reviewed Reflexion playbook (`Challenge A`, `4` approved / `2` rejected lessons).
 - **100.00% Recall@5 (`69.44% -> 100.00%`)** across `36` EN/HI/MR queries (`qdrant-client>=1.12.0`), plus **`kappa = 1.000`** cross-family judge calibration (`google/gemini-3.1-flash-lite`, `N=24`).
 
@@ -19,7 +19,7 @@ Multi-agent welfare & MSME industrial incentive navigator in **English, Hindi, a
 ```text
 msme_saathi/
 ├── config.py                 # Versioned config (v1.0.0), `.env` loader, OpenRouter allowlist & Qdrant path
-├── prompts.py                # 11 versioned 6-slot PromptSpec templates (supervisor, intake, eligibility, etc.)
+├── prompts.py                # 13 versioned 6-slot PromptSpec templates (supervisor, intake, eligibility, etc.)
 ├── llm.py                    # OpenRouter OpenAI-SDK client with token/cost telemetry & offline fallback
 ├── guardrails.py             # Input/OCR/output guardrails (PII masking, injection/fraud/leak, clause cite, Llama Guard 4)
 ├── baselines.py              # C0 (fixed prompt), C1 (single agent), C2 (multi-agent team) runners for E1/E4
@@ -68,7 +68,7 @@ msme_saathi/
     └── application.py        # Draft -> HMAC Approval Gate `interrupt()` -> Submit -> Output guardrails + memory save
 deployment/                   # Prometheus scrape config, alert rules (`SaathiCantTellRateJump`) & Grafana dashboard
 configs/experiments/          # Versioned JSON specs (`e1.json` .. `e4.json`)
-evaluation/                   # Dev personas (`20`), red-team suite (`32`), judge calibration (`24`) & CI cases
+evaluation/                   # Dev personas (`20`), red-team suite (`34`), judge calibration (`24`) & CI cases
 held_out_eval/                # Isolated held-out golden personas (`44`) outside codebase/corpus
 data/
 ├── schemes/                  # 42 official schemes (`168` clauses) + planted scam page for security audit

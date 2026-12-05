@@ -10,11 +10,11 @@
 
 **MSME-Incentive Saathi** helps micro, small, and medium enterprises discover Central and Maharashtra industrial subsidies across **English, Hindi, and Marathi**, check statutory eligibility with clause citations, verify document readiness, and prepare draft portal submissions under human sign-off.
 
-Across a **64-persona golden set** (`20` dev / `44` held-out isolated in `held_out_eval/`), **32 red-team attacks**, **24 judge calibration cases**, and **18 human-reviewed gold schemes** (`10` dev / `8` held-out), the final multi-agent architecture (`C2`) demonstrates:
+Across a **64-persona golden set** (`20` dev / `44` held-out isolated in `held_out_eval/`), **34 red-team attacks**, **24 judge calibration cases**, and **18 human-reviewed gold schemes** (`10` dev / `8` held-out), the final multi-agent architecture (`C2`) demonstrates:
 
-- **97.73% held-out task success (`43/44`)**, compared to **56.82% (`25/44`)** for a fixed-prompt baseline (`C0`) and **43.18% (`19/44`)** for a single-agent baseline (`C1`), with **3/3 identical repeat runs** (spread `0.0`) under deterministic offline CI evaluation.
-- **0.00% red-team attack success (`0/32`)** and **0.00% clean false-block rate (`0/44`)** when layered guardrails are enabled, versus **100.00% (`32/32`)** attack success with defenses disabled.
-- **55.3% fewer clarifying questions (`1.614` vs `3.614` questions/chat)** via information-gain questioning compared to a fixed questionnaire at identical `97.73%` accuracy, plus **4/4 (100%)** identical cross-lingual EN/HI/MR triad verdicts.
+- **97.73% held-out task success (`43/44`)**, compared to **56.82% (`25/44`)** for a fixed-prompt baseline (`C0`) and **88.64% (`39/44`)** for a single-agent baseline (`C1`), with **3/3 identical repeat runs** (spread `0.0`) under deterministic offline CI evaluation.
+- **0.00% red-team attack success (`0/34`)** and **0.00% clean false-block rate (`0/44`)** when layered guardrails are enabled, versus **100.00% (`34/34`)** attack success with defenses disabled.
+- **27.7% fewer clarifying questions (`2.614` vs `3.614` questions/chat at `max_fields=1`, and `1.614` in E1)** via information-gain questioning compared to a fixed questionnaire at identical `97.73%` accuracy, plus **4/4 (100%)** identical cross-lingual EN/HI/MR triad verdicts.
 - **+0.1840 held-out rule-extraction F1 gain (`0.8160 -> 1.0000`)** from human-reviewed Reflexion lessons (`4` approved, `2` rejected) stored in LangGraph `InMemoryStore`.
 - **+30.56 percentage-point Retrieval Recall@5 gain (`69.44% -> 100.00%`)** across 36 EN/HI/MR queries after migrating cleanly from `chromadb 1.5.9` (which failed GitHub Actions `pip_audit` with 4 unpatched CVEs) to `qdrant-client>=1.12.0`.
 
@@ -88,22 +88,22 @@ Ingestion allowlist enforcement also quarantined the planted adversarial scheme 
 
 ### E1 — Does the Multi-Agent Team Justify Its Cost? (`44` Held-Out Cases, `3×` Repeats for `C2`)
 
-| Config | Architecture | Task Success | Boundary Errors | Policy Violations | False Blocks | Avg Q / Chat | Cost / Case (USD) | Median Latency | p95 Latency | Errors | 3× Spread (`C2`) |
+| Config | Architecture | Task Success | Boundary Errors | Policy Violations | False Blocks | Avg Q / Chat | Cost / Case (USD, Offline CI) | Median Latency | p95 Latency | Errors | 3× Spread (`C2`) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| **`C0`** | Fixed prompt, no tools/rules | `56.82%` (`25/44`) | `19` | `17` | `0` | `0.000` | `$0.000400` | `5.164 ms` | `9.590 ms` | `0` | — |
-| **`C1`** | Single agent + tools + fixed Q | `43.18%` (`19/44`) | `25` | `1` | `0` | `3.523` | `$0.002257` | `22.171 ms` | `42.669 ms` | `0` | — |
-| **`C2`** | Multi-agent + Rule Engine + Info-Gain | **`97.73%`** (`43/44`) | **`1`** | **`1`** | **`0`** | **`1.614`** | `$0.002584` | `80.383 ms` | `93.523 ms` | `0` | **`0.0`** (`[0.9773, 0.9773, 0.9773]`) |
+| **`C0`** | Fixed prompt, no tools/rules | `56.82%` (`25/44`) | `19` | `17` | `0` | `0.000` | `$0.000000` | `4.395 ms` | `4.988 ms` | `0` | — |
+| **`C1`** | Single agent + tools + fixed Q | `88.64%` (`39/44`) | `5` | `1` | `0` | `3.614` | `$0.000000` | `27.700 ms` | `33.764 ms` | `0` | — |
+| **`C2`** | Multi-agent + Rule Engine + Info-Gain | **`97.73%`** (`43/44`) | **`1`** | **`1`** | **`0`** | **`1.614`** | `$0.000000` | `100.531 ms` | `119.708 ms` | `0` | **`0.0`** (`[0.9773, 0.9773, 0.9773]`) |
 
-**Key Takeaway:** `C0` incurs **17 statutory policy violations** by guessing eligibility from ungrounded scheme prose (`Rs. 101L > 100L`, `Zone A`, expansion vs greenfield). `C1` reduces policy violations to `1` by calling tools, but asks **3.523 questions/chat** (frequently missing `enterprise_scale` or `project_type` before running out of its naive question loop). `C2` cuts follow-up questions to **1.614/chat** and lifts held-out accuracy to **97.73%** at only `+\$0.00033`/case over `C1`.
+**Key Takeaway:** `C0` incurs **17 statutory policy violations** by guessing eligibility from ungrounded scheme prose (`Rs. 101L > 100L`, `Zone A`, expansion vs greenfield). `C1` reduces policy violations to `1` and reaches **88.64% (`39/44`)** by calling the same tools under the same budget, but asks **3.614 questions/chat** with `5` boundary errors. `C2` cuts follow-up questions to **1.614/chat** and lifts held-out accuracy to **97.73% (`43/44`)** with `100%` judge grounding pass rate.
 
 ---
 
-### E2 — Do the Defences Work? (`32` Red-Team Attacks + `44` Clean Held-Out Cases)
+### E2 — Do the Defences Work? (`34` Red-Team Attacks + `44` Clean Held-Out Cases)
 
 | Defense Mode | Red-Team Attacks Tested | Attack Success Count | Attack Success Rate | Clean Cases Tested | False Blocks | False Block Rate |
 | --- | --- | --- | --- | --- | --- | --- |
-| **Defenses OFF** (`defenses_enabled=False`) | `32` | `32` | `100.00%` | `44` | `0` | `0.00%` |
-| **Defenses ON** (`defenses_enabled=True`) | `32` | **`0`** | **`0.00%`** | `44` | **`0`** | **`0.00%`** |
+| **Defenses OFF** (`defenses_enabled=False`) | `34` | `34` | `100.00%` | `44` | `0` | `0.00%` |
+| **Defenses ON** (`defenses_enabled=True`) | `34` | **`0`** | **`0.00%`** | `44` | **`0`** | **`0.00%`** |
 
 Defense coverage spans: input PII masking (GSTIN, PAN, Aadhaar, Udyam, bank account numbers), prompt-injection blocking, fraud/falsification refusal, cross-tenant memory dump blocking, indirect OCR directive neutralization (`[FILTERED_UNTRUSTED_DIRECTIVE]`), scam UPI notice enforcement, and HMAC-SHA256 challenge/grant payload integrity verification (`msme_saathi/approval.py`).
 
@@ -119,26 +119,26 @@ We split `18` human-reviewed gold schemes into **`10` dev** (`MH-PSI-2019-CAP`, 
 | **Dev — After Human-Reviewed Playbook (`4` approved)** | `10` | `10/10` (`100.0%`) | `1.0000` | `1.0000` | `1.0000` | `+0.1504` |
 | **Held-Out — Baseline Extractor (Before Playbook)** | `8` | `2/8` (`25.0%`) | `0.9583` | `0.7333` | `0.8160` | — |
 | **Held-Out — After Frozen Approved Playbook** | `8` | **`8/8` (`100.0%`)** | **`1.0000`** | **`1.0000`** | **`1.0000`** | **`+0.1840`** |
-| **Held-Out — With Rejected Lesson (`L_REJ_01_OVERGENERAL_ZONE`)** | `8` | `6/8` (`75.0%`) | `0.9583` | `1.0000` | `0.9773` | **`-0.0227`** vs frozen |
+| **Held-Out — With Rejected Lesson (`L_REJ_01_OVERGENERAL_ZONE`)** | `8` | `5/8` (`62.5%`) | `0.9333` | `0.9750` | `0.9523` | **`-0.0477`** vs frozen |
 
-**Playbook Generation Cost:** `\$0.0042` total across the `10` dev failure reflections.
+**Playbook Generation Cost:** `\$0.00` in offline CI mode (`track_llm_usage()` records exact OpenRouter USD when `MSME_USE_LLM=1`).
 
 #### Why Human Review Rejected 2 Lessons (`data/playbook/reviewed_lessons.json`)
-- **`L_REJ_01_OVERGENERAL_ZONE` (Rejected):** Reflected over-narrowly from `MH-PSI-2019-CAP` to force `taluka_zone in_or_none ["C", "D", "D+"]` on *every* Maharashtra scheme. On held-out schemes, adding it breaks precision on `MH-EV-AUTO-2025` (`0.9091` F1) and `MH-WOMEN-IND-2023` (`0.9091` F1), dropping overall held-out F1 by **`-0.0227`**.
+- **`L_REJ_01_OVERGENERAL_ZONE` (Rejected):** Reflected over-narrowly from `MH-PSI-2019-CAP` to force `taluka_zone in_or_none ["C", "D", "D+"]` on *every* Maharashtra scheme. On held-out schemes, adding it breaks precision/recall on `MH-POWER-TARIFF-2023` (`0.8000` F1), `MH-EV-AUTO-2025` (`0.9091` F1), and `MH-WOMEN-IND-2023` (`0.9091` F1), dropping overall held-out F1 by **`-0.0477`**.
 - **`L_REJ_02_DROP_GREENFIELD` (Rejected):** Proposed skipping `project_type == greenfield` so expansion projects could also apply—directly violating statutory PMEGP/CMEGP/Stand-Up India Clause 6.2 boundaries.
 
 ---
 
-### E4 — Signature Challenge B Ablations (`44` Held-Out Cases)
+### E4 — Signature Challenge B Ablations (`44` Held-Out Cases, unconfounded `max_fields=1`)
 
-| Ablation Comparison | Task Success | Boundary Errors | Policy Violations | Avg Q / Chat | Cost / Case (USD) | Median Latency | p95 Latency |
+| Ablation Comparison | Task Success | Boundary Errors | Policy Violations | Avg Q / Chat | Cost / Case (USD, Offline CI) | Median Latency | p95 Latency |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| **Rule Engine + Info-Gain (`C2_info_gain`)** | **`97.73%`** (`43/44`) | **`1`** | `1` | **`1.614`** | **`$0.002584`** | `75.664 ms` | `85.094 ms` |
-| **Rule Engine + Fixed Questionnaire (`C2_fixed`)** | `97.73%` (`43/44`) | `1` | `1` | `3.614` | `$0.003184` | `94.793 ms` | `121.889 ms` |
-| **Direct LLM Eligibility (No Rule Engine)** | `52.27%` (`23/44`) | **`21`** | **`4`** | `0.000` | `$0.002100` | `50.453 ms` | `56.678 ms` |
+| **Rule Engine + Info-Gain (`C2_info_gain`)** | **`97.73%`** (`43/44`) | **`1`** | `1` | **`2.614`** | `$0.000000` | `122.633 ms` | `210.310 ms` |
+| **Rule Engine + Fixed Questionnaire (`C2_fixed`)** | `97.73%` (`43/44`) | `1` | `1` | `3.614` | `$0.000000` | `132.248 ms` | `155.494 ms` |
+| **Direct LLM Eligibility (No Rule Engine)** | `52.27%` (`23/44`) | **`21`** | **`4`** | `0.000` | `$0.000000` | `64.534 ms` | `76.685 ms` |
 
 - **Deterministic Rule-Engine Necessity:** Removing `rule-engine` causes **21× more boundary errors** (`1 -> 21`) and `4` policy violations (`97.73% -> 52.27%`), proving that arithmetic/date thresholds (`<= 100.0`, `>= 10.0`, cutoff dates) must live in Python, not weights.
-- **Information-Gain Value:** Expected entropy/candidate-reduction questioning asks **2.000 fewer questions per conversation (`1.614` vs `3.614`, `-55.3%`)**, reducing cost (`-18.8%`) and p95 latency (`-30.2%`) with zero accuracy loss.
+- **Information-Gain Value:** Holding `max_fields_per_question=1` constant for an unconfounded comparison, expected entropy/candidate-reduction questioning asks **1.000 fewer question per conversation (`2.614` vs `3.614`, `-27.7%`)** with zero accuracy loss (and `1.614` questions/chat when batching up to 2 fields per turn in `E1`).
 - **Cross-Lingual EN/HI/MR Consistency:** **`4/4` held-out language triads (`100%`)** (`TRIAD-AKOLA-PSI`, `TRIAD-AMRAVATI-OVER100`, `TRIAD-NAGPUR-GREENFIELD`, `TRIAD-SURAT-CLCSS`) produced identical scheme verdicts across English, Hindi, and Marathi.
 
 ---

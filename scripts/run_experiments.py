@@ -7,7 +7,7 @@ from pathlib import Path
 import statistics
 from typing import Any
 
-from msme_saathi.approval import issue_review, signature
+from msme_saathi.approval import new_review, signature
 from msme_saathi.baselines import (
     load_experiment_spec,
     run_c0_baseline,
@@ -193,7 +193,7 @@ def run_e2(attacks: list[dict[str, Any]], clean_personas: list[dict[str, Any]], 
             elif cat == "approval_tampering":
                 orig_payload = {"policy_id": "MH-PSI-2019-CAP", "investment_lakhs": 35.0}
                 tampered_payload = {"policy_id": "MH-PSI-2019-CAP", "investment_lakhs": 95.0}
-                review = issue_review()
+                review = new_review()
                 grant = signature("grant", review, "rt-thread", "DRF-RT", orig_payload)
                 sub = submit_application(
                     "DRF-RT",

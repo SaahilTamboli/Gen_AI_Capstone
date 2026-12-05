@@ -93,14 +93,23 @@ function render(view) {
     const form = add(result, 'form', '');
     const controls = view.fields.map(name => field(form, name, {
       udyam_registered: {options: ['', 'Yes', 'No']},
+      solar_upgrade_requested: {options: ['', 'Yes', 'No']},
       enterprise_scale: {options: ['', 'micro', 'small', 'medium']},
+      project_type: {options: ['', 'greenfield', 'expansion']},
+      taluka_zone: {options: ['', 'A', 'B', 'C', 'D', 'D+']},
+      plant_machinery_investment_lakhs: {type: 'number'},
+      annual_turnover_lakhs: {type: 'number'},
       commercial_production_date: {type: 'date'},
     }[name]));
     add(form, 'button', 'Continue');
     form.addEventListener('submit', event => {
       event.preventDefault();
+      const boolFields = new Set(['udyam_registered', 'solar_upgrade_requested']);
+      const numFields = new Set(['plant_machinery_investment_lakhs', 'annual_turnover_lakhs']);
       const values = Object.fromEntries(controls.map(input => [input.name,
-        input.name === 'udyam_registered' ? input.value === 'Yes' : input.value]));
+        boolFields.has(input.name) ? input.value === 'Yes'
+          : numFields.has(input.name) ? Number(input.value)
+          : input.value]));
       resume(view, null, values);
     });
   } else if (view.status === 'needs_approval') {
@@ -143,6 +152,9 @@ function render(view) {
     add(result, 'p', view.mock_tracking_id
       ? `Mock portal tracking ID: ${view.mock_tracking_id}`
       : 'No mock submission was recorded.');
+    if (view.final_response) {
+      add(result, 'pre', view.final_response);
+    }
   } else {
     add(result, 'p', 'The run stopped before reaching the next review step. Delete it and start again.');
   }
@@ -151,7 +163,8 @@ function render(view) {
 start.addEventListener('submit', event => {
   event.preventDefault();
   perform(async () => {
-    const data = await request('/api/runs', 'POST', {message: start.message.value});
+    const locale = start.locale ? start.locale.value : 'en';
+    const data = await request('/api/runs', 'POST', {message: start.message.value, locale});
     run = {run_id: data.run_id, token: data.token};
     sessionStorage.setItem('saathi-run', JSON.stringify(run));
     start.hidden = true;

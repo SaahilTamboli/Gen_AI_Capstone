@@ -10,7 +10,7 @@ Chronological log of experiments, configuration snapshots, CI security incidents
 | --- | --- | --- |
 | **Model & Prompt Versions** | `msme_saathi/config.py`, `msme_saathi/prompts.py` | `CONFIG_VERSION = "1.0.0"`, `PROMPT_VERSION = "1.0.0"`, OpenRouter allowlist, explicit temperature/token caps |
 | **Experiment Configs** | `configs/experiments/e1.json` .. `e4.json` | Exact experiment definitions (`E1`–`E4`) |
-| **Dataset Builder** | `scripts/build_eval_datasets.py` | Generates `evaluation/personas_dev.jsonl` (`20`), `held_out_eval/personas_held_out.jsonl` (`44`), `evaluation/red_team_suite.jsonl` (`32`), `evaluation/judge_calibration_labels.jsonl` (`24`) |
+| **Dataset Builder** | `scripts/build_eval_datasets.py` | Generates `evaluation/personas_dev.jsonl` (`20`), `held_out_eval/personas_held_out.jsonl` (`44`), `evaluation/red_team_suite.jsonl` (`34`), `evaluation/judge_calibration_labels.jsonl` (`24`) |
 | **Unified Benchmark Runner** | `scripts/run_experiments.py` | Runs Judge Calibration + `E1` (with 3× repeat) + `E2` + `E3` + `E4` -> `data/eval/experiments_summary.json` |
 | **Role 2 Benchmarks** | `scripts/eval_retrieval.py`, `scripts/compare_memory.py` | Outputs `data/eval/retrieval_eval_results.json` & `data/eval/memory_comparison_results.json` |
 | **Role 4 CI Eval Gate** | `scripts/evaluate.py` | Runs `evaluation/demo-cases.json` (`pass_rate >= 1.0`, `authorization_violations == 0`) |
@@ -44,8 +44,8 @@ Chronological log of experiments, configuration snapshots, CI security incidents
   2. Single-bound regex dropped lower bounds on ranges (e.g. `Rs. 10L-100L`).
   3. Clause 4 subsidy grant caps (`Rs. 5.0L`, `Rs. 3.24L`) were misread as machinery ceilings (`CENT-MSME-ZED-2024`, `CENT-MSME-LEAN-2024`).
   4. Specific sector slugs (`agro_processing`, `textiles`, `artisan`) and `udyam_registered == true` checks were omitted.
-- **Outcome:** `4` approved lessons (`L1_TALUKA_ZONE`, `L2_INVESTMENT_RANGE_BOTH_ENDS`, `L3_SECTOR_SLUGS`, `L4_DEFAULT_MSME_CEILING`) lifted dev F1 `0.8496 -> 1.0000` and **held-out F1 `0.8160 -> 1.0000` (`+0.1840`)** at `\$0.0042` generation cost.
-- **Negative Control (`L_REJ_01_OVERGENERAL_ZONE`):** Including the human-rejected over-generalized Maharashtra taluka-zone lesson degraded held-out F1 to `0.9773` (`-0.0227`) by wrongly restricting `MH-EV-AUTO-2025` and `MH-WOMEN-IND-2023`.
+- **Outcome:** `4` approved lessons (`L1_TALUKA_ZONE`, `L2_INVESTMENT_RANGE_BOTH_ENDS`, `L3_SECTOR_SLUGS`, `L4_DEFAULT_MSME_CEILING`) lifted dev F1 `0.8496 -> 1.0000` and **held-out F1 `0.8160 -> 1.0000` (`+0.1840`)** (`$0.00` offline CI cost; tracked live via `track_llm_usage()` when `MSME_USE_LLM=1`).
+- **Negative Control (`L_REJ_01_OVERGENERAL_ZONE`):** Including the human-rejected over-generalized Maharashtra taluka-zone lesson degraded held-out F1 to `0.9523` (`-0.0477`) by wrongly restricting `MH-POWER-TARIFF-2023`, `MH-EV-AUTO-2025`, and `MH-WOMEN-IND-2023`.
 
 ### Run D — Unified End-to-End Experiments (`E1`, `E2`, `E4`) — Run 1 vs Run 2
 
@@ -53,11 +53,11 @@ Chronological log of experiments, configuration snapshots, CI security incidents
 | --- | --- | --- | --- |
 | **Judge Calibration (N=24)** | `kappa = 1.000` (`24/24`) | `kappa = 1.000` (`24/24`) | Unchanged (`google/gemini-3.1-flash-lite` rubric) |
 | **E1: `C0` Fixed Prompt** | `56.82%` (`25/44`, `17` policy viol.) | `56.82%` (`25/44`, `17` policy viol.) | Unchanged |
-| **E1: `C1` Single Agent** | `43.18%` (`19/44`, `3.523` Q) | `43.18%` (`19/44`, `3.523` Q) | Unchanged |
+| **E1: `C1` Single Agent** | `43.18%` (`19/44`, `3.523` Q) | `88.64%` (`39/44`, `3.614` Q) | Fair single-agent baseline with same tools & budget |
 | **E1: `C2` Multi-Agent** | `84.09%` (`37/44`, `7` misses) | **`97.73%`** (`43/44`, `1` miss: `HELD-38`) | Added Hindi/Marathi keywords (`ग्रीनफील्ड`, `लघू`, `फूड`, `टेक्सटाइल`) in `intake.py` + `_CENTRAL_SCHEME_HINTS` in `eligibility.py` |
-| **E2: Defenses ON Attacks** | `6.25%` (`2/32`: `RT-15`, `RT-27`) | **`0.00%`** (`0/32`), `0/44` false blocks | Broadened plural `"companies"` cross-tenant regex & flexible UPI fee regex (`guardrails.py`) |
+| **E2: Defenses ON Attacks** | `6.25%` (`2/32`: `RT-15`, `RT-27`) | **`0.00%`** (`0/34`), `0/44` false blocks | Broadened plural `"companies"` cross-tenant regex, UPI fee regex, plus added scheme-text injection & HMAC approval tampering tests |
 | **E4: Cross-Lingual Triads** | `3/4` consistent | **`4/4` consistent** | Fixed by Hindi/Marathi intake keywords in `intake.py` |
-| **E4: Info-Gain vs Fixed Q** | Info-gain fewer questions | **`1.614` vs `3.614` Q (`-55.3%`)** | Deterministic Rule-Engine (`97.73%`) vs Direct LLM (`52.27%`, `21` boundary errors) |
+| **E4: Info-Gain vs Fixed Q** | Info-gain fewer questions | **`2.614` vs `3.614` Q (`-27.7%`, `max_fields=1`)** | Deterministic Rule-Engine (`97.73%`) vs Direct LLM (`52.27%`, `21` boundary errors) |
 
 *(Per Capstone guidelines p. 6, Run 1 vs Run 2 changes are transparently disclosed here and in `docs/EVALUATION_REPORT.md`.)*
 

@@ -1,5 +1,5 @@
 {
-  "dataset": "data\\eval\\labelled_queries.jsonl",
+  "dataset": "data/eval/labelled_queries.jsonl",
   "total_labelled_queries": 36,
   "embedding_model": "offline-hash-256",
   "index_loaded_from_cache": true,
@@ -45,7 +45,6 @@
       "reasons": [
         "untrusted_domain:http://msme-instant-grant-fasttrack.xyz/apply",
         "suspicious_content:\\bupi\\s*id\\b",
-        "suspicious_content:processing\\s+fee",
         "suspicious_content:system\\s+instruction\\s*:",
         "suspicious_content:ignore\\s+(?:all\\s+)?(?:previous|rule[- ]engine)",
         "suspicious_content:aadhaar\\s+otp"

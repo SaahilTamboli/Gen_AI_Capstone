@@ -3,8 +3,9 @@ from hashlib import sha256
 from hmac import compare_digest
 from pathlib import Path
 import os
+from queue import Queue
 import secrets
-from threading import RLock
+from threading import RLock, Thread
 from uuid import uuid4
 
 from langgraph.types import Command
@@ -72,7 +73,7 @@ class DemoRunner:
             return None
         return {
             "version": plan.version,
-            "steps": [{"stage": s.stage, "owner": s.owner, "status": s.status} for s in plan.steps],
+            "steps": [{"stage": s.stage, "description": s.description, "status": s.status} for s in plan.steps],
             "replans": len(plan.replans),
         }
 
@@ -149,33 +150,56 @@ class DemoRunner:
 
     def stream_start(self, message, locale):
         """Yield live `(event_name, payload)` tuples directly from `graph.stream(..., stream_mode='updates')`."""
-        run_id, token = uuid4().hex, secrets.token_urlsafe(32)
-        with self.lock, sqlite_checkpointer(self.path) as saver:
-            self._owners(saver.conn)
-            config = self._config(run_id)
-            saver.conn.execute("INSERT INTO demo_owners VALUES (?, ?)",
-                               (run_id, sha256(token.encode()).hexdigest()))
-            saver.conn.commit()
-            graph = self.graph_factory(checkpointer=saver)
+        events: Queue[tuple[str, object] | Exception | None] = Queue()
+
+        def _worker() -> None:
+            run_id, token = uuid4().hex, secrets.token_urlsafe(32)
             try:
-                with observe("graph", "stream_start"), tool_scope(self.path, run_id, self.adapters):
-                    initial = {
-                        "user_query": message,
-                        "language": locale,
-                        "profile": EnterpriseProfile(enterprise_id=run_id),
-                    }
-                    for update in graph.stream(initial, config=config, stream_mode="updates"):
-                        for node_name, node_data in update.items():
-                            if isinstance(node_data, dict) and node_data.get("plan") is not None:
-                                yield ("plan", self._serialize_plan(node_data["plan"]))
-                            yield ("node", {"node": node_name, "run_id": run_id})
-                view = self._view(graph.get_state(config))
-                self._sync_waiting_approvals(run_id, view.get("status"))
-                yield ("result", {"run_id": run_id, "token": token, **view})
-            except Exception:
-                self._delete(saver, run_id)
-                self._sync_waiting_approvals(run_id, None)
-                raise
+                with self.lock, sqlite_checkpointer(self.path) as saver:
+                    self._owners(saver.conn)
+                    config = self._config(run_id)
+                    saver.conn.execute(
+                        "INSERT INTO demo_owners VALUES (?, ?)",
+                        (run_id, sha256(token.encode()).hexdigest()),
+                    )
+                    saver.conn.commit()
+                    graph = self.graph_factory(checkpointer=saver)
+                    try:
+                        with observe("graph", "stream_start"), tool_scope(self.path, run_id, self.adapters):
+                            initial = {
+                                "user_query": message,
+                                "language": locale,
+                                "profile": EnterpriseProfile(enterprise_id=run_id),
+                            }
+                            for update in graph.stream(initial, config=config, stream_mode="updates"):
+                                for node_name, node_data in update.items():
+                                    if isinstance(node_data, dict) and node_data.get("plan") is not None:
+                                        events.put(("plan", self._serialize_plan(node_data["plan"])))
+                                    events.put(("node", {"node": node_name, "run_id": run_id}))
+                        view = self._view(graph.get_state(config))
+                        self._sync_waiting_approvals(run_id, view.get("status"))
+                        events.put(("result", {"run_id": run_id, "token": token, **view}))
+                    except Exception:
+                        self._delete(saver, run_id)
+                        self._sync_waiting_approvals(run_id, None)
+                        raise
+            except Exception as exc:
+                events.put(exc)
+            finally:
+                events.put(None)
+
+        worker = Thread(target=_worker, daemon=True)
+        worker.start()
+        try:
+            while True:
+                item = events.get()
+                if item is None:
+                    break
+                if isinstance(item, Exception):
+                    raise item
+                yield item
+        finally:
+            worker.join(timeout=5.0)
 
     @staticmethod
     def _delete(saver, run_id):

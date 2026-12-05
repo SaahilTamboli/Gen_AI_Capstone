@@ -76,7 +76,8 @@ def protect(function):
             with observe("tool", action):
                 if caller is not None:
                     spec = TOOL_PERMISSION_CATALOG.get(function.__name__)
-                    if spec is None or caller not in spec.allowed_agents:
+                    allowed_agents = spec.get("allowed_agents", ()) if isinstance(spec, dict) else ()
+                    if spec is None or caller not in allowed_agents:
                         raise PermissionError(
                             f"Agent '{caller}' is not permitted to invoke tool '{function.__name__}'."
                         )

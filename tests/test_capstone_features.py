@@ -155,7 +155,7 @@ def test_baselines_c0_c1_c2_compare_cleanly():
 
 
 def test_fastapi_sse_streaming_and_domain_metrics(monkeypatch, tmp_path):
-    monkeypatch.setattr(app.state, "runner", DemoRunner(tmp_path / "stream_demo.sqlite"))
+    monkeypatch.setitem(app.state._state, "runner", DemoRunner(tmp_path / "stream_demo.sqlite"))
     client = TestClient(app)
 
     resp = client.post("/api/runs/stream", json={"message": "Akola unit with 35 lakhs investment", "locale": "en"})

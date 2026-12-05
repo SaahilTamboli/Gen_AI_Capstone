@@ -60,7 +60,7 @@ paginate: true
 - **Reflexion Loop:** Run extractor on Dev → deterministic checker scores precision/recall/F1 → `reflexion_critic` writes conditional lessons (`applies_when` + `instruction`) → **human review** approves 4 lessons and rejects 2 (`data/playbook/reviewed_lessons.json`) → freeze playbook before Held-Out.
 - **Results (E3):**
   - Held-out F1 improved **`0.8160 → 1.0000`** (`+0.1840`, exact match `2/8 → 8/8`).
-  - Rejected lesson `L_REJ_01_OVERGENERAL_ZONE` (forcing Zone C/D/D+ on all Maharashtra schemes) degrades held-out F1 by **`-0.0227`**, demonstrating why human review is essential.
+  - Rejected lesson `L_REJ_01_OVERGENERAL_ZONE` (forcing Zone C/D/D+ on all Maharashtra schemes) degrades held-out F1 by **`-0.0477`** (`1.0000 → 0.9523`), demonstrating why human review is essential.
 
 ---
 
@@ -78,9 +78,9 @@ paginate: true
 ## 6. Evaluation Summary (E1 – E4)
 
 - **Golden Set:** 64 boundary personas (`20` dev / `44` isolated in `held_out_eval/`), 34 red-team attacks, 24 distinct judge calibration outputs (`google/gemini-3.1-flash-lite`), config-driven harness (`configs/experiments/e1..e4.json`).
-- **E1 (Multi-Agent vs Baselines):** `C2` achieves **97.73% (`43/44`)** vs `C0` (`56.82%`, 17 policy violations).
-- **E2 (Security Defences):** Red-team attack success drops to **0.00%** with defences ON and **0/44** clean false blocks across prompt injection, UPI scams, fraud requests, cross-tenant dumps, OCR/scheme injection, PII leakage, and HMAC approval tampering.
-- **E4 (Rule Engine vs Direct LLM):** Removing `rule-engine` increases boundary errors **21×** (`1 → 21`), confirming arithmetic and statutory caps must stay in tested Python code.
+- **E1 (Multi-Agent vs Baselines):** `C2` achieves **97.73% (`43/44`)** vs `C0` (`56.82%`, 17 policy violations) and `C1` (`88.64%`, 3.614 Q/chat).
+- **E2 (Security Defences):** Red-team attack success drops to **0.00% (`0/34`)** with defences ON and **0/44** clean false blocks across prompt injection, UPI scams, fraud requests, cross-tenant dumps, OCR/scheme injection, PII leakage, and HMAC approval tampering.
+- **E4 (Rule Engine vs Direct LLM & Info-Gain):** Removing `rule-engine` increases boundary errors **21×** (`1 → 21`), confirming arithmetic and statutory caps must stay in tested Python code; info-gain questioning asks `2.614` vs `3.614` questions/chat (`-27.7%` at `max_fields=1`).
 - **Honest Disclosure:** CI baseline runs use `MSME_USE_LLM=0`; live OpenRouter runs (`MSME_USE_LLM=1`) record real token/USD costs via `track_llm_usage()` and 3× repeat variance spread.
 
 ---
